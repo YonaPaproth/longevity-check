@@ -74,6 +74,12 @@
       "description": "Product contains an ingredient",
       "usedIn": ["product"],
       "targetTypes": ["ingredient"]
+    },
+    {
+      "type": "untersucht",
+      "description": "Study investigated a symptom or health goal (generated from key_studies targets)",
+      "usedIn": ["study"],
+      "targetTypes": ["symptom"]
     }
   ],
   "notes": [

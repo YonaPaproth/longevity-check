@@ -51,7 +51,9 @@ export type RelationType =
   | 'hat_nebenwirkung'
   | 'zielt_auf'
   | 'bezieht_sich_auf'
-  | 'verwandter_wirkstoff';
+  | 'verwandter_wirkstoff'
+  | 'untersucht'
+  | 'enthaelt';
 
 export const RELATION_TYPES: readonly RelationType[] = [
   'wird_eingesetzt_fuer',
@@ -65,6 +67,8 @@ export const RELATION_TYPES: readonly RelationType[] = [
   'zielt_auf',
   'bezieht_sich_auf',
   'verwandter_wirkstoff',
+  'untersucht',
+  'enthaelt',
 ];
 
 export type RelationDirection = 'outgoing' | 'incoming';
