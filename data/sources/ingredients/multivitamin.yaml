@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0
   publishedAt: "2026-06-26"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-19"
 
 efsa_notes:
   de: >-
@@ -78,6 +78,12 @@ locales:
       
       1 Kapsel/Tablette pro Tag gemäß Herstellerangabe. Nicht mit Einzelpräparaten kombinieren ohne UL-Prüfung.
 
+      ## Schwangerschaft: Evidenz aus Ländern mit niedrigem und mittlerem Einkommen
+
+      Ein Cochrane-Review (26 randomisierte Studien, 186.305 Frauen) verglich Multimikronährstoff-Präparate mit Eisen und Folsäure in Ländern mit niedrigem und mittlerem Einkommen. Unter Multimikronährstoffen kamen wahrscheinlich weniger zu kleine Neugeborene (RR 0,92) und weniger Babys mit niedrigem Geburtsgewicht (RR 0,88) zur Welt (mittlere Sicherheit der Evidenz). Frühgeburten waren möglicherweise seltener (RR 0,95; geringe Sicherheit). Bei Totgeburten und Neugeborenensterblichkeit zeigte sich kein Unterschied.
+
+      **Einordnung:** Die Ergebnisse gelten für Länder mit niedrigem und mittlerem Einkommen und für den Vergleich mit Eisen plus Folsäure. Die Übertragbarkeit auf Deutschland ist hier nicht belegt. Die Empfehlung zu Folsäure bleibt unberührt.
+
   en:
     summary: >-
       Multivitamins are the world's best-selling supplements. Evidence for health benefits in well-nourished individuals is surprisingly weak.
@@ -105,6 +111,12 @@ locales:
       ## Dosage
       
       1 capsule/tablet per day as directed. Don't combine with single-nutrient supplements without checking upper limits (UL).
+
+      ## Pregnancy: evidence from low- and middle-income countries
+
+      A Cochrane review (26 randomised trials, 186,305 women) compared multiple micronutrient supplements with iron and folic acid in low- and middle-income countries. Multiple micronutrients probably reduced small-for-gestational-age births (RR 0.92) and low birth weight (RR 0.88) (moderate-certainty evidence). Preterm birth may be slightly reduced (RR 0.95; low certainty). There was no difference in stillbirth or neonatal mortality.
+
+      **Takeaway:** The results apply to low- and middle-income countries and to the comparison with iron plus folic acid. Transferability to Germany is not shown here. The folic acid recommendation is unaffected.
 
 relations:
   - relation: wird_eingesetzt_fuer

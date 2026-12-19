@@ -35,6 +35,14 @@
       "direction": "outgoing",
       "confidence": 1,
       "source": "efsa-register"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-42960746",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:42960746",
+      "evidence_level": "meta_analysis"
     }
   ]
 }

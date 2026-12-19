@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 300
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-19"
 
 efsa_notes:
   de: >-
@@ -31,6 +31,13 @@ key_studies:
         Übersicht zu Nutzen und Risiken. Problematisch vor allem bei Nierenerkrankungen oder bestimmten Medikamenten.
       en: >-
         Overview of benefits and risks. Particularly problematic in kidney disease or with certain medications.
+  - ref: pmid-42960746
+    targets: [blutdruck]
+    finding:
+      de: >-
+        Metaanalyse (19 RCTs, n=803, unbehandelter Bluthochdruck, mediane Dauer 4 Wochen): Kalium senkte den klinischen Blutdruck um 5,3/4,5 mmHg (systolisch/diastolisch), im 24-Stunden-Profil um 2,8/3,2 mmHg. Nebenwirkungen waren häufiger (12,8 % vs. 3,2 %); hohe Heterogenität, kurze Dauer.
+      en: >-
+        Meta-analysis (19 RCTs, n=803, untreated hypertension, median duration 4 weeks): potassium lowered clinic blood pressure by 5.3/4.5 mmHg (systolic/diastolic) and 24-hour ambulatory blood pressure by 2.8/3.2 mmHg. Adverse events were more frequent (12.8% vs. 3.2%); substantial heterogeneity, short duration.
 
 locales:
   de:
@@ -63,6 +70,12 @@ locales:
       ## Fazit
       
       Kalium ist wichtig, aber eher etwas, das man **über Lebensmittel optimiert** statt blind als Hochdosis-Supplement einzusetzen.
+
+      ## Supplement bei unbehandeltem Bluthochdruck
+
+      Eine aktuelle Metaanalyse (19 randomisierte Studien, 803 Teilnehmende mit unbehandeltem Bluthochdruck, mediane Dauer 4 Wochen) fand unter oralem Kalium einen im Schnitt um 5,3/4,5 mmHg niedrigeren Praxisblutdruck. Im 24-Stunden-Profil waren die Effekte kleiner (2,8/3,2 mmHg). Nebenwirkungen traten unter Kalium häufiger auf (12,8 % vs. 3,2 %). Die Autoren mahnen wegen Heterogenität, kurzer Dauer und wenigen Sicherheitsdaten zur Vorsicht.
+
+      **Einordnung:** Ein Supplement ersetzt keine ärztliche Blutdruckbehandlung. Kalium-Präparate nur nach Rücksprache, besonders bei Nierenerkrankungen und bei ACE-Hemmern oder ARBs.
 
   en:
     summary: >-
@@ -124,6 +137,12 @@ locales:
 
       Potassium is genuinely essential—you cannot be healthy without it—but that does not mean more is always better. The best approach for most people is to ensure adequate intake through a varied, whole-foods diet rich in fruits, vegetables and legumes. Supplementation should only be considered under medical supervision, especially if you have kidney disease or take medications that affect potassium balance. The evidence strongly supports dietary potassium for blood pressure and cardiovascular health, but indiscriminate high-dose supplementation can be risky and is not supported by evidence.
 
+      ## Supplementation in untreated hypertension
+
+      A recent meta-analysis (19 randomised trials, 803 participants with untreated hypertension, median duration 4 weeks) found that oral potassium lowered clinic blood pressure by 5.3/4.5 mmHg on average. Effects on 24-hour ambulatory pressure were smaller (2.8/3.2 mmHg). Adverse events were more frequent with potassium (12.8% vs. 3.2%). The authors urge caution because of heterogeneity, short follow-up and limited safety data.
+
+      **Takeaway:** A supplement does not replace medical blood pressure treatment. Use potassium products only after consulting a doctor, especially with kidney disease or when taking ACE inhibitors or ARBs.
+
 relations:
   - relation: wird_eingesetzt_fuer
     target: blutdruck
@@ -145,3 +164,8 @@ relations:
     target: efsa-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-42960746
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:42960746"
