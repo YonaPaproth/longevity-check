@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "tool": "wikidata-reconcile",
-  "rules_version": "2026-12-23.1",
-  "status_note": "REVIEW QUEUE, NOT APPROVED MAPPINGS. Nothing in this report is published; only the reviewed registry in src/lib/external-ids.ts is authoritative. \"exact\" means deterministic identifier agreement and still requires human review.",
+  "rules_version": "2026-12-23.2",
+  "status_note": "REVIEW QUEUE, NOT APPROVED MAPPINGS. Nothing in this report is published; only the reviewed registry in src/lib/external-ids.ts is authoritative. \"exact\" means deterministic identifier agreement for the wording of the dossier and still requires human review (see review_required and mandatory_review per row). This is a point-in-time snapshot of external registries; it is not refreshed automatically and is not compared with live data in CI.",
   "mode": "all",
   "inputs_digest": "4220885d622e4122",
-  "responses_digest": "213e6631a0d96fa9",
+  "responses_digest": "d404c5fee77586c3",
   "summary": {
     "total": 119,
     "by_match_class": {
-      "ambiguous": 65,
-      "exact": 50,
-      "unmatched": 4
+      "ambiguous": 91,
+      "exact": 25,
+      "unmatched": 3
     },
     "by_review_status": {
-      "no-candidate": 4,
-      "pending-review": 112,
+      "no-candidate": 3,
+      "pending-review": 113,
       "verified": 3
     },
     "by_kind": {
@@ -25,7 +25,15 @@
     },
     "incomplete": 0,
     "with_candidate": 101,
-    "unresolved": 69,
+    "unresolved": 94,
+    "review_required": 113,
+    "by_mandatory_review_reason": {
+      "element-or-molecule-scope": 12,
+      "extract-or-trade-name-scope": 13,
+      "label-differs-from-dossier-wording": 3,
+      "salt-or-form-scope": 26,
+      "stereochemistry": 25
+    },
     "verified_slugs": [
       "5-htp",
       "magnesium",
@@ -33,7 +41,8 @@
     ],
     "flags": {
       "alias-conflict": 18,
-      "duplicate-candidate": 2,
+      "duplicate-candidate": 4,
+      "element-scope": 13,
       "label-implausible": 6,
       "multi-entity": 6,
       "multiple-species": 4,
@@ -43,6 +52,7 @@
       "only-variant-items": 1,
       "species-from-aliases-only": 9,
       "stereo-mismatch": 1,
+      "stereo-not-stated": 22,
       "stereo-unspecified": 4,
       "strain-specific": 1,
       "title-names-extract": 2,
@@ -59,6 +69,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "verified",
+      "review_required": false,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q27103541",
@@ -159,6 +171,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q311992",
@@ -218,6 +232,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q306140",
@@ -269,6 +285,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q15020908",
@@ -309,6 +327,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q28529699",
@@ -356,6 +376,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q27887203",
@@ -415,6 +437,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q424567",
@@ -466,6 +490,8 @@
       "kind": "taxon",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q852660",
@@ -506,8 +532,12 @@
       "title_de": "Astaxanthin",
       "category": "antioxidants",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q413740",
@@ -537,11 +567,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:40968",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2529092988#Q413740"
       ],
-      "rationale": "Identity is derived from the title terms (\"Astaxanthin\"); aliases only corroborate or contradict. PubChem name \"Astaxanthin\" resolves to CID 5281224 with InChIKey MQZIGYBFDRPAKN-UWFIBFSHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:40968). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=MQZIGYBFDRPAKN-UWFIBFSHSA-N finds Q413740 (\"astaxanthin\"). The item's ChEBI id(s) CHEBI:40968 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Astaxanthin\"); aliases only corroborate or contradict. PubChem name \"Astaxanthin\" resolves to CID 5281224 with InChIKey MQZIGYBFDRPAKN-UWFIBFSHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:40968). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=MQZIGYBFDRPAKN-UWFIBFSHSA-N finds Q413740 (\"astaxanthin\"). The item's ChEBI id(s) CHEBI:40968 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -561,6 +591,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q15532251",
@@ -601,6 +633,8 @@
       "kind": "taxon",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q1366575",
@@ -641,8 +675,13 @@
       "title_de": "Baicalin",
       "category": "antioxidants",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q2879368",
@@ -672,11 +711,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:2981",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2527679649#Q2879368"
       ],
-      "rationale": "Identity is derived from the title terms (\"Baicalin\"); aliases only corroborate or contradict. PubChem name \"Baicalin\" resolves to CID 64982 with InChIKey IKIIZLYTISPENI-ZFORQUDYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:2981). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=IKIIZLYTISPENI-ZFORQUDYSA-N finds Q2879368 (\"baicalin\"). The item's ChEBI id(s) CHEBI:2981 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Baicalin\"); aliases only corroborate or contradict. PubChem name \"Baicalin\" resolves to CID 64982 with InChIKey IKIIZLYTISPENI-ZFORQUDYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:2981). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=IKIIZLYTISPENI-ZFORQUDYSA-N finds Q2879368 (\"baicalin\"). The item's ChEBI id(s) CHEBI:2981 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
+      ],
       "advisory_flags": [
-        "extract-or-trade-name-in-aliases",
-        "stereo-implicit-in-registry"
+        "extract-or-trade-name-in-aliases"
       ],
       "alternates": [],
       "forms_in_scope": [],
@@ -697,6 +737,10 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q176525",
@@ -764,6 +808,10 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "label-differs-from-dossier-wording"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q310919",
@@ -823,6 +871,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q105004461",
@@ -906,6 +958,10 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q10860583",
@@ -927,8 +983,9 @@
       "source_urls": [
         "https://www.wikidata.org/wiki/Special:PermanentLink/2564697872#Q10860583"
       ],
-      "rationale": "Identity is derived from the title terms (\"Betain\", \"Trimethylglycin\"); aliases only corroborate or contradict. GBIF has no strict species match for \"Glycine betaine\" and Wikidata label search found no item with that taxon name. No registry identifier could be derived from the title. Wikidata label search proposes Q10860583 (\"betaine\"); this is a text match only.",
+      "rationale": "Identity is derived from the title terms (\"Betain\", \"Trimethylglycin\"); aliases only corroborate or contradict. GBIF has no strict species match for \"Glycine betaine\" and Wikidata label search found no item with that taxon name. No registry identifier could be derived from the title. Wikidata label search proposes Q10860583 (\"betaine\"); this is a text match only. The same candidate Q10860583 is proposed for tmg; duplicates need an explicit exception.",
       "flags": [
+        "duplicate-candidate",
         "no-independent-registry-confirmation"
       ],
       "advisory_flags": [
@@ -965,8 +1022,13 @@
       "title_de": "Bor",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q618",
@@ -996,8 +1058,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27560",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2582206035#Q618"
       ],
-      "rationale": "Identity is derived from the title terms (\"Bor\"); aliases only corroborate or contradict. PubChem name \"Bor\" resolves to CID 5462311 with InChIKey ZOXJGFHDIHLPTG-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:27560). The compound has no stereo elements. Wikidata statement search P235=ZOXJGFHDIHLPTG-UHFFFAOYSA-N finds Q618 (\"boron\"). The item's ChEBI id(s) CHEBI:27560 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Bor\"); aliases only corroborate or contradict. PubChem name \"Bor\" resolves to CID 5462311 with InChIKey ZOXJGFHDIHLPTG-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:27560). The compound has no stereo elements. The resolved record (B) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=ZOXJGFHDIHLPTG-UHFFFAOYSA-N finds Q618 (\"boron\"). The item's ChEBI id(s) CHEBI:27560 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -1031,8 +1095,13 @@
       "title_de": "Calcium",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q706",
@@ -1064,8 +1133,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29320",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2582174815#Q706"
       ],
-      "rationale": "Identity is derived from the title terms (\"Calcium\"); aliases only corroborate or contradict. PubChem name \"Calcium\" resolves to CID 5460341 with InChIKey OYPRJOBELJOOCE-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:22984, CHEBI:29320). The compound has no stereo elements. Wikidata statement search P235=OYPRJOBELJOOCE-UHFFFAOYSA-N finds Q706 (\"calcium\"). The item's ChEBI id(s) CHEBI:22984, CHEBI:29320 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Calcium\"); aliases only corroborate or contradict. PubChem name \"Calcium\" resolves to CID 5460341 with InChIKey OYPRJOBELJOOCE-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:22984, CHEBI:29320). The compound has no stereo elements. The resolved record (Ca) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=OYPRJOBELJOOCE-UHFFFAOYSA-N finds Q706 (\"calcium\"). The item's ChEBI id(s) CHEBI:22984, CHEBI:29320 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -1099,8 +1170,14 @@
       "title_de": "CDP-Cholin",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "salt-or-form-scope",
+        "label-differs-from-dossier-wording"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q28529682",
@@ -1128,12 +1205,13 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16436",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2564707507#Q28529682"
       ],
-      "rationale": "Identity is derived from the title terms (\"CDP-Cholin\"); aliases only corroborate or contradict. PubChem name \"CDP-Cholin\" resolves to CID 13804 with InChIKey RZZPDXZPRHQOCG-OJAKKHQRSA-N. The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=RZZPDXZPRHQOCG-OJAKKHQRSA-N finds Q28529682 (\"citicoline\"). The item's ChEBI id(s) CHEBI:16436 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"CDP-Cholin\"); aliases only corroborate or contradict. PubChem name \"CDP-Cholin\" resolves to CID 13804 with InChIKey RZZPDXZPRHQOCG-OJAKKHQRSA-N. The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=RZZPDXZPRHQOCG-OJAKKHQRSA-N finds Q28529682 (\"citicoline\"). The item's ChEBI id(s) CHEBI:16436 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
+      ],
       "advisory_flags": [
         "label-differs-from-dossier-wording",
-        "salt-forms-in-scope",
-        "stereo-implicit-in-registry"
+        "salt-forms-in-scope"
       ],
       "alternates": [],
       "forms_in_scope": [
@@ -1159,6 +1237,10 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q193166",
@@ -1195,14 +1277,14 @@
           "reason": "label search"
         },
         {
-          "qid": "Q408520",
-          "label": "acetylcholine receptor",
+          "qid": "Q419401",
+          "label": "carbachol",
           "origin": "wikidata-label-search",
           "reason": "label search"
         },
         {
-          "qid": "Q419401",
-          "label": "carbachol",
+          "qid": "Q9007829",
+          "label": "Cholín",
           "origin": "wikidata-label-search",
           "reason": "label search"
         }
@@ -1218,8 +1300,13 @@
       "title_de": "Chrom",
       "category": "metabolic",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q725",
@@ -1249,8 +1336,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28073",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2582175157#Q725"
       ],
-      "rationale": "Identity is derived from the title terms (\"Chrom\"); aliases only corroborate or contradict. PubChem name \"Chrom\" resolves to CID 23976 with InChIKey VYZAMTAEIAYCRO-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28073). The compound has no stereo elements. Wikidata statement search P235=VYZAMTAEIAYCRO-UHFFFAOYSA-N finds Q725 (\"chromium\"). The item's ChEBI id(s) CHEBI:28073 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Chrom\"); aliases only corroborate or contradict. PubChem name \"Chrom\" resolves to CID 23976 with InChIKey VYZAMTAEIAYCRO-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28073). The compound has no stereo elements. The resolved record (Cr) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=VYZAMTAEIAYCRO-UHFFFAOYSA-N finds Q725 (\"chromium\"). The item's ChEBI id(s) CHEBI:28073 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -1282,8 +1371,10 @@
       "title_de": "Cistanche",
       "category": "adaptogens",
       "kind": "taxon",
-      "match_class": "unmatched",
-      "review_status": "no-candidate",
+      "match_class": "ambiguous",
+      "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -1300,7 +1391,20 @@
         "multiple-species"
       ],
       "advisory_flags": [],
-      "alternates": [],
+      "alternates": [
+        {
+          "qid": "Q15239902",
+          "label": "Cistanche tubulosa",
+          "origin": "wikidata-identifier",
+          "reason": "species with GBIF key 7332217"
+        },
+        {
+          "qid": "Q5122273",
+          "label": "Cistanche deserticola",
+          "origin": "wikidata-identifier",
+          "reason": "species with GBIF key 3730700"
+        }
+      ],
       "forms_in_scope": [],
       "registry": null,
       "errors": [],
@@ -1314,6 +1418,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -1357,6 +1463,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -1400,6 +1508,11 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q312266",
@@ -1429,13 +1542,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:3962",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2555795902#Q312266"
       ],
-      "rationale": "Identity is derived from the title terms (\"Curcumin\"); aliases only corroborate or contradict. PubChem name \"Curcumin\" resolves to CID 969516 with InChIKey VFLDPWHFBUODDF-FCXRPNKRSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:3962). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=VFLDPWHFBUODDF-FCXRPNKRSA-N finds Q312266 (\"curcumin\"). The item's ChEBI id(s) CHEBI:3962 carry the same InChIKey.",
+      "rationale": "Identity is derived from the title terms (\"Curcumin\"); aliases only corroborate or contradict. PubChem name \"Curcumin\" resolves to CID 969516 with InChIKey VFLDPWHFBUODDF-FCXRPNKRSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:3962). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=VFLDPWHFBUODDF-FCXRPNKRSA-N finds Q312266 (\"curcumin\"). The item's ChEBI id(s) CHEBI:3962 carry the same InChIKey.",
       "flags": [
+        "stereo-not-stated",
         "title-names-extract"
       ],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
-      ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [
         {
@@ -1466,6 +1578,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q27103475",
@@ -1514,6 +1628,11 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q393339",
@@ -1543,14 +1662,14 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:4806",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2568502055#Q393339"
       ],
-      "rationale": "Identity is derived from the title terms (\"EGCG\"); aliases only corroborate or contradict. PubChem name \"EGCG\" resolves to CID 65064 with InChIKey WMBWREPUVVBILR-WIYYLYMNSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:4806). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Alias wording resolves to a different compound: EGC → CID 72277 (XMOCLSLCDHWDHP-IUODEOHRSA-N). Wikidata statement search P235=WMBWREPUVVBILR-WIYYLYMNSA-N finds Q393339 (\"epigallocatechin gallate\"). The item's ChEBI id(s) CHEBI:4806 carry the same InChIKey.",
+      "rationale": "Identity is derived from the title terms (\"EGCG\"); aliases only corroborate or contradict. PubChem name \"EGCG\" resolves to CID 65064 with InChIKey WMBWREPUVVBILR-WIYYLYMNSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:4806). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Alias wording resolves to a different compound: EGC → CID 72277 (XMOCLSLCDHWDHP-IUODEOHRSA-N). Wikidata statement search P235=WMBWREPUVVBILR-WIYYLYMNSA-N finds Q393339 (\"epigallocatechin gallate\"). The item's ChEBI id(s) CHEBI:4806 carry the same InChIKey.",
       "flags": [
         "alias-conflict",
+        "stereo-not-stated",
         "title-names-extract"
       ],
       "advisory_flags": [
-        "extract-or-trade-name-in-aliases",
-        "stereo-implicit-in-registry"
+        "extract-or-trade-name-in-aliases"
       ],
       "alternates": [],
       "forms_in_scope": [
@@ -1575,8 +1694,13 @@
       "title_de": "Eisen",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q677",
@@ -1608,8 +1732,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:82664",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2582626618#Q677"
       ],
-      "rationale": "Identity is derived from the title terms (\"Iron\", \"Eisen\"); aliases only corroborate or contradict. PubChem name \"Iron\", \"Eisen\" resolves to CID 23925 with InChIKey XEEYBQQBJWHFJM-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:18248). The compound has no stereo elements. Wikidata statement search P235=XEEYBQQBJWHFJM-UHFFFAOYSA-N finds Q677 (\"iron\"). The item's ChEBI id(s) CHEBI:18248, CHEBI:82664 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Iron\", \"Eisen\"); aliases only corroborate or contradict. PubChem name \"Iron\", \"Eisen\" resolves to CID 23925 with InChIKey XEEYBQQBJWHFJM-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:18248). The compound has no stereo elements. The resolved record (Fe) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=XEEYBQQBJWHFJM-UHFFFAOYSA-N finds Q677 (\"iron\"). The item's ChEBI id(s) CHEBI:18248, CHEBI:82664 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -1643,6 +1769,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -1718,6 +1848,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q418384",
@@ -1769,6 +1901,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q2823315",
@@ -1819,6 +1953,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q127060",
@@ -1870,6 +2006,10 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -1915,6 +2055,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q210021",
@@ -1975,6 +2117,10 @@
       "kind": "taxon",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q43284",
@@ -2019,6 +2165,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q182881",
@@ -2063,6 +2211,12 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "salt-or-form-scope",
+        "label-differs-from-dossier-wording"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q327506",
@@ -2166,6 +2320,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q116907",
@@ -2214,6 +2370,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q4344989",
@@ -2268,6 +2426,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q4344989",
@@ -2322,6 +2482,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q324714",
@@ -2366,6 +2528,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q134253",
@@ -2408,8 +2572,12 @@
       "title_de": "Hesperidin",
       "category": "antioxidants",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q385937",
@@ -2439,11 +2607,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28775",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2583296629#Q385937"
       ],
-      "rationale": "Identity is derived from the title terms (\"Hesperidin\"); aliases only corroborate or contradict. PubChem name \"Hesperidin\" resolves to CID 10621 with InChIKey QUQPHWDTPGMPEX-QJBIFVCTSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28775). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=QUQPHWDTPGMPEX-QJBIFVCTSA-N finds Q385937 (\"hesperidin\"). The item's ChEBI id(s) CHEBI:28775 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Hesperidin\"); aliases only corroborate or contradict. PubChem name \"Hesperidin\" resolves to CID 10621 with InChIKey QUQPHWDTPGMPEX-QJBIFVCTSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28775). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=QUQPHWDTPGMPEX-QJBIFVCTSA-N finds Q385937 (\"hesperidin\"). The item's ChEBI id(s) CHEBI:28775 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -2463,6 +2631,10 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q337231",
@@ -2505,6 +2677,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q744577",
@@ -2556,6 +2730,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q201552",
@@ -2594,8 +2770,13 @@
       "title_de": "Jod",
       "category": "metabolic",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q2064483",
@@ -2625,8 +2806,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17606",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2560004634#Q2064483"
       ],
-      "rationale": "Identity is derived from the title terms (\"Jod\"); aliases only corroborate or contradict. PubChem name \"Jod\" resolves to CID 807 with InChIKey PNDPGZBMCMUPRI-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:17606). The compound has no stereo elements. Wikidata statement search P235=PNDPGZBMCMUPRI-UHFFFAOYSA-N finds Q2064483 (\"diiodine\"). The item's ChEBI id(s) CHEBI:17606 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Jod\"); aliases only corroborate or contradict. PubChem name \"Jod\" resolves to CID 807 with InChIKey PNDPGZBMCMUPRI-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:17606). The compound has no stereo elements. The resolved record (I2) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=PNDPGZBMCMUPRI-UHFFFAOYSA-N finds Q2064483 (\"diiodine\"). The item's ChEBI id(s) CHEBI:17606 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -2664,6 +2847,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q393336",
@@ -2715,8 +2900,13 @@
       "title_de": "Kalium",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q703",
@@ -2746,8 +2936,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:26216",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2585158878#Q703"
       ],
-      "rationale": "Identity is derived from the title terms (\"Kalium\"); aliases only corroborate or contradict. PubChem name \"Kalium\" resolves to CID 5462222 with InChIKey ZLMJMSJWJFRBEC-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:26216). The compound has no stereo elements. Wikidata statement search P235=ZLMJMSJWJFRBEC-UHFFFAOYSA-N finds Q703 (\"potassium\"). The item's ChEBI id(s) CHEBI:26216 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Kalium\"); aliases only corroborate or contradict. PubChem name \"Kalium\" resolves to CID 5462222 with InChIKey ZLMJMSJWJFRBEC-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:26216). The compound has no stereo elements. The resolved record (K) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=ZLMJMSJWJFRBEC-UHFFFAOYSA-N finds Q703 (\"potassium\"). The item's ChEBI id(s) CHEBI:26216 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -2783,6 +2975,10 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q60235",
@@ -2849,6 +3045,10 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q26868",
@@ -2910,6 +3110,10 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q223600",
@@ -2987,6 +3191,10 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q7229863",
@@ -3031,8 +3239,13 @@
       "title_de": "Kupfer",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q753",
@@ -3064,8 +3277,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30052",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2586143373#Q753"
       ],
-      "rationale": "Identity is derived from the title terms (\"Kupfer\"); aliases only corroborate or contradict. PubChem name \"Kupfer\" resolves to CID 23978 with InChIKey RYGMFSIKBFXOCR-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28694). The compound has no stereo elements. Wikidata statement search P235=RYGMFSIKBFXOCR-UHFFFAOYSA-N finds Q753 (\"copper\"). The item's ChEBI id(s) CHEBI:28694, CHEBI:30052 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Kupfer\"); aliases only corroborate or contradict. PubChem name \"Kupfer\" resolves to CID 23978 with InChIKey RYGMFSIKBFXOCR-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28694). The compound has no stereo elements. The resolved record (Cu) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=RYGMFSIKBFXOCR-UHFFFAOYSA-N finds Q753 (\"copper\"). The item's ChEBI id(s) CHEBI:28694, CHEBI:30052 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -3101,6 +3316,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q20735709",
@@ -3149,6 +3366,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -3194,6 +3415,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q181619",
@@ -3256,6 +3479,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -3300,6 +3525,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -3343,6 +3570,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q181003",
@@ -3403,6 +3632,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q188017",
@@ -3465,6 +3696,8 @@
       "kind": "taxon",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q19737",
@@ -3507,6 +3740,11 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q126603930",
@@ -3536,8 +3774,9 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30145",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2530444086#Q126603930"
       ],
-      "rationale": "Identity is derived from the title terms (\"Lithium\"); aliases only corroborate or contradict. PubChem name \"Lithium\" resolves to CID 3028194 with InChIKey WHXSMMKQMYFTQS-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:30145). The compound has no stereo elements. Wikidata statement search P235=WHXSMMKQMYFTQS-UHFFFAOYSA-N finds Q126603930 (\"Lithium\"). The item's ChEBI id(s) CHEBI:30145 carry the same InChIKey.",
+      "rationale": "Identity is derived from the title terms (\"Lithium\"); aliases only corroborate or contradict. PubChem name \"Lithium\" resolves to CID 3028194 with InChIKey WHXSMMKQMYFTQS-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:30145). The compound has no stereo elements. The resolved record (Li) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=WHXSMMKQMYFTQS-UHFFFAOYSA-N finds Q126603930 (\"Lithium\"). The item's ChEBI id(s) CHEBI:30145 carry the same InChIKey.",
       "flags": [
+        "element-scope",
         "title-names-specific-form"
       ],
       "advisory_flags": [
@@ -3587,6 +3826,8 @@
       "kind": "unclassified",
       "match_class": "unmatched",
       "review_status": "no-candidate",
+      "review_required": false,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -3617,6 +3858,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q415011",
@@ -3668,6 +3911,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q795158",
@@ -3710,8 +3955,10 @@
       "title_de": "Magnesium",
       "category": "metabolic",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "verified",
+      "review_required": false,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q660",
@@ -3741,8 +3988,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:25107",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2583338720#Q660"
       ],
-      "rationale": "Identity is derived from the title terms (\"Magnesium\"); aliases only corroborate or contradict. PubChem name \"Magnesium\" resolves to CID 5462224 with InChIKey FYYHWMGAXLPEAU-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:25107). The compound has no stereo elements. Wikidata statement search P235=FYYHWMGAXLPEAU-UHFFFAOYSA-N finds Q660 (\"magnesium\"). The item's ChEBI id(s) CHEBI:25107 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Magnesium\"); aliases only corroborate or contradict. PubChem name \"Magnesium\" resolves to CID 5462224 with InChIKey FYYHWMGAXLPEAU-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:25107). The compound has no stereo elements. The resolved record (Mg) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=FYYHWMGAXLPEAU-UHFFFAOYSA-N finds Q660 (\"magnesium\"). The item's ChEBI id(s) CHEBI:25107 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -3798,8 +4047,13 @@
       "title_de": "Mangan",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q731",
@@ -3831,8 +4085,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:35154",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2585201353#Q731"
       ],
-      "rationale": "Identity is derived from the title terms (\"Mangan\"); aliases only corroborate or contradict. PubChem name \"Mangan\" resolves to CID 23930 with InChIKey PWHULOQIROXLJO-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:18291). The compound has no stereo elements. Wikidata statement search P235=PWHULOQIROXLJO-UHFFFAOYSA-N finds Q731 (\"manganese\"). The item's ChEBI id(s) CHEBI:18291, CHEBI:35154 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Mangan\"); aliases only corroborate or contradict. PubChem name \"Mangan\" resolves to CID 23930 with InChIKey PWHULOQIROXLJO-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:18291). The compound has no stereo elements. The resolved record (Mn) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=PWHULOQIROXLJO-UHFFFAOYSA-N finds Q731 (\"manganese\"). The item's ChEBI id(s) CHEBI:18291, CHEBI:35154 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -3866,6 +4122,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q180912",
@@ -3917,6 +4175,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q1053",
@@ -3976,6 +4236,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q423842",
@@ -4026,6 +4288,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q172395",
@@ -4067,6 +4331,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q407997",
@@ -4117,8 +4383,12 @@
       "title_de": "NAC (N-Acetylcystein)",
       "category": "antioxidants",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q375613",
@@ -4148,11 +4418,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28939",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2573919692#Q375613"
       ],
-      "rationale": "Identity is derived from the title terms (\"NAC\", \"N-Acetylcysteine\", \"N-Acetylcystein\"); aliases only corroborate or contradict. PubChem name \"N-Acetylcysteine\", \"N-Acetylcystein\" resolves to CID 12035 with InChIKey PWKSKIMOESPYIA-BYPYZUCNSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28939). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=PWKSKIMOESPYIA-BYPYZUCNSA-N finds Q375613 (\"N-acetyl-L-cysteine\"). The item's ChEBI id(s) CHEBI:28939 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"NAC\", \"N-Acetylcysteine\", \"N-Acetylcystein\"); aliases only corroborate or contradict. PubChem name \"N-Acetylcysteine\", \"N-Acetylcystein\" resolves to CID 12035 with InChIKey PWKSKIMOESPYIA-BYPYZUCNSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28939). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=PWKSKIMOESPYIA-BYPYZUCNSA-N finds Q375613 (\"N-acetyl-L-cysteine\"). The item's ChEBI id(s) CHEBI:28939 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -4170,8 +4440,12 @@
       "title_de": "NMN (Nicotinamidmononukleotid)",
       "category": "nad-precursors",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q21547155",
@@ -4201,11 +4475,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16171",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2507979713#Q21547155"
       ],
-      "rationale": "Identity is derived from the title terms (\"NMN\", \"Nicotinamide Mononucleotide\", \"Nicotinamidmononukleotid\"); aliases only corroborate or contradict. PubChem name \"NMN\", \"Nicotinamide Mononucleotide\" resolves to CID 14180 with InChIKey DAYLJWODMCOQEW-TURQNECASA-N. ChEBI name search agrees (InChIKey equal: CHEBI:16171). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=DAYLJWODMCOQEW-TURQNECASA-N finds Q21547155 (\"nicotinamide ribotide\"). The item's ChEBI id(s) CHEBI:16171 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"NMN\", \"Nicotinamide Mononucleotide\", \"Nicotinamidmononukleotid\"); aliases only corroborate or contradict. PubChem name \"NMN\", \"Nicotinamide Mononucleotide\" resolves to CID 14180 with InChIKey DAYLJWODMCOQEW-TURQNECASA-N. ChEBI name search agrees (InChIKey equal: CHEBI:16171). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=DAYLJWODMCOQEW-TURQNECASA-N finds Q21547155 (\"nicotinamide ribotide\"). The item's ChEBI id(s) CHEBI:16171 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -4225,6 +4499,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -4276,6 +4554,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -4326,6 +4606,11 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope",
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q2354337",
@@ -4388,6 +4673,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q207877",
@@ -4446,8 +4735,13 @@
       "title_de": "Piperin",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q414501",
@@ -4475,11 +4769,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28821",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2564823306#Q414501"
       ],
-      "rationale": "Identity is derived from the title terms (\"Piperin\"); aliases only corroborate or contradict. PubChem name \"Piperin\" resolves to CID 638024 with InChIKey MXXWOMGUGJBKIW-YPCIICBESA-N. The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=MXXWOMGUGJBKIW-YPCIICBESA-N finds Q414501 (\"piperine\"). The item's ChEBI id(s) CHEBI:28821 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Piperin\"); aliases only corroborate or contradict. PubChem name \"Piperin\" resolves to CID 638024 with InChIKey MXXWOMGUGJBKIW-YPCIICBESA-N. The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=MXXWOMGUGJBKIW-YPCIICBESA-N finds Q414501 (\"piperine\"). The item's ChEBI id(s) CHEBI:28821 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
+      ],
       "advisory_flags": [
-        "extract-or-trade-name-in-aliases",
-        "stereo-implicit-in-registry"
+        "extract-or-trade-name-in-aliases"
       ],
       "alternates": [],
       "forms_in_scope": [],
@@ -4499,6 +4794,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q414583",
@@ -4550,6 +4847,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q1816730",
@@ -4596,8 +4895,12 @@
       "title_de": "Pterostilben",
       "category": "antioxidants",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q2908011",
@@ -4625,11 +4928,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:8630",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2584250760#Q2908011"
       ],
-      "rationale": "Identity is derived from the title terms (\"Pterostilben\"); aliases only corroborate or contradict. PubChem name \"Pterostilben\" resolves to CID 5281727 with InChIKey VLEUZFDZJKSGMX-ONEGZZNKSA-N. The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=VLEUZFDZJKSGMX-ONEGZZNKSA-N finds Q2908011 (\"pterostilbene\"). The item's ChEBI id(s) CHEBI:8630 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Pterostilben\"); aliases only corroborate or contradict. PubChem name \"Pterostilben\" resolves to CID 5281727 with InChIKey VLEUZFDZJKSGMX-ONEGZZNKSA-N. The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=VLEUZFDZJKSGMX-ONEGZZNKSA-N finds Q2908011 (\"pterostilbene\"). The item's ChEBI id(s) CHEBI:8630 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -4648,6 +4951,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q409478",
@@ -4697,8 +5002,12 @@
       "title_de": "Rapamycin (Sirolimus)",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q32089",
@@ -4728,11 +5037,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:9168",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2564708407#Q32089"
       ],
-      "rationale": "Identity is derived from the title terms (\"Rapamycin\", \"Sirolimus\"); aliases only corroborate or contradict. PubChem name \"Rapamycin\", \"Sirolimus\" resolves to CID 5284616 with InChIKey QFJCIRLUMZQUOT-HPLJOQBZSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:9168). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=QFJCIRLUMZQUOT-HPLJOQBZSA-N finds Q32089 (\"sirolimus\"). The item's ChEBI id(s) CHEBI:9168 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Rapamycin\", \"Sirolimus\"); aliases only corroborate or contradict. PubChem name \"Rapamycin\", \"Sirolimus\" resolves to CID 5284616 with InChIKey QFJCIRLUMZQUOT-HPLJOQBZSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:9168). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=QFJCIRLUMZQUOT-HPLJOQBZSA-N finds Q32089 (\"sirolimus\"). The item's ChEBI id(s) CHEBI:9168 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -4752,6 +5061,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q271098",
@@ -4796,6 +5107,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q407329",
@@ -4825,13 +5140,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:45713",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2584108570#Q407329"
       ],
-      "rationale": "Identity is derived from the title terms (\"Resveratrol\"); aliases only corroborate or contradict. PubChem name \"Resveratrol\" resolves to CID 445154 with InChIKey LUKBXSAWLPMMSZ-OWOJBTEDSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:45713). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Alias wording resolves to a different compound: Pterostilben → CID 5281727 (VLEUZFDZJKSGMX-ONEGZZNKSA-N); RSV → CID 53346492 (SKHMHSCEONTQTF-UHFFFAOYSA-N). Wikidata statement search P235=LUKBXSAWLPMMSZ-OWOJBTEDSA-N finds Q407329 (\"resveratrol\"). The item's ChEBI id(s) CHEBI:45713 carry the same InChIKey.",
+      "rationale": "Identity is derived from the title terms (\"Resveratrol\"); aliases only corroborate or contradict. PubChem name \"Resveratrol\" resolves to CID 445154 with InChIKey LUKBXSAWLPMMSZ-OWOJBTEDSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:45713). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Alias wording resolves to a different compound: Pterostilben → CID 5281727 (VLEUZFDZJKSGMX-ONEGZZNKSA-N); RSV → CID 53346492 (SKHMHSCEONTQTF-UHFFFAOYSA-N). Wikidata statement search P235=LUKBXSAWLPMMSZ-OWOJBTEDSA-N finds Q407329 (\"resveratrol\"). The item's ChEBI id(s) CHEBI:45713 carry the same InChIKey.",
       "flags": [
-        "alias-conflict"
+        "alias-conflict",
+        "stereo-not-stated"
       ],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
-      ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -4851,6 +5165,8 @@
       "kind": "taxon",
       "match_class": "exact",
       "review_status": "verified",
+      "review_required": false,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q161665",
@@ -4904,6 +5220,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q407857",
@@ -4935,13 +5255,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:45398",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2582216592#Q407857"
       ],
-      "rationale": "Identity is derived from the title terms (\"Rutin\"); aliases only corroborate or contradict. PubChem name \"Rutin\" resolves to CID 5280805 with InChIKey IKGXIBQEEMLURG-NVPNHPEKSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28527). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Alias wording resolves to a different compound: Rutosid → CID 5293655 (IKGXIBQEEMLURG-UHFFFAOYSA-N). Wikidata statement search P235=IKGXIBQEEMLURG-NVPNHPEKSA-N finds Q407857 (\"rutin\"). The item's ChEBI id(s) CHEBI:28527, CHEBI:45398 carry the same InChIKey.",
+      "rationale": "Identity is derived from the title terms (\"Rutin\"); aliases only corroborate or contradict. PubChem name \"Rutin\" resolves to CID 5280805 with InChIKey IKGXIBQEEMLURG-NVPNHPEKSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28527). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Alias wording resolves to a different compound: Rutosid → CID 5293655 (IKGXIBQEEMLURG-UHFFFAOYSA-N). Wikidata statement search P235=IKGXIBQEEMLURG-NVPNHPEKSA-N finds Q407857 (\"rutin\"). The item's ChEBI id(s) CHEBI:28527, CHEBI:45398 carry the same InChIKey.",
       "flags": [
-        "alias-conflict"
+        "alias-conflict",
+        "stereo-not-stated"
       ],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
-      ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -4961,6 +5280,10 @@
       "kind": "taxon",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q15041677",
@@ -5005,6 +5328,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -5060,6 +5385,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q900986",
@@ -5104,6 +5431,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q4963539",
@@ -5146,8 +5475,13 @@
       "title_de": "Selen",
       "category": "antioxidants",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q876",
@@ -5177,8 +5511,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27568",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2582176903#Q876"
       ],
-      "rationale": "Identity is derived from the title terms (\"Selen\"); aliases only corroborate or contradict. PubChem name \"Selen\" resolves to CID 6326970 with InChIKey BUGBHKTXTAQXES-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:27568). The compound has no stereo elements. Wikidata statement search P235=BUGBHKTXTAQXES-UHFFFAOYSA-N finds Q876 (\"selenium\"). The item's ChEBI id(s) CHEBI:27568 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Selen\"); aliases only corroborate or contradict. PubChem name \"Selen\" resolves to CID 6326970 with InChIKey BUGBHKTXTAQXES-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:27568). The compound has no stereo elements. The resolved record (Se) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Wikidata statement search P235=BUGBHKTXTAQXES-UHFFFAOYSA-N finds Q876 (\"selenium\"). The item's ChEBI id(s) CHEBI:27568 carry the same InChIKey.",
+      "flags": [
+        "element-scope"
+      ],
       "advisory_flags": [
         "salt-forms-in-scope"
       ],
@@ -5214,6 +5550,8 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q1821095",
@@ -5254,6 +5592,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q670",
@@ -5283,9 +5625,10 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27573",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2583447125#Q670"
       ],
-      "rationale": "Identity is derived from the title terms (\"Silicium\"); aliases only corroborate or contradict. PubChem name \"Silicium\" resolves to CID 5461123 with InChIKey XUIMIQQOPSSXEZ-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:27573). The compound has no stereo elements. Alias wording resolves to a different compound: Silica → CID 24261 (VYPSYNLAJGMNEJ-UHFFFAOYSA-N). Wikidata statement search P235=XUIMIQQOPSSXEZ-UHFFFAOYSA-N finds Q670 (\"silicon\").",
+      "rationale": "Identity is derived from the title terms (\"Silicium\"); aliases only corroborate or contradict. PubChem name \"Silicium\" resolves to CID 5461123 with InChIKey XUIMIQQOPSSXEZ-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:27573). The compound has no stereo elements. The resolved record (Si) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. Alias wording resolves to a different compound: Silica → CID 24261 (VYPSYNLAJGMNEJ-UHFFFAOYSA-N). Wikidata statement search P235=XUIMIQQOPSSXEZ-UHFFFAOYSA-N finds Q670 (\"silicon\").",
       "flags": [
-        "alias-conflict"
+        "alias-conflict",
+        "element-scope"
       ],
       "advisory_flags": [],
       "alternates": [],
@@ -5306,6 +5649,11 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q27216069",
@@ -5396,6 +5744,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q418834",
@@ -5447,6 +5797,10 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q424489",
@@ -5508,6 +5862,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q1541127",
@@ -5532,14 +5890,13 @@
         "https://pubchem.ncbi.nlm.nih.gov/compound/211707",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2507913861#Q1541127"
       ],
-      "rationale": "Identity is derived from the title terms (\"Taurin\"); aliases only corroborate or contradict. PubChem name \"Taurin\" resolves to CID 211707 with InChIKey RSDQBPGKMDFRHH-MJVIGCOGSA-N. The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Alias wording resolves to a different compound: Taurine → CID 1123 (XOAAWQZATWQOTB-UHFFFAOYSA-N). Wikidata statement search P235=RSDQBPGKMDFRHH-MJVIGCOGSA-N finds Q1541127 (\"gracilin\"). The proposed item's label \"gracilin\" does not resemble any title term, alias or PubChem title and no second registry confirms the name.",
+      "rationale": "Identity is derived from the title terms (\"Taurin\"); aliases only corroborate or contradict. PubChem name \"Taurin\" resolves to CID 211707 with InChIKey RSDQBPGKMDFRHH-MJVIGCOGSA-N. The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Alias wording resolves to a different compound: Taurine → CID 1123 (XOAAWQZATWQOTB-UHFFFAOYSA-N). Wikidata statement search P235=RSDQBPGKMDFRHH-MJVIGCOGSA-N finds Q1541127 (\"gracilin\"). The proposed item's label \"gracilin\" does not resemble any title term, alias or PubChem title and no second registry confirms the name.",
       "flags": [
         "alias-conflict",
-        "label-implausible"
+        "label-implausible",
+        "stereo-not-stated"
       ],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
-      ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -5557,14 +5914,16 @@
       "kind": "unclassified",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
-        "qid": "Q1754079",
-        "label": "TMG",
-        "description": "compiler-compiler",
-        "revision": 2570464869,
-        "url": "https://www.wikidata.org/wiki/Q1754079",
-        "permalink": "https://www.wikidata.org/wiki/Special:PermanentLink/2570464869#Q1754079",
+        "qid": "Q10860583",
+        "label": "betaine",
+        "description": "chemical compound",
+        "revision": 2564697872,
+        "url": "https://www.wikidata.org/wiki/Q10860583",
+        "permalink": "https://www.wikidata.org/wiki/Special:PermanentLink/2564697872#Q10860583",
         "origin": "label-search"
       },
       "identifiers": {
@@ -5576,14 +5935,34 @@
         "taxon_name": ""
       },
       "source_urls": [
-        "https://www.wikidata.org/wiki/Special:PermanentLink/2570464869#Q1754079"
+        "https://www.wikidata.org/wiki/Special:PermanentLink/2564697872#Q10860583"
       ],
-      "rationale": "Identity is derived from the title terms (\"TMG\", \"Trimethylglycin\"); aliases only corroborate or contradict. No registry identifier could be derived from the title. Wikidata label search proposes Q1754079 (\"TMG\"); this is a text match only.",
+      "rationale": "Identity is derived from the title terms (\"TMG\", \"Trimethylglycin\"); aliases only corroborate or contradict. No registry identifier could be derived from the title. Wikidata label search proposes Q10860583 (\"betaine\"); this is a text match only. The same candidate Q10860583 is proposed for betain; duplicates need an explicit exception.",
       "flags": [
+        "duplicate-candidate",
         "no-independent-registry-confirmation"
       ],
       "advisory_flags": [],
-      "alternates": [],
+      "alternates": [
+        {
+          "qid": "Q6060688",
+          "label": "Turkuvaz Media Group",
+          "origin": "wikidata-label-search",
+          "reason": "label search"
+        },
+        {
+          "qid": "Q63759014",
+          "label": "Taihe Music Group",
+          "origin": "wikidata-label-search",
+          "reason": "label search"
+        },
+        {
+          "qid": "Q7696245",
+          "label": "Telegraph Media Group",
+          "origin": "wikidata-label-search",
+          "reason": "label search"
+        }
+      ],
       "forms_in_scope": [],
       "registry": null,
       "errors": [],
@@ -5597,6 +5976,8 @@
       "kind": "taxon",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q311710",
@@ -5639,8 +6020,12 @@
       "title_de": "Trehalose",
       "category": "metabolic",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q421773",
@@ -5670,11 +6055,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16551",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2497124439#Q421773"
       ],
-      "rationale": "Identity is derived from the title terms (\"Trehalose\"); aliases only corroborate or contradict. PubChem name \"Trehalose\" resolves to CID 7427 with InChIKey HDTRYLNUVZCQOY-LIZSDCNHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:16551). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=HDTRYLNUVZCQOY-LIZSDCNHSA-N finds Q421773 (\"alpha,alpha-trehalose\"). The item's ChEBI id(s) CHEBI:16551 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Trehalose\"); aliases only corroborate or contradict. PubChem name \"Trehalose\" resolves to CID 7427 with InChIKey HDTRYLNUVZCQOY-LIZSDCNHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:16551). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=HDTRYLNUVZCQOY-LIZSDCNHSA-N finds Q421773 (\"alpha,alpha-trehalose\"). The item's ChEBI id(s) CHEBI:16551 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -5694,6 +6079,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "extract-or-trade-name-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q15634120",
@@ -5749,6 +6138,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q424976",
@@ -5779,13 +6172,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17336",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2580886050#Q424976"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin A\"); aliases only corroborate or contradict. PubChem name \"Vitamin A\" resolves to CID 445354 with InChIKey FPIPGXGPPPQFEQ-OVSJKPMPSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:17336). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Alias wording resolves to a different compound: Beta-Carotin → CID 5280489 (OENHQHLEOONYIE-JLTXGRSLSA-N); Retinylpalmitat → CID 5538 (SHGAZHPCJJPHSC-UHFFFAOYSA-N). Wikidata statement search P235=FPIPGXGPPPQFEQ-OVSJKPMPSA-N finds Q424976 (\"retinol\"). The item's ChEBI id(s) CHEBI:17336 carry the same InChIKey.",
+      "rationale": "Identity is derived from the title terms (\"Vitamin A\"); aliases only corroborate or contradict. PubChem name \"Vitamin A\" resolves to CID 445354 with InChIKey FPIPGXGPPPQFEQ-OVSJKPMPSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:17336). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Alias wording resolves to a different compound: Beta-Carotin → CID 5280489 (OENHQHLEOONYIE-JLTXGRSLSA-N); Retinylpalmitat → CID 5538 (SHGAZHPCJJPHSC-UHFFFAOYSA-N). Wikidata statement search P235=FPIPGXGPPPQFEQ-OVSJKPMPSA-N finds Q424976 (\"retinol\"). The item's ChEBI id(s) CHEBI:17336 carry the same InChIKey.",
       "flags": [
-        "alias-conflict"
+        "alias-conflict",
+        "stereo-not-stated"
       ],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
-      ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -5805,6 +6197,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -5856,6 +6250,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -5899,8 +6297,12 @@
       "title_de": "Vitamin B2 (Riboflavin)",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q130365",
@@ -5930,11 +6332,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17015",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2584851309#Q130365"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin B2\", \"Riboflavin\"); aliases only corroborate or contradict. PubChem name \"Vitamin B2\", \"Riboflavin\" resolves to CID 493570 with InChIKey AUNGANRZJHBGPY-SCRDCRAPSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:17015). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=AUNGANRZJHBGPY-SCRDCRAPSA-N finds Q130365 (\"riboflavin\"). The item's ChEBI id(s) CHEBI:17015 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Vitamin B2\", \"Riboflavin\"); aliases only corroborate or contradict. PubChem name \"Vitamin B2\", \"Riboflavin\" resolves to CID 493570 with InChIKey AUNGANRZJHBGPY-SCRDCRAPSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:17015). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=AUNGANRZJHBGPY-SCRDCRAPSA-N finds Q130365 (\"riboflavin\"). The item's ChEBI id(s) CHEBI:17015 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -5954,6 +6356,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q134658",
@@ -6005,8 +6409,13 @@
       "title_de": "Vitamin B5 (Pantothensäure)",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q63390527",
@@ -6036,11 +6445,12 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:46905",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2461562168#Q63390527"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin B5\", \"Pantothensäure\"); aliases only corroborate or contradict. PubChem name \"Vitamin B5\" resolves to CID 6613 with InChIKey GHOKWGTUZJEAQD-ZETCQYMHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:46905). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=GHOKWGTUZJEAQD-ZETCQYMHSA-N finds Q63390527 (\"D-Pantothenic acid\"). The item's ChEBI id(s) CHEBI:46905 carry the same InChIKey.",
-      "flags": [],
+      "rationale": "Identity is derived from the title terms (\"Vitamin B5\", \"Pantothensäure\"); aliases only corroborate or contradict. PubChem name \"Vitamin B5\" resolves to CID 6613 with InChIKey GHOKWGTUZJEAQD-ZETCQYMHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:46905). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=GHOKWGTUZJEAQD-ZETCQYMHSA-N finds Q63390527 (\"D-Pantothenic acid\"). The item's ChEBI id(s) CHEBI:46905 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
+      ],
       "advisory_flags": [
-        "salt-forms-in-scope",
-        "stereo-implicit-in-registry"
+        "salt-forms-in-scope"
       ],
       "alternates": [],
       "forms_in_scope": [
@@ -6067,6 +6477,10 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q82897138",
@@ -6122,8 +6536,12 @@
       "title_de": "Vitamin B7 (Biotin)",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q181354",
@@ -6153,11 +6571,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15956",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2584850008#Q181354"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin B7\", \"Biotin\"); aliases only corroborate or contradict. PubChem name \"Vitamin B7\", \"Biotin\" resolves to CID 171548 with InChIKey YBJHBAHKTGYVGT-ZKWXMUAHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:15956). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=YBJHBAHKTGYVGT-ZKWXMUAHSA-N finds Q181354 (\"biotin\"). The item's ChEBI id(s) CHEBI:15956 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Vitamin B7\", \"Biotin\"); aliases only corroborate or contradict. PubChem name \"Vitamin B7\", \"Biotin\" resolves to CID 171548 with InChIKey YBJHBAHKTGYVGT-ZKWXMUAHSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:15956). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=YBJHBAHKTGYVGT-ZKWXMUAHSA-N finds Q181354 (\"biotin\"). The item's ChEBI id(s) CHEBI:15956 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -6177,6 +6595,8 @@
       "kind": "compound",
       "match_class": "exact",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": {
         "qid": "Q199678",
@@ -6226,8 +6646,12 @@
       "title_de": "Vitamin D3",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q139347",
@@ -6257,11 +6681,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28940",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2584248434#Q139347"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin D3\"); aliases only corroborate or contradict. PubChem name \"Vitamin D3\" resolves to CID 5280795 with InChIKey QYSXJUFSXHHAJI-YRZJJWOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28940). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=QYSXJUFSXHHAJI-YRZJJWOYSA-N finds Q139347 (\"cholecalciferol\"). The item's ChEBI id(s) CHEBI:28940 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Vitamin D3\"); aliases only corroborate or contradict. PubChem name \"Vitamin D3\" resolves to CID 5280795 with InChIKey QYSXJUFSXHHAJI-YRZJJWOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:28940). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=QYSXJUFSXHHAJI-YRZJJWOYSA-N finds Q139347 (\"cholecalciferol\"). The item's ChEBI id(s) CHEBI:28940 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -6281,6 +6705,8 @@
       "kind": "unclassified",
       "match_class": "unmatched",
       "review_status": "no-candidate",
+      "review_required": false,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -6311,6 +6737,8 @@
       "kind": "compound",
       "match_class": "unmatched",
       "review_status": "no-candidate",
+      "review_required": false,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -6326,14 +6754,14 @@
       "source_urls": [
         "https://pubchem.ncbi.nlm.nih.gov/compound/69540411"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin E\", \"Tocopherole\"); aliases only corroborate or contradict. PubChem name \"Vitamin E\" resolves to CID 69540411 with InChIKey CXJUMRUCKLZKKB-RQGAJXLPSA-L. The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Alias wording resolves to a different compound: Tocopherol → CID 14986 (QUEDXNHFTDJVIY-UHFFFAOYSA-N); Alpha-Tocopherol → CID 14985 (GVJHHUAWPYXKBD-IEOSBIPESA-N); Gamma-Tocopherol → CID 92729 (QUEDXNHFTDJVIY-DQCZWYHMSA-N). No Wikidata item carries InChIKey CXJUMRUCKLZKKB-RQGAJXLPSA-L.",
+      "rationale": "Identity is derived from the title terms (\"Vitamin E\", \"Tocopherole\"); aliases only corroborate or contradict. PubChem name \"Vitamin E\" resolves to CID 69540411 with InChIKey CXJUMRUCKLZKKB-RQGAJXLPSA-L. The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Alias wording resolves to a different compound: Tocopherol → CID 14986 (QUEDXNHFTDJVIY-UHFFFAOYSA-N); Alpha-Tocopherol → CID 14985 (GVJHHUAWPYXKBD-IEOSBIPESA-N); Gamma-Tocopherol → CID 92729 (QUEDXNHFTDJVIY-DQCZWYHMSA-N). No Wikidata item carries InChIKey CXJUMRUCKLZKKB-RQGAJXLPSA-L.",
       "flags": [
         "alias-conflict",
-        "no-wikidata-item-with-identifier"
+        "no-wikidata-item-with-identifier",
+        "stereo-not-stated"
       ],
       "advisory_flags": [
-        "chebi-name-search-differs",
-        "stereo-implicit-in-registry"
+        "chebi-name-search-differs"
       ],
       "alternates": [],
       "forms_in_scope": [],
@@ -6349,8 +6777,12 @@
       "title_de": "Vitamin K1",
       "category": "other",
       "kind": "compound",
-      "match_class": "exact",
+      "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "stereochemistry"
+      ],
       "data_status": "complete",
       "candidate": {
         "qid": "Q186093",
@@ -6380,11 +6812,11 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18067",
         "https://www.wikidata.org/wiki/Special:PermanentLink/2584242213#Q186093"
       ],
-      "rationale": "Identity is derived from the title terms (\"Vitamin K1\"); aliases only corroborate or contradict. PubChem name \"Vitamin K1\" resolves to CID 5284607 with InChIKey MBWXNTAXLNYFJB-NKFFZRIASA-N. ChEBI name search agrees (InChIKey equal: CHEBI:18067). The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default). Wikidata statement search P235=MBWXNTAXLNYFJB-NKFFZRIASA-N finds Q186093 (\"(E)-phytonadione\"). The item's ChEBI id(s) CHEBI:18067 carry the same InChIKey.",
-      "flags": [],
-      "advisory_flags": [
-        "stereo-implicit-in-registry"
+      "rationale": "Identity is derived from the title terms (\"Vitamin K1\"); aliases only corroborate or contradict. PubChem name \"Vitamin K1\" resolves to CID 5284607 with InChIKey MBWXNTAXLNYFJB-NKFFZRIASA-N. ChEBI name search agrees (InChIKey equal: CHEBI:18067). The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer. Wikidata statement search P235=MBWXNTAXLNYFJB-NKFFZRIASA-N finds Q186093 (\"(E)-phytonadione\"). The item's ChEBI id(s) CHEBI:18067 carry the same InChIKey.",
+      "flags": [
+        "stereo-not-stated"
       ],
+      "advisory_flags": [],
       "alternates": [],
       "forms_in_scope": [],
       "registry": null,
@@ -6404,6 +6836,8 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -6459,6 +6893,11 @@
       "kind": "compound",
       "match_class": "ambiguous",
       "review_status": "pending-review",
+      "review_required": true,
+      "mandatory_review": [
+        "element-or-molecule-scope",
+        "salt-or-form-scope"
+      ],
       "data_status": "complete",
       "candidate": null,
       "identifiers": {
@@ -6481,8 +6920,9 @@
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27363",
         "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30185"
       ],
-      "rationale": "Identity is derived from the title terms (\"Zinc\", \"Zink\"); aliases only corroborate or contradict. PubChem name \"Zinc\", \"Zink\" resolves to CID 23994 with InChIKey HCHKCACWOHOZIP-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:30185, CHEBI:27363). The compound has no stereo elements. 2 non-variant Wikidata items carry InChIKey HCHKCACWOHOZIP-UHFFFAOYSA-N: Q107406293, Q758.",
+      "rationale": "Identity is derived from the title terms (\"Zinc\", \"Zink\"); aliases only corroborate or contradict. PubChem name \"Zinc\", \"Zink\" resolves to CID 23994 with InChIKey HCHKCACWOHOZIP-UHFFFAOYSA-N. ChEBI name search agrees (InChIKey equal: CHEBI:30185, CHEBI:27363). The compound has no stereo elements. The resolved record (Zn) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision. 2 non-variant Wikidata items carry InChIKey HCHKCACWOHOZIP-UHFFFAOYSA-N: Q107406293, Q758.",
       "flags": [
+        "element-scope",
         "multiple-wikidata-items"
       ],
       "advisory_flags": [

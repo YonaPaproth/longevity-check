@@ -52,6 +52,17 @@ test('snapshot: nothing is auto-approved, every exact row is backed by identifie
   }
 });
 
+test('snapshot: every pending row requires review (no class removes that), verified and candidate-less rows do not', () => {
+  for (const r of report.rows) {
+    assert.equal(r.review_required, r.review_status === 'pending-review', `${r.slug}: review_required must follow review_status`);
+    if (r.review_status !== 'pending-review') assert.deepEqual(r.mandatory_review, []);
+    if (r.flags.some((f) => f.startsWith('stereo-'))) assert.ok(r.mandatory_review.includes('stereochemistry') || r.review_status !== 'pending-review', `${r.slug}: stereo flag without review reason`);
+    if (r.flags.includes('element-scope')) assert.notEqual(r.match_class, 'exact', `${r.slug}: element scope must not be exact`);
+    if (r.flags.includes('stereo-not-stated')) assert.notEqual(r.match_class, 'exact');
+  }
+  assert.equal(report.summary.review_required, report.rows.filter((r) => r.review_required).length);
+});
+
 test('snapshot: the summary matches the rows and no row is left incomplete', () => {
   const count = (f) => report.rows.filter(f).length;
   const s = report.summary;
