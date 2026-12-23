@@ -99,6 +99,30 @@ brauchen menschliches Review. Ändert sich das Fingerprint-Format einer Baseline
 absichtlich, ist das ein bewusster, reviewter Eingriff in den Workflow, kein
 Routine-Update.
 
+**Teilfortschritts-Toleranz des Guards.** Bei der Claims- und der Drift-Baseline
+hängt der Fingerprint an Text, der sich beim Korrigieren eines bekannten Befunds
+legitim ändert (Wortlaut des markierten Satzes bzw. gesamter Diff einer
+generierten Datei). Ein strikter Vergleich würde jede inhaltliche Korrektur als
+neuen Befund ablehnen. Für diese beiden Tools vergleicht der Guard deshalb
+**Gruppen** (Tabelle in `scripts/lib/baseline-policy.mjs`):
+
+- Claims: Gruppe = Regel + Datei + markiertes Wort (ohne Groß-/Kleinschreibung) +
+  Schweregrad. Die Anzahl je Gruppe darf nicht wachsen, eine neue Gruppe ist ein
+  Fehler. Ein korrigierter Satz in derselben Gruppe gilt als `relocated`.
+- Drift: Gruppe = Art + Datei. Anzahl der Einträge und Anzahl abweichender Zeilen
+  je Gruppe dürfen nicht wachsen; eine Datei, die vorher nicht abwich, darf nicht
+  neu abweichen. Teilfortschritt (weniger abweichende Zeilen) ist erlaubt.
+- Alle anderen Baselines (zum Beispiel KG) bleiben strikt (Fingerprint-Multiset).
+- Die Policy wird über das `tool`-Feld der **Base**-Baseline gewählt; der Head muss
+  dasselbe Tool nennen, sonst schlägt der Guard fehl. Die Policy-Tabelle liegt im
+  Guard-Code, den CI aus der Base ausführt. Änderungen daran sind
+  sicherheitsrelevant und brauchen menschliches Review.
+
+*Grenze der Toleranz:* Innerhalb einer unveränderten Gruppe kann ein markierter
+Satz durch einen anderen markierten Satz mit demselben Wort ersetzt werden, ohne
+dass der Guard das bemerkt (die Anzahl wächst nicht). Das fängt das Review des
+inhaltlichen Diffs ab; neue Arten von Befunden und mehr Befunde bleiben blockiert.
+
 **Was in CI blockiert (Stand heute).**
 
 - `validate:ingredients`: jeder Fehler (Warnungen nicht).
