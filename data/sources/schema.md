@@ -417,3 +417,12 @@ Do **not** edit the generated files. Any prose or data corrections go into the Y
 
 The formal field-type schema is at `data/schema/ingredient-source.schema.yaml`.  
 TypeScript interfaces are inlined in `data/scripts/generate-from-source.ts`.
+
+### Reconciliation review queue
+
+`pnpm reconcile:wikidata` proposes candidate Wikidata items for all dossiers and
+writes a review report (`data/reconciliation/`). Its output is **not** a reviewed
+mapping: nothing is added to `external_ids` or to the reviewed registry by the
+tool. A proposal becomes a mapping only through a separate pull request that
+follows the rules above (pinned revision, independent corroboration, scoped
+regeneration). See `data/reconciliation/README.md`.
