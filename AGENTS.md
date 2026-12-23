@@ -63,6 +63,19 @@ getestet wird. Nur erlaubte Änderungen gezielt stagen und committen.
 Nach Prüfung des Diffs mit `git push -u origin HEAD` veröffentlichen und
 die [PR-Vorlage](.github/pull_request_template.md) ausfüllen.
 
+**Bekannte Validierungsfehler (Basislinie).** `pnpm validate:kg` meldet auf `main`
+derzeit Fehler und Warnungen, die nicht aus deiner Änderung stammen (Stand
+23.12.2026: 444 Fehler, 75 Warnungen, überwiegend Relationsdateien ohne
+Produkt-Entity und fehlende Relationsziele). Führe die Prüfung vor und nach
+deiner Änderung aus und vergleiche die Ausgabe mit `main`. Es dürfen keine
+neuen Fehler hinzukommen. Bestehende Fehler nicht beiläufig beheben, dafür gibt
+es eigene Issues. Nenne den Vergleich im PR.
+
+**Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
+Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.
+Installiere die Abhängigkeiten in jedem Worktree mit
+`pnpm install --frozen-lockfile`.
+
 ## Was ist das?
 
 **MikroScore** (mikroscore.com) ist eine evidenzbasierte Longevity-Supplement-Bewertungsseite für den DACH-Markt. Positionierung: Finanzfluss für Supplements — kostenlos, transparent, EU-Regulatorik-Fokus (EFSA, BfR).
@@ -120,6 +133,18 @@ Study-Index: `pnpm exec tsx data/scripts/build-study-index.ts` → `data/study-i
 3. Im Ingredient-YAML: `- ref: pmid-XXXXX` + `finding: {de, en}`
 4. Relation: `basiert_auf_studie` mit `target: studie-XXXXX`
 
+**Quellenpflicht:** Jede Zahl und jede Aussage in `finding`, in Dossier-Texten und
+im PR muss aus Abstract oder Volltext der genannten Studie stammen. Keine
+erfundenen oder ergänzten PMIDs, keine geschätzten Werte. Nenne im PR die
+verwendeten PMIDs und ob nur das Abstract oder der Volltext gelesen wurde.
+
+**Digest-Entwürfe und Stubs:** Der PubMed-Digest (`scripts/pubmed-digest.js`, Cron)
+legt Entwürfe unter `backlog/research-review-drafts/` und Study-Stubs unter
+`data/sources/studies/` an. Diese Dateien bleiben unversioniert, bis ein Mensch
+sie freigibt. Eingecheckt werden sie nur per PR und nach Sichtung, und nur
+Stubs, die mit einem Dossier verknüpft werden. Keine Massen-Commits ungeprüfter
+Stubs.
+
 **Batch-Update Study-Metadaten (für bestehende Studien):**
 ```bash
 # study_type + evidence_quality aus PubMed pubtypes (3 API-Calls für ~400 Studien)
@@ -156,16 +181,17 @@ File-basierter KG unter `data/`:
 - **Index:** `data/index.json` (kompakter Lookup, wird via `data/scripts/build-index.ts` generiert)
 - **Library:** `src/lib/graph/` (TypeScript: types, entities, relations, paths, labels, builders)
 
-## Aktueller Stand (Juli 2026)
+## Aktueller Stand
 
-- **119 Wirkstoff-Dossiers** (DE + EN), alle YAML-basiert
-- **293 Produkt-Reviews** (DE + EN) — 50+ Vendors
-- **19 Claims-Checks** (DE + EN)
-- **6 Research Reviews** (DE + EN) — wöchentliche Studienübersichten
-- **438 Studien** im Registry, 196 mit study_type, 41 mit n
-- **Knowledge Graph:** 903 Entities, 1929 Relations
-- **1039 Seiten** total
-- **Playwright Tests:** 12 Smoke Tests (6 Seiten × Desktop + Mobile) via `pnpm test`
+Zahlen veralten schnell und stehen deshalb nicht hier. Aktuelle Werte liefern:
+
+- Dossiers: `ls src/content/ingredients | wc -l`, `ls src/content/products | wc -l`, `ls src/content/claims | wc -l`
+- Studien-Registry: `ls data/sources/studies | wc -l`
+- Seitenzahl: Ausgabe von `pnpm build`
+- Knowledge Graph: Entities unter `data/entities/`, Relationen unter `data/relations/`
+
+Dossiers, Produkt-Reviews und Claims-Checks gibt es auf Deutsch und Englisch. Research Reviews erscheinen unregelmäßig und werden nicht als wöchentlich beschrieben. Die Playwright-Smoke-Tests laufen mit `pnpm test`.
+
 - **Kategorien:** nad-precursors, senolytics, antioxidants, adaptogens, metabolic, cognitive, hormonal, general-health, other
 
 **Nav-Struktur:**
@@ -177,7 +203,7 @@ Checks ▾ (Ernährungs-Check, Vegan-Check, Claims-Check) | Wirkstoffe | Produkt
 scripts/
   product-index.cjs          # Generiert data/product-index.json (schnelle Lookups)
   add-product.cjs            # Template-basierte Produkt-Erstellung (DE+EN)
-  pubmed-digest.js           # Wöchentlicher PubMed-Digest (Cron)
+  pubmed-digest.js           # PubMed-Digest (läuft per Cron)
   audit-dossiers.cjs         # Dossier-Qualitäts-Audit
 src/
   scripts/graph-viewer.ts    # KG Visualisierung (Cytoscape, multi-row structured layout)
