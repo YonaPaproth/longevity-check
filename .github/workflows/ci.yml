@@ -13,40 +13,53 @@ concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# Third-party actions are pinned to reviewed commit SHAs (the comment names the release the SHA belongs to).
+# Update deliberately: resolve the new tag to its commit, review the diff, change SHA and comment together.
+#   actions/checkout          11d5960a326750d5838078e36cf38b85af677262  v4.4.0
+#   pnpm/action-setup         fc06bc1257f339d1d5d8b3a19a8cae5388b55320  v4.4.0
+#   actions/setup-node        49933ea5288caeca8642d1e84afbd3f7d6820020  v4.4.0
+#   actions/upload-artifact   ea165f8d65b6e75b540449e92b4886f43607fa02  v4.6.2
+# No job uses secrets or pushes, so checkout never persists its token (persist-credentials: false).
+
 jobs:
   validate:
     name: Validators
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4 # version comes from "packageManager" in package.json
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v4.4.0 (version comes from "packageManager")
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
 
-      # Validator logic itself (fixtures, baseline mechanics).
+      # Validator logic itself (fixtures, baseline mechanics, guard, drift-check safety).
       - name: Validator unit tests
         run: pnpm test:validators
 
-      # Content validators. Legacy findings are accepted ONLY through the committed baselines;
-      # any new finding fails the job. Baselines are never updated in CI.
+      # Content validators. Legacy findings are accepted ONLY through the committed baselines. Blocking policy:
+      #   validate:ingredients  any error
+      #   validate:kg           any NEW error (new warnings are reported, not blocking), stale baseline entries
+      #   validate:drift        any NEW drift, stale baseline entries
+      #   audit:health-claims   any NEW high-severity finding (medium is reported only). German rules only;
+      #                         English-only wording is not detected yet (separate issue).
+      # Baselines are never updated in CI; the baseline-guard job stops PRs from growing them.
       - name: Ingredient dossiers (DE + EN)
         run: pnpm validate:ingredients
       - name: Knowledge graph (regression baseline, strict)
         run: pnpm validate:kg
-      - name: Generated output drift (regression baseline, strict)
+      - name: Generated output drift (regression baseline, strict; runs in an isolated copy)
         run: pnpm validate:drift
-
-      # Health-claim wording: new HIGH findings block, known ones are tracked in the baseline.
-      - name: Health claims audit (baseline)
+      - name: Health claims audit (baseline, German rules)
         run: pnpm audit:health-claims:baseline
       - name: Health claims report
         if: always()
         run: pnpm -s audit:health-claims:ci > health-claims-report.json || true
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
           name: health-claims-report
@@ -54,14 +67,62 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+  # Baselines may only shrink. Compares the fingerprint multiset of every baseline in this revision with the same
+  # baseline in the TRUSTED base revision, so regenerating a baseline cannot hide a new finding.
+  baseline-guard:
+    name: Baseline guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Pull request: tip of the target branch. Push to main: the commit before the push.
+      BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+    steps:
+      - name: Base revision available?
+        id: base
+        run: |
+          if [ -z "$BASE_SHA" ] || [ "$BASE_SHA" = "0000000000000000000000000000000000000000" ]; then
+            echo "::error::No base revision to compare with (new branch or force push). The baseline guard cannot run."
+            exit 1
+          fi
+          echo "Comparing baselines with base revision $BASE_SHA"
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Checkout trusted base revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ env.BASE_SHA }}
+          path: base-trusted
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .nvmrc
+      - name: Baselines may only shrink
+        run: |
+          # Prefer the guard from the base revision: a pull request cannot weaken the check it is judged by.
+          # Bootstrap case (the base has no guard yet, i.e. the PR that introduces it): use this revision's guard.
+          if [ -f base-trusted/scripts/check-baseline-regression.mjs ]; then
+            echo "Using the guard from the base revision (trusted)."
+            GUARD=base-trusted/scripts/check-baseline-regression.mjs
+            # Explicit initial adoption (name=entry count) is only honoured for baselines the base does not have
+            # yet; for baselines that already exist it is inert, so additions still fail.
+          else
+            echo "::warning::Base revision has no baseline guard yet; using the guard of this revision (initial adoption)."
+            GUARD=scripts/check-baseline-regression.mjs
+          fi
+          node "$GUARD" --root . --base-root base-trusted \
+            --allow-initial kg-baseline.json=226,health-claims-baseline.json=1525,generated-drift-baseline.json=358
+
   build-and-e2e:
     name: Build and Playwright
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
@@ -72,7 +133,7 @@ jobs:
         run: pnpm exec playwright install --with-deps chromium
       - name: Playwright tests
         run: pnpm test
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: failure()
         with:
           name: playwright-report

@@ -58,7 +58,7 @@ git status --short
 Repo-Root vom Skriptort ab (nie vom Arbeitsverzeichnis oder einem lokalen Pfad);
 `--root <dir>` überschreibt es. Zusätzlich vor dem Push: `pnpm validate:drift`,
 `pnpm test:validators` und bei Änderungen an Gesundheitsversprechen
-`pnpm audit:health-claims:baseline`. Playwright startet die Vorschau auf
+`pnpm audit:health-claims:baseline` (deutsche Regeln, siehe unten). Playwright startet die Vorschau auf
 Port 4321 selbst. Einen alten Server vorher beenden, damit der aktuelle Build
 getestet wird (mit `CI=1` wird nie ein bestehender Server wiederverwendet).
 Nur erlaubte Änderungen gezielt stagen und committen.
@@ -80,6 +80,50 @@ Fehler, nie ein Pass. Regeln:
   begutachtet. CI aktualisiert Baselines nie.
 - Wissenschaftliche Inhalte werden nicht geändert, um Validatoren zu beruhigen.
 
+**Baseline-Guard.** Ein PR kann eine Baseline neu erzeugen und damit einen neuen
+Befund verstecken. Deshalb vergleicht der CI-Job `Baseline guard`
+(`scripts/check-baseline-regression.mjs`) das Fingerprint-Multiset jeder Baseline
+mit derselben Baseline in der **vertrauenswürdigen Base-Revision** (separater
+Checkout des PR-Ziels). Jeder zusätzliche Eintrag, auch ein zusätzliches
+Duplikat, lässt den Job fehlschlagen; Baselines dürfen nur schrumpfen. Eine
+gelöschte Baseline schlägt fehl. Eine Baseline, die es in der Base noch nicht
+gibt, ist nur mit ausdrücklichem `--allow-initial <datei>=<anzahl>` erlaubt und
+wird als `INITIAL ADOPTION` ausgewiesen; die Anzahl fixiert den geprüften Umfang,
+ein größerer Bestand schlägt fehl (so wurden die drei Baselines eingeführt; für
+bestehende Baselines ist die Freigabe wirkungslos). Sobald die Base den Guard
+enthält, läuft CI den Guard **aus der Base**, sodass ein PR den Guard, an dem er
+gemessen wird, nicht abschwächen kann. Lokal:
+`git worktree add --detach /tmp/base origin/main && node scripts/check-baseline-regression.mjs --root . --base-root /tmp/base`.
+Änderungen an Guard, Validatoren und `.github/` sind sicherheitsrelevant und
+brauchen menschliches Review. Ändert sich das Fingerprint-Format einer Baseline
+absichtlich, ist das ein bewusster, reviewter Eingriff in den Workflow, kein
+Routine-Update.
+
+**Was in CI blockiert (Stand heute).**
+
+- `validate:ingredients`: jeder Fehler (Warnungen nicht).
+- `validate:kg`: jeder **neue Fehler** und jeder veraltete Baseline-Eintrag.
+  Neue **Warnungen** werden gemeldet, blockieren aber nicht.
+- `validate:drift`: jede neue Abweichung und jeder veraltete Eintrag.
+- `audit:health-claims`: nur neue **High**-Befunde. Neue Medium-Befunde werden
+  gemeldet, blockieren aber nicht.
+- Baseline-Guard: jeder zusätzliche Baseline-Eintrag.
+
+**Sprachabdeckung des Claims-Audits.** Die Regeln sind **deutschsprachig**.
+EN-Inhalte werden gescannt, aber nur über Wörter, die im Deutschen genauso
+vorkommen (z. B. depression, diabetes, cortisol, longevity). Englische
+Formulierungen wie "cures", "treats" oder "clinically proven" werden **nicht**
+erkannt. Es gibt also keine zweisprachige Claim-Erkennung; englische Regeln samt
+Fixtures sind einem eigenen Issue vorbehalten. Der Audit nennt das in jeder
+Ausgabe, und ein Test hält die Lücke fest.
+
+**Drift-Check läuft isoliert.** `pnpm validate:drift` kopiert die von git
+bekannten Dateien (inklusive uncommitteter und untracked, ohne ignorierte) in ein
+temporäres Verzeichnis und führt die Generatoren nur dort aus. Der Arbeitsbaum
+wird nur gelesen, vorher und nachher fingerprintet und nie verändert; das
+Temp-Verzeichnis wird entfernt und geprüft. Es gibt bewusst kein `--allow-dirty`
+(unbekannte Optionen werden abgelehnt).
+
 **Stand der Basislinie (23.12.2026).** Vor Issue #2 meldete `pnpm validate:kg`
 444 Fehler und 75 Warnungen. 293 Fehler waren ein Validator-Defekt (Produkte
 wurden nicht geladen), die übrigen 151 Fehler sind benannt: 132 Relationsdateien
@@ -89,9 +133,12 @@ ohne PMID/DOI (`studie-undefined`). Dazu 75 Warnungen (Studien-Migration offen).
 ist je ein eigenes Issue.
 
 **CI.** `.github/workflows/ci.yml` läuft bei jedem PR und Push auf `main`
-(Validatoren, Baselines, Build, Playwright). Node-Version aus `.nvmrc`, pnpm aus
-`packageManager` in `package.json`; Build-Skripte von esbuild und sharp sind über
-`pnpm.onlyBuiltDependencies` freigegeben.
+(Validatoren, Baselines, Baseline-Guard, Build, Playwright). Node-Version aus
+`.nvmrc`, pnpm aus `packageManager` in `package.json`; Build-Skripte von esbuild
+und sharp sind über `pnpm.onlyBuiltDependencies` freigegeben. Alle Actions sind
+auf geprüfte Commit-SHAs gepinnt (Release im Kommentar), Checkouts persistieren
+keine Zugangsdaten, die Rechte sind `contents: read`. Aktions-Updates erfolgen
+bewusst: Tag auf Commit auflösen, Diff prüfen, SHA und Kommentar gemeinsam ändern.
 
 **Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
 Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.

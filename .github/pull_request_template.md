@@ -15,6 +15,6 @@
 ## Vor dem Review
 
 - [ ] Diff auf erlaubte Dateien und Secrets geprüft.
-- [ ] Keine neuen Befunde in den Baselines (`pnpm validate:kg`, `validate:drift`, `audit:health-claims:baseline`); Baselines nur verkleinert, nie erweitert.
+- [ ] Keine neuen Befunde in den Baselines (`pnpm validate:kg`, `validate:drift`, `audit:health-claims:baseline`); Baselines nur verkleinert, nie erweitert. Der CI-Job `Baseline guard` ist grün.
 - [ ] YAML als Quelle beibehalten und generierte Änderungen geprüft, falls relevant.
 - [ ] Menschliches Review angefordert. Produktionsfreigabe bleibt beim Menschen.
