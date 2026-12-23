@@ -50,6 +50,7 @@ and in the KG entity JSON.
 |-----------------------------|---------|----------------------------------------------------------|
 | `title.de`                  | string  | Required                                                 |
 | `title.en`                  | string  | Required                                                 |
+| `external_ids` | object | Optional reviewed identity, see below |
 | `aliases`                   | string[] | Trade names, alternate spellings, common search terms   |
 | `category`                  | string  | `nad-precursors \| senolytics \| antioxidants \| adaptogens \| metabolic \| other` |
 | `evidenceLevel`             | string  | `"1"–"5"` (1 = multiple consistent RCTs, 5 = no studies) |
@@ -58,6 +59,68 @@ and in the KG entity JSON.
 | `typical_dose_mg`           | number  | Single dose in mg as used in key studies                |
 | `publishedAt`               | string  | ISO date YYYY-MM-DD                                      |
 | `updatedAt`                 | string  | ISO date YYYY-MM-DD                                      |
+
+### External identifier contract for issue #6
+
+The optional source field `meta.external_ids` becomes `external_ids` at the
+top level of both DE and EN ingredient frontmatter and the raw KG ingredient
+entity. Consumers can use `ExternalIds` and `ingredientIdentity.safeParse` from
+`src/lib/external-ids.ts` with `{ slug, external_ids }` (use the KG entity ID
+as the slug). Preserve the complete object unchanged across locales. Omit the
+field when absent or unverified. Never infer it from titles, aliases, product
+ingredients or study links. Existing API endpoints are unchanged in #3.
+
+```yaml
+meta:
+  external_ids:
+    wikidata:
+      qid: Q238544
+      revision: 2584857958
+      evidence_url: "https://pubchem.ncbi.nlm.nih.gov/compound/439280"
+      reviewed_at: "2026-12-23"
+      status: verified
+```
+
+All five fields are required together. Use a single canonical QID
+(`^Q[1-9][0-9]*$`), positive integer Wikidata revision, independent HTTPS
+record, quoted UTC calendar date (YYYY-MM-DD, no future dates) and literal
+`verified`. The review date records the identity check only. It does not
+update the dossier or indicate clinical approval. Resolve the item at
+`https://www.wikidata.org/entity/{qid}` and the reviewed version at
+`https://www.wikidata.org/wiki/Special:PermanentLink/{revision}`.
+
+Compare structure including stereochemistry, stoichiometry and hydration,
+or accepted species and rank, against the dossier and an independent registry.
+Leave ambiguous candidates out. Record the comparison and add the exact
+slug/QID/revision/evidence tuple to the review list in `src/lib/external-ids.ts`
+for scientific review. A status label alone cannot authorize a mapping.
+Recheck on scope or revision changes. Never accept arbitrary `sameAs` URLs,
+propagate the mapping to extracts or salts, or import claims, scores or safety
+information. Generation and tests are offline.
+
+#### Pilot review, 2026-12-23
+
+| Dossier | Wikidata revision | Independent check and scope |
+| --- | --- | --- |
+| 5-HTP | [Q238544](https://www.wikidata.org/wiki/Special:PermanentLink/2584857958) | The L-tryptophan pathway in the dossier identifies [5-hydroxy-L-tryptophan](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17780). [PubChem 439280](https://pubchem.ncbi.nlm.nih.gov/compound/439280) confirms (2S) and InChIKey `LDCYZAJDBXYCGN-VIFPVBQESA-N`. Exclude the D form, racemate and source plant *Griffonia simplicifolia*. |
+| Magnesium | [Q660](https://www.wikidata.org/wiki/Special:PermanentLink/2583338720) | The dossier compares salts by elemental Mg dose. [PubChem 5462224](https://pubchem.ncbi.nlm.nih.gov/compound/5462224) matches Mg, InChIKey `FYYHWMGAXLPEAU-UHFFFAOYSA-N`. No salt inherits this identifier. |
+| Rhodiola | [Q161665](https://www.wikidata.org/wiki/Special:PermanentLink/2583237444) | [GBIF 2985688](https://www.gbif.org/species/2985688) confirms the accepted species *Rhodiola rosea* L. Exclude other species, the genus and proprietary extract SHR-5. |
+
+Distinct magnesium records checked and **excluded** from the parent mapping:
+[Q214769](https://www.wikidata.org/wiki/Special:PermanentLink/2582243674)
+is [MgO](https://pubchem.ncbi.nlm.nih.gov/compound/14792),
+[Q19597808](https://www.wikidata.org/wiki/Special:PermanentLink/2567187744)
+is [bisglycinate](https://pubchem.ncbi.nlm.nih.gov/compound/84645), and
+[Q45044](https://www.wikidata.org/wiki/Special:PermanentLink/2555941085)
+is [1:1 magnesium hydrogen citrate](https://pubchem.ncbi.nlm.nih.gov/compound/8949).
+Generic citrate wording cannot establish that stoichiometry.
+
+For an identity-only change on an existing dossier with known study drift,
+run `pnpm exec tsx data/scripts/generate-from-source.ts --external-ids-only 5-htp`
+(substitute one slug per invocation). This reads the YAML identity and updates
+only its DE, EN and KG fields. Full generation remains the default. Run
+`pnpm validate:drift` to check full generation against the existing baseline.
+Review discrepancies separately before refreshing studies or relations.
 
 ---
 

@@ -20,6 +20,27 @@
       "type": "array",
       "items": { "type": "string" }
     },
+    "updatedAt": { "type": "string", "format": "date" },
+    "external_ids": {
+      "type": "object",
+      "description": "Reviewed ingredient identity. See data/sources/schema.md for the slug-specific check.",
+      "required": ["wikidata"],
+      "additionalProperties": false,
+      "properties": {
+        "wikidata": {
+          "type": "object",
+          "required": ["qid", "revision", "evidence_url", "reviewed_at", "status"],
+          "additionalProperties": false,
+          "properties": {
+            "qid": { "type": "string", "pattern": "^Q[1-9][0-9]*$" },
+            "revision": { "type": "integer", "minimum": 1 },
+            "evidence_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+            "reviewed_at": { "type": "string", "format": "date" },
+            "status": { "const": "verified" }
+          }
+        }
+      }
+    },
     "category": {
       "type": "string",
       "description": "Only for ingredients"
