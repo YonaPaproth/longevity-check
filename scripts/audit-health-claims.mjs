@@ -1,15 +1,30 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
+import { optionValue, resolveRoot } from './lib/repo-root.mjs';
+import { compareToBaseline, readBaseline, writeBaseline } from './lib/baseline.mjs';
 
-const root = '/Users/yona/Projects/schwurbel-website';
+// Health-claim wording audit.
+// Usage: pnpm audit:health-claims [--json] [--root <dir>] [--baseline <file>] [--update-baseline] [--report-only] [paths...]
+//   --root <dir>         repository root (default: derived from this file, never from cwd)
+//   --baseline <file>    compare with an explicit baseline; only NEW high findings block (exit 2)
+//   --update-baseline    rewrite the baseline from the current findings (explicit, never used by CI)
+//   --report-only        always exit 0 (findings are still printed and written to --json output)
+const ARGV = process.argv.slice(2);
+const root = resolveRoot(ARGV);
 
 const DEFAULT_GLOBS = [
   'src/content/ingredients',
   'src/content/products',
   'src/content/claims',
+  'src/content/research-review',
+  'src/content/en/ingredients',
+  'src/content/en/products',
+  'src/content/en/claims',
+  'src/content/en/research-review',
   'src/pages',
-];
+].filter((p) => fs.existsSync(path.join(root, p)));
 
 const TEXT_EXTENSIONS = new Set(['.md', '.mdx', '.astro', '.html', '.txt', '.json']);
 
@@ -179,16 +194,22 @@ function walk(dir, out = []) {
 }
 
 function parseArgs() {
-  const args = process.argv.slice(2);
   const options = {
     json: false,
     paths: [],
+    baseline: optionValue(ARGV, '--baseline'),
+    updateBaseline: ARGV.includes('--update-baseline'),
+    reportOnly: ARGV.includes('--report-only'),
   };
+  const valueOptions = new Set(['--root', '--baseline']);
 
-  for (const arg of args) {
-    if (arg === '--json') {
+  for (let i = 0; i < ARGV.length; i++) {
+    const arg = ARGV[i];
+    if (valueOptions.has(arg)) {
+      i += 1; // skip the option value
+    } else if (arg === '--json') {
       options.json = true;
-    } else {
+    } else if (!arg.startsWith('--')) {
       options.paths.push(arg);
     }
   }
@@ -303,28 +324,77 @@ const summary = findings.reduce((acc, f) => {
   return acc;
 }, { total: 0, high: 0, medium: 0, low: 0 });
 
+function fingerprintOf(f) {
+  // Line numbers are excluded on purpose so unrelated edits above a finding do not invalidate the baseline.
+  const key = [f.rule, f.file, f.match.toLowerCase(), f.excerpt.replace(/\s+/g, ' ').trim()].join('|');
+  return crypto.createHash('sha1').update(key).digest('hex').slice(0, 16);
+}
+
+const fingerprinted = findings.map((f) => ({ ...f, fingerprint: fingerprintOf(f) }));
+let comparison = null;
+
+if (options.baseline) {
+  const baselinePath = path.resolve(root, options.baseline);
+  if (options.updateBaseline) {
+    writeBaseline(baselinePath, {
+      tool: 'audit-health-claims',
+      note: 'Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.',
+      counts: { total: summary.total, high: summary.high, medium: summary.medium },
+    }, fingerprinted.map((f) => ({
+      fingerprint: f.fingerprint, severity: f.severity, rule: f.rule, file: f.file, match: f.match, excerpt: f.excerpt,
+    })));
+    console.log(`Baseline written: ${options.baseline} (${fingerprinted.length} finding(s))`);
+    process.exit(0);
+  }
+  try {
+    comparison = compareToBaseline(fingerprinted, readBaseline(baselinePath).entries);
+  } catch (error) {
+    console.error(error.message);
+    process.exit(3);
+  }
+}
+
+const blocking = comparison ? comparison.added.filter((f) => f.severity === 'high').length : summary.high;
+const exitCode = blocking > 0 && !options.reportOnly ? 2 : 0;
+
 if (options.json) {
   console.log(JSON.stringify({
     scannedFiles: files.length,
     summary,
+    baseline: comparison
+      ? { file: options.baseline, known: comparison.known, new: comparison.added.length, newHigh: blocking, resolved: comparison.resolved.length }
+      : null,
     skippedCount: skipped.length,
-    findings,
+    findings: fingerprinted,
     skipped,
   }, null, 2));
-  process.exit(summary.high > 0 ? 2 : 0);
+  process.exit(exitCode);
 }
 
 console.log(`Health-claim wording audit\n`);
 console.log(`Scanned files: ${files.length}`);
 console.log(`Findings: ${summary.total} (high: ${summary.high}, medium: ${summary.medium})`);
-console.log(`Skipped by allowlist/context: ${skipped.length}\n`);
+console.log(`Skipped by allowlist/context: ${skipped.length}`);
+if (comparison) {
+  console.log(`Baseline: ${options.baseline}`);
+  console.log(`  known: ${comparison.known}, new: ${comparison.added.length} (high: ${blocking}), resolved: ${comparison.resolved.length}`);
+}
+console.log('');
 
+const shown = comparison ? comparison.added : fingerprinted;
 if (!findings.length) {
   console.log('No suspicious wording found by the heuristic rules.');
   process.exit(0);
 }
+if (comparison && !shown.length) {
+  console.log('No new findings compared with the baseline.');
+  if (comparison.resolved.length) {
+    console.log(`${comparison.resolved.length} baseline entr${comparison.resolved.length === 1 ? 'y is' : 'ies are'} no longer reported: update the baseline.`);
+  }
+  process.exit(0);
+}
 
-for (const f of findings) {
+for (const f of shown) {
   console.log(`[${f.severity.toUpperCase()}] ${f.file}:${f.line}`);
   console.log(`  rule:       ${f.rule}`);
   console.log(`  match:      ${f.match}`);
@@ -339,5 +409,6 @@ console.log('- High: usually review manually and rewrite conservatively.');
 console.log('- Medium: often okay in context, but check whether it reads like a claim on the rendered page.');
 console.log('- Suggestions are intentionally weak rewrites, not legal guarantees.');
 console.log('- Heuristics catch obvious wording, not legal nuance. Borderline cases still benefit from LLM or legal review.');
+if (options.reportOnly) console.log('- Report-only mode: this run does not fail.');
 
-process.exit(summary.high > 0 ? 2 : 0);
+process.exit(exitCode);

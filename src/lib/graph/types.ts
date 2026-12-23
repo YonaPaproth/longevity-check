@@ -22,7 +22,8 @@ export type EntityType =
   | 'symptom'
   | 'regulatory'
   | 'claim'
-  | 'study';
+  | 'study'
+  | 'product';
 
 export const ENTITY_TYPES: readonly EntityType[] = [
   'ingredient',
@@ -32,6 +33,7 @@ export const ENTITY_TYPES: readonly EntityType[] = [
   'regulatory',
   'claim',
   'study',
+  'product',
 ];
 
 // ── Relation types ────────────────────────────────────────────────────────────

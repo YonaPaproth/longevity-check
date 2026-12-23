@@ -31,7 +31,7 @@ function parseSimpleYaml(content: string): Record<string, string> {
 }
 
 const studiesDir = join(ROOT, 'data/sources/studies');
-const studyFiles = readdirSync(studiesDir).filter(f => f.endsWith('.yaml'));
+const studyFiles = readdirSync(studiesDir).filter(f => f.endsWith('.yaml')).sort();
 
 interface StudyEntry {
   id: string;
@@ -76,7 +76,7 @@ for (const file of studyFiles) {
 // ── 2. Cross-reference KG relations ─────────────────────────────────────────
 
 const relationsDir = join(ROOT, 'data/relations/by-entity');
-const relationFiles = readdirSync(relationsDir).filter(f => f.endsWith('.json'));
+const relationFiles = readdirSync(relationsDir).filter(f => f.endsWith('.json')).sort();
 
 // Build lookup maps: studie-XXXXX → study entry, pmid → study entry
 const byStudieId = new Map<string, StudyEntry>();
@@ -116,7 +116,7 @@ const reviewsByPmid = new Map<string, Set<string>>();
 
 for (const dir of reviewDirs) {
   let files: string[];
-  try { files = readdirSync(dir).filter(f => f.endsWith('.mdx')); }
+  try { files = readdirSync(dir).filter(f => f.endsWith('.mdx')).sort(); }
   catch { continue; }
   
   for (const file of files) {

@@ -38,7 +38,7 @@ for (const dir of entityDirs) {
 
 const byType: Record<string, Array<{subject: string; target: string; confidence?: number; evidence_strength?: string; source?: string; note?: string}>> = {};
 
-const relFiles = readdirSync(RELATIONS_DIR).filter(f => f.endsWith('.json'));
+const relFiles = readdirSync(RELATIONS_DIR).filter(f => f.endsWith('.json')).sort();
 let totalRelations = 0;
 
 for (const file of relFiles) {
@@ -77,7 +77,7 @@ const indexData = {
     entities: totalEntities,
     relations: totalRelations,
     relationTypes: Object.keys(byType).length,
-    lastUpdated: new Date().toISOString().split('T')[0]
+    lastUpdated: process.env.BUILD_INDEX_DATE ?? new Date().toISOString().split('T')[0]
   }
 };
 

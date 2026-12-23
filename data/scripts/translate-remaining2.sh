@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /Users/yona/Projects/schwurbel-website
+cd "$(dirname "$0")/../.."
 
 SLUGS=(kupfer l-carnitin l-citrullin l-tryptophan l-tyrosin lithium-orotat lutein-zeaxanthin luteolin maca mangan molybdaen msm phosphatidylserin phosphor piperin pqq pterostilben reishi rutin same schisandra selen shilajit silicium silymarin tmg tongkat-ali trehalose urolithin-a vitamin-a vitamin-b1 vitamin-b2 vitamin-b3 vitamin-b5 vitamin-b6 vitamin-b7 vitamin-e vitamin-k1 vitamin-k2)
 
