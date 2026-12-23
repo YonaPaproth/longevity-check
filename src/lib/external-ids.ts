@@ -9,6 +9,16 @@ const reviewed = new Map<string, readonly [string, number, string]>([
   ['rhodiola', ['Q161665', 2583237444, 'https://www.gbif.org/species/2985688']],
 ] as const);
 
+/** Read-only view of the reviewed registry for tooling (reconciliation reports). It cannot add or change entries. */
+export function reviewedIdentity(slug: string): { qid: string; revision: number; evidence_url: string } | undefined {
+  const entry = reviewed.get(slug);
+  return entry ? { qid: entry[0], revision: entry[1], evidence_url: entry[2] } : undefined;
+}
+
+export function reviewedSlugs(): string[] {
+  return [...reviewed.keys()].sort();
+}
+
 export const externalIdsSchema = z.strictObject({
   wikidata: z.strictObject({
     qid: z.string().regex(/^Q[1-9][0-9]*$/),
