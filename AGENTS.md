@@ -178,14 +178,17 @@ nicht gemeinsam neu erzeugt, Studienangaben im Fließtext wurden nie gegen die
 Registry geprüft, und Metadaten wurden an die PMID angeglichen, ohne zu prüfen, ob
 die zugehörige Aussage zur Publikation passt. Der Audit prüft genau diese Lücken.
 
-*Bekannte Einschränkung der Baselines:* Die Drift- und die Claims-Baseline
-speichern Fingerprints, die an Diff-Inhalt bzw. Textausschnitt hängen. Eine
-inhaltliche Korrektur eines bereits bekannten Befunds ändert den Fingerprint und
-erscheint daher als neuer Befund, obwohl nichts hinzukommt; der Baseline-Guard
-(läuft in CI aus `main`) lässt das bewusst nicht zu. Korrektur-PRs können deshalb
-an diesen Gates scheitern, bis die Baseline-Mechanik per eigenem, reviewten PR
-teilfortschrittstauglich gemacht wurde. Baselines dürfen dafür nicht einfach
-erweitert werden.
+*Baselines und Korrekturen:* Die Drift- und die Claims-Baseline speichern
+Fingerprints, die an Diff-Inhalt bzw. Textausschnitt hängen. Damit inhaltliche
+Korrekturen bekannter Befunde nicht als neue Befunde gelten, vergleicht der
+Baseline-Guard für genau diese beiden Tools Gruppen statt Fingerprints (siehe
+Abschnitt "Teilfortschritts-Toleranz des Guards", eingeführt mit dem Guard-PR).
+Nach einer Korrektur: Seiten und Graph des Dossiers neu erzeugen, die globalen
+Aggregate (`data/index.json`, `data/relations/by-type/*`, `data/study-index.*`)
+mit den Aggregat-Generatoren aus dem committeten Stand nachziehen
+(`BUILD_INDEX_DATE=<bisheriges Datum> tsx data/scripts/build-index.ts` und
+`build-study-index.ts`, nicht alle Dossiers neu erzeugen), dann die Baselines mit
+den `*:update-baseline`-Befehlen schrumpfen und den Diff prüfen.
 
 **Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
 Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.

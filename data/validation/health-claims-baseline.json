@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1525,
-    "high": 659,
-    "medium": 866
+    "total": 1518,
+    "high": 655,
+    "medium": 863
   },
   "entries": [
     {
@@ -127,6 +127,14 @@
       "file": "src/content/en/ingredients/lithium-orotat.mdx",
       "match": "longevity",
       "excerpt": "Lithium oroate is a supplement formulation combining lithium with orotic acid, often marketed as a \"gentle\" version of psychiatric lithium medication. It typically provides 5 mg o…"
+    },
+    {
+      "fingerprint": "02207b35fa00fd21",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "burnout",
+      "excerpt": "finding: \"Open-label, single-arm exploratory trial (n=118 burnout outpatients): 400 mg/day of a Rhodiola extract (WS 1375) for 12 weeks; the majority of outcome measures improved …"
     },
     {
       "fingerprint": "024f0365e27e23a6",
@@ -1289,14 +1297,6 @@
       "excerpt": "Cistanche (often referring to *Cistanche deserticola* or *Cistanche tubulosa*) is a parasitic plant native to desert regions of Central Asia and China. Known in Traditional Chines…"
     },
     {
-      "fingerprint": "17a229608fb59221",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "finding: \"Review klinischer Daten: 5-HTP untersucht bei depressive Symptome, Schlaf-Problemen, Fibromyalgie und Adipositas in RCTs. Klare Warnung: nicht mit MAO-Hemmern oder SSRIs…"
-    },
-    {
       "fingerprint": "17aaf291153ee08f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2457,14 +2457,6 @@
       "excerpt": "summary: \"KSM-66-Vollspektrum-Wurzelextrakt mit 5% Withanoliden für Stress- und Schlaf-Kontexte.\""
     },
     {
-      "fingerprint": "2f5051c5fddd3d13",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "- **Shevtsov et al. 2003 (PMID: 12725561)**: RCT, n=161 physicians working overnight shifts. A **single dose** of Rhodiola significantly improved cognitive performance, reaction t…"
-    },
-    {
       "fingerprint": "3000ae9386d81d2b",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3191,22 +3183,6 @@
       "file": "src/content/en/products/jarrow-ashwagandha-ksm66-300.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Multiple RCTs confirm stress-reducing effects of KSM-66.\""
-    },
-    {
-      "fingerprint": "3ec60b0121f0c65f",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "finding: \"Offene Studie (n=118, Burnout-Patienten): 400 mg/Tag über 12 Wochen reduzierte alle Burnout-Symptome signifikant. Kein Placebo-Arm, aber klinisch relevante Effektgrößen.\""
-    },
-    {
-      "fingerprint": "3ec60b0121f0c65f",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "finding: \"Offene Studie (n=118, Burnout-Patienten): 400 mg/Tag über 12 Wochen reduzierte alle Burnout-Symptome signifikant. Kein Placebo-Arm, aber klinisch relevante Effektgrößen.\""
     },
     {
       "fingerprint": "3ee5c6c4cd0c201b",
@@ -4449,22 +4425,6 @@
       "excerpt": "explanation: \"Kalium ist ein essenzielles Mineral mit gut belegten Funktionen für Herzgesundheit, Blutdruckregulierung und Muskelfunktion. Die wissenschaftliche Evidenz ist klar —…"
     },
     {
-      "fingerprint": "5813af2ac2362a25",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "Kasper & Dienel 2017 (PMID: 28219059) conducted a large open-label study in n=118 patients diagnosed with burnout syndrome. 400 mg/day for 12 weeks produced clinically relevant im…"
-    },
-    {
-      "fingerprint": "5813af2ac2362a25",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "Kasper & Dienel 2017 (PMID: 28219059) conducted a large open-label study in n=118 patients diagnosed with burnout syndrome. 400 mg/day for 12 weeks produced clinically relevant im…"
-    },
-    {
       "fingerprint": "58436d237d4a0994",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4609,14 +4569,6 @@
       "excerpt": "Kritisch: Die positiven Effekte auf Triglyceride und Blutzucker traten fast ausschließlich bei Personen mit **Diabetes mellitus Typ 2 oder metabolischem Syndrom** auf. Bei gesunde…"
     },
     {
-      "fingerprint": "5b76110fa41bb82a",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "match": "depression",
-      "excerpt": "finding: \"Review of clinical data: 5-HTP studied for depression symptoms, sleep problems, fibromyalgia, and obesity in RCTs. Clear warning: do not combine with MAO inhibitors or S…"
-    },
-    {
       "fingerprint": "5bb54881653cdaa3",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -4719,14 +4671,6 @@
       "file": "src/content/products/megfood-blood-builder-iron.mdx",
       "match": "wirkt",
       "excerpt": "MegaFood Blood Builder ist eines der bekannteren Eisenprodukte im US-Markt. Der Reiz liegt weniger in puristischer Formulierungslogik als in der **kompletten Blutaufbau-Erzählung*…"
-    },
-    {
-      "fingerprint": "5f1938e3af6c49de",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "match": "Depression",
-      "excerpt": "- **Depression symptoms**: A direct RCT comparison with fluoxamine showed comparable efficacy, though the sample size was small. This is one of the few direct head-to-head compari…"
     },
     {
       "fingerprint": "5f39f15e6da70bab",
@@ -5167,22 +5111,6 @@
       "file": "src/content/products/qunol-mega-coq10-ubiquinol-100.mdx",
       "match": "verbessert",
       "excerpt": "Qunol verwendet eine patentierte wasserlösliche Formulierung, die laut Hersteller die Absorption von Ubiquinol um das Dreifache gegenüber Standard-CoQ10 verbessert. Als aktive, re…"
-    },
-    {
-      "fingerprint": "67572188497ae0ad",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "finding: \"Open-label study (n=118 burnout patients): 400 mg/day over 12 weeks significantly reduced all burnout symptoms. No placebo arm, but effect sizes were clinically relevant…"
-    },
-    {
-      "fingerprint": "67572188497ae0ad",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "finding: \"Open-label study (n=118 burnout patients): 400 mg/day over 12 weeks significantly reduced all burnout symptoms. No placebo arm, but effect sizes were clinically relevant…"
     },
     {
       "fingerprint": "67cf21ab92e682b1",
@@ -7359,6 +7287,14 @@
       "file": "src/content/en/ingredients/lion-s-mane.mdx",
       "match": "depression",
       "excerpt": "NGF and BDNF levels decline with age. Low levels are associated with cognitive decline, depression, and neurodegenerative conditions. Compounds that upregulate these factors are c…"
+    },
+    {
+      "fingerprint": "965a40117cb3ff04",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "burnout",
+      "excerpt": "Kasper et al. 2017 (PMID: 28367055) conducted an open-label, single-arm exploratory study in n=118 outpatients with burnout symptoms. 400 mg/day for 12 weeks was followed by impro…"
     },
     {
       "fingerprint": "96c8de87fe38872c",
@@ -10529,6 +10465,14 @@
       "excerpt": "- **Hormone and neurotransmitter synthesis**: The vitamin is necessary for the synthesis of steroid hormones (including cortisol), vitamin D metabolism, and acetylcholine producti…"
     },
     {
+      "fingerprint": "db5d9dd609bf7da7",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/5-htp.mdx",
+      "match": "Depression",
+      "excerpt": "- **Depression symptoms**: A direct RCT comparison with fluvoxamine showed comparable efficacy, though the sample size was small. This is one of the few direct head-to-head compar…"
+    },
+    {
       "fingerprint": "db9c2185946c0f14",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10743,6 +10687,14 @@
       "file": "src/content/products/biogena-coq10-100.mdx",
       "match": "Ideal",
       "excerpt": "verdictNote: \"Hochwertige CoQ10-Formulierung mit liposomaler Absorption. Ideal für Herz- und Energiestoffwechsel.\""
+    },
+    {
+      "fingerprint": "e045269627c31c1d",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Burnout",
+      "excerpt": "finding: \"Offene, einarmige explorative Studie (n=118 ambulante Burnout-Patienten): 400 mg/Tag eines Rhodiola-Extrakts (WS 1375) über 12 Wochen; die Mehrzahl der Messgrößen verbes…"
     },
     {
       "fingerprint": "e06c673ea830932d",
@@ -12023,14 +11975,6 @@
       "file": "src/content/en/ingredients/resveratrol.mdx",
       "match": "diabetes",
       "excerpt": "The most rigorous available evidence — the 2026 umbrella review of 10 meta-analyses — found no convincing effects on glucose metabolism or lipids even in type 2 diabetes patients,…"
-    },
-    {
-      "fingerprint": "fa77bd147be4cbe6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Stimmung",
-      "excerpt": "finding: \"RCT (n=56): Rhodiola reduzierte physische und mentale Erschöpfung bei Studierenden in Prüfungsperioden signifikant. Stimmung und allgemeines Wohlbefinden verbesserten si…"
     },
     {
       "fingerprint": "fa7cc8afac10e36f",
