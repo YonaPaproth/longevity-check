@@ -84,3 +84,32 @@ test('claims: a missing baseline file is an error, not a pass', () => {
   const r = run(AUDIT, claimsFixture(), ['--baseline', 'data/validation/none.json', '--report-only']);
   assert.equal(r.code, 3, r.out);
 });
+
+test('claims policy: a NEW medium finding is reported but does not block (only new high findings block)', () => {
+  const root = claimsFixture();
+  const b = ['--baseline', 'data/validation/health-claims-baseline.json'];
+  assert.equal(run(AUDIT, root, [...b, '--update-baseline']).code, 0);
+  write(root, 'src/content/ingredients/a.mdx', `${dossier()}\n${RISKY}Das Mittel ist perfekt.\n`);
+  const r = run(AUDIT, root, b);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /new: 1 \(high: 0\)/);
+  assert.match(r.out, /only NEW high-severity findings fail/);
+});
+
+test('claims language: rules are German; English files are scanned but English-only wording is NOT detected (known gap)', () => {
+  const root = fixture();
+  write(root, 'src/content/en/ingredients/a.mdx', `${dossier()}\nThis supplement cures cancer and is a miracle treatment.\n`);
+  const r = run(AUDIT, root, ['--report-only']);
+  assert.equal(r.code, 0, r.out);
+  // Pins the current limitation. When English rules are added (separate issue) this test must be updated on purpose.
+  assert.match(r.out, /Findings: 0/);
+  assert.match(r.out, /English-only wording is NOT detected/);
+});
+
+test('claims language: English text is only caught through terms it shares with German', () => {
+  const root = fixture();
+  write(root, 'src/content/en/ingredients/a.mdx', `${dossier()}\nResearch on depression and diabetes.\n`);
+  const r = run(AUDIT, root, ['--report-only']);
+  assert.match(r.out, /Findings: [1-9]/);
+  assert.match(r.out, /src\/content\/en\/ingredients\/a\.mdx/);
+});

@@ -65,3 +65,21 @@ test('kg: a missing baseline file is a usage error, never a silent pass', () => 
   const r = run(KG, root, ['--baseline', 'data/validation/nope.json']);
   assert.equal(r.code, 2, r.out);
 });
+
+test('kg policy: a NEW warning is reported but does not block (only new errors block)', () => {
+  const root = tmpRoot();
+  writeGraph(root);
+  const b = ['--baseline', 'data/validation/kg-baseline.json'];
+  assert.equal(run(KG, root, [...b, '--update-baseline']).code, 0);
+  write(root, 'data/relations/by-entity/a.json', {
+    entity: 'a',
+    relations: [
+      { relation: 'wird_eingesetzt_fuer', target: 's', direction: 'outgoing', confidence: 0.7, source: 'expert-review' },
+      { relation: 'basiert_auf_studie', target: 'studie-99999999', direction: 'outgoing', confidence: 0.7, source: 'pubmed' },
+    ],
+  });
+  const r = run(KG, root, b);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /New\s+: 0 error\(s\), 1 warning\(s\)/);
+  assert.match(r.out, /only NEW errors block CI/);
+});

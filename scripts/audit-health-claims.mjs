@@ -26,6 +26,14 @@ const DEFAULT_GLOBS = [
   'src/pages',
 ].filter((p) => fs.existsSync(path.join(root, p)));
 
+// Blocking policy and language coverage, printed with every run so nobody mistakes this for full coverage:
+//  - With a baseline only NEW findings of severity HIGH fail the run (exit 2). New MEDIUM findings are reported only.
+//  - The rules are written in GERMAN. English content is scanned, but English-only wording (for example
+//    "cures", "treats", "clinically proven") is NOT detected; only terms shared with German (depression,
+//    diabetes, cortisol, longevity, ...) match. English rules are deferred to a separate issue.
+const POLICY_NOTE = 'Blocking: only NEW high-severity findings fail; new medium findings are reported only.';
+const LANGUAGE_NOTE = 'Rules are German-language only. English files are scanned, but English-only wording is NOT detected (deferred).';
+
 const TEXT_EXTENSIONS = new Set(['.md', '.mdx', '.astro', '.html', '.txt', '.json']);
 
 const RULES = [
@@ -360,6 +368,7 @@ const exitCode = blocking > 0 && !options.reportOnly ? 2 : 0;
 if (options.json) {
   console.log(JSON.stringify({
     scannedFiles: files.length,
+    policy: { blocking: 'new-high-only', ruleLanguage: 'de', englishDetection: 'not-implemented' },
     summary,
     baseline: comparison
       ? { file: options.baseline, known: comparison.known, new: comparison.added.length, newHigh: blocking, resolved: comparison.resolved.length }
@@ -375,6 +384,8 @@ console.log(`Health-claim wording audit\n`);
 console.log(`Scanned files: ${files.length}`);
 console.log(`Findings: ${summary.total} (high: ${summary.high}, medium: ${summary.medium})`);
 console.log(`Skipped by allowlist/context: ${skipped.length}`);
+console.log(POLICY_NOTE);
+console.log(LANGUAGE_NOTE);
 if (comparison) {
   console.log(`Baseline: ${options.baseline}`);
   console.log(`  known: ${comparison.known}, new: ${comparison.added.length} (high: ${blocking}), resolved: ${comparison.resolved.length}`);

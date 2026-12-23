@@ -245,7 +245,8 @@ function main(): void {
     log(`  Current : ${errors.length} error(s), ${warnings.length} warning(s)`);
     log(`  Known   : ${cmp.known} finding(s) accepted by the baseline`);
     log(`  New     : ${newErrors.length} error(s), ${newWarnings.length} warning(s)`);
-    log(`  Resolved: ${cmp.resolved.length} baseline entr${cmp.resolved.length === 1 ? 'y' : 'ies'} no longer reported\n`);
+    log(`  Resolved: ${cmp.resolved.length} baseline entr${cmp.resolved.length === 1 ? 'y' : 'ies'} no longer reported`);
+    log('  Policy  : only NEW errors block CI. New warnings are reported but do NOT fail the run.\n');
 
     if (!asJson) {
       console.log('  Known findings by root cause:');
@@ -273,6 +274,7 @@ function main(): void {
       console.log(JSON.stringify({
         errors: errors.length, warnings: warnings.length, known: cmp.known,
         newErrors: newErrors.length, newWarnings: newWarnings.length, resolved: cmp.resolved.length, failed: fail,
+        blocking: 'new-errors-only',
       }));
     } else if (newErrors.length > 0) {
       console.log(`  ✗ KG validation FAILED — ${newErrors.length} new error(s) not covered by the baseline\n`);
