@@ -10,6 +10,9 @@ Usage:
 
 import json, yaml, glob, subprocess, sys, time, re
 from difflib import SequenceMatcher
+import os
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 BATCH_SIZE = 200
 SIMILARITY_THRESHOLD = 0.5  # Below this = likely wrong PMID
@@ -41,11 +44,11 @@ def load_studies(filter_changed=False, single=None):
     elif filter_changed:
         result = subprocess.run(
             ['git', 'diff', '--name-only', 'HEAD', '--', 'data/sources/studies/'],
-            capture_output=True, text=True, cwd='/Users/yona/Projects/schwurbel-website'
+            capture_output=True, text=True, cwd=REPO_ROOT
         )
         result2 = subprocess.run(
             ['git', 'ls-files', '--others', '--exclude-standard', '--', 'data/sources/studies/'],
-            capture_output=True, text=True, cwd='/Users/yona/Projects/schwurbel-website'
+            capture_output=True, text=True, cwd=REPO_ROOT
         )
         files = [f.strip() for f in (result.stdout + result2.stdout).split('\n') if f.strip().endswith('.yaml')]
     else:

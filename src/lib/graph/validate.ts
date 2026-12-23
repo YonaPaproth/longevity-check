@@ -14,6 +14,9 @@ import type {
 } from './types.ts';
 import { ENTITY_TYPES, RELATION_TYPES } from './types.ts';
 
+/** Directory under data/entities/ for entity types whose directory is not simply `<type>s`. */
+const ENTITY_DIR_BY_TYPE: Record<string, string> = { study: 'studies', regulatory: 'regulatory' };
+
 // ── Study ID patterns ─────────────────────────────────────────────────────────
 
 /**
@@ -288,7 +291,7 @@ export function validateGraph(
 
   // Per-entity checks
   for (const entity of entities) {
-    const file = `data/entities/${entity.type}s/${entity.id}.json`;
+    const file = `data/entities/${ENTITY_DIR_BY_TYPE[entity.type] ?? `${entity.type}s`}/${entity.id}.json`;
     const typeIssue = checkEntityType(entity, file);
     if (typeIssue) issues.push(typeIssue);
     issues.push(...checkStudyEntityFields(entity, file));

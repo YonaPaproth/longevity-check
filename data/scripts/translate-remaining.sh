@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
-cd /Users/yona/Projects/schwurbel-website
+cd "$(dirname "$0")/../.."
 
 SLUGS=(
 folsaeure gaba ginkgo ginseng glucosamin glycin glynac gotu-kola gynostemma hesperidin

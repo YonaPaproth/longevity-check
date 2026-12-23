@@ -2,16 +2,28 @@
   "name": "longevity-check",
   "type": "module",
   "version": "0.1.0",
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "test": "playwright test",
     "test:headed": "playwright test --headed",
+    "test:validators": "node --import tsx --test 'test-validators/*.test.mjs'",
     "validate:ingredients": "node scripts/validate-ingredients.mjs",
-    "validate:kg": "tsx scripts/validate-kg.ts",
+    "validate:kg": "tsx scripts/validate-kg.ts --baseline data/validation/kg-baseline.json --strict-baseline",
+    "validate:kg:raw": "tsx scripts/validate-kg.ts",
+    "validate:kg:update-baseline": "tsx scripts/validate-kg.ts --baseline data/validation/kg-baseline.json --update-baseline",
     "validate:all": "pnpm validate:ingredients && pnpm validate:kg",
-    "audit:health-claims": "node scripts/audit-health-claims.mjs"
+    "validate:drift": "node scripts/check-generated-drift.mjs --baseline data/validation/generated-drift-baseline.json --strict-baseline",
+    "validate:drift:update-baseline": "node scripts/check-generated-drift.mjs --baseline data/validation/generated-drift-baseline.json --update-baseline",
+    "audit:health-claims": "node scripts/audit-health-claims.mjs",
+    "audit:health-claims:baseline": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json",
+    "audit:health-claims:ci": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json --report-only --json",
+    "audit:health-claims:update-baseline": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json --update-baseline"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
@@ -27,5 +39,11 @@
     "@playwright/test": "^1.61.1",
     "gray-matter": "^4.0.3",
     "tsx": "^4.22.4"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
   }
 }

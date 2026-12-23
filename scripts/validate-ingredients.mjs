@@ -1,8 +1,18 @@
+// Ingredient content validator (DE and EN dossiers + backlog consistency).
+//
+// Usage: pnpm validate:ingredients [--root <dir>]
+//   --root <dir>   repository root (default: derived from this file, never a developer machine path or cwd)
+//
+// Exits 1 on errors, 0 otherwise. Warnings are printed and counted but do not block.
 import fs from 'node:fs';
 import path from 'node:path';
+import { resolveRoot } from './lib/repo-root.mjs';
 
-const root = '/Users/yona/Projects/schwurbel-website';
-const ingredientsDir = path.join(root, 'src/content/ingredients');
+const root = resolveRoot();
+const dirs = {
+  de: path.join(root, 'src/content/ingredients'),
+  en: path.join(root, 'src/content/en/ingredients'),
+};
 const backlogPath = path.join(root, 'backlog/ingredients-top-100.md');
 
 const issues = [];
@@ -86,106 +96,131 @@ function parseBacklog(md) {
   });
 }
 
-const files = fs.readdirSync(ingredientsDir).filter((f) => f.endsWith('.mdx')).sort();
-const seenSlugs = new Set();
-
-for (const file of files) {
-  const fullPath = path.join(ingredientsDir, file);
-  const raw = read(fullPath);
-  const frontmatter = parseFrontmatter(raw);
-
-  if (!frontmatter) {
-    issues.push(`${file}: missing frontmatter`);
-    continue;
+/** Validates all dossiers of one language; returns the sorted file list. */
+function validateDir(lang, dir) {
+  if (!fs.existsSync(dir)) {
+    issues.push(`${lang}: ingredient directory missing (${path.relative(root, dir)})`);
+    return [];
   }
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.mdx')).sort();
+  const seenSlugs = new Set();
+  const label = (file) => (lang === 'de' ? file : `${lang}/${file}`);
 
-  const title = getStringField(frontmatter, 'title');
-  const slug = getStringField(frontmatter, 'slug');
-  const summary = getStringField(frontmatter, 'summary');
-  const publishedAt = getField(frontmatter, 'publishedAt');
-  const updatedAt = getField(frontmatter, 'updatedAt');
-  const aliases = parseAliases(frontmatter);
-  const keyStudies = parseKeyStudies(frontmatter);
-  const keyStudyIds = parseKeyStudyIds(frontmatter);
+  for (const file of files) {
+    const raw = read(path.join(dir, file));
+    const frontmatter = parseFrontmatter(raw);
 
-  if (!title) issues.push(`${file}: missing title`);
-  if (!slug) issues.push(`${file}: missing slug`);
-  if (!summary) issues.push(`${file}: missing summary`);
-  if (!publishedAt) issues.push(`${file}: missing publishedAt`);
-
-  if (slug) {
-    if (!/^[a-z0-9-]+$/.test(slug)) {
-      issues.push(`${file}: invalid slug '${slug}'`);
+    if (!frontmatter) {
+      issues.push(`${label(file)}: missing frontmatter`);
+      continue;
     }
-    if (seenSlugs.has(slug)) {
-      issues.push(`${file}: duplicate slug '${slug}'`);
+
+    const title = getStringField(frontmatter, 'title');
+    const slug = getStringField(frontmatter, 'slug');
+    const summary = getStringField(frontmatter, 'summary');
+    const publishedAt = getField(frontmatter, 'publishedAt');
+    const updatedAt = getField(frontmatter, 'updatedAt');
+    const aliases = parseAliases(frontmatter);
+    const keyStudies = parseKeyStudies(frontmatter);
+    const keyStudyIds = parseKeyStudyIds(frontmatter);
+
+    if (!title) issues.push(`${label(file)}: missing title`);
+    if (!slug) issues.push(`${label(file)}: missing slug`);
+    if (!summary) issues.push(`${label(file)}: missing summary`);
+    if (!publishedAt) issues.push(`${label(file)}: missing publishedAt`);
+
+    if (slug) {
+      if (!/^[a-z0-9-]+$/.test(slug)) {
+        issues.push(`${label(file)}: invalid slug '${slug}'`);
+      }
+      if (seenSlugs.has(slug)) {
+        issues.push(`${label(file)}: duplicate slug '${slug}'`);
+      }
+      seenSlugs.add(slug);
+
+      const expectedFile = `${slug}.mdx`;
+      if (file !== expectedFile) {
+        warnings.push(`${label(file)}: filename does not match slug (expected ${expectedFile})`);
+      }
     }
-    seenSlugs.add(slug);
 
-    const expectedFile = `${slug}.mdx`;
-    if (file !== expectedFile) {
-      warnings.push(`${file}: filename does not match slug (expected ${expectedFile})`);
+    if (summary && summary.length > 200) {
+      issues.push(`${label(file)}: summary too long (${summary.length}/200)`);
     }
-  }
 
-  if (summary && summary.length > 200) {
-    issues.push(`${file}: summary too long (${summary.length}/200)`);
-  }
+    if (aliases.length === 0) {
+      warnings.push(`${label(file)}: aliases array looks empty`);
+    }
 
-  if (aliases.length === 0) {
-    warnings.push(`${file}: aliases array looks empty`);
-  }
+    if (keyStudies.length === 0 && keyStudyIds.length === 0) {
+      issues.push(`${label(file)}: both key_studies and keyStudyIds are missing`);
+    }
 
-  if (keyStudies.length === 0 && keyStudyIds.length === 0) {
-    issues.push(`${file}: both key_studies and keyStudyIds are missing`);
-  }
-
-  if (keyStudyIds.length > 0) {
     for (const id of keyStudyIds) {
       if (!/^(pmid-\d+|studie-\d+|doi-.+)$/.test(id)) {
-        warnings.push(`${file}: keyStudyId '${id}' does not match expected study id patterns`);
+        warnings.push(`${label(file)}: keyStudyId '${id}' does not match expected study id patterns`);
+      }
+    }
+
+    if (!updatedAt) {
+      warnings.push(`${label(file)}: missing updatedAt`);
+    }
+
+    for (const study of keyStudies) {
+      const hasPmid = /pmid:\s*"[^"]+"/.test(study);
+      const hasUrl = /url:\s*"https?:\/\/[^"]+"/.test(study);
+      if (!hasPmid && !hasUrl) {
+        warnings.push(`${label(file)}: key_study missing PMID and URL`);
+        break;
       }
     }
   }
+  return files;
+}
 
-  if (!updatedAt) {
-    warnings.push(`${file}: missing updatedAt`);
-  }
+const deFiles = validateDir('de', dirs.de);
+const enFiles = validateDir('en', dirs.en);
 
-  for (const study of keyStudies) {
-    const hasPmid = /pmid:\s*"[^"]+"/.test(study);
-    const hasUrl = /url:\s*"https?:\/\/[^\"]+"/.test(study);
-    if (!hasPmid && !hasUrl) {
-      warnings.push(`${file}: key_study missing PMID and URL`);
-      break;
+// DE/EN coverage: every German dossier should have an English counterpart and vice versa.
+const deSlugs = new Set(deFiles.map((f) => f.replace(/\.mdx$/, '')));
+const enSlugs = new Set(enFiles.map((f) => f.replace(/\.mdx$/, '')));
+for (const slug of deSlugs) {
+  if (!enSlugs.has(slug)) warnings.push(`coverage: '${slug}' has a German dossier but no English dossier`);
+}
+for (const slug of enSlugs) {
+  if (!deSlugs.has(slug)) warnings.push(`coverage: '${slug}' has an English dossier but no German dossier`);
+}
+
+let backlog = [];
+if (fs.existsSync(backlogPath)) {
+  backlog = parseBacklog(read(backlogPath));
+  const backlogSlugs = new Set(backlog.map((r) => r.slug));
+
+  for (const row of backlog) {
+    const exists = deSlugs.has(row.slug);
+    if (row.status === 'done' && !exists) {
+      issues.push(`backlog: ${row.slug} marked done but file is missing`);
+    }
+    if (exists && row.status !== 'done') {
+      warnings.push(`backlog: ${row.slug} has file but status is '${row.status}'`);
+    }
+    if (row.status === 'done' && !row.lastUpdated) {
+      warnings.push(`backlog: ${row.slug} marked done without last_updated`);
     }
   }
+
+  for (const slug of deSlugs) {
+    if (!backlogSlugs.has(slug)) {
+      warnings.push(`backlog: missing row for existing file '${slug}'`);
+    }
+  }
+} else {
+  warnings.push(`backlog: ${path.relative(root, backlogPath)} not found, backlog consistency not checked`);
 }
 
-const backlog = parseBacklog(read(backlogPath));
-const fileSlugs = new Set(files.map((f) => f.replace(/\.mdx$/, '')));
-const backlogSlugs = new Set(backlog.map((r) => r.slug));
-
-for (const row of backlog) {
-  const exists = fileSlugs.has(row.slug);
-  if (row.status === 'done' && !exists) {
-    issues.push(`backlog: ${row.slug} marked done but file is missing`);
-  }
-  if (exists && row.status !== 'done') {
-    warnings.push(`backlog: ${row.slug} has file but status is '${row.status}'`);
-  }
-  if (row.status === 'done' && !row.lastUpdated) {
-    warnings.push(`backlog: ${row.slug} marked done without last_updated`);
-  }
-}
-
-for (const slug of fileSlugs) {
-  if (!backlogSlugs.has(slug)) {
-    warnings.push(`backlog: missing row for existing file '${slug}'`);
-  }
-}
-
-console.log(`Checked ${files.length} ingredient files and ${backlog.length} backlog rows.\n`);
+console.log(
+  `Checked ${deFiles.length} German and ${enFiles.length} English ingredient files and ${backlog.length} backlog rows.\n`,
+);
 
 if (issues.length) {
   console.log('ERRORS:');
@@ -202,5 +237,7 @@ if (warnings.length) {
 if (!issues.length && !warnings.length) {
   console.log('No issues found.');
 }
+
+console.log(`Summary: ${issues.length} error(s), ${warnings.length} warning(s).`);
 
 process.exit(issues.length ? 1 : 0);
