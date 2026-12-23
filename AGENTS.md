@@ -54,22 +54,44 @@ git status --short
 ```
 
 `pnpm validate:all` führt `pnpm validate:ingredients` und danach bei Erfolg
-`pnpm validate:kg` aus. Achtung: `scripts/validate-ingredients.mjs` verwendet
-einen festen lokalen Pfad. Bei `ENOENT` den Ausfall melden und
-`pnpm validate:kg` separat ausführen. Bei Änderungen an Gesundheitsversprechen zusätzlich
-`pnpm audit:health-claims` ausführen. Playwright startet die Vorschau auf
+`pnpm validate:kg` aus. Alle Validatoren sind portabel: sie leiten das
+Repo-Root vom Skriptort ab (nie vom Arbeitsverzeichnis oder einem lokalen Pfad);
+`--root <dir>` überschreibt es. Zusätzlich vor dem Push: `pnpm validate:drift`,
+`pnpm test:validators` und bei Änderungen an Gesundheitsversprechen
+`pnpm audit:health-claims:baseline`. Playwright startet die Vorschau auf
 Port 4321 selbst. Einen alten Server vorher beenden, damit der aktuelle Build
-getestet wird. Nur erlaubte Änderungen gezielt stagen und committen.
+getestet wird (mit `CI=1` wird nie ein bestehender Server wiederverwendet).
+Nur erlaubte Änderungen gezielt stagen und committen.
 Nach Prüfung des Diffs mit `git push -u origin HEAD` veröffentlichen und
 die [PR-Vorlage](.github/pull_request_template.md) ausfüllen.
 
-**Bekannte Validierungsfehler (Basislinie).** `pnpm validate:kg` meldet auf `main`
-derzeit Fehler und Warnungen, die nicht aus deiner Änderung stammen (Stand
-23.12.2026: 444 Fehler, 75 Warnungen, überwiegend Relationsdateien ohne
-Produkt-Entity und fehlende Relationsziele). Führe die Prüfung vor und nach
-deiner Änderung aus und vergleiche die Ausgabe mit `main`. Es dürfen keine
-neuen Fehler hinzukommen. Bestehende Fehler nicht beiläufig beheben, dafür gibt
-es eigene Issues. Nenne den Vergleich im PR.
+**Regressions-Baselines.** Bekannte Altbefunde stehen in `data/validation/`
+(`kg-baseline.json`, `health-claims-baseline.json`, `generated-drift-baseline.json`).
+Sie enthalten Fingerprints ohne Zeitstempel. Ein Lauf mit Baseline schlägt bei
+jedem **neuen** Befund fehl; bei `--strict-baseline` (KG, Drift) auch dann, wenn
+ein Baseline-Eintrag nicht mehr auftritt. Eine fehlende Baseline-Datei ist ein
+Fehler, nie ein Pass. Regeln:
+
+- Neue Befunde beheben, **nicht** in die Baseline eintragen.
+- Baselines nur mit `pnpm validate:kg:update-baseline`,
+  `pnpm validate:drift:update-baseline` oder
+  `pnpm audit:health-claims:update-baseline` neu schreiben, und nur, um behobene
+  Altbefunde zu entfernen. Der Diff der Baseline gehört in den PR und wird
+  begutachtet. CI aktualisiert Baselines nie.
+- Wissenschaftliche Inhalte werden nicht geändert, um Validatoren zu beruhigen.
+
+**Stand der Basislinie (23.12.2026).** Vor Issue #2 meldete `pnpm validate:kg`
+444 Fehler und 75 Warnungen. 293 Fehler waren ein Validator-Defekt (Produkte
+wurden nicht geladen), die übrigen 151 Fehler sind benannt: 132 Relationsdateien
+von Studien ohne Studien-Entity, 18 nicht modellierte Relationsziele, 1 Studie
+ohne PMID/DOI (`studie-undefined`). Dazu 75 Warnungen (Studien-Migration offen).
+`pnpm validate:kg` zeigt die Ursachen-Aufschlüsselung. Das Beheben der Altbefunde
+ist je ein eigenes Issue.
+
+**CI.** `.github/workflows/ci.yml` läuft bei jedem PR und Push auf `main`
+(Validatoren, Baselines, Build, Playwright). Node-Version aus `.nvmrc`, pnpm aus
+`packageManager` in `package.json`; Build-Skripte von esbuild und sharp sind über
+`pnpm.onlyBuiltDependencies` freigegeben.
 
 **Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
 Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.
