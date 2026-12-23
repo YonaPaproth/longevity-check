@@ -21,6 +21,13 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
       MikroScore is a structured knowledge system.
       All data is available via machine-readable JSON endpoints so AI agents, chatbots, and other tools can work directly with our supplement reviews.
     </p>
+    <section class="mb-8">
+      <h2 class="text-lg font-semibold">Evidence API v1</h2>
+      <a class="text-teal-700 underline" href="/data/v1/de.json">/data/v1/de.json</a> ·
+      <a class="text-teal-700 underline" href="/data/v1/en.json">/data/v1/en.json</a>
+      <p class="mt-2 text-slate-600">Join ingredients by slug within each language. Unresolved references retain their IDs. Null means unknown. Prices older than 90 days at build time are stale. Verdict codes are shared across languages.</p>
+    </section>
+
 
     <!-- Quick Start -->
     <div class="bg-teal-50 border border-teal-200 rounded-xl p-6 mb-10">

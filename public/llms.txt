@@ -1,9 +1,15 @@
 # MikroScore — AI Access Guide
 
-MikroScore (mikroscore.com) is a German-language evidence-based supplement review platform.
+MikroScore (mikroscore.com) is a German and English evidence-based supplement review platform.
 It provides structured data on ingredients (Wirkstoffe), products, and claims-checks.
 
 ## Data Endpoints
+- Evidence API v1 (DE): https://mikroscore.com/data/v1/de.json
+- Evidence API v1 (EN): https://mikroscore.com/data/v1/en.json
+- Count ingredients, products and claims in each feed for current coverage. Cite each record’s url.
+- Documentation: https://mikroscore.com/en/tools/api
+
+## Original exports
 - Ingredients: https://mikroscore.com/data/wirkstoffe.json
 - Products: https://mikroscore.com/data/products.json
 - Claims: https://mikroscore.com/data/claims.json
@@ -15,7 +21,7 @@ It provides structured data on ingredients (Wirkstoffe), products, and claims-ch
 - transparencyScore: 0–10 composite score for products (weighted across 5 dimensions)
 
 ## Coverage
-- Ingredients (Wirkstoffe): 40+ evidence-based dossiers, DACH market focus
+- Ingredients (Wirkstoffe): evidence-based dossiers in both languages, DACH market focus
 - Products: reviewed supplements with transparency scoring
 - Claims-Checks: fact-checked marketing claims mapped to verdicts
 

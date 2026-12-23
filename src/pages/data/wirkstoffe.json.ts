@@ -18,7 +18,7 @@ export async function GET() {
       safetyRating: d.safety_rating,
       typicalDoseMg: d.typical_dose_mg ?? null,
       aliases: d.aliases,
-      keyStudies: d.key_studies.map(s => ({
+      keyStudies: (d.key_studies ?? []).map(s => ({
         title: s.title,
         authors: s.authors,
         year: s.year,
