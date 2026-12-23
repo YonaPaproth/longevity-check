@@ -87,7 +87,7 @@ test('match: a racemate named in the dossier that resolves to a single defined i
 
 test('match: "Ascorbic Acid" is not mistaken for a species; the compound route runs when GBIF has no species', async () => {
   const K = 'CIWBSHSKHKDKBQ-JLAZNSOCSA-N';
-  const r = await run(src({ slug: 'vitamin-c', titleEn: 'Vitamin C (Ascorbic Acid)', titleDe: 'Vitamin C' }), [
+  const r = await run(src({ slug: 'vitamin-c', titleEn: 'Vitamin C (Ascorbic Acid)', titleDe: 'Vitamin C', aliases: ['L-Ascorbinsäure'] }), [
     gbifMatch('Ascorbic acid', null),
     pcName('Ascorbic Acid', [54670067]),
     pcProps([prop(54670067, K, { atom: 2, definedAtom: 2, title: 'Ascorbic acid' })]),
@@ -278,16 +278,68 @@ test('finalize: reviewed registry entries are marked verified and preserved; agr
 });
 
 test('match: a plausible label that is not literally a dossier name gets a reviewer advisory (still exact, still pending review)', async () => {
-  const K = 'PWKSKIMOESPYIA-UHFFFAOYSA-N';
-  const r = await run(src({ slug: 'jod', titleEn: 'Iodine', titleDe: 'Jod' }), [
-    pcName('Iodine', [807]),
-    pcProps([prop(807, K, { title: 'Iodine' })]),
-    wdStatement('P235', K, ['Q2064483']),
-    wdEntities([{ qid: 'Q2064483', label: 'diiodine', inchikeys: [K] }]),
+  const K = 'LUKBXSAWLPMMSZ-UHFFFAOYSA-N';
+  const r = await run(src({ slug: 'resveratrol', titleEn: 'Resveratrol', titleDe: 'Resveratrol' }), [
+    pcName('Resveratrol', [445154]),
+    pcProps([prop(445154, K, { title: 'Resveratrol', formula: 'C14H12O3' })]),
+    wdStatement('P235', K, ['Q407329']),
+    wdEntities([{ qid: 'Q407329', label: 'trans-resveratrol', inchikeys: [K] }]),
   ]);
   assert.equal(r.match_class, 'exact', r.rationale);
   assert.ok(r.advisory_flags.includes('label-differs-from-dossier-wording'));
   assert.equal(r.review_status, 'pending-review');
+  assert.equal(r.review_required, true);
+  assert.deepEqual(r.mandatory_review, ['label-differs-from-dossier-wording']);
+});
+
+test('match: an element or homonuclear molecule is never exact; the scope decision is a mandatory review reason', async () => {
+  const iodine = await run(src({ slug: 'jod', titleEn: 'Iodine', titleDe: 'Jod' }), [
+    pcName('Iodine', [807]),
+    pcProps([prop(807, 'PWKSKIMOESPYIA-UHFFFAOYSA-N', { title: 'Iodine', formula: 'I2' })]),
+    wdStatement('P235', 'PWKSKIMOESPYIA-UHFFFAOYSA-N', ['Q2064483']),
+    wdEntities([{ qid: 'Q2064483', label: 'diiodine', inchikeys: ['PWKSKIMOESPYIA-UHFFFAOYSA-N'] }]),
+  ]);
+  assert.equal(iodine.match_class, 'ambiguous');
+  assert.ok(iodine.flags.includes('element-scope'));
+  assert.ok(iodine.mandatory_review.includes('element-or-molecule-scope'));
+  assert.equal(iodine.review_required, true);
+
+  const mg = await run(src({ slug: 'magnesium', titleEn: 'Magnesium', titleDe: 'Magnesium' }), [
+    pcName('Magnesium', [5462224]),
+    pcProps([prop(5462224, 'FYYHWMGAXLPEAU-UHFFFAOYSA-N', { title: 'Magnesium', formula: 'Mg' })]),
+    wdStatement('P235', 'FYYHWMGAXLPEAU-UHFFFAOYSA-N', ['Q660']),
+    wdEntities([{ qid: 'Q660', label: 'magnesium', inchikeys: ['FYYHWMGAXLPEAU-UHFFFAOYSA-N'] }]),
+  ]);
+  assert.ok(mg.flags.includes('element-scope'));
+  assert.notEqual(mg.match_class, 'exact');
+});
+
+test('match: a dossier that does not say which stereoisomer is meant is not exact, even if the registry returns a single defined isomer', async () => {
+  const K = 'CIWBSHSKHKDKBQ-JLAZNSOCSA-N';
+  const routes = [
+    pcName('Ascorbic Acid', [54670067]),
+    pcProps([prop(54670067, K, { atom: 2, definedAtom: 2, title: 'Ascorbic acid' })]),
+    wdStatement('P235', K, ['Q199678']),
+    wdEntities([{ qid: 'Q199678', label: 'ascorbic acid', inchikeys: [K] }]),
+  ];
+  const r = await run(src({ slug: 'c', titleEn: 'Ascorbic Acid', titleDe: 'Ascorbinsäure' }), routes);
+  assert.equal(r.match_class, 'ambiguous');
+  assert.ok(r.flags.includes('stereo-not-stated'));
+  assert.ok(r.mandatory_review.includes('stereochemistry'));
+  assert.match(r.rationale, /does not say which stereoisomer/);
+  // The same record is exact as soon as the dossier states the stereoisomer (here via an alias).
+  const stated = await run(src({ slug: 'c', titleEn: 'Ascorbic Acid', titleDe: 'Ascorbinsäure', aliases: ['L-Ascorbic acid'] }), routes);
+  assert.equal(stated.match_class, 'exact', stated.rationale);
+});
+
+test('match: every pending row carries review_required and reasons; rows without a candidate do not', async () => {
+  const exact = await run(creatine, creatineRoutes());
+  assert.equal(exact.match_class, 'exact');
+  assert.equal(exact.review_required, true, 'even an exact row is only a proposal');
+  assert.ok(exact.mandatory_review.includes('salt-or-form-scope'));
+  const none = await run(src({ slug: 'foo', titleEn: 'Foo Bar Baz' }), [wdSearch('Foo Bar Baz', [])]);
+  assert.equal(none.review_required, false);
+  assert.deepEqual(none.mandatory_review, []);
 });
 
 test('match: the label fallback also searches German labels and stays ambiguous', async () => {
@@ -313,3 +365,33 @@ test('match: a GBIF species whose Wikidata item has no GBIF statement is propose
   assert.equal(r.identifiers.gbif_key, '7696841');
 });
 
+test('finalize: a duplicate-QID exception applies only if its slug set EQUALS the set of slugs sharing the QID', () => {
+  const ex = (slugs) => ({ exceptions: { duplicate_qid_allowed: [{ qid: 'Q1', slugs, reason: 'reviewed' }] } });
+  const group = () => [row('a', 'Q1'), row('b', 'Q1')];
+
+  const equal = finalize(group(), { ...noRegistry, ...ex(['b', 'a']) });
+  assert.deepEqual(equal.map((r) => r.match_class), ['exact', 'exact'], 'order does not matter');
+
+  const broader = finalize(group(), { ...noRegistry, ...ex(['a', 'b', 'c']) });
+  assert.deepEqual(broader.map((r) => r.match_class), ['ambiguous', 'ambiguous'], 'an exception that also names other slugs is not a decision about this group');
+  assert.ok(broader[0].flags.includes('duplicate-candidate'));
+
+  const narrower = finalize([row('a', 'Q1'), row('b', 'Q1'), row('c', 'Q1')], { ...noRegistry, ...ex(['a', 'b']) });
+  assert.deepEqual(narrower.map((r) => r.match_class), ['ambiguous', 'ambiguous', 'ambiguous']);
+
+  const otherQid = finalize(group(), { ...noRegistry, exceptions: { duplicate_qid_allowed: [{ qid: 'Q2', slugs: ['a', 'b'], reason: 'x' }] } });
+  assert.deepEqual(otherQid.map((r) => r.match_class), ['ambiguous', 'ambiguous']);
+
+  const repeated = finalize(group(), { ...noRegistry, ...ex(['a', 'a', 'b']) });
+  assert.deepEqual(repeated.map((r) => r.match_class), ['ambiguous', 'ambiguous'], 'a malformed exception never applies');
+});
+
+test('finalize: verified rows never require review; pending rows do', () => {
+  const rows = finalize([row('magnesium', 'Q660'), row('other', 'Q5')], {
+    registryOf: (s) => (s === 'magnesium' ? { qid: 'Q660', revision: 1, evidence_url: 'https://x' } : undefined),
+    validateIdentity: () => true,
+  });
+  assert.equal(rows[0].review_required, false);
+  assert.deepEqual(rows[0].mandatory_review, []);
+  assert.equal(rows[1].review_required, true);
+});

@@ -127,3 +127,15 @@ test('cli: invalid exception entries are rejected; a mismatching id/file name is
   write(root, 'data/sources/ingredients/baz.yaml', '---\nid: other\nmeta:\n  title:\n    en: B\n    de: B\n  aliases: []\n  category: t\n---\n');
   assert.equal(cli(root, ['--offline']).code, 2);
 });
+
+test('cli: duplicate exceptions must list unique, existing slugs and at most one entry per QID', () => {
+  const root = fixtureRoot();
+  const run = (entries) => {
+    write(root, 'ex.json', { version: 1, duplicate_qid_allowed: entries });
+    return cli(root, ['--offline', '--allow-incomplete', '--exceptions', 'ex.json', '--out', path.join(root, 'out'), '--cache-dir', path.join(root, 'cache')]);
+  };
+  assert.match(run([{ qid: 'Q1', slugs: ['foo', 'foo'], reason: 'x' }]).out, /more than once/);
+  assert.match(run([{ qid: 'Q1', slugs: ['foo', 'nope'], reason: 'x' }]).out, /unknown slug/);
+  assert.match(run([{ qid: 'Q1', slugs: ['foo', 'baz'], reason: 'x' }, { qid: 'Q1', slugs: ['foo', 'baz'], reason: 'y' }]).out, /More than one duplicate exception/);
+  assert.equal(run([{ qid: 'Q1', slugs: ['foo', 'baz'], reason: 'x' }]).code, 0);
+});

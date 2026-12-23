@@ -23,7 +23,7 @@ export const DISQUALIFYING = new Set([
   'species-from-aliases-only', 'stereo-unspecified', 'stereo-mismatch', 'stereo-expectation-conflict', 'alias-conflict',
   'title-terms-disagree', 'registry-conflict', 'chebi-disagrees', 'duplicate-candidate', 'no-independent-registry-confirmation',
   'no-wikidata-item-with-identifier', 'only-variant-items', 'multiple-wikidata-items', 'resolved-compound-is-salt-or-mixture',
-  'source-error', 'label-implausible',
+  'source-error', 'label-implausible', 'stereo-not-stated', 'element-scope',
 ]);
 
 function emptyRow(src) {
@@ -35,6 +35,8 @@ function emptyRow(src) {
     kind: 'unclassified',
     match_class: 'unmatched',
     review_status: 'no-candidate',
+    review_required: false,
+    mandatory_review: [],
     data_status: 'complete',
     candidate: null,
     identifiers: { inchikey: '', pubchem_cids: [], chebi_ids: [], cas: [], gbif_key: '', taxon_name: '' },
@@ -168,12 +170,16 @@ async function compoundRoute(src, terms, ctx, state) {
       state.flags.add('stereo-mismatch');
       state.steps.push('The dossier names a racemate but the resolved record is a single defined stereoisomer.');
     } else if (hasStereo && defined && expectation === 'unspecified') {
-      state.advisory.add('stereo-implicit-in-registry');
-      state.steps.push('The dossier names no stereoisomer; the resolved record is a single defined stereoisomer (registry default).');
+      state.flags.add('stereo-not-stated');
+      state.steps.push('The dossier does not say which stereoisomer is meant; the registry returns a single defined stereoisomer as its default. Choosing it is an identity decision for a reviewer.');
     } else if (!hasStereo) {
       state.steps.push('The compound has no stereo elements.');
     }
     if (primary.formula.includes('.')) state.flags.add('resolved-compound-is-salt-or-mixture');
+    if (/^[A-Z][a-z]?\d*$/.test(primary.formula)) {
+      state.flags.add('element-scope');
+      state.steps.push(`The resolved record (${primary.formula}) is a chemical element or a homonuclear molecule, while a dietary dossier usually concerns the nutrient in its compounds. Whether the identity is the element, the molecule or an ion needs an explicit decision.`);
+    }
     if (primary.charge !== 0) state.advisory.add('charged-species-resolved');
   }
 
@@ -417,6 +423,26 @@ async function labelFallback(terms, ctx, state) {
   state.steps.push(`No registry identifier could be derived from the title. Wikidata label search proposes ${pool[0].qid} ("${pool[0].label}"); this is a text match only.`);
 }
 
+
+/**
+ * Explicit, machine-readable reasons why a human MUST look at a row. Every row that is not already in the reviewed
+ * registry needs review; the reasons say what to look at. No class, however confident, removes this requirement.
+ */
+export function applyReview(row) {
+  const flags = new Set(row.flags);
+  const adv = new Set(row.advisory_flags);
+  const reasons = [];
+  if (['stereo-unspecified', 'stereo-mismatch', 'stereo-not-stated', 'stereo-expectation-conflict'].some((f) => flags.has(f))) reasons.push('stereochemistry');
+  if (flags.has('element-scope')) reasons.push('element-or-molecule-scope');
+  if (adv.has('salt-forms-in-scope') || flags.has('title-names-specific-form')) reasons.push('salt-or-form-scope');
+  if (adv.has('extract-or-trade-name-in-aliases') || flags.has('title-names-extract')) reasons.push('extract-or-trade-name-scope');
+  if (adv.has('label-differs-from-dossier-wording')) reasons.push('label-differs-from-dossier-wording');
+  const pending = row.review_status === 'pending-review';
+  row.review_required = pending;
+  row.mandatory_review = pending ? reasons : [];
+  return row;
+}
+
 /**
  * Reconcile one dossier. `src` = { slug, titleEn, titleDe, aliases, category, externalIds }.
  * ctx = { wd, pc, chebi, gbif, advisory? }
@@ -516,7 +542,7 @@ export async function reconcileOne(src, ctx) {
   row.rationale = state.steps.join(' ');
   row.corroboration = sortStr([...state.corroboration]);
   row._entity = state.entity; // stripped before serialisation
-  return row;
+  return applyReview(row);
 }
 
 /**
@@ -533,7 +559,10 @@ export function finalize(rows, { exceptions = { duplicate_qid_allowed: [] }, reg
   }
   for (const [qid, slugs] of groups) {
     if (slugs.length < 2) continue;
-    const allowed = (exceptions.duplicate_qid_allowed ?? []).some((x) => x.qid === qid && slugs.every((s) => x.slugs.includes(s)));
+    // An exception applies only when its slug set equals the set of slugs sharing the QID: a broader or a narrower
+    // list is not a decision about this group.
+    const same = (a, b) => a.length === b.length && new Set(a).size === a.length && new Set(b).size === b.length && a.every((s) => b.includes(s));
+    const allowed = (exceptions.duplicate_qid_allowed ?? []).some((x) => x.qid === qid && same(x.slugs, slugs));
     if (allowed) {
       for (const s of slugs) bySlug.get(s).advisory_flags = sortStr(uniq([...bySlug.get(s).advisory_flags, 'duplicate-candidate-excepted']));
       continue;
@@ -565,7 +594,10 @@ export function finalize(rows, { exceptions = { duplicate_qid_allowed: [] }, reg
     };
     r.registry.note = r.registry.agreement === 'agrees' ? '' : 'The human-reviewed registry entry takes precedence and is preserved; the automatic derivation from the dossier wording does not reproduce it (see flags and rationale).';
   }
-  for (const r of rows) delete r._entity;
+  for (const r of rows) {
+    applyReview(r);
+    delete r._entity;
+  }
   return rows;
 }
 

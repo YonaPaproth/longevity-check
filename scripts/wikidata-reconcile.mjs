@@ -95,6 +95,16 @@ if (exceptions.version !== 1 || !Array.isArray(exceptions.duplicate_qid_allowed)
 for (const x of exceptions.duplicate_qid_allowed) {
   if (!/^Q[1-9][0-9]*$/.test(x.qid ?? '') || !Array.isArray(x.slugs) || x.slugs.length < 2 || !x.reason) fail(`Invalid duplicate exception (needs qid, >=2 slugs and a reason): ${JSON.stringify(x)}`);
 }
+{
+  const seenQids = new Set();
+  for (const x of exceptions.duplicate_qid_allowed) {
+    if (new Set(x.slugs).size !== x.slugs.length) fail(`Duplicate exception for ${x.qid} lists a slug more than once: ${x.slugs.join(', ')}`);
+    const unknownSlugs = x.slugs.filter((s) => !sources.some((src) => src.slug === s));
+    if (unknownSlugs.length) fail(`Duplicate exception for ${x.qid} names unknown slug(s): ${unknownSlugs.join(', ')}`);
+    if (seenQids.has(x.qid)) fail(`More than one duplicate exception for ${x.qid}; list every affected slug in a single entry`);
+    seenQids.add(x.qid);
+  }
+}
 const advisoryFile = optionValue(ARGV, '--advisory');
 const advisory = advisoryFile ? readJson(path.resolve(root, advisoryFile), 'advisory file') : {};
 
