@@ -15,5 +15,6 @@
 ## Vor dem Review
 
 - [ ] Diff auf erlaubte Dateien und Secrets geprüft.
+- [ ] Keine neuen Befunde in den Baselines (`pnpm validate:kg`, `validate:drift`, `audit:health-claims:baseline`); Baselines nur verkleinert, nie erweitert.
 - [ ] YAML als Quelle beibehalten und generierte Änderungen geprüft, falls relevant.
 - [ ] Menschliches Review angefordert. Produktionsfreigabe bleibt beim Menschen.

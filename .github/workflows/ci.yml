@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Least privilege: CI only reads the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validators
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4 # version comes from "packageManager" in package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      # Validator logic itself (fixtures, baseline mechanics).
+      - name: Validator unit tests
+        run: pnpm test:validators
+
+      # Content validators. Legacy findings are accepted ONLY through the committed baselines;
+      # any new finding fails the job. Baselines are never updated in CI.
+      - name: Ingredient dossiers (DE + EN)
+        run: pnpm validate:ingredients
+      - name: Knowledge graph (regression baseline, strict)
+        run: pnpm validate:kg
+      - name: Generated output drift (regression baseline, strict)
+        run: pnpm validate:drift
+
+      # Health-claim wording: new HIGH findings block, known ones are tracked in the baseline.
+      - name: Health claims audit (baseline)
+        run: pnpm audit:health-claims:baseline
+      - name: Health claims report
+        if: always()
+        run: pnpm -s audit:health-claims:ci > health-claims-report.json || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-claims-report
+          path: health-claims-report.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+  build-and-e2e:
+    name: Build and Playwright
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm build
+      - name: Install Playwright browsers
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Playwright tests
+        run: pnpm test
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
