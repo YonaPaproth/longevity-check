@@ -140,6 +140,16 @@ auf geprüfte Commit-SHAs gepinnt (Release im Kommentar), Checkouts persistieren
 keine Zugangsdaten, die Rechte sind `contents: read`. Aktions-Updates erfolgen
 bewusst: Tag auf Commit auflösen, Diff prüfen, SHA und Kommentar gemeinsam ändern.
 
+**Wikidata-Abgleich (Review-Queue).** `pnpm reconcile:wikidata` gleicht alle
+Wirkstoff-Dossiers deterministisch mit Wikidata, PubChem, ChEBI und GBIF ab und
+schreibt einen JSON/CSV-Bericht. Das Werkzeug ist schreibgeschützt (nur Bericht
+und Cache `.cache/reconcile/`), ruft keine Modelle auf und genehmigt nie etwas:
+auch `exact` ist nur ein Vorschlag zur menschlichen Prüfung. Verbindlich ist
+allein die geprüfte Registry in `src/lib/external-ids.ts`; neue Zuordnungen
+brauchen einen eigenen, reviewten PR (siehe `data/reconciliation/README.md` und
+`data/sources/schema.md`). Der Bericht ist kein Gate und verändert weder
+Baselines noch CI-Ergebnisse.
+
 **Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
 Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.
 Installiere die Abhängigkeiten in jedem Worktree mit
