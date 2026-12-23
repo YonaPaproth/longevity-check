@@ -23,7 +23,8 @@
     "audit:health-claims": "node scripts/audit-health-claims.mjs",
     "audit:health-claims:baseline": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json",
     "audit:health-claims:ci": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json --report-only --json",
-    "audit:health-claims:update-baseline": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json --update-baseline"
+    "audit:health-claims:update-baseline": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json --update-baseline",
+    "reconcile:wikidata": "tsx scripts/wikidata-reconcile.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
