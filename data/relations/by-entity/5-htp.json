@@ -111,14 +111,7 @@
       "target": "studie-16023217",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:16023217"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-9727088",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:9727088",
+      "source": "pmid:16023217",
       "evidence_level": "expert_review"
     },
     {
@@ -126,14 +119,16 @@
       "target": "studie-4105646",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:4105646"
+      "source": "pmid:4105646",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-28077136",
+      "target": "studie-31504850",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:28077136"
+      "source": "pmid:31504850",
+      "evidence_level": "expert_review"
     }
   ]
 }
