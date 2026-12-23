@@ -1,3 +1,4 @@
+import { ingredientIdentity } from './lib/external-ids';
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
@@ -23,7 +24,7 @@ const evidenceLevel = z.enum(['1', '2', '3', '4', '5']);
 
 const ingredients = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/ingredients' }),
-  schema: z.object({
+  schema: ingredientIdentity.safeExtend({
     title: z.string(),
     slug,
     aliases: z.array(z.string()),
@@ -141,7 +142,7 @@ const claims = defineCollection({
 
 const enIngredients = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/en/ingredients' }),
-  schema: z.object({
+  schema: ingredientIdentity.safeExtend({
     title: z.string(),
     slug,
     aliases: z.array(z.string()),

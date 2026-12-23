@@ -40,6 +40,23 @@ meta:
     items: { type: string }
     description: "Trade names, alternate spellings, common search terms"
 
+  external_ids:
+    type: object
+    required: false
+    additionalProperties: false
+    description: "Exact ingredient only. Verify slug, revision and independent evidence against src/lib/external-ids.ts."
+    properties:
+      wikidata:
+        type: object
+        required: true
+        additionalProperties: false
+        properties:
+          qid: { type: string, required: true, pattern: '^Q[1-9][0-9]*$' }
+          revision: { type: integer, required: true, minimum: 1 }
+          evidence_url: { type: string, required: true, format: uri, pattern: '^https://' }
+          reviewed_at: { type: string, required: true, format: date, description: "Quoted UTC date, never in the future" }
+          status: { type: string, required: true, enum: [verified] }
+
   category:
     type: string
     enum: [nad-precursors, senolytics, antioxidants, adaptogens, metabolic, other]

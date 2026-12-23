@@ -1,3 +1,5 @@
+import type { ExternalIds } from '../external-ids';
+
 /**
  * Core TypeScript types for the MikroScore knowledge graph.
  *
@@ -84,6 +86,7 @@ export interface GraphEntity {
   /** Human-readable name (DE). Studies use `title` instead. */
   name?: string;
   aliases?: string[];
+  external_ids?: ExternalIds;
   summary?: string;
   description?: string;
   [key: string]: unknown;

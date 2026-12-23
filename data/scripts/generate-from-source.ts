@@ -17,6 +17,7 @@
 
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'fs';
 import { join, basename } from 'path';
+import { ingredientIdentity, type ExternalIds } from '../../src/lib/external-ids';
 import matter from 'gray-matter';
 
 const ROOT = join(import.meta.dirname, '../..');
@@ -111,6 +112,7 @@ interface IngredientSource {
   meta: {
     title: LocalisedString;
     aliases: string[];
+    external_ids?: ExternalIds;
     category: string;
     evidenceLevel: string;
     safety_rating: string;
@@ -149,6 +151,8 @@ function validate(source: unknown, slug: string): source is IngredientSource {
   }
 
   const meta = s.meta as Record<string, unknown>;
+  if ('sameAs' in s || 'external_ids' in s) throw new Error('Use only meta.external_ids');
+  ingredientIdentity.parse({ slug, external_ids: meta.external_ids, sameAs: meta.sameAs });
   if (!meta.title || !(meta.title as Record<string, unknown>).de || !(meta.title as Record<string, unknown>).en) {
     throw new Error('meta.title must have both "de" and "en" keys');
   }
@@ -271,6 +275,7 @@ function buildMdxFrontmatter(source: IngredientSource, locale: 'de' | 'en'): str
     `title: "${title.replace(/"/g, '\\"')}"`,
     `slug: "${source.id}"`,
     `aliases: ${aliasesYaml}`,
+    ...externalIdLines(meta.external_ids),
     `category: ${meta.category}`,
     yamlScalar('summary', lc.summary),
     `evidenceLevel: "${meta.evidenceLevel}"`,
@@ -344,6 +349,7 @@ function generateEntity(source: IngredientSource): object {
     efsa_approved: meta.efsa_health_claims_allowed,
     updatedAt: new Date().toISOString().split('T')[0],
     ...(meta.typical_dose_mg !== undefined ? { typical_dose_mg: meta.typical_dose_mg } : {}),
+    ...(meta.external_ids && { external_ids: meta.external_ids }),
   };
 }
 
@@ -486,6 +492,30 @@ function generateStudyTargetRelations(source: IngredientSource): void {
 
 // ── Process one source file ───────────────────────────────────────────────────
 
+function externalIdLines(ids?: ExternalIds): string[] {
+  return ids ? [`external_ids: ${JSON.stringify(ids)}`] : [];
+}
+
+// A full refresh can overwrite unrelated study data on dossiers with known
+// drift. Replace only the generator-owned identity field in all three outputs.
+function syncExternalIds({ id, meta }: IngredientSource): void {
+  const files = [OUT_DE, OUT_EN].map(dir => {
+    const path = join(dir, `${id}.mdx`);
+    const raw = readFileSync(path, 'utf8');
+    const { data, matter: header } = matter(raw);
+    if (data.slug !== id || !/^aliases: /m.test(header)) throw new Error(`Unexpected header: ${path}`);
+    const next = header.replace(/^external_ids: .*\n/m, '')
+      .replace(/^aliases: .*$/m, line => [line, ...externalIdLines(meta.external_ids)].join('\n'));
+    return { path, text: raw.replace(header, () => next) };
+  });
+  const path = join(OUT_ENTITIES, `${id}.json`);
+  const entity = JSON.parse(readFileSync(path, 'utf8'));
+  if (entity.id !== id || entity.type !== 'ingredient') throw new Error(`Unexpected entity: ${path}`);
+  entity.external_ids = meta.external_ids;
+  files.push({ path, text: JSON.stringify(entity, null, 2) + '\n' });
+  for (const file of files) writeFileSync(file.path, file.text);
+}
+
 function processSource(slug: string): void {
   const sourcePath = join(SOURCES_DIR, `${slug}.yaml`);
 
@@ -498,6 +528,8 @@ function processSource(slug: string): void {
 
   validate(source, slug);
   const s = source as IngredientSource;
+
+  if (args.includes('--external-ids-only')) return syncExternalIds(s);
 
   // DE MDX
   const deMdx = generateMdx(s, 'de');
@@ -580,6 +612,10 @@ function getChangedSlugs(): string[] {
 const args = process.argv.slice(2);
 const changedMode = args.includes('--changed');
 const slugArgs = args.filter(a => !a.startsWith('--'));
+
+if (args.includes('--external-ids-only') && (changedMode || slugArgs.length !== 1)) {
+  throw new Error('--external-ids-only requires a single explicit slug');
+}
 
 if (changedMode) {
   // Process only changed files
