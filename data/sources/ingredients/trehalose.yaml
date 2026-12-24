@@ -25,20 +25,13 @@ efsa_notes:
     No approved EFSA health claims. Trehalose is approved as a food additive in the EU (E 955 in some countries). As a supplement, it is considered safe from a regulatory standpoint.
 
 key_studies:
-  - ref: pmid-30335591
+  - ref: pmid-14730359
     targets: [verdauung]
     finding:
       de: >-
         Trehalose induzierte Autophagie und reduzierte Proteinaggregation im Maus-Huntington-Modell signifikant.
       en: >-
         Trehalose induced autophagy and significantly reduced protein aggregation in a mouse model of Huntington disease.
-  - ref: pmid-31978754
-    targets: [blutzucker]
-    finding:
-      de: >-
-        Pilota-Humanstudie: Trehalose-Einnahme war mit Veränderungen verbundene Glukosetoleranz und arterielle Steifigkeit bei übergewichtigen Erwachsenen.
-      en: >-
-        Pilot human trial: Trehalose supplementation was associated with improvements in glucose tolerance and arterial stiffness in overweight adults.
 
 locales:
   de:
@@ -147,7 +140,7 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-30335591
+    target: studie-14730359
     direction: outgoing
     confidence: 0.9
-    source: "pmid:30335591"
+    source: "pmid:14730359"

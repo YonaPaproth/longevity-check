@@ -45,7 +45,7 @@ key_studies:
         Review: Fisetin schützt Neuronen vor oxidativem Stress und Entzündung in Tiermodellen (inkl. Alzheimer-Mausmodell). Aktiviert Sirtuin-1 und AMPK.
       en: >-
         Review: Fisetin protects neurons from oxidative stress and inflammation in animal models (including Alzheimer's models) and activates longevity-associated pathways Sirtuin-1 and AMPK.
-  - ref: pmid-28575845
+  - ref: pmid-28416161
     targets: [verdauung]
     finding:
       de: >-
@@ -122,7 +122,7 @@ locales:
       - Improved physical function scores and reduced frailty indices
       - Reduced the SASP in circulating blood
 
-      A 2017 review by Kirkland & Tchkonia (PMID 28575845) placed fisetin among the most promising natural senolytic candidates, highlighting its favorable safety profile relative to dasatinib, a tyrosine kinase inhibitor used in oncology that also shows senolytic activity but carries substantially more toxicity.
+      A 2017 review by Kirkland & Tchkonia (PMID 28416161) placed fisetin among the most promising natural senolytic candidates, highlighting its favorable safety profile relative to dasatinib, a tyrosine kinase inhibitor used in oncology that also shows senolytic activity but carries substantially more toxicity.
 
       In neurodegeneration models, Maher (2020, PMID 32131541) reviewed evidence that fisetin protects neurons from oxidative stress and inflammation, activates Sirtuin-1 and AMPK (canonical longevity pathways), and improves spatial memory and reduces amyloid burden in Alzheimer mouse models. AMPK and Sirtuin-1 are the same pathways targeted by metformin and caloric restriction — lending the mechanism biological plausibility.
 
@@ -221,3 +221,8 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:32131541"
+  - relation: basiert_auf_studie
+    target: studie-28416161
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28416161"
