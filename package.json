@@ -26,7 +26,8 @@
     "audit:health-claims:update-baseline": "node scripts/audit-health-claims.mjs --baseline data/validation/health-claims-baseline.json --update-baseline",
     "reconcile:wikidata": "tsx scripts/wikidata-reconcile.mjs",
     "audit:citations": "tsx scripts/audit-citations.mjs",
-    "validate:claim-reviews": "tsx scripts/validate-claim-reviews.mjs"
+    "validate:claim-reviews": "tsx scripts/validate-claim-reviews.mjs",
+    "fulltext:links": "node scripts/fulltext-links.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
