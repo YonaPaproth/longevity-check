@@ -41,27 +41,41 @@ key_studies:
         RCT (n=60): SHR-5 (576 mg/Tag) verbesserte Erschöpfung, Konzentration und Wohlbefinden signifikant nach 28 Tagen. Gut verträglich, keine ernsthaften Nebenwirkungen.
       en: >-
         RCT (n=60): SHR-5 extract (576 mg/day) significantly improved fatigue, concentration, and wellbeing after 28 days vs. placebo. Well tolerated, no serious adverse events reported.
+  - ref: pmid-12725561
+    targets: [energie, kognition]
+    finding:
+      de: >-
+        RCT (n=161 Kadetten, 19-21 Jahre): Eine Einzeldosis des standardisierten SHR-5-Extrakts (zwei Dosisstufen) wurde gegenüber Placebo und einer unbehandelten Gruppe auf die geistige Arbeitsleistung vor dem Hintergrund von Ermüdung untersucht; die Autoren berichten eine deutliche Anti-Ermüdungswirkung.
+      en: >-
+        RCT (n=161 cadets aged 19-21): a single dose of the standardized SHR-5 extract (two dose levels) was compared with placebo and an untreated group for capacity for mental work against a background of fatigue; the authors report a pronounced anti-fatigue effect.
   - ref: pmid-11081987
-    targets: [energie, kognition, schlaf]
+    targets: [energie, kognition]
     finding:
       de: >-
-        RCT (n=161 Ärzte im Nachtdienst): Einzeldosis Rhodiola verbesserte kognitive Leistung und Reaktionszeit unter Erschöpfungsbedingungen signifikant vs. Placebo.
+        Doppelblinde Cross-over-RCT (n=56 junge, gesunde Ärzte im Nachtdienst): Ein wiederholtes Niedrigdosis-Schema des SHR-5-Extrakts verbesserte im ersten Behandlungszeitraum einen kombinierten Fatigue-Index der geistigen Leistungsfähigkeit gegenüber Placebo; Nebenwirkungen wurden nicht berichtet.
       en: >-
-        RCT (n=161 physicians on night duty): A single dose of Rhodiola significantly improved cognitive performance and reaction time under sleep-deprivation fatigue vs. placebo.
+        Double-blind cross-over RCT (n=56 young, healthy physicians on night duty): a repeated low-dose regimen of the SHR-5 extract improved a composite mental-performance fatigue index versus placebo in the first treatment period; no side effects were reported.
   - ref: pmid-25268730
-    targets: [depression, energie]
+    targets: [energie]
     finding:
       de: >-
-        RCT (n=56): Rhodiola reduzierte physische und mentale Erschöpfung bei Studierenden in Prüfungsperioden signifikant. Stimmung und allgemeines Wohlbefinden verbesserten sich.
+        Placebokontrollierte RCT (n=48 Pflegestudierende im Schichtdienst, 42 Tage): Die Erschöpfungswerte waren unter Rhodiola in beiden Erschöpfungsmaßen signifikant schlechter als unter Placebo; die Autoren raten zu vorsichtiger Interpretation.
       en: >-
-        RCT (n=56): Rhodiola significantly reduced physical and mental fatigue in nursing students during exam periods. Mood and general wellbeing also improved.
+        Placebo-controlled RCT (n=48 nursing students on shift work, 42 days): fatigue scores were significantly worse on Rhodiola than on placebo on both fatigue measures; the authors advise cautious interpretation.
+  - ref: pmid-28367055
+    targets: [stress, energie]
+    finding:
+      de: >-
+        Offene, einarmige explorative Studie (n=118 ambulante Burnout-Patienten): 400 mg/Tag eines Rhodiola-Extrakts (WS 1375) über 12 Wochen; die Mehrzahl der Messgrößen verbesserte sich im Verlauf. Kein Placebo-Arm; die Ergebnisse sind hypothesengenerierend.
+      en: >-
+        Open-label, single-arm exploratory trial (n=118 burnout outpatients): 400 mg/day of a Rhodiola extract (WS 1375) for 12 weeks; the majority of outcome measures improved over time. No placebo arm; results are hypothesis-generating.
   - ref: pmid-28219059
-    targets: [stress, energie, depression]
+    targets: [energie]
     finding:
       de: >-
-        Offene Studie (n=118, Burnout-Patienten): 400 mg/Tag über 12 Wochen reduzierte alle Burnout-Symptome signifikant. Kein Placebo-Arm, aber klinisch relevante Effektgrößen.
+        Offene, unkontrollierte multizentrische Studie (n=100, anhaltende oder chronische Erschöpfung): 2 × 200 mg WS 1375 über 8 Wochen; die Erschöpfungssymptome gingen zurück, mit signifikanter Verbesserung in Woche 8. Explorativ.
       en: >-
-        Open-label study (n=118 burnout patients): 400 mg/day over 12 weeks significantly reduced all burnout symptoms. No placebo arm, but effect sizes were clinically relevant.
+        Open-label, uncontrolled multicentre trial (n=100, prolonged or chronic fatigue): 2 x 200 mg WS 1375 over 8 weeks; fatigue symptoms declined, with significant improvement at week 8. Exploratory.
 
 locales:
   de:
@@ -136,13 +150,15 @@ locales:
 
       - **Olsson et al. 2009 (PMID: 19016404)**: RCT, n=60 stressed adults, 576 mg/day SHR-5 for 28 days. Significant improvement vs. placebo on the Pines' Burnout Scale, Mental Fatigue Questionnaire, and Conners' Continuous Performance Test. Effect sizes were moderate. Well tolerated, no serious adverse events.
 
-      - **Shevtsov et al. 2003 (PMID: 12725561)**: RCT, n=161 physicians working overnight shifts. A **single dose** of Rhodiola significantly improved cognitive performance, reaction time, and accuracy under sleep-deprivation stress compared to placebo. This is notable — it suggests an acute effect operating within hours, not just cumulative supplementation benefit.
+      - **Shevtsov et al. 2003 (PMID: 12725561)**: RCT, n=161 cadets aged 19-21. A **single dose** of the standardised SHR-5 extract (two dose levels) was compared with placebo and an untreated group for capacity for mental work against a background of fatigue; the authors report a pronounced anti-fatigue effect.
 
-      - **Darbinyan et al. 2007 (PMID: 17990197)**: RCT, n=56 nursing students during exam periods. Rhodiola significantly reduced both physical and mental fatigue. Mood and general wellbeing improved. Sample size is small, but results are directionally consistent with other trials.
+      - **Darbinyan et al. 2000 (PMID: 11081987)**: double-blind cross-over RCT, n=56 young, healthy physicians on night duty. A repeated low-dose regimen of SHR-5 improved a composite mental-performance fatigue index versus placebo in the first treatment period.
+
+      - **Punja et al. 2014 (PMID: 25268730)**: placebo-controlled RCT, n=48 nursing students on shift work. Contrary result: fatigue scores were significantly worse on Rhodiola than on placebo; the authors advise cautious interpretation.
 
       ### Burnout Syndrome
 
-      Kasper & Dienel 2017 (PMID: 28219059) conducted a large open-label study in n=118 patients diagnosed with burnout syndrome. 400 mg/day for 12 weeks produced clinically relevant improvements across all measured burnout dimensions. Without a placebo arm, the effect size cannot be cleanly isolated from natural recovery — but the breadth and magnitude of improvement are notable and align with controlled trial findings.
+      Kasper et al. 2017 (PMID: 28367055) conducted an open-label, single-arm exploratory study in n=118 outpatients with burnout symptoms. 400 mg/day for 12 weeks was followed by improvement in the majority of outcome measures. Without a placebo arm, the effect size cannot be cleanly isolated from natural recovery; the results are hypothesis-generating. A separate open-label trial (Lekomtseva et al. 2017, PMID: 28219059; n=100, prolonged or chronic fatigue, 8 weeks) points in the same direction and is likewise exploratory.
 
       ### Mixed or Unclear
 
@@ -255,3 +271,18 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:25268730"
+  - relation: basiert_auf_studie
+    target: studie-12725561
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:12725561"
+  - relation: basiert_auf_studie
+    target: studie-28367055
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28367055"
+  - relation: basiert_auf_studie
+    target: studie-28219059
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28219059"

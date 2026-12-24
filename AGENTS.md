@@ -174,6 +174,46 @@ brauchen einen eigenen, reviewten PR (siehe `data/reconciliation/README.md` und
 `data/sources/schema.md`). Der Bericht ist kein Gate und verändert weder
 Baselines noch CI-Ergebnisse.
 
+**Zitations-Audit (Batch-weise, Review zuerst).** `pnpm audit:citations --slugs a,b`
+prüft für ausgewählte Dossiers deterministisch (1) die Publikationsmetadaten der
+Registry gegen PubMed und Europe PMC und (2) die Konsistenz aller Datenschichten:
+Ingredient-YAML, Studien-Registry, generierte Seiten (DE/EN), Knowledge Graph und
+Evidence API, einschließlich Studienangaben im Fließtext. Es gibt bewusst kein
+`all`: es wird in geprüften Batches gearbeitet. Das Werkzeug urteilt **nicht** über
+fachliche Relevanz, Richtigkeit der berichteten Befunde oder Limitationen und
+gibt nichts frei. Diese Dimensionen stehen im Claim-Review-Schema
+(`data/schema/claim-review.schema.json`, geprüft mit
+`pnpm validate:claim-reviews`): Metadaten, Relevanz, Befundtreue, Limitationen und
+menschliche Freigabe sind getrennt; eine Freigabe braucht eine namentlich genannte
+Person und ein Datum, ein Werkzeug kann sie nie setzen. Audit-Berichte,
+Arbeitsblätter und Claim-Reviews mit konkreten Befunden bleiben bis zur
+menschlichen Prüfung lokal und privat (`reports/`, `audit-private/` sind
+git-ignoriert) und werden nicht in PR-Texten oder Issues veröffentlicht.
+Korrekturen werden pro Dossier mit begrenzter Neugenerierung angewendet (YAML und
+Registry ändern, dann Seiten und Graph desselben Dossiers neu erzeugen, nie nur
+einen Teil). Ein Dossier mit abgeschlossenem, freigegebenem Batch wird in
+`data/audit/audited-slugs.json` eingetragen; die Tests halten es danach frei von
+Schichtfehlern. Die Liste ist eine kurze Allow-List sauberer Dossiers, keine
+Baseline bekannter Probleme.
+
+*Warum frühere Korrekturen nicht überall ankamen:* PMID- und Metadaten-Fixes
+änderten Registry und YAML, aber die generierten Seiten und Graph-Dateien wurden
+nicht gemeinsam neu erzeugt, Studienangaben im Fließtext wurden nie gegen die
+Registry geprüft, und Metadaten wurden an die PMID angeglichen, ohne zu prüfen, ob
+die zugehörige Aussage zur Publikation passt. Der Audit prüft genau diese Lücken.
+
+*Baselines und Korrekturen:* Die Drift- und die Claims-Baseline speichern
+Fingerprints, die an Diff-Inhalt bzw. Textausschnitt hängen. Damit inhaltliche
+Korrekturen bekannter Befunde nicht als neue Befunde gelten, vergleicht der
+Baseline-Guard für genau diese beiden Tools Gruppen statt Fingerprints (siehe
+Abschnitt "Teilfortschritts-Toleranz des Guards", eingeführt mit dem Guard-PR).
+Nach einer Korrektur: Seiten und Graph des Dossiers neu erzeugen, die globalen
+Aggregate (`data/index.json`, `data/relations/by-type/*`, `data/study-index.*`)
+mit den Aggregat-Generatoren aus dem committeten Stand nachziehen
+(`BUILD_INDEX_DATE=<bisheriges Datum> tsx data/scripts/build-index.ts` und
+`build-study-index.ts`, nicht alle Dossiers neu erzeugen), dann die Baselines mit
+den `*:update-baseline`-Befehlen schrumpfen und den Diff prüfen.
+
 **Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
 Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.
 Installiere die Abhängigkeiten in jedem Worktree mit
