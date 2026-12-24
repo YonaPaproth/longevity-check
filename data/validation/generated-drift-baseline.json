@@ -3,8 +3,8 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 244,
-    "new": 114
+    "modified": 235,
+    "new": 108
   },
   "entries": [
     {
@@ -14,16 +14,10 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|ea764e3bd8c1e42a",
+      "fingerprint": "modified|data/index.json|4af47998ef89a1b8",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 86
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/5-htp.json|f08582742f54bdcb",
-      "kind": "modified",
-      "file": "data/relations/by-entity/5-htp.json",
-      "changedLines": 19
+      "changedLines": 82
     },
     {
       "fingerprint": "modified|data/relations/by-entity/acetyl-l-carnitin.json|9172307ce9124f60",
@@ -446,12 +440,6 @@
       "changedLines": 9
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/rhodiola.json|92ad9bf7a66c637d",
-      "kind": "modified",
-      "file": "data/relations/by-entity/rhodiola.json",
-      "changedLines": 8
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/rutin.json|2991b0bbb3b3e335",
       "kind": "modified",
       "file": "data/relations/by-entity/rutin.json",
@@ -557,12 +545,6 @@
       "fingerprint": "modified|data/relations/by-entity/studie-18654924.json|a3f90ee46faf092b",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-18654924.json",
-      "changedLines": 18
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-19016404.json|4655abf97eb355c6",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-19016404.json",
       "changedLines": 18
     },
     {
@@ -737,18 +719,6 @@
       "fingerprint": "modified|data/relations/by-entity/studie-27144639.json|e73292665ba825a0",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-27144639.json",
-      "changedLines": 26
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-28077136.json|590212ad1f3ed95b",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-28077136.json",
-      "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-28219059.json|dcac5f782d023dba",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-28219059.json",
       "changedLines": 26
     },
     {
@@ -968,34 +938,28 @@
       "changedLines": 3
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|478a51d589b151c4",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|9fc6108f420d5643",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 440
+      "changedLines": 416
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|b7cc1fe77adf0827",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|23b28b152f6227d7",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 992
+      "changedLines": 896
     },
     {
-      "fingerprint": "modified|data/study-index.csv|b6dc88834cb98b79",
+      "fingerprint": "modified|data/study-index.csv|3d778e61e465f645",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 82
+      "changedLines": 74
     },
     {
-      "fingerprint": "modified|data/study-index.json|c4b06c4e5b465fd6",
+      "fingerprint": "modified|data/study-index.json|4c1ac7537b9f50d2",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 237
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/5-htp.mdx|2a907f3ca3b3340d",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "changedLines": 10
+      "changedLines": 151
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -1136,12 +1100,6 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/rhodiola.mdx|80bb6a931e61c71d",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "changedLines": 5
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/rutin.mdx|a0e526c71469ab93",
       "kind": "modified",
       "file": "src/content/en/ingredients/rutin.mdx",
@@ -1230,12 +1188,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/vitamin-k2.mdx",
       "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/5-htp.mdx|78d0742ed3550a96",
-      "kind": "modified",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/ingredients/baicalin.mdx|91c8dbd5837a0c73",
@@ -1374,12 +1326,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/reishi.mdx",
       "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/rhodiola.mdx|80bb6a931e61c71d",
-      "kind": "modified",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "changedLines": 5
     },
     {
       "fingerprint": "modified|src/content/ingredients/rutin.mdx|a0e526c71469ab93",
@@ -1637,18 +1583,6 @@
       "fingerprint": "new|data/entities/studies/studie-27144639.json|a3846125d35dd80d",
       "kind": "new",
       "file": "data/entities/studies/studie-27144639.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-28077136.json|3a3a813bcaf0f11b",
-      "kind": "new",
-      "file": "data/entities/studies/studie-28077136.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-28219059.json|a98ff66d194b8af8",
-      "kind": "new",
-      "file": "data/entities/studies/studie-28219059.json",
       "changedLines": 0
     },
     {
@@ -1952,12 +1886,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-11081987.json|5e02fac91e48b908",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-11081987.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-12019049.json|2f6f4940eaf26b37",
       "kind": "new",
       "file": "data/relations/by-entity/studie-12019049.json",
@@ -1979,12 +1907,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-15846645.json|b11019530513e0c2",
       "kind": "new",
       "file": "data/relations/by-entity/studie-15846645.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-16023217.json|3644a84096b22af7",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-16023217.json",
       "changedLines": 0
     },
     {
@@ -2066,12 +1988,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-25268730.json|63c3553971020806",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-25268730.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-25686270.json|a9d6aa924a17f498",
       "kind": "new",
       "file": "data/relations/by-entity/studie-25686270.json",
@@ -2141,12 +2057,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-3917507.json|4aa491f0e9c152bd",
       "kind": "new",
       "file": "data/relations/by-entity/studie-3917507.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-4105646.json|ad839e9c03a427b3",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-4105646.json",
       "changedLines": 0
     },
     {

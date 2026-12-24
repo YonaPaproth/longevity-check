@@ -39,7 +39,7 @@ key_studies:
       de: >-
         Review: 5-HTP überquert Blut-Hirn-Schranke effizient und erhöht die zentrale Serotoninsynthese. Klinische Studien zeigen antidepressive Wirkung vergleichbar mit Fluvoxamin in einem RCT.
       en: >-
-        Review: 5-HTP crosses the blood-brain barrier efficiently and increases central nervous system serotonin synthesis. Clinical studies show antidepressive efficacy comparable to fluoxamine in one RCT.
+        Review: 5-HTP crosses the blood-brain barrier efficiently and increases central nervous system serotonin synthesis. Clinical studies show antidepressive efficacy comparable to fluvoxamine in one RCT.
   - ref: pmid-4105646
     targets: [schlaf]
     finding:
@@ -47,13 +47,13 @@ key_studies:
         RCT: 5-HTP war mit erhöhten REM-Schlafphasen und verbesserter Schlafqualität assoziiert. Grundlage für die Indikation bei Schlafstörungen.
       en: >-
         RCT: 5-HTP was associated with increased REM sleep duration and improved sleep quality. Provides basis for 5-HTP's use in sleep optimization.
-  - ref: pmid-28077136
+  - ref: pmid-31504850
     targets: [depression]
     finding:
       de: >-
-        Review: Unter pflanzlichen Supplements zeigt 5-HTP die konsistenteste antidepressive Evidenz, mit moderaten Effektgrößen in mehreren Studien der 1990er bis 2000er Jahre.
+        Systematische Übersichtsarbeit mit Meta-Analyse (13 Studien im Review, 7 in der Meta-Analyse): Bei depressiven Patienten lag die gepoolte Remissionsrate bei 0,65 (95%-KI 0,55-0,78); Fragebogenwerte zeigten einen großen Effekt (Hedges g 1,11; 95%-KI 0,53-1,69) bei erheblicher Heterogenität (I2 = 76 %). Die Autoren bewerten die eingeschlossenen Studien als methodisch eher schwach (wenige mit Placebogruppe) und fordern placebokontrollierte Studien.
       en: >-
-        Review: Among herbal supplements, 5-HTP shows the most consistent antidepressive evidence, with moderate effect sizes in multiple studies from the 1990s to 2000s.
+        Systematic review and meta-analysis (13 studies in the review, 7 in the meta-analysis): in depressed patients the pooled remission rate was 0.65 (95% CI 0.55-0.78) and questionnaire scores showed a large effect (Hedges g 1.11, 95% CI 0.53-1.69), with substantial heterogeneity (I2 = 76%). The authors rate the included studies as relatively weak (few with placebo groups) and call for placebo-controlled trials.
 
 locales:
   de:
@@ -152,7 +152,7 @@ locales:
 
       ### Established Evidence (Older, Methodologically Limited RCTs)
 
-      - **Depression symptoms**: A direct RCT comparison with fluoxamine showed comparable efficacy, though the sample size was small. This is one of the few direct head-to-head comparisons with an SSRI in the literature.
+      - **Depression symptoms**: A direct RCT comparison with fluvoxamine showed comparable efficacy, though the sample size was small. This is one of the few direct head-to-head comparisons with an SSRI in the literature.
       - **Sleep**: REM sleep duration increased in several studies, and sleep latency (time to fall asleep) was shortened in some trials. The data suggest mild sleep-promoting effects.
       - **Fibromyalgia**: Pain reduction was observed in multiple small RCTs, though these studies are now 20–30 years old.
       - **Appetite and weight**: Studies reported reduced satiety signals and lower caloric intake in RCTs, though most used very small sample sizes (n=20–30).
@@ -316,3 +316,8 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:4105646"
+  - relation: basiert_auf_studie
+    target: studie-31504850
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31504850"

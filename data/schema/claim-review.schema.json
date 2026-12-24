@@ -1,0 +1,478 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "number",
+      "const": 1
+    },
+    "dossier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "generated_by": {
+          "type": "string",
+          "enum": [
+            "tool",
+            "manual"
+          ]
+        },
+        "tool_version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "generated_by"
+      ],
+      "additionalProperties": false
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*$"
+          },
+          "location": {
+            "type": "object",
+            "properties": {
+              "layer": {
+                "type": "string",
+                "enum": [
+                  "yaml",
+                  "mdx",
+                  "api"
+                ]
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "locale": {
+                "type": "string",
+                "enum": [
+                  "de",
+                  "en",
+                  "both"
+                ]
+              }
+            },
+            "required": [
+              "layer",
+              "path",
+              "locale"
+            ],
+            "additionalProperties": false
+          },
+          "statement": {
+            "type": "object",
+            "properties": {
+              "de": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "assertion_type": {
+            "type": "string",
+            "enum": [
+              "efficacy",
+              "mechanism",
+              "safety",
+              "dose",
+              "epidemiology",
+              "summary",
+              "other"
+            ]
+          },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "pmid": {
+                  "type": "string",
+                  "pattern": "^\\d{1,9}$"
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "primary",
+                    "supporting",
+                    "context"
+                  ]
+                }
+              },
+              "required": [
+                "pmid",
+                "role"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "dimensions": {
+            "type": "object",
+            "properties": {
+              "metadata": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "unchecked",
+                      "verified",
+                      "mismatch",
+                      "unverifiable"
+                    ]
+                  },
+                  "method": {
+                    "type": "string",
+                    "enum": [
+                      "tool",
+                      "manual"
+                    ]
+                  },
+                  "tool_version": {
+                    "type": "string"
+                  },
+                  "checked_against": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "pubmed",
+                        "europepmc"
+                      ]
+                    }
+                  },
+                  "issues": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "status",
+                  "method",
+                  "checked_against",
+                  "issues"
+                ],
+                "additionalProperties": false
+              },
+              "relevance": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "unreviewed",
+                      "relevant",
+                      "partially-relevant",
+                      "not-relevant"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "signals": {
+                    "type": "object",
+                    "propertyNames": {
+                      "type": "string"
+                    },
+                    "additionalProperties": {}
+                  },
+                  "assessed_by": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "human",
+                          "ai-assisted"
+                        ]
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "finding_accuracy": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "unreviewed",
+                      "accurate",
+                      "partially-accurate",
+                      "inaccurate",
+                      "overstated",
+                      "unverifiable"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "source_passage": {
+                    "type": "object",
+                    "properties": {
+                      "pmid": {
+                        "type": "string",
+                        "pattern": "^\\d{1,9}$"
+                      },
+                      "location": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "pmid",
+                      "location",
+                      "text"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "assessed_by": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "human",
+                          "ai-assisted"
+                        ]
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "evidence_limitations": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "unreviewed",
+                      "documented",
+                      "incomplete",
+                      "not-applicable"
+                    ]
+                  },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "design",
+                            "sample-size",
+                            "population",
+                            "dose",
+                            "duration",
+                            "conflict-of-interest",
+                            "indirectness",
+                            "surrogate-endpoint",
+                            "publication-bias",
+                            "other"
+                          ]
+                        },
+                        "text": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "assessed_by": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "human",
+                          "ai-assisted"
+                        ]
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "status",
+                  "items"
+                ],
+                "additionalProperties": false
+              },
+              "human_approval": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "unreviewed",
+                      "in-review",
+                      "approved",
+                      "rejected",
+                      "changes-requested"
+                    ]
+                  },
+                  "reviewer": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "human"
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "reviewed_at": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "notes": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "status"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "metadata",
+              "relevance",
+              "finding_accuracy",
+              "evidence_limitations",
+              "human_approval"
+            ],
+            "additionalProperties": false
+          },
+          "proposed_change": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "replace-citation",
+                  "remove-citation",
+                  "edit-statement",
+                  "edit-metadata",
+                  "regenerate"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "const": "proposal"
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "before": {},
+              "after": {}
+            },
+            "required": [
+              "kind",
+              "status",
+              "summary",
+              "rationale",
+              "before",
+              "after"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "location",
+          "statement",
+          "assertion_type",
+          "targets",
+          "citations",
+          "dimensions"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "dossier",
+    "provenance",
+    "claims"
+  ],
+  "additionalProperties": false
+}

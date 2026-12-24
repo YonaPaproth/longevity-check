@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "note": "Neutral term lists used ONLY to compute relevance signals (which terms of a claim's target occur in a publication's title, abstract or MeSH headings). A signal is a triage aid for reviewers, never a verdict on relevance.",
+  "targets": {
+    "depression": ["depress", "antidepress", "mood", "dysthymi"],
+    "stress": ["stress", "cortisol", "anxiety", "burnout"],
+    "schlaf": ["sleep", "insomnia", "REM", "circadian"],
+    "muedigkeit": ["fatigue", "tired", "exhaust", "burnout", "asthenia"],
+    "energie": ["fatigue", "energy", "performance", "endurance"],
+    "kognition": ["cogniti", "memory", "attention", "mental performance"],
+    "angst": ["anxiety", "anxious", "panic"],
+    "schmerz": ["pain", "analges"],
+    "fibromyalgie": ["fibromyalgia"],
+    "appetit": ["appetite", "satiety", "weight", "food intake"]
+  }
+}

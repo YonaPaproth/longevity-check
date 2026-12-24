@@ -100,7 +100,23 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:25268730",
-      "evidence_level": "human_observational"
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-12725561",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:12725561",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-28367055",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:28367055",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
