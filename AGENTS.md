@@ -174,6 +174,17 @@ brauchen einen eigenen, reviewten PR (siehe `data/reconciliation/README.md` und
 `data/sources/schema.md`). Der Bericht ist kein Gate und verändert weder
 Baselines noch CI-Ergebnisse.
 
+**Öffentliche Volltext-Links.** `data/audit/fulltext-links.{csv,json}` verzeichnet für
+jede zitierte Studie (Registry, Dossier-Quellen, Seiten) den besten **legalen,
+öffentlichen** Volltext-Link mit Lizenz, Version und Quelle (Europe PMC,
+Unpaywall, OpenAlex) sowie die Zugangskategorie (XML, PDF, eingeschränkt, nur
+Abstract, ungültig). Es sind nur Links: im Repository liegen keine Volltexte, und
+es gibt keine lokale Datenbank. Der Link sagt, wo ein Text liegt, nicht was er
+belegt; ob eine Publikation eine Aussage stützt, prüft ein Mensch am Original.
+Neu erzeugen: `pnpm fulltext:links -- --email <Adresse>`; Lücken nach neuen
+Zitaten finden: `pnpm fulltext:links -- --check-coverage` (manuell, kein CI-Gate).
+Details und Grenzen in `data/audit/README.md`.
+
 **Worktrees:** `node_modules` nie per Symlink zwischen Worktrees teilen. Der
 Astro-Build kann dann interne Module wie `@vercel/analytics` nicht auflösen.
 Installiere die Abhängigkeiten in jedem Worktree mit
