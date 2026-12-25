@@ -25,7 +25,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 400
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-25"
 
 efsa_notes:
   de: >-
@@ -59,16 +59,16 @@ key_studies:
     targets: [energie]
     finding:
       de: >-
-        Placebokontrollierte RCT (n=48 Pflegestudierende im Schichtdienst, 42 Tage): Die Erschöpfungswerte waren unter Rhodiola in beiden Erschöpfungsmaßen signifikant schlechter als unter Placebo; die Autoren raten zu vorsichtiger Interpretation.
+        Placebokontrollierte RCT (n=48 Pflegestudierende im Schichtdienst randomisiert, 40 ausgewertet, 42 Tage): Die Erschöpfungswerte waren unter Rhodiola in beiden Erschöpfungsmaßen signifikant schlechter als unter Placebo; die Autoren raten zu vorsichtiger Interpretation.
       en: >-
-        Placebo-controlled RCT (n=48 nursing students on shift work, 42 days): fatigue scores were significantly worse on Rhodiola than on placebo on both fatigue measures; the authors advise cautious interpretation.
+        Placebo-controlled RCT (n=48 nursing students on shift work randomised, 40 analysed, 42 days): fatigue scores were significantly worse on Rhodiola than on placebo on both fatigue measures; the authors advise cautious interpretation.
   - ref: pmid-28367055
     targets: [stress, energie]
     finding:
       de: >-
-        Offene, einarmige explorative Studie (n=118 ambulante Burnout-Patienten): 400 mg/Tag eines Rhodiola-Extrakts (WS 1375) über 12 Wochen; die Mehrzahl der Messgrößen verbesserte sich im Verlauf. Kein Placebo-Arm; die Ergebnisse sind hypothesengenerierend.
+        Offene, einarmige explorative Studie (n=118 ambulante Burnout-Patienten): 400 mg/Tag eines Rhodiola-Extrakts (WS 1375) über 12 Wochen; die Mehrzahl der Messgrößen verbesserte sich im Verlauf. Kein Placebo-Arm; eine Person aus dem Autorenteam ist beim Hersteller des Extrakts angestellt. Die Ergebnisse sind hypothesengenerierend.
       en: >-
-        Open-label, single-arm exploratory trial (n=118 burnout outpatients): 400 mg/day of a Rhodiola extract (WS 1375) for 12 weeks; the majority of outcome measures improved over time. No placebo arm; results are hypothesis-generating.
+        Open-label, single-arm exploratory trial (n=118 burnout outpatients): 400 mg/day of a Rhodiola extract (WS 1375) for 12 weeks; the majority of outcome measures improved over time. No placebo arm; one author is employed by the maker of the extract. Results are hypothesis-generating.
   - ref: pmid-28219059
     targets: [energie]
     finding:
@@ -76,13 +76,20 @@ key_studies:
         Offene, unkontrollierte multizentrische Studie (n=100, anhaltende oder chronische Erschöpfung): 2 × 200 mg WS 1375 über 8 Wochen; die Erschöpfungssymptome gingen zurück, mit signifikanter Verbesserung in Woche 8. Explorativ.
       en: >-
         Open-label, uncontrolled multicentre trial (n=100, prolonged or chronic fatigue): 2 x 200 mg WS 1375 over 8 weeks; fatigue symptoms declined, with significant improvement at week 8. Exploratory.
+  - ref: pmid-25837277
+    targets: [depression]
+    finding:
+      de: >-
+        Placebokontrollierte Phase-II-RCT (n=57, leichte bis mittelschwere depressive Störung, 12 Wochen): SHR-5-Extrakt, Sertralin und Placebo unterschieden sich beim primären Endpunkt (HAM-D) nicht signifikant. Unter Rhodiola berichteten weniger Personen unerwünschte Ereignisse als unter Sertralin (30 % vs. 63 %; Placebo 17 %).
+      en: >-
+        Placebo-controlled phase II RCT (n=57, mild to moderate major depressive disorder, 12 weeks): SHR-5 extract, sertraline and placebo did not differ significantly on the primary outcome (HAM-D). Fewer participants reported adverse events on Rhodiola than on sertraline (30% vs 63%; placebo 17%).
 
 locales:
   de:
     summary: >-
-      Rhodiola rosea ist ein Adaptogen mit RCTs zu mentaler Erschöpfung und Stresswahrnehmung. Die Datenlage ist interessant, aber nicht frei von Heterogenität.
+      Rhodiola rosea ist ein Adaptogen das in kleinen RCTs vor allem zu mentaler Erschöpfung untersucht wurde. Die Ergebnisse sind gemischt.
     evidenceSummary: >-
-      Mehrere RCTs zeigen signifikante Reduktion von Erschöpfung, Burnout-Symptomen und kognitiver Beeinträchtigung unter Stress. Standardisierter Extrakt SHR-5 am besten untersucht. Sicherheitsprofil gut. Longevity-Endpunkte nicht direkt untersucht.
+      Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten untersucht. Sicherheitsprofil gut. Longevity-Endpunkte nicht direkt untersucht.
     body: |
       ## Was ist Rhodiola Rosea?
       
@@ -92,18 +99,18 @@ locales:
       
       ## Der HMPC-Vorteil
       
-      Rhodiola hat in der EU einen besonderen Status: Das **HMPC** (Committee on Herbal Medicinal Products der EMA) hat eine Monographie verabschiedet, die Rhodiola als **traditionelles pflanzliches Arzneimittel** für Erschöpfungs- und Stresssymptome anerkennt. Das ist regulatorisch wertvoller als ein bloßes Nahrungsergänzungsmittel und zeigt, dass die EU-Behörden die Evidenzlage als ausreichend für einen medizinischen Anspruch betrachten.
+      Rhodiola hat in der EU einen besonderen Status: Das **HMPC** (Committee on Herbal Medicinal Products der EMA) hat eine Monographie verabschiedet, die Rhodiola als **traditionelles pflanzliches Arzneimittel** für Erschöpfungs- und Stresssymptome anerkennt. Diese Einstufung beruht auf langjähriger traditioneller Anwendung. Die klinischen Studien hält das HMPC für nicht ausreichend, um die Wirksamkeit zu belegen.
       
       ## Was sagen die Studien wirklich?
       
-      ### Vergleichsweise gut untersucht
-      - **Mentale Erschöpfung**: Mehrere RCTs (Studenten, Ärzte, Büroarbeiter) zeigen konsistente Reduktion von Erschöpfungssymptomen
-      - **Kognitive Leistung unter Stress**: Reaktionszeit, Konzentration und Arbeitsgedächtnis verbessern sich
-      - **Burnout-Symptome**: Klinisch relevante Verbesserungen in offenen Studien
+      ### Untersuchte Anwendungen
+      - **Mentale Erschöpfung**: Einige kleine, meist ältere RCTs berichten weniger Erschöpfung; eine placebokontrollierte RCT mit Pflegestudierenden fand unter Rhodiola stärkere Erschöpfung
+      - **Kognitive Leistung unter Stress**: In einzelnen kleinen RCTs wurden bessere Aufmerksamkeitswerte berichtet
+      - **Burnout-Symptome**: Verbesserungen im Verlauf in einer offenen Studie ohne Kontrollgruppe
 
       ### Weniger klar belegt
       - Körperliche Ausdauerleistung (gemischte Ergebnisse in Sportstudien)
-      - Angst und depressive Symptome (kleinere Studien, vielversprechend aber nicht robust)
+      - Angst und depressive Symptome (kleine Studien, nicht robust; ein placebokontrollierter Vergleich mit Sertralin fand keinen signifikanten Unterschied zwischen den Gruppen, PMID: 25837277)
 
       ### Nicht belegt
       - Longevity-Endpunkte beim Menschen
@@ -126,9 +133,9 @@ locales:
 
   en:
     summary: >-
-      Rhodiola rosea is an adaptogen with RCT evidence for mental fatigue and stress relief. Data are promising but show some heterogeneity across studies.
+      Rhodiola rosea is an adaptogen studied in small RCTs mainly for mental fatigue. Results are mixed.
     evidenceSummary: >-
-      Multiple RCTs show significant reductions in fatigue, burnout symptoms, and cognitive impairment under stress. The standardized extract SHR-5 is best studied. Safety profile is good. Longevity endpoints have not been directly studied in humans.
+      Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety profile is good. Longevity endpoints have not been directly studied in humans.
     body: |
       ## What Is Rhodiola Rosea?
 
@@ -138,33 +145,33 @@ locales:
 
       ## The HMPC Advantage
 
-      Rhodiola holds a distinctive regulatory status in the EU. The **HMPC** (Committee on Herbal Medicinal Products of the EMA) has adopted a monograph recognizing Rhodiola as a **traditional herbal medicinal product (THMP)** for temporary relief of stress symptoms and fatigue. This is meaningfully higher than ordinary dietary supplement status: EU authorities have determined the evidence is sufficient to permit a medicinal claim — something that cannot be said for most adaptogens.
+      Rhodiola holds a distinctive regulatory status in the EU. The **HMPC** (Committee on Herbal Medicinal Products of the EMA) has adopted a monograph recognizing Rhodiola as a **traditional herbal medicinal product (THMP)** for temporary relief of stress symptoms and fatigue. This status rests on long-standing traditional use; the HMPC considers the clinical trial evidence insufficient to establish efficacy.
 
-      Note that **EFSA has not granted any health claims** for Rhodiola as a food supplement. The HMPC classification rests on traditional use combined with plausible mechanistic evidence, not the level of proof required for conventional medicines. Still, it signals that the regulatory bar has been crossed for at least a limited therapeutic indication.
+      Note that **EFSA has not granted any health claims** for Rhodiola as a food supplement. The HMPC classification is not the level of proof required for conventional medicines.
 
       ## What Do the Studies Actually Show?
 
-      ### Well-Supported: Mental Fatigue Under Stress
+      ### Mental Fatigue Under Stress: Mixed Results
 
-      This is Rhodiola's strongest and most consistent evidence base. Multiple RCTs across distinct populations show significant reductions in fatigue and improvements in cognitive performance:
+      Some small, mostly older RCTs report less fatigue; one placebo-controlled trial in nursing students found more fatigue on Rhodiola:
 
-      - **Olsson et al. 2009 (PMID: 19016404)**: RCT, n=60 stressed adults, 576 mg/day SHR-5 for 28 days. Significant improvement vs. placebo on the Pines' Burnout Scale, Mental Fatigue Questionnaire, and Conners' Continuous Performance Test. Effect sizes were moderate. Well tolerated, no serious adverse events.
+      - **Olsson et al. 2009 (PMID: 19016404)**: RCT, n=60 stressed adults, 576 mg/day SHR-5 for 28 days. Significant improvement vs. placebo on the Pines' Burnout Scale and several attention measures of the Conners' Continuous Performance Test. Well tolerated, no serious adverse events.
 
       - **Shevtsov et al. 2003 (PMID: 12725561)**: RCT, n=161 cadets aged 19-21. A **single dose** of the standardised SHR-5 extract (two dose levels) was compared with placebo and an untreated group for capacity for mental work against a background of fatigue; the authors report a pronounced anti-fatigue effect.
 
       - **Darbinyan et al. 2000 (PMID: 11081987)**: double-blind cross-over RCT, n=56 young, healthy physicians on night duty. A repeated low-dose regimen of SHR-5 improved a composite mental-performance fatigue index versus placebo in the first treatment period.
 
-      - **Punja et al. 2014 (PMID: 25268730)**: placebo-controlled RCT, n=48 nursing students on shift work. Contrary result: fatigue scores were significantly worse on Rhodiola than on placebo; the authors advise cautious interpretation.
+      - **Punja et al. 2014 (PMID: 25268730)**: placebo-controlled RCT, n=48 nursing students on shift work (40 analysed). Contrary result: fatigue scores were significantly worse on Rhodiola than on placebo; the authors advise cautious interpretation.
 
       ### Burnout Syndrome
 
-      Kasper et al. 2017 (PMID: 28367055) conducted an open-label, single-arm exploratory study in n=118 outpatients with burnout symptoms. 400 mg/day for 12 weeks was followed by improvement in the majority of outcome measures. Without a placebo arm, the effect size cannot be cleanly isolated from natural recovery; the results are hypothesis-generating. A separate open-label trial (Lekomtseva et al. 2017, PMID: 28219059; n=100, prolonged or chronic fatigue, 8 weeks) points in the same direction and is likewise exploratory.
+      Kasper et al. 2017 (PMID: 28367055) conducted an open-label, single-arm exploratory study in n=118 outpatients with burnout symptoms. 400 mg/day for 12 weeks was followed by improvement in the majority of outcome measures. Without a placebo arm, the effect size cannot be cleanly isolated from natural recovery; the results are hypothesis-generating. One author is employed by the maker of the extract. A separate open-label trial (Lekomtseva et al. 2017, PMID: 28219059; n=100, prolonged or chronic fatigue, 8 weeks) points in the same direction and is likewise exploratory.
 
       ### Mixed or Unclear
 
       **Physical endurance**: Several sports science studies have tested Rhodiola for VO₂max, time-to-exhaustion, or lactate threshold effects. Results are inconsistent. Any ergogenic effect on athletic performance, if real, appears at best modest and population-dependent.
 
-      **Anxiety and depressive symptoms**: A few smaller trials report benefit, including one comparison against sertraline (with Rhodiola showing fewer side effects if also fewer benefits). The evidence base is thin, methodology varies, and it is not sufficient to recommend Rhodiola for these indications specifically.
+      **Anxiety and depressive symptoms**: One small placebo-controlled comparison with sertraline (n=57) found no significant difference between Rhodiola, sertraline and placebo; fewer participants reported adverse events on Rhodiola than on sertraline (PMID: 25837277). The evidence base is thin, methodology varies, and it is not sufficient to recommend Rhodiola for these indications specifically.
 
       ### Not Demonstrated in Humans
 
@@ -189,7 +196,7 @@ locales:
 
       ## Dosing and Timing
 
-      Standard dosing: **200–600 mg/day** of a standardized extract (3% rosavins / 1% salidroside). Most RCTs used 400–576 mg/day. The single-dose study above used a lower acute dose.
+      Standard dosing: **200–600 mg/day** of a standardized extract (3% rosavins / 1% salidroside). Doses in trials varied widely (about 340 mg to over 1,000 mg/day); 400 mg/day comes from open-label studies.
 
       **Timing matters**: Rhodiola has a mild stimulating effect. Evening dosing can interfere with sleep. Morning or early afternoon is recommended. If you're sensitive to stimulants, start at the lower end of the dose range.
 
@@ -207,9 +214,9 @@ locales:
 
       ## Bottom Line
 
-      Rhodiola rosea is one of the better-evidenced adaptogens for **acute mental fatigue under stress** — a specific but practically important use case. The RCT evidence is more consistent than for most botanical adaptogens, the HMPC monograph provides regulatory credibility that few herbals achieve, and the safety profile is favorable.
+      Rhodiola rosea has mainly been studied for **mental fatigue under stress** — a specific but practically important use case. The RCT results are mixed; the HMPC monograph rests on traditional use, and the safety profile is favorable.
 
-      What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue resilience, the evidence justifies use. For longevity endpoints specifically, the case remains speculative and the gap between preclinical mechanism and human outcome data is large.
+      What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically, the case remains speculative and the gap between preclinical mechanism and human outcome data is large.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -286,3 +293,8 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:28219059"
+  - relation: basiert_auf_studie
+    target: studie-25837277
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:25837277"

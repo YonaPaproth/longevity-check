@@ -1,0 +1,21 @@
+{
+  "entity": "studie-25837277",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "rhodiola",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:25837277",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "depression",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:25837277",
+      "evidence_level": "human_rct"
+    }
+  ]
+}
