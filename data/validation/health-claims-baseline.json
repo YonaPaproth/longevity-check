@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1512,
-    "high": 653,
-    "medium": 859
+    "total": 1503,
+    "high": 651,
+    "medium": 852
   },
   "entries": [
     {
@@ -47,6 +47,14 @@
       "file": "src/content/ingredients/rhodiola.mdx",
       "match": "Stress",
       "excerpt": "| Einsatz | Prüfungen, Nachtdienst, akuter Stress | Burnout-Prävention, Schlaf, Testosteron |"
+    },
+    {
+      "fingerprint": "00d6ff9104f14a71",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/en/products/now-foods-taurine-1000.mdx",
+      "match": "Ideal",
+      "excerpt": "The powder is odourless and dissolves immediately. Ideal for combining with electrolyte drinks or creatine."
     },
     {
       "fingerprint": "00d723e165d72fa9",
@@ -2489,14 +2497,6 @@
       "excerpt": "1 capsule in the morning before breakfast. Under high stress, a second capsule before early afternoon; do not take late in the evening."
     },
     {
-      "fingerprint": "30cd33b9eba8b0a6",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "Drei Tierstudien stützen den Mechanismus konsistent: Postmenopausales Modell (Britton 2014), intakte Weibchen (McCabe 2013) und Diabetes-Modell (Zhang 2015). Die translationale Ke…"
-    },
-    {
       "fingerprint": "30eab4c63d96fb4d",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2607,14 +2607,6 @@
       "file": "src/content/research-review/2026-06-27.mdx",
       "match": "Arthrose",
       "excerpt": "Das Design ist solide: Patienten mit radiologisch bestätigter Knie-Arthrose (Kellgren-Lawrence Grad 2–3) erhielten die Kombi oder Placebo über einen definierten Zeitraum. Die prim…"
-    },
-    {
-      "fingerprint": "3390059f0d06b378",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/moleqlar-oneshot-morning.mdx",
-      "match": "perfekt",
-      "excerpt": "- Sticks passen perfekt in Reise- oder Gymbag"
     },
     {
       "fingerprint": "33c3024539009ff2",
@@ -3305,14 +3297,6 @@
       "excerpt": "- **Effects of Curcumin Supplementation on Exercise Recovery, Oxidative Stress, Inflammation, Muscle Damage, and Performance in Exercise and Sport Contexts: A Systematic Review**"
     },
     {
-      "fingerprint": "43051f6a461ad137",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/thorne-glycine-1000.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "explanation: \"Glycin unterstützt Schlafqualität, Glukosekontrolle und Kollagenbildung laut mehreren Humanstudien.\""
-    },
-    {
       "fingerprint": "430885dd1cd9509d",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3783,6 +3767,14 @@
       "file": "src/content/products/double-wood-apigenin-50.mdx",
       "match": "Schlaf",
       "excerpt": "summary: \"Kamillenextrakt mit 50 mg Apigenin zur Anwendung im Schlaf-Kontext, inkl. veröffentlichtem Zertifikat of Analysis.\""
+    },
+    {
+      "fingerprint": "4bd4d9a7b5697a78",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/en/products/thorne-glycine-1000.mdx",
+      "match": "Ideal",
+      "excerpt": "Fine glycine powder in a 216 g pouch; each serving (1 scoop) provides 1 g of pure amino acid with no taste. Ideal for evening drinks or as a sweetener in protein shakes."
     },
     {
       "fingerprint": "4bdc924b25a398cb",
@@ -4441,14 +4433,6 @@
       "excerpt": "**Yamatsu et al. (2016)** published a study showing that 100 mg GABA administered 1 hour before a stressful task reduced cortisol levels and stress perception compared to placebo.…"
     },
     {
-      "fingerprint": "59a0a149ef370144",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/thorne-glycine-1000.mdx",
-      "match": "Ideal",
-      "excerpt": "Feines Glycinpulver im 216-g-Beutel, jede Portion (1 Messlöffel) liefert 1 g reine Aminosäure ohne Geschmack. Ideal für Abenddrinks oder als Süßungsmittel in Proteinshakes."
-    },
-    {
       "fingerprint": "59d24047ab67fbfa",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5009,14 +4993,6 @@
       "excerpt": "- **Phosphatidylserine:** First RCT with mechanistic explanation for vascular improvements in type 2 diabetes"
     },
     {
-      "fingerprint": "66433b41abf6b02c",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri ATCC PTA 6475 ist ein spezifischer Probiotika-Stamm, der über die **Darm-Knochen-Achse** wirkt. Der Mechanismus: Das Darmmikrobiom beeinflusst die Knochengesundheit übe…"
-    },
-    {
       "fingerprint": "6643b9948f7f97bb",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -5401,14 +5377,6 @@
       "excerpt": "Die Mechanismen sind biologisch plausibel und präklinisch gut belegt. Das Bioverfügbarkeitsproblem ist real und gravierend: &lt;1 % freies Resveratrol erreicht den Blutkreislauf n…"
     },
     {
-      "fingerprint": "6e5b9e7cbcf4d1f6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/thorne-glycine-1000.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "summary: \"NSF-zertifiziertes Glycinpulver mit 1 g pro Scoop, in Studien auf Schlafqualität und Aminosäureversorgung untersucht.\""
-    },
-    {
       "fingerprint": "6eed827037166d4a",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5791,6 +5759,14 @@
       "file": "src/content/ingredients/magnesium.mdx",
       "match": "verlängert",
       "excerpt": "**Direkte Longevity-Wirkung:** Keine RCT-Evidenz, dass Magnesiumsupplementierung bei ausreichend Versorgten die Lebensdauer verlängert."
+    },
+    {
+      "fingerprint": "77331f797d432b40",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
+      "match": "diabetes",
+      "excerpt": "Three animal studies consistently support the mechanism: a postmenopausal model (Britton 2014), intact females (McCabe 2013) and a diabetes model (Zhang 2015). The translational c…"
     },
     {
       "fingerprint": "77458524d412fa4a",
@@ -9377,14 +9353,6 @@
       "excerpt": "In *Nutrients* erscheint ein **Systematic Review**, der die Effekte von Curcumin-Supplementierung auf Exercise Recovery, oxidativen Stress, Entzündung, Muskelschaden und sportlich…"
     },
     {
-      "fingerprint": "c384d05399dde62e",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/now-foods-glycine-1000.mdx",
-      "match": "Schlaf",
-      "excerpt": "explanation: \"Humanstudien zeigen besseren Schlaf und niedrigeren Blutzucker.\""
-    },
-    {
       "fingerprint": "c3946d48ebc9f225",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10007,14 +9975,6 @@
       "file": "src/content/products/sunday-natural-coq10-ubiquinol-100.mdx",
       "match": "schützt",
       "excerpt": "- Softgel-Verkapselung schützt vor Oxidation"
-    },
-    {
-      "fingerprint": "d09682ebc87751c6",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/moleqlar-nmn-sublingual-250.mdx",
-      "match": "perfekt",
-      "excerpt": "- 120 Portionen in Blister – perfekt für Reisen"
     },
     {
       "fingerprint": "d09e3354c85613af",
@@ -10777,22 +10737,6 @@
       "excerpt": "Do Not Age NMN 500 is one of the most recognized NMN brands in the English-speaking market. The British company has established a strong presence in the longevity community and re…"
     },
     {
-      "fingerprint": "e1e8e3082cc9749a",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/now-foods-glycine-1000.mdx",
-      "match": "Perfekt",
-      "excerpt": "Das feine Pulver löst sich in warmem Wasser komplett auf und schmeckt leicht süßlich. Perfekt zur Kombination mit Magnesium oder Kollagen."
-    },
-    {
-      "fingerprint": "e1e9760ed75e86bb",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri 6475 wirkt diesem Prozess entgegen durch:"
-    },
-    {
       "fingerprint": "e2488628089348f2",
       "severity": "high",
       "rule": "disease-treatment",
@@ -11417,14 +11361,6 @@
       "excerpt": "Copper is a **balance nutrient** rather than a longevity or performance supplement. Its value lies in maintaining adequate intake for essential functions, not in high-dose supplem…"
     },
     {
-      "fingerprint": "f020c3a4aefca569",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/now-foods-taurine-1000.mdx",
-      "match": "Ideal",
-      "excerpt": "Das Pulver ist geruchsneutral und löst sich sofort. Ideal zur Kombination mit Elektrolytgetränken oder Kreatin."
-    },
-    {
       "fingerprint": "f039c3af8721d2a7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -11479,14 +11415,6 @@
       "file": "src/content/en/ingredients/beta-alanin.mdx",
       "match": "longevity",
       "excerpt": "- You seek general health or longevity benefits (no evidence)."
-    },
-    {
-      "fingerprint": "f1fac70f39ea0557",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/now-foods-glycine-1000.mdx",
-      "match": "Schlaf",
-      "excerpt": "summary: \"Reines Glycinpulver mit leicht süßem Geschmack für Schlaf- und Methylierungs-Kontexte.\""
     },
     {
       "fingerprint": "f1fe422609dd6767",
