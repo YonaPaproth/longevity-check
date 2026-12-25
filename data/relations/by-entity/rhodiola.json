@@ -79,11 +79,20 @@
       "source": "efsa-register"
     },
     {
+      "relation": "hat_regulatorischen_status",
+      "target": "ema-hmpc-24186-2023",
+      "direction": "outgoing",
+      "confidence": 1,
+      "source": "ema:EMA/HMPC/24186/2023",
+      "note": "Traditionelle Anwendung (langjährige Verwendung), kein klinischer Wirksamkeitsnachweis; keine klinische Studie"
+    },
+    {
       "relation": "basiert_auf_studie",
       "target": "studie-19016404",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:19016404",
+      "note": "Begrenzte Evidenz: kleine RCT; Grundlage Abstract und EMA-Bewertung, Original-Volltext nicht geprüft",
       "evidence_level": "human_rct"
     },
     {
@@ -92,6 +101,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:11081987",
+      "note": "Begrenzte Evidenz: gesunde Ärzte, laut EMA nicht validierte Tests; Grundlage Abstract und EMA-Bewertung, Original-Volltext nicht geprüft",
       "evidence_level": "human_rct"
     },
     {
@@ -100,6 +110,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:25268730",
+      "note": "Negative Evidenz: Erschöpfung unter Rhodiola signifikant stärker als unter Placebo",
       "evidence_level": "human_rct"
     },
     {
@@ -108,22 +119,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:12725561",
-      "evidence_level": "human_rct"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-28367055",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:28367055",
-      "evidence_level": "human_rct"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-28219059",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:28219059",
+      "note": "Einschränkungen: laut EMA nicht validierte Tests (AFI), gesunde Militärkadetten, Einzeldosis",
       "evidence_level": "human_rct"
     },
     {
@@ -132,6 +128,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:25837277",
+      "note": "Nicht schlüssig: kein signifikanter Unterschied zu Placebo oder Sertralin (HAM-D), geringe Teststärke",
       "evidence_level": "human_rct"
     }
   ]

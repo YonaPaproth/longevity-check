@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1503,
-    "high": 651,
-    "medium": 852
+    "total": 1495,
+    "high": 645,
+    "medium": 850
   },
   "entries": [
     {
@@ -135,14 +135,6 @@
       "file": "src/content/en/ingredients/lithium-orotat.mdx",
       "match": "longevity",
       "excerpt": "Lithium oroate is a supplement formulation combining lithium with orotic acid, often marketed as a \"gentle\" version of psychiatric lithium medication. It typically provides 5 mg o…"
-    },
-    {
-      "fingerprint": "02207b35fa00fd21",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "finding: \"Open-label, single-arm exploratory trial (n=118 burnout outpatients): 400 mg/day of a Rhodiola extract (WS 1375) for 12 weeks; the majority of outcome measures improved …"
     },
     {
       "fingerprint": "024f0365e27e23a6",
@@ -401,6 +393,14 @@
       "excerpt": "hoch:    'Deine Ernährung liefert wenig der wichtigsten Magnesiumquellen, und Sport oder Stress erhöhen den Bedarf zusätzlich. Magnesiummangel äußert sich oft in Muskelkrämpfen, s…"
     },
     {
+      "fingerprint": "0711d1fd8c1cd0b1",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Schlaf",
+      "excerpt": "- **Schlaf, Fibromyalgie sowie Appetit und Gewicht**: Dafür zitiert dieses Dossier keine Studie."
+    },
+    {
       "fingerprint": "075fa2fbbac47129",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -463,6 +463,14 @@
       "file": "src/content/ingredients/l-glutamin.mdx",
       "match": "sicher",
       "excerpt": "L-Glutamin gilt als sehr gut verträglich und sicher. Mengen bis 40 g/Tag wurden in klinischen Studien ohne relevante Nebenwirkungen eingesetzt."
+    },
+    {
+      "fingerprint": "080e3fcd3da1fa58",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "stress",
+      "excerpt": "The **HMPC** (the EMA's Committee on Herbal Medicinal Products) has adopted an [EU herbal monograph](https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-h…"
     },
     {
       "fingerprint": "084633b190e7c318",
@@ -879,14 +887,6 @@
       "file": "src/content/en/ingredients/vitamin-b2.mdx",
       "match": "longevity",
       "excerpt": "Riboflavin appears in various \"longevity supplement\" lists, typically because it supports mitochondrial function. However, there is **no human evidence** that supplementation exte…"
-    },
-    {
-      "fingerprint": "0ef790d4ae5c1c33",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "erhöht",
-      "excerpt": "finding: \"Review: 5-HTP überquert Blut-Hirn-Schranke effizient und erhöht die zentrale Serotoninsynthese. Klinische Studien zeigen antidepressive Wirkung vergleichbar mit Fluvoxam…"
     },
     {
       "fingerprint": "0f0c9efc58ddbb28",
@@ -2849,6 +2849,14 @@
       "excerpt": "- **Fertility findings need larger trials:** IVF and gestational diabetes data is promising but not yet definitive."
     },
     {
+      "fingerprint": "3877b3aba19085c8",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/5-htp.mdx",
+      "match": "Depression",
+      "excerpt": "- **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled; results vary widely between studies (…"
+    },
+    {
       "fingerprint": "38787ed54967333d",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2863,14 +2871,6 @@
       "file": "src/content/en/ingredients/trehalose.mdx",
       "match": "longevity",
       "excerpt": "For longevity researchers, trehalose's key appeal is that it is **one of the few substances that activates autophagy via an mTOR-independent pathway**. To understand why this matt…"
-    },
-    {
-      "fingerprint": "39486c7af25a854a",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "- **Olsson et al. 2009 (PMID: 19016404)**: RCT, n=60 stressed adults, 576 mg/day SHR-5 for 28 days. Significant improvement vs. placebo on the Pines' Burnout Scale and several att…"
     },
     {
       "fingerprint": "39c2df4fc5a09967",
@@ -2959,14 +2959,6 @@
       "file": "src/content/en/ingredients/5-htp.mdx",
       "match": "cortisol",
       "excerpt": "- Endocrine effects: high serotonin might suppress cortisol or affect sex hormone pathways (speculative, not well-studied)"
-    },
-    {
-      "fingerprint": "3bb5e6e99deff0ad",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "### Burnout Syndrome"
     },
     {
       "fingerprint": "3bc14ad3afbb0ff2",
@@ -3103,6 +3095,14 @@
       "file": "src/content/ingredients/coq10.mdx",
       "match": "Herzinsuffizienz",
       "excerpt": "summary: \"CoQ10 ist ein zelluläres Antioxidans, das vor allem bei Herzinsuffizienz und Statin-Nebenwirkungen untersucht wird. Bei Gesunden ohne Risikofaktoren ist der Zusatznutzen…"
+    },
+    {
+      "fingerprint": "3e2dc21f7d91fffa",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "stress",
+      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. The positive trials are small or used unvalidated tests in healthy people. The EU monograph of the HMPC re…"
     },
     {
       "fingerprint": "3e4ead4e4c14c52f",
@@ -4625,14 +4625,6 @@
       "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
     },
     {
-      "fingerprint": "5f3dcd2aaff77eee",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Longevity",
-      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten …"
-    },
-    {
       "fingerprint": "6024f398f2828526",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4849,14 +4841,6 @@
       "excerpt": "- „Schützt vor Alzheimer\""
     },
     {
-      "fingerprint": "63394360451c63e2",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety pr…"
-    },
-    {
       "fingerprint": "6361f6049b710729",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4871,6 +4855,14 @@
       "file": "src/content/ingredients/astaxanthin.mdx",
       "match": "schützt",
       "excerpt": "Im Gegensatz zu Beta-Carotin oder Lycopin ist Astaxanthin **amphibil**: Es verankert sich in der gesamten Zellmembran und schützt sowohl die Außen- als auch die Innenseite – eine …"
+    },
+    {
+      "fingerprint": "63eb8172b00b1ea8",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Longevity",
+      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Die positiven Studien sind klein oder nutzen nicht validierte Tests an Gesunden. Die EU-Mono…"
     },
     {
       "fingerprint": "645959dd1b67a671",
@@ -5063,14 +5055,6 @@
       "file": "src/content/en/products/now-foods-egcg-400.mdx",
       "match": "stress",
       "excerpt": "1 capsule with a meal containing some fat. Do not take on an empty stomach; limit to 2 capsules per day to avoid liver stress."
-    },
-    {
-      "fingerprint": "6831c70e6c5ce99f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten …"
     },
     {
       "fingerprint": "683701e4ca15e261",
@@ -5601,6 +5585,14 @@
       "excerpt": "In der EU gibt es zugelassene Aussagen zu Magnesium, etwa zur normalen Muskelfunktion oder zur normalen Funktion des Nervensystems. Ein spezifischer zugelassener Claim zum Schlaf …"
     },
     {
+      "fingerprint": "73684b0f9dfda39e",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Burnout",
+      "excerpt": "finding: \"Begrenzte Evidenz. RCT (n=60, stressbedingte Erschöpfung): SHR-5 (576 mg/Tag, 28 Tage) schnitt auf der Burnout-Skala nach Pines und bei einzelnen Aufmerksamkeitsmaßen be…"
+    },
+    {
       "fingerprint": "73987816a4f979e0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5735,14 +5727,6 @@
       "file": "src/content/ingredients/astaxanthin.mdx",
       "match": "sicher",
       "excerpt": "## Ist Astaxanthin sicher?"
-    },
-    {
-      "fingerprint": "76915c0f5e992cb9",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "Rhodiola holds a distinctive regulatory status in the EU. The **HMPC** (Committee on Herbal Medicinal Products of the EMA) has adopted a monograph recognizing Rhodiola as a **trad…"
     },
     {
       "fingerprint": "76956d6b48582d00",
@@ -6313,14 +6297,6 @@
       "excerpt": "GABA ist der wichtigste hemmende Neurotransmitter des zentralen Nervensystems. Deshalb klingt ein GABA-Supplement intuitiv nach mehr Ruhe, weniger Angst und besserem Schlaf."
     },
     {
-      "fingerprint": "8407d100215f7864",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten …"
-    },
-    {
       "fingerprint": "8437eb46b2f9597f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6343,6 +6319,14 @@
       "file": "src/content/ingredients/jod.mdx",
       "match": "sicher",
       "excerpt": "## Ist Jod sicher?"
+    },
+    {
+      "fingerprint": "8505d95e26506b42",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Schlaf",
+      "excerpt": "evidenceSummary: \"Studien zu depressiven Symptomen berichten Verbesserungen, sind aber methodisch schwach und selten placebokontrolliert. Für Schlaf und Appetit zitiert dieses Dos…"
     },
     {
       "fingerprint": "851f4241f14c3cbb",
@@ -7233,14 +7217,6 @@
       "excerpt": "NGF and BDNF levels decline with age. Low levels are associated with cognitive decline, depression, and neurodegenerative conditions. Compounds that upregulate these factors are c…"
     },
     {
-      "fingerprint": "965a40117cb3ff04",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "Kasper et al. 2017 (PMID: 28367055) conducted an open-label, single-arm exploratory study in n=118 outpatients with burnout symptoms. 400 mg/day for 12 weeks was followed by impro…"
-    },
-    {
       "fingerprint": "972ea1a1e7b2230d",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7377,6 +7353,14 @@
       "excerpt": "- Mit 50 mg Vitamin C gleichzeitig: **~15–20 %** (3–6-fach erhöht)"
     },
     {
+      "fingerprint": "9abdbb66b07bfca7",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "burnout",
+      "excerpt": "- **Olsson et al. 2009 (PMID: 19016404)**: limited evidence. RCT, n=60 adults with fatigue syndrome, 576 mg/day SHR-5 for 28 days. Better than placebo on the Pines' burnout scale …"
+    },
+    {
       "fingerprint": "9ac665adb21b5c6f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7415,14 +7399,6 @@
       "file": "src/content/ingredients/rapamycin.mdx",
       "match": "Longevity",
       "excerpt": "Das ist einzigartig in der Longevity-Forschung. Kein anderer Wirkstoff hat eine so konsistente Datenbasis in Tiermodellen."
-    },
-    {
-      "fingerprint": "9b65d4740072b1b6",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "sicher",
-      "excerpt": "Bei 50–200 mg/Tag kurzfristig: Bei gesunden Personen ohne Medikamente **möglicherweise sicher**, aber mit Vorsicht einzustufen. Häufigste Nebenwirkungen: Übelkeit, Durchfall, beso…"
     },
     {
       "fingerprint": "9b725f1064c7d1f6",
@@ -7505,12 +7481,28 @@
       "excerpt": "Wenn sich die Effekte in der Volltextprüfung sauber bestätigen, ist das ein Kandidat für eine deutlich stärkere Positionierung von Safran im Dossier: nicht als Wellness-Zutat, son…"
     },
     {
+      "fingerprint": "9d3ab6d74db66227",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "burnout",
+      "excerpt": "finding: \"Limited evidence. RCT (n=60, fatigue syndrome): SHR-5 (576 mg/day, 28 days) did better than placebo on the Pines' burnout scale and some attention measures; both groups …"
+    },
+    {
       "fingerprint": "9d4768468b7a1ba1",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
       "file": "src/content/ingredients/koffein.mdx",
       "match": "sicher",
       "excerpt": "- **EFSA-Sicherheitsgrenze:** Einzeldosen bis **200 mg** gelten als sicher; **400 mg/Tag** aus allen Quellen ist der empfohlene Maximalwert für gesunde Erwachsene."
+    },
+    {
+      "fingerprint": "9dbf202cd897fa6d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Stress",
+      "excerpt": "- **Kognitive Leistung unter Stress**: Einzelne RCTs berichten bessere Testwerte; zwei davon nutzten laut EMA nicht validierte Tests an gesunden Personen, eine nur mit Einzeldosis"
     },
     {
       "fingerprint": "9dc91254364f4ad1",
@@ -8297,14 +8289,6 @@
       "excerpt": "summary: \"Taurin an der Schnittstelle von Stoffwechsel & Aging; Phosphatidylserin verbessert Gefäßfunktion bei Typ-2-Diabetes (RCT); Astaxanthin senkt TNF-α und MCP-1 bei Herzinsu…"
     },
     {
-      "fingerprint": "af256a00c605835c",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "match": "Depression",
-      "excerpt": "- **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled (PMID: 31504850). A review mentions a …"
-    },
-    {
       "fingerprint": "af3cc8b59023d7f9",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8487,14 +8471,6 @@
       "file": "src/content/ingredients/phosphatidylserin.mdx",
       "match": "Stimmung",
       "excerpt": "finding: \"RCT: PS dämpfte Cortisolanstieg bei Belastungstest und war mit Veränderungen verbundene Stimmung und kognitive Leistung unter Stress.\""
-    },
-    {
-      "fingerprint": "b3578e3a06a4075a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "- **Schlaf**: Die zitierte Studie von 1971 an gesunden Personen haben wir nicht im Volltext geprüft. Ein Nutzen bei Schlafstörungen ist damit nicht belegt."
     },
     {
       "fingerprint": "b38f4e102676807c",
@@ -8815,14 +8791,6 @@
       "file": "src/content/ingredients/silymarin.mdx",
       "match": "perfekt",
       "excerpt": "Weil er perfekt in die Story von:"
-    },
-    {
-      "fingerprint": "b83c4f8961974424",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "Longevity",
-      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety pr…"
     },
     {
       "fingerprint": "b8a470646bb06574",
@@ -9241,14 +9209,6 @@
       "excerpt": "## Why Psyllium Matters in Longevity"
     },
     {
-      "fingerprint": "c0c3164c4c719606",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety pr…"
-    },
-    {
       "fingerprint": "c0d5fb6e2d862e0e",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9423,14 +9383,6 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "stress",
       "excerpt": "- Acute stress: small effect (SMD 0.31), mostly from studies at high risk of bias. No effect on fatigue; no serious adverse events."
-    },
-    {
-      "fingerprint": "c634ba45b8d661be",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "- **Burnout-Symptome**: Verbesserungen im Verlauf in einer offenen Studie ohne Kontrollgruppe"
     },
     {
       "fingerprint": "c63a30f4f0549346",
@@ -9801,6 +9753,14 @@
       "excerpt": "The core finding — that ashwagandha reduces cortisol and perceived stress during supplementation — is supported by moderate-quality evidence. The marketing language surrounding it…"
     },
     {
+      "fingerprint": "cc39f9f0f3cbb8c4",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "Longevity",
+      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. The positive trials are small or used unvalidated tests in healthy people. The EU monograph of the HMPC re…"
+    },
+    {
       "fingerprint": "cc40b110c98a7bb5",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9945,6 +9905,14 @@
       "excerpt": "Journal: *Diabetes Res Clin Pract*"
     },
     {
+      "fingerprint": "d014ec570843825d",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "sicher",
+      "excerpt": "finding: \"Systematische Übersichtsarbeit mit Meta-Analyse (13 Studien im Review, 7 in der Meta-Analyse): Bei depressiven Patienten lag die gepoolte Remissionsrate bei 0,65 (95%-KI…"
+    },
+    {
       "fingerprint": "d01be91254044667",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10065,14 +10033,6 @@
       "excerpt": "- Kann Schlaf stören, wenn zu spät genommen"
     },
     {
-      "fingerprint": "d4b7a620c9dfc590",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Stress",
-      "excerpt": "- **Kognitive Leistung unter Stress**: In einzelnen kleinen RCTs wurden bessere Aufmerksamkeitswerte berichtet"
-    },
-    {
       "fingerprint": "d4ed5d5d5861d915",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10127,6 +10087,14 @@
       "file": "src/content/ingredients/berberine.mdx",
       "match": "Diabetes",
       "excerpt": "Die wichtigste Einzelstudie ist Yin et al. 2008 (PMID 19800084): Ein 3-Monats-RCT mit 116 Personen mit Typ-2-Diabetes verglich Berberin 500 mg dreimal täglich mit Metformin. Berbe…"
+    },
+    {
+      "fingerprint": "d734a93d3613f74f",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Stress",
+      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Die positiven Studien sind klein oder nutzen nicht validierte Tests an Gesunden. Die EU-Mono…"
     },
     {
       "fingerprint": "d7510393d5e14b6a",
@@ -10241,14 +10209,6 @@
       "excerpt": "If the effect sizes and safety data hold up in the full text, this is a meaningful update signal for ALA in neuropathy — much stronger than generic anti-aging rhetoric."
     },
     {
-      "fingerprint": "d8aeba29d7e195b3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "evidenceSummary: \"Studien zu depressiven Symptomen berichten Verbesserungen, sind aber methodisch schwach und selten placebokontrolliert. Für Schlaf und Appetit reichen die zitier…"
-    },
-    {
       "fingerprint": "d8cf76bb0d01967f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10295,14 +10255,6 @@
       "file": "src/content/ingredients/l-glutamin.mdx",
       "match": "Stress",
       "excerpt": "finding: \"Review: L-Glutamin wird unter körperlichem Stress (Sepsis, Trauma, intensives Training) zur \\\"konditionell essentiellen\\\" Aminosäure — körpereigene Produktion reicht dan…"
-    },
-    {
-      "fingerprint": "d9d03864bc52e9d6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Konzentration",
-      "excerpt": "finding: \"RCT (n=60): SHR-5 (576 mg/Tag) verbesserte Erschöpfung, Konzentration und Wohlbefinden signifikant nach 28 Tagen. Gut verträglich, keine ernsthaften Nebenwirkungen.\""
     },
     {
       "fingerprint": "d9f7d55dd04c299c",
@@ -10431,14 +10383,6 @@
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "Depression",
       "excerpt": "Das Ergebnis: eine Top 10 mit klarer Schlagseite zu **Meta-Analysen von RCTs** und **randomisierten klinischen Studien**. Ganz vorne stehen **Safran** bei Depression/Angst, **Omeg…"
-    },
-    {
-      "fingerprint": "dc3172119f133803",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlafstörungen",
-      "excerpt": "- **Schlaf**: Die zitierte Studie von 1971 an gesunden Personen haben wir nicht im Volltext geprüft. Ein Nutzen bei Schlafstörungen ist damit nicht belegt."
     },
     {
       "fingerprint": "dc369fb38712102e",
@@ -10607,14 +10551,6 @@
       "file": "src/content/products/biogena-coq10-100.mdx",
       "match": "Ideal",
       "excerpt": "verdictNote: \"Hochwertige CoQ10-Formulierung mit liposomaler Absorption. Ideal für Herz- und Energiestoffwechsel.\""
-    },
-    {
-      "fingerprint": "e045269627c31c1d",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "finding: \"Offene, einarmige explorative Studie (n=118 ambulante Burnout-Patienten): 400 mg/Tag eines Rhodiola-Extrakts (WS 1375) über 12 Wochen; die Mehrzahl der Messgrößen verbes…"
     },
     {
       "fingerprint": "e06c673ea830932d",

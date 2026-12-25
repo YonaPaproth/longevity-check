@@ -108,26 +108,11 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-16023217",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:16023217",
-      "evidence_level": "expert_review"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-4105646",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:4105646",
-      "evidence_level": "human_rct"
-    },
-    {
-      "relation": "basiert_auf_studie",
       "target": "studie-31504850",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:31504850",
+      "note": "Meta-Analyse mit erheblicher Heterogenität (I2 = 76 %), schwacher Studienqualität (OHAT) und wenigen Placebogruppen; nur Abstract geprüft",
       "evidence_level": "expert_review"
     }
   ]

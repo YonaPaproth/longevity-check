@@ -1,6 +1,6 @@
 {
   "type": "hat_regulatorischen_status",
-  "count": 122,
+  "count": 123,
   "relations": [
     {
       "subject": "5-htp",
@@ -541,6 +541,13 @@
       "target": "efsa-nicht-zugelassen",
       "confidence": 1,
       "source": "efsa-register"
+    },
+    {
+      "subject": "rhodiola",
+      "target": "ema-hmpc-24186-2023",
+      "confidence": 1,
+      "source": "ema:EMA/HMPC/24186/2023",
+      "note": "Traditionelle Anwendung (langjährige Verwendung), kein klinischer Wirksamkeitsnachweis; keine klinische Studie"
     },
     {
       "subject": "rutin",
