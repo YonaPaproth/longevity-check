@@ -1,24 +1,13 @@
 {
   "type": "basiert_auf_studie",
-  "count": 358,
+  "count": 354,
   "relations": [
-    {
-      "subject": "5-htp",
-      "target": "studie-16023217",
-      "confidence": 0.9,
-      "source": "pmid:16023217"
-    },
-    {
-      "subject": "5-htp",
-      "target": "studie-4105646",
-      "confidence": 0.9,
-      "source": "pmid:4105646"
-    },
     {
       "subject": "5-htp",
       "target": "studie-31504850",
       "confidence": 0.9,
-      "source": "pmid:31504850"
+      "source": "pmid:31504850",
+      "note": "Meta-Analyse mit erheblicher Heterogenität (I2 = 76 %), schwacher Studienqualität (OHAT) und wenigen Placebogruppen; nur Abstract geprüft"
     },
     {
       "subject": "acetyl-l-carnitin",
@@ -1581,43 +1570,36 @@
       "subject": "rhodiola",
       "target": "studie-19016404",
       "confidence": 0.9,
-      "source": "pmid:19016404"
+      "source": "pmid:19016404",
+      "note": "Begrenzte Evidenz: kleine RCT; Grundlage Abstract und EMA-Bewertung, Original-Volltext nicht geprüft"
     },
     {
       "subject": "rhodiola",
       "target": "studie-11081987",
       "confidence": 0.9,
-      "source": "pmid:11081987"
+      "source": "pmid:11081987",
+      "note": "Begrenzte Evidenz: gesunde Ärzte, laut EMA nicht validierte Tests; Grundlage Abstract und EMA-Bewertung, Original-Volltext nicht geprüft"
     },
     {
       "subject": "rhodiola",
       "target": "studie-25268730",
       "confidence": 0.9,
-      "source": "pmid:25268730"
+      "source": "pmid:25268730",
+      "note": "Negative Evidenz: Erschöpfung unter Rhodiola signifikant stärker als unter Placebo"
     },
     {
       "subject": "rhodiola",
       "target": "studie-12725561",
       "confidence": 0.9,
-      "source": "pmid:12725561"
-    },
-    {
-      "subject": "rhodiola",
-      "target": "studie-28367055",
-      "confidence": 0.9,
-      "source": "pmid:28367055"
-    },
-    {
-      "subject": "rhodiola",
-      "target": "studie-28219059",
-      "confidence": 0.9,
-      "source": "pmid:28219059"
+      "source": "pmid:12725561",
+      "note": "Einschränkungen: laut EMA nicht validierte Tests (AFI), gesunde Militärkadetten, Einzeldosis"
     },
     {
       "subject": "rhodiola",
       "target": "studie-25837277",
       "confidence": 0.9,
-      "source": "pmid:25837277"
+      "source": "pmid:25837277",
+      "note": "Nicht schlüssig: kein signifikanter Unterschied zu Placebo oder Sertralin (HAM-D), geringe Teststärke"
     },
     {
       "subject": "rutin",

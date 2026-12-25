@@ -22,7 +22,6 @@ meta:
   evidenceLevel: "2"
   safety_rating: caution
   efsa_health_claims_allowed: false
-  typical_dose_mg: 100
   publishedAt: "2026-05-14"
   updatedAt: "2026-12-25"
 
@@ -33,34 +32,20 @@ efsa_notes:
     No EFSA health claims approved for 5-HTP. Available as a dietary supplement from Griffonia simplicifolia in the EU. Not an approved medication in Germany for psychiatric indications (unlike, for example, in Switzerland). Regulatory grey zone between supplement and pharmaceutical.
 
 key_studies:
-  - ref: pmid-16023217
-    targets: [depression, stress]
-    finding:
-      de: >-
-        Review: 5-HTP überquert Blut-Hirn-Schranke effizient und erhöht die zentrale Serotoninsynthese. Klinische Studien zeigen antidepressive Wirkung vergleichbar mit Fluvoxamin in einem RCT.
-      en: >-
-        Review: 5-HTP crosses the blood-brain barrier efficiently and increases central nervous system serotonin synthesis. Clinical studies show antidepressive efficacy comparable to fluvoxamine in one RCT.
-  - ref: pmid-4105646
-    targets: [schlaf]
-    finding:
-      de: >-
-        Kontrollierte Studie an gesunden Personen (1971) mit 5-HTP (Gegenstand laut Titel oben); Volltext und Ergebnisse nicht geprüft.
-      en: >-
-        Controlled study in healthy people (1971) with 5-HTP (subject as given in the title above); full text and results not checked.
   - ref: pmid-31504850
     targets: [depression]
     finding:
       de: >-
-        Systematische Übersichtsarbeit mit Meta-Analyse (13 Studien im Review, 7 in der Meta-Analyse): Bei depressiven Patienten lag die gepoolte Remissionsrate bei 0,65 (95%-KI 0,55-0,78); Fragebogenwerte zeigten einen großen Effekt (Hedges g 1,11; 95%-KI 0,53-1,69) bei erheblicher Heterogenität (I2 = 76 %). Die Autoren bewerten die eingeschlossenen Studien als methodisch eher schwach (wenige mit Placebogruppe) und fordern placebokontrollierte Studien.
+        Systematische Übersichtsarbeit mit Meta-Analyse (13 Studien im Review, 7 in der Meta-Analyse): Bei depressiven Patienten lag die gepoolte Remissionsrate bei 0,65 (95%-KI 0,55-0,78); Fragebogenwerte zeigten einen großen Effekt (Hedges g 1,11; 95%-KI 0,53-1,69). Einschränkungen: erhebliche Heterogenität (I2 = 76 %; unterschiedliche Behandlungsdauer, Depressionsform, Studiendesigns und Dosierungen); das Verzerrungsrisiko (OHAT) weist die Studien insgesamt als eher schwach aus; nur wenige hatten eine Placebogruppe, der Effekt lässt sich daher nicht sicher von einem Placeboeffekt trennen. Die Autoren fordern placebokontrollierte Studien. Grundlage: Abstract, Volltext nicht geprüft.
       en: >-
-        Systematic review and meta-analysis (13 studies in the review, 7 in the meta-analysis): in depressed patients the pooled remission rate was 0.65 (95% CI 0.55-0.78) and questionnaire scores showed a large effect (Hedges g 1.11, 95% CI 0.53-1.69), with substantial heterogeneity (I2 = 76%). The authors rate the included studies as relatively weak (few with placebo groups) and call for placebo-controlled trials.
+        Systematic review and meta-analysis (13 studies in the review, 7 in the meta-analysis): in depressed patients the pooled remission rate was 0.65 (95% CI 0.55-0.78) and questionnaire scores showed a large effect (Hedges g 1.11, 95% CI 0.53-1.69). Limitations: substantial heterogeneity (I2 = 76%; treatment duration, subtype studied, study design and dosage all varied); the risk-of-bias rating (OHAT) suggests the studies are relatively weak overall; few had a placebo group, so the effect cannot be reliably separated from a placebo effect. The authors call for placebo-controlled trials. Based on the abstract; full text not checked.
 
 locales:
   de:
     summary: >-
       5-HTP ist ein Serotonin-Vorläufer, der die Blut-Hirn-Schranke überquert. Es wird vor allem für Schlaf und Stimmung untersucht. Wichtige Sicherheitswarnung: nicht mit SSRIs oder MAO-Hemmern…
     evidenceSummary: >-
-      Studien zu depressiven Symptomen berichten Verbesserungen, sind aber methodisch schwach und selten placebokontrolliert. Für Schlaf und Appetit reichen die zitierten Quellen nicht aus. Mechanismus (Serotoninsynthese) vergleichsweise gut untersucht. Sicherheitsbedenken bei Kombination mit serotonergen Medikamenten (Serotonin-Syndrom). Langzeitstudien fehlen.
+      Studien zu depressiven Symptomen berichten Verbesserungen, sind aber methodisch schwach und selten placebokontrolliert. Für Schlaf und Appetit zitiert dieses Dossier keine Studie. Mechanismus (Serotoninsynthese) vergleichsweise gut untersucht. Sicherheitsbedenken bei Kombination mit serotonergen Medikamenten (Serotonin-Syndrom). Langzeitstudien fehlen.
     body: |
       ## Was ist 5-HTP?
       
@@ -87,9 +72,8 @@ locales:
       ## Was sagen die Studien wirklich?
       
       ### Untersuchte Anwendungen (Belege schwach)
-      - **Depressive Symptome**: Eine Meta-Analyse berichtet Verbesserungen, bewertet die Studien aber als methodisch schwach und selten placebokontrolliert (PMID: 31504850). Den Vergleich mit Fluvoxamin nennt ein Review; die Originalstudie haben wir nicht geprüft.
-      - **Schlaf**: Die zitierte Studie von 1971 an gesunden Personen haben wir nicht im Volltext geprüft. Ein Nutzen bei Schlafstörungen ist damit nicht belegt.
-      - **Fibromyalgie sowie Appetit und Gewicht**: Dafür zitiert dieses Dossier keine Studie.
+      - **Depressive Symptome**: Eine Meta-Analyse berichtet Verbesserungen, bewertet die Studien aber als methodisch schwach und selten placebokontrolliert; die Ergebnisse schwanken stark zwischen den Studien (I2 = 76 %, PMID: 31504850).
+      - **Schlaf, Fibromyalgie sowie Appetit und Gewicht**: Dafür zitiert dieses Dossier keine Studie.
 
       ### Einschränkungen
       - Die Studien sind überwiegend älter und klein
@@ -116,13 +100,15 @@ locales:
       
       ## Ist 5-HTP sicher?
       
-      Bei 50–200 mg/Tag kurzfristig: Bei gesunden Personen ohne Medikamente **möglicherweise sicher**, aber mit Vorsicht einzustufen. Häufigste Nebenwirkungen: Übelkeit, Durchfall, besonders zu Beginn. Nicht dauerhaft ohne Pausen einnehmen. Absolut kontraindiziert in Kombination mit serotonergen Medikamenten.
+      5-HTP ist **mit Vorsicht** einzustufen, auch bei gesunden Personen ohne Medikamente. Häufigste Nebenwirkungen: Übelkeit, Durchfall, besonders zu Beginn. Nicht über längere Zeit ohne ärztliche Begleitung einnehmen; Langzeitstudien fehlen. Absolut kontraindiziert in Kombination mit serotonergen Medikamenten.
+
+      **Dosierung**: Die hier zitierte Quelle belegt weder eine wirksame Dosis noch eine sichere Obergrenze. Wir nennen deshalb keine Dosisempfehlung.
 
   en:
     summary: >-
       5-HTP is a serotonin precursor crossing the blood-brain barrier. Used for sleep and mood. Critical: avoid with SSRIs or MAO inhibitors due to serotonin syndrome risk.
     evidenceSummary: >-
-      Studies on depressive symptoms report improvements but are methodologically weak and rarely placebo-controlled. The cited sources are not sufficient for sleep or appetite. The mechanism (serotonin synthesis) is relatively well-understood. Safety concerns exist when combined with serotonergic medications (serotonin syndrome risk). Long-term studies are lacking.
+      Studies on depressive symptoms report improvements but are methodologically weak and rarely placebo-controlled. This dossier cites no study for sleep or appetite. The mechanism (serotonin synthesis) is relatively well-understood. Safety concerns exist when combined with serotonergic medications (serotonin syndrome risk). Long-term studies are lacking.
     body: |
       ## What is 5-HTP?
 
@@ -150,9 +136,8 @@ locales:
 
       ### Studied Uses (Weak Evidence)
 
-      - **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled (PMID: 31504850). A review mentions a comparison with fluvoxamine; we have not checked the original trial.
-      - **Sleep**: We have not checked the full text of the cited 1971 study in healthy people. A benefit for sleep disorders is therefore not established.
-      - **Fibromyalgia, appetite and weight**: This dossier cites no study for these.
+      - **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled; results vary widely between studies (I2 = 76%, PMID: 31504850).
+      - **Sleep, fibromyalgia, appetite and weight**: This dossier cites no study for these.
 
       ### Important Limitations
 
@@ -196,11 +181,11 @@ locales:
 
       ## Is 5-HTP Safe?
 
-      At doses of 50–200 mg/day for short-term use (≤12 weeks), **and in people not taking serotonergic medications**, 5-HTP is **possibly safe**, but should be approached with caution.
+      5-HTP should be approached **with caution**, even by people not taking serotonergic medications. It is contraindicated in combination with serotonergic medications.
 
       ### Common Side Effects
 
-      - Nausea (especially at doses >150 mg or when first starting)
+      - Nausea (especially when first starting)
       - Diarrhea and loose stools
       - Decreased appetite (paradoxically, despite its use for appetite control)
       - Mild stomach upset
@@ -215,7 +200,7 @@ locales:
       - Possible effects on heart valve function (serotonin can affect cardiac tissue—though 5-HTP appears lower risk than fenfluramine)
       - Endocrine effects: high serotonin might suppress cortisol or affect sex hormone pathways (speculative, not well-studied)
 
-      **Recommendation**: Do not take 5-HTP continuously for months without medical supervision. Use intermittently or in cycles (e.g., 4–6 weeks on, 1–2 weeks off).
+      **Recommendation**: Do not take 5-HTP continuously for months without medical supervision.
 
       ### Who Should Avoid 5-HTP
 
@@ -237,9 +222,9 @@ locales:
 
       **Evidence Level: 2** (older, methodologically weak studies; limited modern data)
 
-      5-HTP has biochemical plausibility and has shown effects on depressive symptoms in older, methodologically weak studies; the cited sources are not sufficient for sleep or appetite. However, the evidence base is aging, studies are small, and no modern large-scale RCTs exist. Most importantly, the **serotonin syndrome risk is real and non-theoretical**, making 5-HTP unsuitable for anyone already taking serotonergic medications.
+      5-HTP has biochemical plausibility and has shown effects on depressive symptoms in older, methodologically weak studies; this dossier cites no study for sleep or appetite. However, the evidence base is aging, studies are small, and no modern large-scale RCTs exist. Most importantly, the **serotonin syndrome risk is real and non-theoretical**, making 5-HTP unsuitable for anyone already taking serotonergic medications.
 
-      The studies cited here do not establish a dose for sleep or mood. If you are not on serotonergic drugs and still wish to try 5-HTP, do not exceed 200 mg/day or 12 weeks, and watch closely for side effects. Do not combine with any serotonergic medication without explicit medical clearance.
+      The source cited here establishes neither an effective dose nor a safe upper limit, so we give no dose recommendation. Talk to a doctor or pharmacist before using 5-HTP and watch closely for side effects. Do not combine with any serotonergic medication without explicit medical clearance.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -303,17 +288,8 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-16023217
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:16023217"
-  - relation: basiert_auf_studie
-    target: studie-4105646
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:4105646"
-  - relation: basiert_auf_studie
     target: studie-31504850
     direction: outgoing
     confidence: 0.9
     source: "pmid:31504850"
+    note: "Meta-Analyse mit erheblicher Heterogenität (I2 = 76 %), schwacher Studienqualität (OHAT) und wenigen Placebogruppen; nur Abstract geprüft"

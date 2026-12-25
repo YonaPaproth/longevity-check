@@ -68,6 +68,25 @@
     "description": {
       "type": "string",
       "description": "Longer description for non-ingredient entities"
+    },
+    "reference": {
+      "type": "string",
+      "description": "Only for regulatory documents: official reference number"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Only for regulatory documents: revision number"
+    },
+    "year": {
+      "type": "integer",
+      "description": "Only for regulatory documents: year of adoption"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "Only for regulatory documents: official source link"
     }
   },
   "additionalProperties": false
