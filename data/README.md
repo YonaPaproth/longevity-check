@@ -1,40 +1,46 @@
 # MikroScore Knowledge Graph
 
-Strukturierte Daten für alle Wirkstoffe, Mechanismen, Symptome, Biomarker und deren Relationen.
+Structured data for ingredients, mechanisms, symptoms, biomarkers and their relations.
 
-**Architektur:** File-per-entity + Relations-Index (Token-effizient für Agents)
+**Architecture:** one file per entity, with relation indexes (token-efficient for agents).
 
-## 📁 Struktur
+> Historical architecture documentation, originally generated on 2026-05-31 (schema v1.0).
+> Counts and examples below are historical, not live metrics or verified clinical claims.
+> For current authoring and regeneration, follow [AGENTS.md](../AGENTS.md) and
+> [the source schema](sources/schema.md). The older MDX migration workflow is not
+> the current editing workflow.
 
-```
+## Structure
+
+```text
 data/
-├── entities/                    # Alle Entities (168 Stück)
-│   ├── ingredients/            # Wirkstoffe (110)
+├── entities/                    # All entities (168 in original snapshot)
+│   ├── ingredients/             # Ingredients (110)
 │   │   ├── nmn.json
 │   │   ├── magnesium.json
 │   │   └── ...
-│   ├── mechanisms/             # Wirkmechanismen (19)
+│   ├── mechanisms/              # Mechanisms of action (19)
 │   │   ├── nad-biosynthese.json
 │   │   ├── atp-synthese.json
 │   │   └── ...
-│   ├── symptoms/               # Symptome/Use-Cases (23)
+│   ├── symptoms/                # Symptoms/use cases (23)
 │   │   ├── schlaf.json
 │   │   ├── energie.json
 │   │   └── ...
-│   ├── biomarkers/             # Biomarker (14)
+│   ├── biomarkers/              # Biomarkers (14)
 │   │   ├── serum-magnesium.json
 │   │   ├── nad-spiegel.json
 │   │   └── ...
-│   └── regulatory/             # Regulatorische Status (2)
+│   └── regulatory/              # Regulatory statuses (2)
 │       ├── efsa-zugelassen.json
 │       └── efsa-nicht-zugelassen.json
 │
-├── relations/                   # Alle Relationen (1429 Stück)
-│   ├── by-entity/              # Index nach Entity (166 Files)
-│   │   ├── magnesium.json      # Alle Relationen von/zu Magnesium
-│   │   ├── sleep.json          # Alle Relationen von/zu Schlaf
+├── relations/                   # All relations (1429 in original snapshot)
+│   ├── by-entity/               # Index by entity (166 files)
+│   │   ├── magnesium.json       # All relations to/from magnesium
+│   │   ├── sleep.json           # All relations to/from sleep
 │   │   └── ...
-│   └── by-type/                # Index nach Relation-Typ (8 Files)
+│   └── by-type/                 # Index by relation type (8 files)
 │       ├── wird_eingesetzt_fuer.json     (512 relations)
 │       ├── wirkt_ueber.json              (126 relations)
 │       ├── hat_interaktion_mit.json      (58 relations)
@@ -44,20 +50,21 @@ data/
 │       ├── hat_regulatorischen_status.json (110 relations)
 │       └── basiert_auf_studie.json       (384 relations)
 │
-├── index.json                   # Kompakter Index (2KB)
-├── schema/                      # JSON Schemas
+├── index.json                   # Compact index (2 KB)
+├── schema/                      # JSON schemas
 │   ├── entity.schema.json
 │   └── relation.schema.json
-├── scripts/                     # Build-Scripts
-│   ├── migrate-ingredients.ts   # Parse MDX → Entities + Relations
-│   ├── build-index.ts           # Generiere Index + by-type Files
-│   └── validate.ts              # Validierung gegen Schemas
-└── README.md                    # Diese Datei
+├── scripts/                     # Build scripts
+│   ├── migrate-ingredients.ts   # Parse MDX → entities and relations (legacy)
+│   ├── build-index.ts           # Generate index and by-type files
+│   └── validate.ts              # Validate against schemas
+└── README.md
 ```
 
-## 🔍 Entity-Format
+## Entity format
 
-**`entities/ingredients/magnesium.json`**
+**`entities/ingredients/magnesium.json`** (historical example; original data values preserved):
+
 ```json
 {
   "id": "magnesium",
@@ -73,16 +80,17 @@ data/
 }
 ```
 
-**Typen:**
-- `ingredient` — Wirkstoff/Supplement (110)
-- `mechanism` — Wirkmechanismus (19)
-- `symptom` — Symptom/Health Goal (23)
-- `biomarker` — Biomarker/Lab-Wert (14)
-- `regulatory` — Regulatorischer Status (2)
+**Types in the original snapshot:**
+- `ingredient` — ingredient/supplement (110)
+- `mechanism` — mechanism of action (19)
+- `symptom` — symptom/health goal (23)
+- `biomarker` — biomarker/laboratory value (14)
+- `regulatory` — regulatory status (2)
 
-## 🔗 Relation-Format
+## Relation format
 
-**`relations/by-entity/magnesium.json`**
+**`relations/by-entity/magnesium.json`** (historical example, not a validated scientific finding):
+
 ```json
 {
   "entity": "magnesium",
@@ -107,23 +115,24 @@ data/
 }
 ```
 
-**Relation-Typen:**
-- `wird_eingesetzt_fuer` — Wirkstoff → Symptom (512)
-- `wirkt_ueber` — Wirkstoff → Mechanismus (126)
-- `hat_interaktion_mit` — Wirkstoff ↔ Wirkstoff (58)
-- `kontraindiziert_bei` — Wirkstoff → Kontraindikation (61)
-- `hat_nebenwirkung` — Wirkstoff → Nebenwirkung (39)
-- `benoetigt_biomarker_check` — Wirkstoff → Biomarker (139)
-- `hat_regulatorischen_status` — Wirkstoff → Regulatory (110)
-- `basiert_auf_studie` — Wirkstoff → Studie (384)
+**Relation types (original counts):**
+- `wird_eingesetzt_fuer` — ingredient → symptom (512)
+- `wirkt_ueber` — ingredient → mechanism (126)
+- `hat_interaktion_mit` — ingredient ↔ ingredient (58)
+- `kontraindiziert_bei` — ingredient → contraindication (61)
+- `hat_nebenwirkung` — ingredient → side effect (39)
+- `benoetigt_biomarker_check` — ingredient → biomarker (139)
+- `hat_regulatorischen_status` — ingredient → regulatory status (110)
+- `basiert_auf_studie` — ingredient → study (384)
 
 **Direction:**
-- `outgoing` — Relation startet von dieser Entity
-- `incoming` — Relation zeigt auf diese Entity (für Rückwärts-Querys)
+- `outgoing` — relation starts from this entity.
+- `incoming` — relation points to this entity (reverse queries).
 
-## 📊 Index-Format
+## Index format
 
-**`index.json`** (2KB, kompakt)
+**`index.json`** (compact, 2 KB in the original snapshot):
+
 ```json
 {
   "ingredients": ["nmn", "magnesium", "creatine", ...],
@@ -140,84 +149,91 @@ data/
 }
 ```
 
-## 🚀 Nutzung in Astro
+## Usage in Astro (historical example)
+
+Consult the current graph library under `src/lib/graph/` before using this older API example.
 
 ```ts
 import { getKG } from '@/utils/knowledge-graph';
 
 const kg = getKG();
 
-// Entity laden
+// Load an entity
 const magnesium = kg.entity('magnesium');
 
-// Relationen abfragen
+// Query relations
 const sleepCases = kg.usesFor('magnesium');
 const mechanisms = kg.mechanisms('magnesium');
 const interactions = kg.interactions('magnesium');
 const biomarkers = kg.biomarkers('magnesium');
 
-// Umgekehrte Queries
+// Reverse queries
 const ingredientsForSleep = kg.ingredientsForSymptom('sleep');
 
-// Alle Daten
+// All data
 const allIngredients = kg.allIngredients();
 const allSymptoms = kg.allSymptoms();
 
-// Relationen nach Typ
+// Relations by type
 const allUses = kg.relationsByType('wird_eingesetzt_fuer');
 ```
 
-## 🔄 Aktualisierung
+## Updating data
 
-### Neue Entities hinzufügen
+Use the current YAML single-source-of-truth workflow documented in
+[AGENTS.md](../AGENTS.md). Do not manually edit generated ingredient/product MDX
+or generated graph relations.
 
-1. Erstelle `src/content/ingredients/<slug>.mdx` wie gewohnt
-2. Führe aus: `npx tsx data/scripts/migrate-ingredients.ts`
-3. Führe aus: `npx tsx data/scripts/build-index.ts`
+### Historical MDX migration (reference only; not a current work instruction)
 
-### Relationen manuell bearbeiten
+The original workflow created `src/content/ingredients/<slug>.mdx` and ran:
 
-Editiere direkt die `.json` Files in `data/relations/by-entity/`:
-
-```json
-{
-  "entity": "magnesium",
-  "relations": [
-    // add/edit/remove relations here
-  ]
-}
+```bash
+npx tsx data/scripts/migrate-ingredients.ts
+npx tsx data/scripts/build-index.ts
 ```
 
-Dann: `npx tsx data/scripts/build-index.ts` (um `by-type/` zu regenerieren)
+It also described manually editing JSON files under `data/relations/by-entity/`
+and running `npx tsx data/scripts/build-index.ts` to regenerate the by-type files.
+These procedures are superseded for generated ingredient and product content
+by YAML authoring and scoped regeneration.
 
-## 🤖 Für Agents
+## For agents
 
-**Token-Effizienz:**
-- Read entity: ~500 Tokens (kleine JSON)
-- Query "all ingredients for sleep": ~2000 Tokens (by-type/wird_eingesetzt_fuer.json)
-- Full graph rebuild: ~80.000 Tokens (rebuild-Scripts)
+**Token efficiency (historical estimates):**
+- Read one entity: ~500 tokens (small JSON).
+- Query all ingredients for sleep: ~2,000 tokens (by-type/wird_eingesetzt_fuer.json).
+- Full graph rebuild: ~80,000 tokens (rebuild scripts).
 
-**MCP Server (Zukunft):**
-```
-Agent: "Welche Supplements helfen bei Schlaf?"
+**MCP server (historical concept):**
+
+```text
+Agent: "Which supplements help with sleep?"
 → MCP query: query('symptom=sleep', 'relation=wird_eingesetzt_fuer')
-→ Antwort: [magnesium, melatonin, l-theanin, ...]
+→ Result: [magnesium, melatonin, l-theanin, ...]
 ```
 
-## 📋 Statistiken
+The example illustrates query mechanics, not an evidence-based recommendation.
 
-- **110 Ingredients** gemigriert aus bestehendem Content
-- **2264 Relationen** aus Frontmatter + Body-Text automatisch extrahiert
-- **58 Auto-Created Entities** (Mechanisms, Symptoms, Biomarkers)
-- **Keine manuellen Edits nötig** für Initial-Setup
+## Historical migration statistics
 
-## ✅ Next Steps
+- 110 ingredients migrated from existing content.
+- 2,264 relations extracted automatically from frontmatter and body text.
+- 58 automatically created entities (mechanisms, symptoms, biomarkers).
+- No manual edits required for the initial setup.
 
-1. **Astro Pages** — Generiere Relations-Seiten (z.B. `/supplements/sleep` zeigt alle Wirkstoffe)
-2. **Interaktions-Checker** — "Welche Wechselwirkungen hat diese Kombination?"
-3. **Agent MCP Server** — Expose Graph als Tool für externe Agents
-4. **Continuous Integration** — Validates on every change + auto-rebuilds
+These migration totals are preserved from the original document and need not
+match its earlier index snapshot.
+
+## Historical next steps (not the active roadmap)
+
+1. Astro pages — generate relation pages, e.g. `/supplements/sleep` listing ingredients.
+2. Interaction checker — identify interactions within a combination.
+3. Agent MCP server — expose the graph as a tool for external agents.
+4. Continuous integration — validate each change and automatically rebuild.
+
+See current GitHub issues and MikroscoreDevOps for active priorities.
 
 ---
 
-Generated: 2026-05-31 | Schema v1.0
+Original document: 2026-05-31 | Schema v1.0
