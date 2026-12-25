@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1514,
+    "total": 1512,
     "high": 653,
-    "medium": 861
+    "medium": 859
   },
   "entries": [
     {
@@ -655,14 +655,6 @@
       "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
       "match": "Stress",
       "excerpt": "- Gute Evidenz für Stress-Situationen"
-    },
-    {
-      "fingerprint": "0b09f5a086c78ffc",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Stimmung",
-      "excerpt": "5-HTP kann potenziell sowohl Serotonin als auch Melatonin erhöhen – was die Wirkungen auf Stimmung und Schlaf erklärt."
     },
     {
       "fingerprint": "0b38b06d94ccd9c2",
@@ -1447,6 +1439,14 @@
       "file": "src/content/products/life-extension-senolytic-activator.mdx",
       "match": "ideal",
       "excerpt": "- Nur 30 Portionen – ideal für monatliche Kurfenster"
+    },
+    {
+      "fingerprint": "1a1ad564ab535b7c",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "stress",
+      "excerpt": "Rhodiola rosea has mainly been studied for **mental fatigue under stress** — a specific but practically important use case. The RCT results are mixed; the HMPC monograph rests on …"
     },
     {
       "fingerprint": "1a2fc7508980050d",
@@ -2825,14 +2825,6 @@
       "excerpt": "- **Health-Halo-Risiko:** wirkt naturheilkundlich hochwertiger, als die Evidenzlage es zwingend hergibt"
     },
     {
-      "fingerprint": "37291ace121dc47a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Stress",
-      "excerpt": "- **Kognitive Leistung unter Stress**: Reaktionszeit, Konzentration und Arbeitsgedächtnis verbessern sich"
-    },
-    {
       "fingerprint": "37a35b97055d3203",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2879,6 +2871,14 @@
       "file": "src/content/en/ingredients/trehalose.mdx",
       "match": "longevity",
       "excerpt": "For longevity researchers, trehalose's key appeal is that it is **one of the few substances that activates autophagy via an mTOR-independent pathway**. To understand why this matt…"
+    },
+    {
+      "fingerprint": "39486c7af25a854a",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "Burnout",
+      "excerpt": "- **Olsson et al. 2009 (PMID: 19016404)**: RCT, n=60 stressed adults, 576 mg/day SHR-5 for 28 days. Significant improvement vs. placebo on the Pines' Burnout Scale and several att…"
     },
     {
       "fingerprint": "39c2df4fc5a09967",
@@ -3191,14 +3191,6 @@
       "file": "src/content/ingredients/5-htp.mdx",
       "match": "Stimmung",
       "excerpt": "summary: \"5-HTP ist ein Serotonin-Vorläufer, der die Blut-Hirn-Schranke überquert. Es wird vor allem für Schlaf und Stimmung untersucht. Wichtige Sicherheitswarnung: nicht mit SSR…"
-    },
-    {
-      "fingerprint": "3fefa08da1506860",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "Rhodiola rosea has mainly been studied for **mental fatigue under stress** — a specific but practically important use case. The RCT results are mixed; the HMPC monograph provides …"
     },
     {
       "fingerprint": "401d35508bfb83c9",
@@ -4095,14 +4087,6 @@
       "file": "src/pages/ernaehrungs-check.astro",
       "match": "sicher",
       "excerpt": "supplementNote: 'Taurin (1–3 g/Tag) ist sicher und gut verträglich. Für Veganer besonders sinnvoll, da über die Nahrung kaum zugeführt.',"
-    },
-    {
-      "fingerprint": "5310f8f55b5fd351",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "5-HTP kann potenziell sowohl Serotonin als auch Melatonin erhöhen – was die Wirkungen auf Stimmung und Schlaf erklärt."
     },
     {
       "fingerprint": "535ed30b5e59b9c5",
@@ -5737,14 +5721,6 @@
       "excerpt": "Die Tabletten enthalten getrocknetes Kelp-Pulver, das pro Portion 325 mcg Jod liefert. Ideal für Personen, die wenig Meeresfrüchte essen, aber natürliche Quellen bevorzugen."
     },
     {
-      "fingerprint": "75d109ad839f7d92",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "- **Olsson et al. 2009 (PMID: 19016404)**: RCT, n=60 stressed adults, 576 mg/day SHR-5 for 28 days. Significant improvement vs. placebo on the Pines' Burnout Scale, Mental Fatigue…"
-    },
-    {
       "fingerprint": "75e94e54398fc116",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6561,6 +6537,14 @@
       "excerpt": "Als **Lebensmittelbestandteil** ist Quercetin unbedenklich und wahrscheinlich nützlich im Kontext einer Ernährung mit viel Obst und Gemüse. Als **hochdosiertes Longevity-Supplemen…"
     },
     {
+      "fingerprint": "891eb4e2cfee737f",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Schlaf",
+      "excerpt": "5-HTP kann potenziell sowohl Serotonin als auch Melatonin erhöhen – weshalb es für Stimmung und Schlaf untersucht wird."
+    },
+    {
       "fingerprint": "893422b6de3c1ed0",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6855,14 +6839,6 @@
       "file": "src/content/en/ingredients/piperin.mdx",
       "match": "longevity",
       "excerpt": "If we strip away the bioenhancer narrative and ask: \"Is piperine good for longevity or disease prevention on its own?\" the answer is much weaker."
-    },
-    {
-      "fingerprint": "8e08ac62ab092868",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Konzentration",
-      "excerpt": "- **Kognitive Leistung unter Stress**: Reaktionszeit, Konzentration und Arbeitsgedächtnis verbessern sich"
     },
     {
       "fingerprint": "8e4dbad28a6cbcd7",
@@ -7665,6 +7641,14 @@
       "excerpt": "evidenceSummary: \"Several small human RCTs show that NMN raises blood NAD+ levels. Whether that translates into health or longevity benefits remains unproven. Most striking result…"
     },
     {
+      "fingerprint": "9fe28765ce9661e5",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Stimmung",
+      "excerpt": "5-HTP kann potenziell sowohl Serotonin als auch Melatonin erhöhen – weshalb es für Stimmung und Schlaf untersucht wird."
+    },
+    {
       "fingerprint": "9fe7c571ef00b61d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8337,20 +8321,12 @@
       "excerpt": "summary: \"Taurin an der Schnittstelle von Stoffwechsel & Aging; Phosphatidylserin verbessert Gefäßfunktion bei Typ-2-Diabetes (RCT); Astaxanthin senkt TNF-α und MCP-1 bei Herzinsu…"
     },
     {
-      "fingerprint": "af399046211ffc65",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "- **Schlaf**: REM-Schlaf war in einzelnen Studien länger, und die Einschlafzeit wurde teils verkürzt beschrieben"
-    },
-    {
-      "fingerprint": "af399046211ffc65",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "- **Schlaf**: REM-Schlaf war in einzelnen Studien länger, und die Einschlafzeit wurde teils verkürzt beschrieben"
+      "fingerprint": "af256a00c605835c",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/5-htp.mdx",
+      "match": "Depression",
+      "excerpt": "- **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled (PMID: 31504850). A review mentions a …"
     },
     {
       "fingerprint": "af3cc8b59023d7f9",
@@ -8535,6 +8511,14 @@
       "file": "src/content/ingredients/phosphatidylserin.mdx",
       "match": "Stimmung",
       "excerpt": "finding: \"RCT: PS dämpfte Cortisolanstieg bei Belastungstest und war mit Veränderungen verbundene Stimmung und kognitive Leistung unter Stress.\""
+    },
+    {
+      "fingerprint": "b3578e3a06a4075a",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Schlaf",
+      "excerpt": "- **Schlaf**: Die zitierte Studie von 1971 an gesunden Personen haben wir nicht im Volltext geprüft. Ein Nutzen bei Schlafstörungen ist damit nicht belegt."
     },
     {
       "fingerprint": "b38f4e102676807c",
@@ -10121,6 +10105,14 @@
       "excerpt": "- Kann Schlaf stören, wenn zu spät genommen"
     },
     {
+      "fingerprint": "d4b7a620c9dfc590",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Stress",
+      "excerpt": "- **Kognitive Leistung unter Stress**: In einzelnen kleinen RCTs wurden bessere Aufmerksamkeitswerte berichtet"
+    },
+    {
       "fingerprint": "d4ed5d5d5861d915",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10433,14 +10425,6 @@
       "excerpt": "- **Hormone and neurotransmitter synthesis**: The vitamin is necessary for the synthesis of steroid hormones (including cortisol), vitamin D metabolism, and acetylcholine producti…"
     },
     {
-      "fingerprint": "db5d9dd609bf7da7",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "match": "Depression",
-      "excerpt": "- **Depression symptoms**: A direct RCT comparison with fluvoxamine showed comparable efficacy, though the sample size was small. This is one of the few direct head-to-head compar…"
-    },
-    {
       "fingerprint": "db9c2185946c0f14",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10487,6 +10471,14 @@
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "Depression",
       "excerpt": "Das Ergebnis: eine Top 10 mit klarer Schlagseite zu **Meta-Analysen von RCTs** und **randomisierten klinischen Studien**. Ganz vorne stehen **Safran** bei Depression/Angst, **Omeg…"
+    },
+    {
+      "fingerprint": "dc3172119f133803",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Schlafstörungen",
+      "excerpt": "- **Schlaf**: Die zitierte Studie von 1971 an gesunden Personen haben wir nicht im Volltext geprüft. Ein Nutzen bei Schlafstörungen ist damit nicht belegt."
     },
     {
       "fingerprint": "dc369fb38712102e",
@@ -10879,14 +10871,6 @@
       "file": "src/content/ingredients/resveratrol.mdx",
       "match": "erhöht",
       "excerpt": "- **Antikoagulantien (Warfarin, Phenprocoumon)**: Resveratrol hemmt Thrombozyten-Aggregation und CYP2C9 — Blutungsrisiko möglicherweise erhöht"
-    },
-    {
-      "fingerprint": "e385e00dcf7cbaf6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "summary: \"Rhodiola rosea is an adaptogen with RCT evidence for mental fatigue and stress relief. Data are promising but show some heterogeneity across studies.\""
     },
     {
       "fingerprint": "e3935d1a5166dc89",
