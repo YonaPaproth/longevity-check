@@ -2,6 +2,15 @@
   "buildCommand": "pnpm build",
   "outputDirectory": "dist",
   "installCommand": "pnpm install",
+  "redirects": [
+    { "source": "/vegan-supplement-check{/}?", "destination": "/", "statusCode": 301 },
+    { "source": "/sitemap-0.xml", "destination": "/sitemap-index.xml", "statusCode": 301 },
+    {
+      "source": "/:path((?!_vercel/|\\.well-known/)(?:[^/]+/)*[^/.]+)",
+      "destination": "/:path/",
+      "statusCode": 308
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

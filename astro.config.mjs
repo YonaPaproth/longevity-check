@@ -1,10 +1,10 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
-import sitemap from '@astrojs/sitemap';
+import localizedSitemap from './src/integrations/localized-sitemap.mjs';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  integrations: [mdx(), sitemap()],
+  integrations: [mdx(), localizedSitemap()],
   vite: {
     plugins: [tailwindcss()],
   },
