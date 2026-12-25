@@ -65,7 +65,7 @@ const medicalWebPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'MedicalWebPage',
   name: `${d.title} – Wirkung, Studien & Bewertung`,
-  url: `https://mikroscore.com/wirkstoffe/${d.slug}`,
+  url: `https://mikroscore.com/wirkstoffe/${d.slug}/`,
   description: d.summary,
   dateModified: d.updatedAt ?? d.publishedAt,
   additionalProperty: [
