@@ -17,7 +17,7 @@ The platform is educational and does not provide personalized medical advice. Ev
 
 ## How to get involved
 
-You do not need to be a developer to contribute. Scientific and product contributors can use GitHub issues to review publications, report evidence gaps, propose improvements and define acceptance criteria. Technical contributors can implement reviewed changes through pull requests.
+You do not need to be a developer to contribute. Scientific and product contributors can use GitHub issues to review publications, report evidence gaps, propose improvements and define acceptance criteria. Technical contributors can implement reviewed changes through pull requests. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Use the existing **MikroscoreDevOps** GitHub Project to coordinate priorities, ownership and progress. An issue is the unit of work; a pull request is the unit of proposed change.
 
@@ -103,3 +103,19 @@ Do not push directly to `main`, bypass quality gates, expand regression baseline
 ## Project status
 
 MikroScore is actively developed. Use the GitHub Project and issues for current priorities rather than treating historical documentation as an active backlog.
+
+## License
+
+MikroScore uses two licenses. Copyright 2026 Yona Paproth and Sarah Rahmati, and contributors.
+
+| What | License |
+| --- | --- |
+| Code: everything not listed below, including website templates, scripts, tests and configuration | [MIT](LICENSE) |
+| Content and data: `src/content/`, `data/` (except `data/scripts/`), `research-cache/`, `backlog/`, `public/llms.txt`, `public/llms-full.txt`, and the text published on the website | [CC BY-SA 4.0](LICENSE-CONTENT) |
+
+To reuse content, credit "MikroScore (mikroscore.com)", link to the source page and the license, say if you changed anything, and share adaptations under the same license.
+
+Not covered by these licenses:
+
+- The MikroScore name and logo.
+- Third-party material, such as publication titles and quotations, linked full texts, records from external databases, and product and brand names. The rights and terms of their owners apply.

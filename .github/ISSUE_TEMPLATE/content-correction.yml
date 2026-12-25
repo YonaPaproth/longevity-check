@@ -1,0 +1,48 @@
+name: Content correction
+description: A statement, citation or product detail is wrong or not supported by its source
+title: "[Content] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Link to the page on mikroscore.com, or the file in this repository
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: Statement
+      description: Quote the sentence or value that is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what does the source say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: PMID, DOI or link
+    validations:
+      required: true
+  - type: dropdown
+    id: read
+    attributes:
+      label: What did you read?
+      options:
+        - Full text
+        - Abstract only
+        - Not a scientific publication (for example a product label)
+    validations:
+      required: true
+  - type: input
+    id: interest
+    attributes:
+      label: Connection to a manufacturer or seller
+      description: Write "none" if you have none
+    validations:
+      required: true

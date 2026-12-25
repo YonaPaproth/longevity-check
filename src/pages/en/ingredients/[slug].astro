@@ -57,7 +57,7 @@ const medicalWebPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'MedicalWebPage',
   name: `${d.title} – Effects, Studies & Rating`,
-  url: `https://mikroscore.com/en/ingredients/${d.slug}`,
+  url: `https://mikroscore.com/en/ingredients/${d.slug}/`,
   description: d.summary,
   dateModified: d.updatedAt ?? d.publishedAt,
   inLanguage: 'en',
@@ -96,7 +96,6 @@ const efsaStatus = d.efsa_health_claims_allowed
   title={`${d.title}: Effects, Evidence & Side Effects`}
   description={pageDescription}
   locale="en"
-  hreflang={{ de: `/wirkstoffe/${d.slug}`, en: `/en/ingredients/${d.slug}` }}
 >
   <Fragment slot="head">
     <meta name="keywords" content={`${d.title} supplement, ${d.title} evidence, ${d.title} review`} />
