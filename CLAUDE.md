@@ -1,8 +1,7 @@
 # MikroScore — Claude Code
 
-Lies vor jeder Aufgabe die gemeinsamen Projektanweisungen vollständig:
+Read the shared project instructions in full before every task:
 
 @AGENTS.md
 
-[AGENTS.md](AGENTS.md) ist verbindlich für den wissenschaftlichen Maßstab,
-den YAML-Workflow und die Arbeit per Pull Request. Pflege gemeinsame Regeln dort.
+[AGENTS.md](AGENTS.md) is authoritative for scientific standards, the YAML workflow and pull-request-based collaboration. Maintain shared rules there.
