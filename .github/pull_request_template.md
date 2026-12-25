@@ -1,20 +1,20 @@
-## Zusammenfassung
+## Summary
 
-<!-- Was ändert sich und welche Akzeptanzkriterien erfüllt der PR? -->
+<!-- What changes, and which acceptance criteria does this PR satisfy? -->
 
-## Übergabe
+## Handover
 
 - Issue: Closes #…
 - Branch: `agent/<issue>-slug`
-- Erlaubte Dateien:
-- Tests und Ergebnisse:
-  <!-- Exakte Befehle, Fehler sowie ausgelassene Prüfungen mit Grund angeben. -->
-- Verbleibende Risiken:
-- Nächster Schritt:
+- Allowed files:
+- Tests and results:
+  <!-- Provide exact commands, failures and skipped checks with reasons. -->
+- Remaining risks:
+- Next step:
 
-## Vor dem Review
+## Before review
 
-- [ ] Diff auf erlaubte Dateien und Secrets geprüft.
-- [ ] Keine neuen Befunde in den Baselines (`pnpm validate:kg`, `validate:drift`, `audit:health-claims:baseline`); Baselines nur verkleinert, nie erweitert. Der CI-Job `Baseline guard` ist grün.
-- [ ] YAML als Quelle beibehalten und generierte Änderungen geprüft, falls relevant.
-- [ ] Menschliches Review angefordert. Produktionsfreigabe bleibt beim Menschen.
+- [ ] Checked the diff for allowed files and secrets.
+- [ ] No new baseline findings (`pnpm validate:kg`, `validate:drift`, `audit:health-claims:baseline`); baselines only reduced, never expanded. The `Baseline guard` CI job is green.
+- [ ] YAML remains the source of truth and generated changes have been reviewed, where applicable.
+- [ ] Human review requested. Production approval remains with a human.
