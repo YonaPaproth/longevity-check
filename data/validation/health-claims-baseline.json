@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1518,
-    "high": 655,
-    "medium": 863
+    "total": 1514,
+    "high": 653,
+    "medium": 861
   },
   "entries": [
     {
@@ -1769,14 +1769,6 @@
       "excerpt": "- Gesundes Altern und Longevity: Mechanistische Plausibilität (Mitochondrien-Energetik, oxidativer Stress), keine humanen Langzeitdaten"
     },
     {
-      "fingerprint": "203496a57813a077",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlafstörungen",
-      "excerpt": "finding: \"RCT: 5-HTP war mit erhöhten REM-Schlafphasen und verbesserter Schlafqualität assoziiert. Grundlage für die Indikation bei Schlafstörungen.\""
-    },
-    {
       "fingerprint": "20b6368512164fe5",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -2865,14 +2857,6 @@
       "excerpt": "summary: \"Griffonia-basiertes 5-HTP in veganen Kapseln für flexible Schlaf- und Stimmungs-Kontexte.\""
     },
     {
-      "fingerprint": "38014beb23a99d45",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue resilience, the evidence justifies use. For longevity endpoints…"
-    },
-    {
       "fingerprint": "384c8f9737046c47",
       "severity": "high",
       "rule": "disease-treatment",
@@ -3049,14 +3033,6 @@
       "excerpt": "description: 'Antioxidantien fangen freie Radikale ab oder aktivieren körpereigene Schutzsysteme wie Nrf2. Sie sind kein Allheilmittel, können aber oxidativen Stress bei spezifisc…"
     },
     {
-      "fingerprint": "3d1770af697ac158",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "match": "depression",
-      "excerpt": "5-HTP has biochemical plausibility and shows modest efficacy in older clinical trials for depression, sleep, and appetite regulation. However, the evidence base is aging, studies …"
-    },
-    {
       "fingerprint": "3d488fdc55869065",
       "severity": "high",
       "rule": "disease-treatment",
@@ -3111,14 +3087,6 @@
       "file": "src/content/en/products/jarrow-ashwagandha-ksm66-300.mdx",
       "match": "stress",
       "excerpt": "summary: \"KSM-66 full-spectrum root extract with 5% withanolides for stress and sleep contexts.\""
-    },
-    {
-      "fingerprint": "3dc7772bf285547a",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "burnout",
-      "excerpt": "evidenceSummary: \"Multiple RCTs show significant reductions in fatigue, burnout symptoms, and cognitive impairment under stress. The standardized extract SHR-5 is best studied. Sa…"
     },
     {
       "fingerprint": "3df2ac0106748abb",
@@ -3225,6 +3193,14 @@
       "excerpt": "summary: \"5-HTP ist ein Serotonin-Vorläufer, der die Blut-Hirn-Schranke überquert. Es wird vor allem für Schlaf und Stimmung untersucht. Wichtige Sicherheitswarnung: nicht mit SSR…"
     },
     {
+      "fingerprint": "3fefa08da1506860",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "stress",
+      "excerpt": "Rhodiola rosea has mainly been studied for **mental fatigue under stress** — a specific but practically important use case. The RCT results are mixed; the HMPC monograph provides …"
+    },
+    {
       "fingerprint": "401d35508bfb83c9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3263,22 +3239,6 @@
       "file": "src/content/ingredients/l-tyrosin.mdx",
       "match": "Stress",
       "excerpt": "summary: \"L-Tyrosin ist eine Aminosäure-Vorstufe von Dopamin, Noradrenalin und Adrenalin. In Studien zeigte sie kognitive Vorteile unter akutem Stress und Schlafentzug.\""
-    },
-    {
-      "fingerprint": "40a50da79627770a",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "longevity",
-      "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue resilience, the evidence justifies use. For longevity endpoints…"
-    },
-    {
-      "fingerprint": "40a50da79627770a",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "longevity",
-      "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue resilience, the evidence justifies use. For longevity endpoints…"
     },
     {
       "fingerprint": "40a7f11959d7dec8",
@@ -3353,20 +3313,20 @@
       "excerpt": "- **Effects of Curcumin Supplementation on Exercise Recovery, Oxidative Stress, Inflammation, Muscle Damage, and Performance in Exercise and Sport Contexts: A Systematic Review**"
     },
     {
-      "fingerprint": "42ff1cfea15682d4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Longevity",
-      "excerpt": "evidenceSummary: \"Mehrere RCTs zeigen signifikante Reduktion von Erschöpfung, Burnout-Symptomen und kognitiver Beeinträchtigung unter Stress. Standardisierter Extrakt SHR-5 am bes…"
-    },
-    {
       "fingerprint": "43051f6a461ad137",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/products/thorne-glycine-1000.mdx",
       "match": "Schlafqualität",
       "excerpt": "explanation: \"Glycin unterstützt Schlafqualität, Glukosekontrolle und Kollagenbildung laut mehreren Humanstudien.\""
+    },
+    {
+      "fingerprint": "430885dd1cd9509d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "Stress",
+      "excerpt": "### Mental Fatigue Under Stress: Mixed Results"
     },
     {
       "fingerprint": "431d72302dc4eda5",
@@ -4697,6 +4657,14 @@
       "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
     },
     {
+      "fingerprint": "5f3dcd2aaff77eee",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Longevity",
+      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten …"
+    },
+    {
       "fingerprint": "6024f398f2828526",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4911,6 +4879,14 @@
       "file": "src/content/ingredients/lion-s-mane.mdx",
       "match": "Schützt",
       "excerpt": "- „Schützt vor Alzheimer\""
+    },
+    {
+      "fingerprint": "63394360451c63e2",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "burnout",
+      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety pr…"
     },
     {
       "fingerprint": "6361f6049b710729",
@@ -5129,6 +5105,14 @@
       "excerpt": "1 capsule with a meal containing some fat. Do not take on an empty stomach; limit to 2 capsules per day to avoid liver stress."
     },
     {
+      "fingerprint": "6831c70e6c5ce99f",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Stress",
+      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten …"
+    },
+    {
       "fingerprint": "683701e4ca15e261",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5151,14 +5135,6 @@
       "file": "src/content/products/now-foods-beta-alanine-750.mdx",
       "match": "Ideal",
       "excerpt": "- **Kapselform:** Ideal für Menschen, die Pulver ablehnen"
-    },
-    {
-      "fingerprint": "687baaa8eaf02dc5",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "Stress",
-      "excerpt": "### Well-Supported: Mental Fatigue Under Stress"
     },
     {
       "fingerprint": "68afbcf292678745",
@@ -5841,14 +5817,6 @@
       "excerpt": "**Direkte Longevity-Wirkung:** Keine RCT-Evidenz, dass Magnesiumsupplementierung bei ausreichend Versorgten die Lebensdauer verlängert."
     },
     {
-      "fingerprint": "76dd4b5cbe432ec9",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/5-htp.mdx",
-      "match": "depression",
-      "excerpt": "evidenceSummary: \"Several RCTs show improvements in depression, sleep, and appetite regulation. The mechanism (serotonin synthesis) is relatively well-understood. Safety concerns …"
-    },
-    {
       "fingerprint": "77458524d412fa4a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6161,6 +6129,22 @@
       "excerpt": "verdictNote: \"Ashwagandha reduces cortisol and perceived stress in RCTs — but effects are modest, temporary, and disappear when supplementation stops. 'Permanently' and 'eliminate…"
     },
     {
+      "fingerprint": "7ebd7f884cab40c7",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "longevity",
+      "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically,…"
+    },
+    {
+      "fingerprint": "7ebd7f884cab40c7",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "longevity",
+      "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically,…"
+    },
+    {
       "fingerprint": "7ed4387fb243c2c0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6375,6 +6359,14 @@
       "file": "src/content/ingredients/gaba.mdx",
       "match": "Schlaf",
       "excerpt": "GABA ist der wichtigste hemmende Neurotransmitter des zentralen Nervensystems. Deshalb klingt ein GABA-Supplement intuitiv nach mehr Ruhe, weniger Angst und besserem Schlaf."
+    },
+    {
+      "fingerprint": "8407d100215f7864",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Burnout",
+      "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Zu Burnout liegen nur unkontrollierte Studien vor. Standardisierter Extrakt SHR-5 am besten …"
     },
     {
       "fingerprint": "8437eb46b2f9597f",
@@ -7297,14 +7289,6 @@
       "excerpt": "Kasper et al. 2017 (PMID: 28367055) conducted an open-label, single-arm exploratory study in n=118 outpatients with burnout symptoms. 400 mg/day for 12 weeks was followed by impro…"
     },
     {
-      "fingerprint": "96c8de87fe38872c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"RCT: 5-HTP war mit erhöhten REM-Schlafphasen und verbesserter Schlafqualität assoziiert. Grundlage für die Indikation bei Schlafstörungen.\""
-    },
-    {
       "fingerprint": "972ea1a1e7b2230d",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7583,14 +7567,6 @@
       "file": "src/content/products/thorne-glycine-1000.mdx",
       "match": "Schlafqualität",
       "excerpt": "explanation: \"Glycin unterstützt Schlafqualität, Glukosekontrolle und Kollagenbildung laut mehreren Humanstudien.\""
-    },
-    {
-      "fingerprint": "9de3a121f828f2f4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "Schlaf",
-      "excerpt": "evidenceSummary: \"Mehrere RCTs zeigen Verbesserungen bei depressive Symptome, Schlaf und Appetitregulation. Mechanismus (Serotoninsynthese) vergleichsweise gut untersucht. Sicherh…"
     },
     {
       "fingerprint": "9df1867371339a13",
@@ -8201,14 +8177,6 @@
       "excerpt": "3. **\"Rewires your stress response\":** No mechanistic human data support lasting neuroplastic changes. This is speculative language."
     },
     {
-      "fingerprint": "aa10fe77b942ae4c",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "- **Burnout-Symptome**: Klinisch relevante Verbesserungen in offenen Studien"
-    },
-    {
       "fingerprint": "aa3adf027a063a91",
       "severity": "high",
       "rule": "drug-comparison",
@@ -8399,14 +8367,6 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "cortisol",
       "excerpt": "## 6) Ashwagandha: cortisol, thyroid and blood glucose"
-    },
-    {
-      "fingerprint": "afbbab681025a06a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "Rhodiola rosea is one of the better-evidenced adaptogens for **acute mental fatigue under stress** — a specific but practically important use case. The RCT evidence is more consis…"
     },
     {
       "fingerprint": "affd4fc130e3ac5c",
@@ -8897,12 +8857,12 @@
       "excerpt": "Weil er perfekt in die Story von:"
     },
     {
-      "fingerprint": "b81e1bad954f7e96",
+      "fingerprint": "b83c4f8961974424",
       "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Burnout",
-      "excerpt": "evidenceSummary: \"Mehrere RCTs zeigen signifikante Reduktion von Erschöpfung, Burnout-Symptomen und kognitiver Beeinträchtigung unter Stress. Standardisierter Extrakt SHR-5 am bes…"
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "Longevity",
+      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety pr…"
     },
     {
       "fingerprint": "b8a470646bb06574",
@@ -9321,6 +9281,14 @@
       "excerpt": "## Why Psyllium Matters in Longevity"
     },
     {
+      "fingerprint": "c0c3164c4c719606",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "stress",
+      "excerpt": "evidenceSummary: \"Small RCTs on fatigue under stress show mixed results. For burnout there are only uncontrolled studies. The standardized extract SHR-5 is best studied. Safety pr…"
+    },
+    {
       "fingerprint": "c0d5fb6e2d862e0e",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9503,6 +9471,14 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "stress",
       "excerpt": "- Acute stress: small effect (SMD 0.31), mostly from studies at high risk of bias. No effect on fatigue; no serious adverse events."
+    },
+    {
+      "fingerprint": "c634ba45b8d661be",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/rhodiola.mdx",
+      "match": "Burnout",
+      "excerpt": "- **Burnout-Symptome**: Verbesserungen im Verlauf in einer offenen Studie ohne Kontrollgruppe"
     },
     {
       "fingerprint": "c63a30f4f0549346",
@@ -10313,6 +10289,14 @@
       "excerpt": "If the effect sizes and safety data hold up in the full text, this is a meaningful update signal for ALA in neuropathy — much stronger than generic anti-aging rhetoric."
     },
     {
+      "fingerprint": "d8aeba29d7e195b3",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/5-htp.mdx",
+      "match": "Schlaf",
+      "excerpt": "evidenceSummary: \"Studien zu depressiven Symptomen berichten Verbesserungen, sind aber methodisch schwach und selten placebokontrolliert. Für Schlaf und Appetit reichen die zitier…"
+    },
+    {
       "fingerprint": "d8cf76bb0d01967f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10385,14 +10369,6 @@
       "excerpt": "## Ist Gynostemma sicher?"
     },
     {
-      "fingerprint": "da70eab90174649f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Mehrere RCTs zeigen signifikante Reduktion von Erschöpfung, Burnout-Symptomen und kognitiver Beeinträchtigung unter Stress. Standardisierter Extrakt SHR-5 am bes…"
-    },
-    {
       "fingerprint": "da81955b2c0456a4",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10439,14 +10415,6 @@
       "file": "src/content/ingredients/trehalose.mdx",
       "match": "sicher",
       "excerpt": "## Ist Trehalose sicher?"
-    },
-    {
-      "fingerprint": "daf14bfafec4a7d1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Multiple RCTs show significant reductions in fatigue, burnout symptoms, and cognitive impairment under stress. The standardized extract SHR-5 is best studied. Sa…"
     },
     {
       "fingerprint": "db02418604e472b3",
@@ -11417,14 +11385,6 @@
       "excerpt": "Die Meta-Analyse von Chilibeck et al. (2017, 22 RCTs) zeigte, dass ältere Erwachsene mit Kreatin+Krafttraining durchschnittlich +1,37 kg mehr fettfreie Masse gewannen als mit Trai…"
     },
     {
-      "fingerprint": "ef4a29942e1654c5",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/rhodiola.mdx",
-      "match": "Longevity",
-      "excerpt": "evidenceSummary: \"Multiple RCTs show significant reductions in fatigue, burnout symptoms, and cognitive impairment under stress. The standardized extract SHR-5 is best studied. Sa…"
-    },
-    {
       "fingerprint": "ef4e8a60695b1574",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -11975,6 +11935,14 @@
       "file": "src/content/en/ingredients/resveratrol.mdx",
       "match": "diabetes",
       "excerpt": "The most rigorous available evidence — the 2026 umbrella review of 10 meta-analyses — found no convincing effects on glucose metabolism or lipids even in type 2 diabetes patients,…"
+    },
+    {
+      "fingerprint": "fa5f05bd010a8b05",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/rhodiola.mdx",
+      "match": "stress",
+      "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically,…"
     },
     {
       "fingerprint": "fa7cc8afac10e36f",

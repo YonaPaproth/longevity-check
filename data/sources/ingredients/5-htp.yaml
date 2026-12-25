@@ -24,7 +24,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 100
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-25"
 
 efsa_notes:
   de: >-
@@ -44,9 +44,9 @@ key_studies:
     targets: [schlaf]
     finding:
       de: >-
-        RCT: 5-HTP war mit erhöhten REM-Schlafphasen und verbesserter Schlafqualität assoziiert. Grundlage für die Indikation bei Schlafstörungen.
+        Kontrollierte Studie an gesunden Personen (1971) mit 5-HTP (Gegenstand laut Titel oben); Volltext und Ergebnisse nicht geprüft.
       en: >-
-        RCT: 5-HTP was associated with increased REM sleep duration and improved sleep quality. Provides basis for 5-HTP's use in sleep optimization.
+        Controlled study in healthy people (1971) with 5-HTP (subject as given in the title above); full text and results not checked.
   - ref: pmid-31504850
     targets: [depression]
     finding:
@@ -60,7 +60,7 @@ locales:
     summary: >-
       5-HTP ist ein Serotonin-Vorläufer, der die Blut-Hirn-Schranke überquert. Es wird vor allem für Schlaf und Stimmung untersucht. Wichtige Sicherheitswarnung: nicht mit SSRIs oder MAO-Hemmern…
     evidenceSummary: >-
-      Mehrere RCTs zeigen Verbesserungen bei depressive Symptome, Schlaf und Appetitregulation. Mechanismus (Serotoninsynthese) vergleichsweise gut untersucht. Sicherheitsbedenken bei Kombination mit serotonergen Medikamenten (Serotonin-Syndrom). Langzeitstudien fehlen.
+      Studien zu depressiven Symptomen berichten Verbesserungen, sind aber methodisch schwach und selten placebokontrolliert. Für Schlaf und Appetit reichen die zitierten Quellen nicht aus. Mechanismus (Serotoninsynthese) vergleichsweise gut untersucht. Sicherheitsbedenken bei Kombination mit serotonergen Medikamenten (Serotonin-Syndrom). Langzeitstudien fehlen.
     body: |
       ## Was ist 5-HTP?
       
@@ -124,7 +124,7 @@ locales:
     summary: >-
       5-HTP is a serotonin precursor crossing the blood-brain barrier. Used for sleep and mood. Critical: avoid with SSRIs or MAO inhibitors due to serotonin syndrome risk.
     evidenceSummary: >-
-      Several RCTs show improvements in depression, sleep, and appetite regulation. The mechanism (serotonin synthesis) is relatively well-understood. Safety concerns exist when combined with serotonergic medications (serotonin syndrome risk). Long-term studies are lacking.
+      Studies on depressive symptoms report improvements but are methodologically weak and rarely placebo-controlled. The cited sources are not sufficient for sleep or appetite. The mechanism (serotonin synthesis) is relatively well-understood. Safety concerns exist when combined with serotonergic medications (serotonin syndrome risk). Long-term studies are lacking.
     body: |
       ## What is 5-HTP?
 
@@ -241,7 +241,7 @@ locales:
 
       **Evidence Level: 2** (Moderate evidence from older RCTs, limited modern data)
 
-      5-HTP has biochemical plausibility and shows modest efficacy in older clinical trials for depression, sleep, and appetite regulation. However, the evidence base is aging, studies are small, and no modern large-scale RCTs exist. Most importantly, the **serotonin syndrome risk is real and non-theoretical**, making 5-HTP unsuitable for anyone already taking serotonergic medications.
+      5-HTP has biochemical plausibility and has shown effects on depressive symptoms in older, methodologically weak studies; the cited sources are not sufficient for sleep or appetite. However, the evidence base is aging, studies are small, and no modern large-scale RCTs exist. Most importantly, the **serotonin syndrome risk is real and non-theoretical**, making 5-HTP unsuitable for anyone already taking serotonergic medications.
 
       If you are not on serotonergic drugs and wish to trial 5-HTP for sleep or mood support, doses of 100–200 mg/day for up to 12 weeks can be considered, with close attention to side effects. Do not combine with any serotonergic medication without explicit medical clearance.
 
