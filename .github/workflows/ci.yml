@@ -36,6 +36,9 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Dependency audit (report only)
+        continue-on-error: true
+        run: pnpm audit
 
       # Validator logic itself (fixtures, baseline mechanics, guard, drift-check safety).
       - name: Validator unit tests
