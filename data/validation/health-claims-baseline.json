@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1485,
-    "high": 637,
-    "medium": 848
+    "total": 1482,
+    "high": 635,
+    "medium": 847
   },
   "entries": [
     {
@@ -1097,14 +1097,6 @@
       "excerpt": "evidenceSummary: \"Decent human evidence for stress reduction and relaxation via EEG alpha-wave modulation. Caffeine + L-theanine combination shows consistent attention benefits in…"
     },
     {
-      "fingerprint": "1330d2d793f08802",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/spermidine.mdx",
-      "match": "sicher",
-      "excerpt": "Die ehrliche Einordnung: Die Evidenzbasis ist noch zu schmal für starke Schlussfolgerungen. Eine Hochdosissupplementierung bei gesunden jungen Erwachsenen ist durch keine Studie g…"
-    },
-    {
       "fingerprint": "1368c04f2d38da18",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -1471,14 +1463,6 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "Stress",
       "excerpt": "- **Effects of Astaxanthin Supplementation on Anthropometric Indices, Lipid Profile, Inflammatory Markers, and Oxidative Stress in Adults: A Systematic Review and Meta-Analysis of…"
-    },
-    {
-      "fingerprint": "1a89f19d1c35a674",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/spermidine.mdx",
-      "match": "Longevity",
-      "excerpt": "Spermidin ist **wissenschaftlich eines der interessantesten Longevity-Moleküle** — mit biologisch plausiblem Mechanismus, konsistenten Tierdaten und ersten, vorsichtig-positiven H…"
     },
     {
       "fingerprint": "1ab4a5b8b5ad8cf5",
@@ -11511,14 +11495,6 @@
       "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
       "match": "Stress",
       "excerpt": "explanation: \"L-Tyrosin hat gute Evidenz für kognitive Leistung unter Stress (Militärstudien, Kälte, Schlafentzug).\""
-    },
-    {
-      "fingerprint": "f6a77e5119015d4b",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/spermidine.mdx",
-      "match": "longevity",
-      "excerpt": "Spermidine is **scientifically one of the most compelling longevity molecules** — biologically plausible mechanism, consistent animal data, and early cautiously positive human sig…"
     },
     {
       "fingerprint": "f6ab6b9b65377ff8",

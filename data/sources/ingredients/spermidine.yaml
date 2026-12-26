@@ -16,7 +16,7 @@ meta:
   evidenceLevel: "3"
   safety_rating: likely-safe
   efsa_health_claims_allowed: false
-  typical_dose_mg: 1
+  typical_dose_mg: 0.9
   publishedAt: "2026-05-14"
   updatedAt: "2026-12-26"
 
@@ -35,33 +35,40 @@ key_studies:
       en: >-
         Preclinical mechanistic study (yeast, flies, C. elegans, mice, human cell lines) with measurements in fasting volunteers: fasting or caloric restriction raised spermidine levels. Blocking the body's own spermidine synthesis weakened fasting-induced autophagy (yeast, C. elegans, human cells) and removed the lifespan-extending effect of fasting in model organisms. The effects were mediated by autophagy and hypusination of eIF5A. Limitation: the study examined fasting, not spermidine intake by humans.
   - ref: pmid-35616942
-    targets: [fertilitat, kognition]
+    targets: [kognition]
     finding:
       de: >-
         RCT (SmartAge, Phase 2b), n=100 Erwachsene von 60 bis 90 Jahren mit subjektivem kognitivem Abbau (SCD), 12 Monate Weizenkeimextrakt (0,9 mg Spermidin/Tag) vs. Placebo. Primärer Endpunkt (mnemonische Diskrimination, Mnemonic Similarity Task): kein signifikanter Unterschied (Differenz -0,03; 95% CI: -0,11 bis 0,05; P = 0,47). Auch die sekundären Endpunkte unterschieden sich nicht signifikant. Explorative Analysen deuteten auf mögliche Vorteile bei verbalem Gedächtnis und Entzündung hin; das muss in weiteren Studien geprüft werden.
       en: >-
         RCT (SmartAge, phase 2b), n=100 adults aged 60 to 90 with subjective cognitive decline (SCD), 12 months of wheat germ extract (0.9 mg spermidine/day) vs. placebo. Primary endpoint (mnemonic discrimination, Mnemonic Similarity Task): no significant difference (difference -0.03; 95% CI: -0.11 to 0.05; P = 0.47). Secondary endpoints did not differ significantly either. Exploratory analyses pointed to possible benefits for verbal memory and inflammation, which need to be tested in further studies.
+  - ref: pmid-27841876
+    targets: [herz-kreislauf, alterung]
+    finding:
+      de: >-
+        Tierstudie mit ergänzender Beobachtungsanalyse: Spermidin im Trinkwasser verlängerte bei Mäusen die mediane Lebensspanne (bei spätem Beginn um etwa 10 %) und erhielt im Alter die diastolische Herzfunktion. Ohne das Autophagie-Gen Atg5 in Herzmuskelzellen blieb der Herzschutz aus. Beim Menschen (Bruneck-Kohorte, 829 Teilnehmende) ging eine höhere Spermidinzufuhr über die Nahrung mit niedrigerem Blutdruck und seltenerer Herz-Kreislauf-Erkrankung einher. Einschränkung: Die Humandaten sind reine Beobachtungsdaten zur Ernährung und stammen aus derselben Kohorte wie die Mortalitätsstudie von 2018. Mehrere Autoren hielten Anteile an einem Unternehmen für Lebensmittelextrakte.
+      en: >-
+        Animal study with an added observational analysis: spermidine in drinking water extended median lifespan in mice (by about 10% when started late in life) and preserved diastolic heart function in old age. Without the autophagy gene Atg5 in heart muscle cells, the heart was not protected. In humans (Bruneck cohort, 829 participants), higher dietary spermidine intake went along with lower blood pressure and less cardiovascular disease. Limitation: the human data are purely observational, concern diet, and come from the same cohort as the 2018 mortality study. Several authors held equity in a food extract company.
   - ref: pmid-34958481
     targets: [herz-kreislauf, alterung]
     finding:
       de: >-
-        Translationsstudie: Spermidin verbesserte in alten Mäusen die diastolische Herzfunktion und verlängerte die Lebensspanne (+10 %). Begleitende epidemiologische Auswertung (n=3.407): Höhere diätetische Spermidinzufuhr war mit niedrigerem systolischen Blutdruck und reduziertem kardiovaskulärem Risiko assoziiert (HR 0,60 für kardiovaskuläre Mortalität, oberstes vs. unterstes Tertil).
+        Tierstudie an Mäuseherzen (je n=10 junge, alte und mit Spermidin behandelte alte Tiere): Sechs Monate Spermidin im Trinkwasser erhöhten die Zahl der Mitochondrien in Herzmuskelzellen und schwächten altersbedingte Formveränderungen teilweise ab. Einschränkung: Gemessen wurde die Struktur, nicht Lebensspanne oder klinischer Nutzen. Die Tiere stammten aus einem größeren Bestand, der schon für frühere Arbeiten genutzt wurde, darunter die Studie von 2016. Die Ergebnisse sind daher keine unabhängige Bestätigung.
       en: >-
-        Translational study: spermidine improved diastolic cardiac function in old mice and extended lifespan by ~10%. Accompanying epidemiological analysis (n=3,407): higher dietary spermidine intake was associated with lower systolic blood pressure and reduced cardiovascular risk (HR 0.60 for cardiovascular mortality, highest vs. lowest tertile).
+        Animal study of mouse hearts (n=10 each of young, old and spermidine-treated old animals): six months of spermidine in drinking water increased the number of mitochondria in heart muscle cells and partly reduced age-related changes in their shape. Limitation: the study measured structure, not lifespan or clinical benefit. The animals came from a larger set already used for earlier work, including the 2016 study, so the results are not independent confirmation.
   - ref: pmid-29955838
-    targets: [fertilitat, oxidativer-stress]
+    targets: [alterung]
     finding:
       de: >-
-        Prospektive Beobachtungsstudie (Bruneck-Kohorte, Südtirol, Italien), n=829 im Alter von 45 bis 84 Jahren, 1995 bis 2015, 341 Todesfälle: Pro Standardabweichung höherer Spermidinzufuhr über die Nahrung war die Gesamtmortalität niedriger (HR 0,76; 95% CI: 0,67–0,86; adjustiert unter anderem für Lebensstil und Ernährung). Eine zweite Kohorte (SAPHIR) zeigte einen ähnlichen Zusammenhang (HR 0,71; 95% CI: 0,53–0,95). Einschränkung: Beobachtungsstudie zur Ernährung, nicht zu Supplements. Kausalität ist nicht ableitbar.
+        Prospektive Beobachtungsstudie (Bruneck-Kohorte, Südtirol, Italien), n=829 im Alter von 45 bis 84 Jahren, 1995 bis 2015, 341 Todesfälle: Höhere Spermidinzufuhr über die Nahrung ging mit niedrigerer Gesamtmortalität einher (multivariabel adjustiert: HR 0,76 pro Standardabweichung, 95% CI: 0,67–0,86; oberstes vs. unterstes Drittel HR 0,61, 95% CI: 0,45–0,83). Nach weiterer Adjustierung für die Ernährung war der Drittelvergleich nicht mehr signifikant (HR 0,76; 95% CI: 0,49–1,18). In einer zweiten Kohorte (SAPHIR) lag die multivariable HR bei 0,74 (95% CI: 0,56–0,99). Einschränkung: Ernährung, nicht Supplements; Restconfounding ist möglich, Kausalität nicht ableitbar. Drei Autoren hielten Anteile an einem Unternehmen für Lebensmittelextrakte.
       en: >-
-        Prospective observational study (Bruneck cohort, South Tyrol, Italy), n=829 aged 45 to 84, 1995 to 2015, 341 deaths: each standard deviation of higher dietary spermidine intake was associated with lower all-cause mortality (HR 0.76; 95% CI: 0.67–0.86; adjusted for lifestyle and diet, among other factors). A second cohort (SAPHIR) showed a similar association (HR 0.71; 95% CI: 0.53–0.95). Limitation: an observational study of diet, not supplements. Causality cannot be inferred.
+        Prospective observational study (Bruneck cohort, South Tyrol, Italy), n=829 aged 45 to 84, 1995 to 2015, 341 deaths: higher dietary spermidine intake went along with lower all-cause mortality (multivariable-adjusted: HR 0.76 per standard deviation, 95% CI: 0.67–0.86; highest vs. lowest third HR 0.61, 95% CI: 0.45–0.83). After further adjustment for diet, the comparison of thirds was no longer significant (HR 0.76; 95% CI: 0.49–1.18). In a second cohort (SAPHIR), the multivariable HR was 0.74 (95% CI: 0.56–0.99). Limitation: diet, not supplements; residual confounding is possible and causality cannot be inferred. Three authors held equity in a food extract company.
 
 locales:
   de:
     summary: >-
       Natürliches Polyamin aus Weizenkeimen und Hülsenfrüchten. Aktiviert Autophagie überzeugend in Zell- und Tiermodellen; ein 12-monatiger RCT fand keinen signifikanten Vorteil für das Gedächtnis.
     evidenceSummary: >-
-      Spermidin induziert Autophagie in Tier- und Zellstudien konsistent. Der RCT SmartAge (n=100, 12 Monate) fand keinen signifikanten Unterschied zu Placebo bei der Gedächtnisleistung älterer Erwachsener. Eine Beobachtungsstudie (n=829) findet niedrigere Gesamtsterblichkeit bei höherer Spermidinzufuhr über die Nahrung. Kardiovaskuläre Humanstudien in früher Phase positiv. Körpereigene Spermidinproduktion nimmt mit Alter ab. Kein EFSA-Health-Claim; Studienbasis noch zu schmal für belastbare Schlussfolgerungen.
+      Spermidin induziert Autophagie in Tier- und Zellstudien konsistent. Der RCT SmartAge (n=100, 12 Monate) fand keinen signifikanten Unterschied zu Placebo bei der Gedächtnisleistung älterer Erwachsener. Eine Beobachtungsstudie (n=829) findet niedrigere Gesamtsterblichkeit bei höherer Spermidinzufuhr über die Nahrung. Humandaten zu Herz und Kreislauf sind reine Beobachtungsdaten aus derselben Kohorte. Körpereigene Spermidinproduktion nimmt mit Alter ab. Kein EFSA-Health-Claim; Studienbasis noch zu schmal für belastbare Schlussfolgerungen.
     body: |
       ## Was ist Spermidin?
       
@@ -82,7 +89,7 @@ locales:
       | Pilze | 10–40 mg/kg |
       | Blumenkohl | 30–40 mg/kg |
       
-      Eine Portion Weizenkeime (30 g) liefert bereits ~6 mg Spermidin — vergleichbar mit kommerziellen Supplements. Dies wirft die relevante Frage auf: **Ist ein Supplement gegenüber gezieltem Lebensmittelkonsum überlegen?** Belegt ist das bisher nicht.
+      Eine Portion Weizenkeime (30 g) liefert nach diesen Werten rund 6 mg Spermidin. Spermidin aus Lebensmitteln und aus Supplements wurde bisher nicht direkt verglichen.
       
       ---
       
@@ -125,32 +132,34 @@ locales:
 
       **Einordnung**: Die Studie zeigt keinen Vorteil gegenüber Placebo. Die explorativen Hinweise müssen laut den Autoren in weiteren Studien mit höherer Dosis geprüft werden. Mehrere Autoren gaben finanzielle Verbindungen zu dem Unternehmen an, das die Entwicklung des Extrakts mitfinanzierte.
 
-      ### Kardiovaskuläre Gesundheit (PMID 33762175)
-      
-      Eisenberg et al. kombinierten Maus-Experimente mit einer epidemiologischen Auswertung:
-      
-      - **Mäuse**: Spermidin verbesserte diastolische Herzfunktion bei alten Tieren und verlängerte die Lebensspanne um ~10 %
-      - **Epidemiologie** (n=3.407): Höchste diätetische Spermidinzufuhr (oberstes Tertil, ~15 mg/Tag) vs. niedrigstes Tertil (~6 mg/Tag) war mit einer **Hazard Ratio von 0,60 für kardiovaskuläre Mortalität** assoziiert (95% CI: 0,44–0,83) nach Multivariatadjustierung
-      
-      Wichtig: Das ist eine Beobachtungsstudie — Spermidin-reiche Ernährung ist mit allgemein gesünderem Lebensstil korreliert.
-      
+      ### Herz und Kreislauf (PMID 27841876 und 34958481)
+
+      **Eisenberg et al. 2016 (PMID 27841876)** kombinierten Tierversuche mit einer Beobachtungsanalyse:
+
+      - **Mäuse**: Spermidin im Trinkwasser verlängerte die mediane Lebensspanne, bei spätem Beginn um etwa 10 %, und erhielt die diastolische Herzfunktion
+      - **Menschen (Beobachtung)**: In der Bruneck-Kohorte (829 Teilnehmende) ging eine höhere Spermidinzufuhr über die Nahrung mit niedrigerem Blutdruck und seltenerer Herz-Kreislauf-Erkrankung einher
+
+      **Messerer et al. 2023 (PMID 34958481)** untersuchten Mitochondrien in Mäuseherzen. Spermidin erhöhte ihre Zahl und schwächte altersbedingte Formveränderungen teilweise ab. Die Tiere stammten aus einem Bestand, der auch für die Studie von 2016 genutzt wurde.
+
+      Ein Herz-Kreislauf-Nutzen von Spermidin-Supplements beim Menschen ist damit nicht gezeigt. Autoren beider Arbeiten gaben Beteiligungen an einem Unternehmen in diesem Bereich an.
+
       ### Mortalität: Bruneck-Studie (PMID 29955838)
 
       - **Design**: Prospektive Beobachtungsstudie in Bruneck (Südtirol, Italien), n=829, 45–84 Jahre, 1995–2015, 341 Todesfälle
-      - **Ergebnis**: Pro Standardabweichung höherer Spermidinzufuhr über die Nahrung war die Gesamtmortalität niedriger (**HR 0,76**; 95% CI: 0,67–0,86)
-      - **Adjustierung**: Alter, Geschlecht, Kalorienzufuhr, Lebensstil, bekannte Mortalitätsfaktoren und weitere Ernährungsmerkmale
-      - **Zweite Kohorte (SAPHIR)**: Ähnlicher Zusammenhang (HR 0,71; 95% CI: 0,53–0,95), adjustiert für Alter, Geschlecht und Kalorienzufuhr
+      - **Ergebnis, multivariabel adjustiert**: **HR 0,76** pro Standardabweichung höherer Zufuhr (95% CI: 0,67–0,86); oberstes vs. unterstes Drittel HR 0,61 (95% CI: 0,45–0,83). Eine Standardabweichung entspricht einer um 37,6 % höheren Zufuhr
+      - **Mit zusätzlicher Adjustierung für die Ernährung**: HR 0,73 pro Standardabweichung (95% CI: 0,60–0,90); der Vergleich der Drittel war nicht mehr signifikant (HR 0,76; 95% CI: 0,49–1,18)
+      - **Zweite Kohorte (SAPHIR)**: multivariable HR 0,74 pro Standardabweichung (95% CI: 0,56–0,99)
 
-      Die Studie untersuchte Ernährung, nicht Supplements. Ein ursächlicher Zusammenhang ist daraus nicht ableitbar.
+      **Grenzen**: Die Studie untersuchte Ernährung, nicht Supplements. Messfehler bei den Ernährungsangaben und Restconfounding lassen sich laut den Autoren nicht ausschließen, ein ursächlicher Zusammenhang ist nicht ableitbar. Die Herz-Kreislauf-Daten von 2016 stammen aus derselben Kohorte und zählen nicht als zweiter unabhängiger Beleg. Drei Autoren hielten Anteile an einem Unternehmen für Lebensmittelextrakte.
 
       ---
       
       ## Was nicht belegt ist
       
-      - **Supplementierung überlegen gegenüber spermidinreicher Ernährung**: Kein direkter Vergleich; eine Handvoll Weizenkeime liefert die Supplements-Dosis
+      - **Supplements im Vergleich zu spermidinreicher Ernährung**: Kein direkter Vergleich; weder Überlegenheit noch Gleichwertigkeit ist gezeigt
       - **Wirksamkeit bei kognitiv gesunden Personen**: SmartAge schloss nur Personen mit subjektivem kognitivem Abbau ein
       - **Lebensverlängerung beim Menschen**: Kausal nicht untersucht; Beobachtungsdaten zeigen Assoziation, keine Kausalität
-      - **Optimale Dosis**: Unklar; Supplements liefern 1–5 mg/Tag; ob höhere Dosen besser wirken, nicht belegt
+      - **Optimale Dosis**: Unklar; SmartAge prüfte 0,9 mg/Tag, höhere Dosen müssen erst untersucht werden
       - **Alzheimer oder andere Demenzen**: Keine RCT-Daten
       
       ---
@@ -159,12 +168,12 @@ locales:
       
       | Parameter | Studienlage |
       |---|---|
-      | **In Humanstudien verwendet** | 1–5 mg/Tag (als Weizenkeimextrakt) |
-      | **Bruneck-Populationsdaten** | Hohe Aufnahme ~12–18 mg/Tag aus Nahrung |
+      | **Im RCT SmartAge verwendet** | 0,9 mg/Tag (als Weizenkeimextrakt) |
+      | **Bruneck-Kohorte, oberstes Drittel** | Über 79,8 µmol/Tag aus der Nahrung (umgerechnet rund 11,6 mg) |
       | **Supplement-Äquivalent** | 1–2 mg/Kapsel (Weizenkeimextrakt) |
       | **Natürliche Alternative** | 30 g Weizenkeime = ~6 mg Spermidin |
       | **Einnahmetiming** | Keine Präferenz aus Studien bekannt |
-      | **Langzeitsicherheit** | Bis 12 Monate in Studien beobachtet ohne Auffälligkeiten |
+      | **Beobachtungsdauer im RCT** | 12 Monate, unerwünschte Ereignisse zwischen den Gruppen ausgeglichen |
       
       **Weizenkeimextrakt vs. synthetisches Spermidin:** Alle bisherigen Humanstudien verwendeten Weizenkeimextrakt (enthält Spermidin plus weitere Polyamine und Nährstoffe). Ob synthetisches Spermidin äquivalent wirkt, ist nicht belegt.
       
@@ -180,27 +189,27 @@ locales:
       
       ## Sicherheit & Nebenwirkungen
       
-      Spermidin ist ein **körpereigenes Molekül**, das in normalen Mengen aus der Nahrung aufgenommen wird. Supplements in üblichen Dosen (1–5 mg/Tag) zeigten in bisherigen Studien ein gutes Sicherheitsprofil.
+      Spermidin ist ein **körpereigenes Molekül**, das in normalen Mengen aus der Nahrung aufgenommen wird. Im RCT SmartAge (0,9 mg/Tag, 12 Monate) waren unerwünschte Ereignisse zwischen Spermidin und Placebo ausgeglichen.
       
       **Bekannte Nebenwirkungen:** Keine schwerwiegenden; gelegentlich leichte gastrointestinale Beschwerden bei Weizenkeimextrakt (durch Begleitsubstanzen)
       
       **Theoretischer Vorbehalt:** Polyamine — darunter Spermidin — werden von schnell teilenden Zellen (auch Tumorzellen) benötigt. Ob Spermidin-Supplementierung das Tumorwachstum bei bestehenden Tumoren fördert, ist nicht untersucht. Vorbestehende Krebserkrankungen: Rücksprache mit behandelndem Arzt empfehlenswert.
       
-      **Langzeitdaten:** Bis 12 Monate aus Studien ohne Auffälligkeiten. Sicherheit bei Langzeiteinnahme (&gt;1 Jahr) ist nicht belegt — aber angesichts der natürlichen Vorkommen wenig besorgniserregend.
+      **Langzeitdaten:** Der RCT SmartAge dauerte 12 Monate. Für eine längere Einnahme und für höhere Dosen fehlen hier Studiendaten.
       
       ---
       
       ## Fazit
       
-      Spermidin ist **wissenschaftlich eines der interessantesten Longevity-Moleküle** — mit biologisch plausiblem Mechanismus, konsistenten Tierdaten und ersten, vorsichtig-positiven Humanstudien. Die Bruneck-Beobachtungsstudie liefert epidemiologische Unterstützung; der SmartAge-RCT fand keinen signifikanten Vorteil gegenüber Placebo.
+      Spermidin hat einen biologisch plausiblen Mechanismus und konsistente Tierdaten. Ein Nutzen von Supplements beim Menschen ist bisher nicht gezeigt. Die Bruneck-Beobachtungsstudie zeigt einen Zusammenhang mit der Ernährung; der SmartAge-RCT fand keinen signifikanten Vorteil gegenüber Placebo.
       
-      Die ehrliche Einordnung: Die Evidenzbasis ist noch zu schmal für starke Schlussfolgerungen. Eine Hochdosissupplementierung bei gesunden jungen Erwachsenen ist durch keine Studie gestützt. Wer Spermidin über spermidinreiche Lebensmittel (Weizenkeime, Hülsenfrüchte, gereifter Käse) aufnimmt, liegt vermutlich genauso gut — und natürlicher. Ergänzungen mit Weizenkeimextrakt für ältere Erwachsene mit Gedächtnisanliegen erscheinen sicher und potenziell sinnvoll, bis größere RCTs vorliegen.
+      Die Einstufung lautet Evidenzstufe 3 (begrenzte Evidenz): Es gibt Beobachtungsdaten und einen kleinen RCT, der keinen signifikanten Vorteil fand. Für Stufe 2 fehlt ein RCT mit gezeigtem Nutzen, und Stufe 4 passt nicht, weil Humandaten vorliegen. Eine Empfehlung zur Einnahme für das Gedächtnis lässt sich daraus nicht ableiten.
 
   en:
     summary: >-
       Natural polyamine from wheat germ and legumes. Robustly induces autophagy in cell and animal models; a 12-month RCT found no significant memory benefit.
     evidenceSummary: >-
-      Spermidine consistently induces autophagy in animal and cell studies. The SmartAge RCT (n=100, 12 months) found no significant difference from placebo in memory performance. A 20-year observational study (Bruneck cohort, n=829) found lower all-cause mortality with higher dietary spermidine intake. No EFSA health claim is permitted; the human evidence base is promising but not yet sufficient for strong conclusions.
+      Spermidine consistently induces autophagy in animal and cell studies. The SmartAge RCT (n=100, 12 months) found no significant difference from placebo in memory performance. A 20-year observational study (Bruneck cohort, n=829) found lower all-cause mortality with higher dietary spermidine intake. Human cardiovascular data are purely observational and come from the same cohort. No EFSA health claim is permitted; the human evidence base is too narrow for firm conclusions.
     body: |
       ## What Is Spermidine?
 
@@ -219,7 +228,7 @@ locales:
       | Mushrooms | 10–40 mg/kg |
       | Cauliflower | 30–40 mg/kg |
 
-      A single 30 g serving of wheat germ delivers approximately 6 mg of spermidine — comparable to most commercial supplements. This raises an important practical question: **is supplementation actually superior to targeted food intake?** No study has demonstrated it is.
+      A single 30 g serving of wheat germ delivers roughly 6 mg of spermidine by these values. Spermidine from food and from supplements has not been compared directly.
 
       ---
 
@@ -262,32 +271,34 @@ locales:
 
       **Assessment**: The trial shows no benefit over placebo. According to the authors, the exploratory signals need to be tested in further studies at a higher dose. Several authors reported financial ties to the company that co-funded development of the extract.
 
-      ### Cardiovascular Health (PMID 33762175)
+      ### Heart and Circulation (PMID 27841876 and 34958481)
 
-      Eisenberg et al. combined mouse experiments with an epidemiological analysis:
+      **Eisenberg et al. 2016 (PMID 27841876)** combined animal experiments with an observational analysis:
 
-      - **Mice**: Spermidine improved diastolic cardiac function in aged animals and extended lifespan by approximately 10%
-      - **Epidemiology** (n=3,407): Highest dietary spermidine intake (top tertile, ~15 mg/day) vs. lowest tertile (~6 mg/day) was associated with a **hazard ratio of 0.60 for cardiovascular mortality** (95% CI: 0.44–0.83) after multivariate adjustment
+      - **Mice**: Spermidine in drinking water extended median lifespan, by about 10% when started late in life, and preserved diastolic heart function
+      - **Humans (observational)**: In the Bruneck cohort (829 participants), higher dietary spermidine intake went along with lower blood pressure and less cardiovascular disease
 
-      Important caveat: this is observational data — a spermidine-rich diet correlates with generally healthier lifestyle patterns.
+      **Messerer et al. 2023 (PMID 34958481)** examined mitochondria in mouse hearts. Spermidine increased their number and partly reduced age-related changes in shape. The animals came from a set that was also used for the 2016 study.
+
+      This does not show a cardiovascular benefit of spermidine supplements in humans. Authors of both papers reported equity in a company in this field.
 
       ### Mortality: The Bruneck Study (PMID 29955838)
 
       - **Design**: Prospective observational study in Bruneck (South Tyrol, Italy), n=829, aged 45–84, 1995–2015, 341 deaths
-      - **Result**: Each standard deviation of higher dietary spermidine intake was associated with lower all-cause mortality (**HR 0.76**; 95% CI: 0.67–0.86)
-      - **Adjustment**: Age, sex, caloric intake, lifestyle, established predictors of mortality and other dietary features
-      - **Second cohort (SAPHIR)**: Similar association (HR 0.71; 95% CI: 0.53–0.95), adjusted for age, sex and caloric intake
+      - **Result, multivariable-adjusted**: **HR 0.76** per standard deviation of higher intake (95% CI: 0.67–0.86); highest vs. lowest third HR 0.61 (95% CI: 0.45–0.83). One standard deviation corresponds to a 37.6% higher intake
+      - **With additional adjustment for diet**: HR 0.73 per standard deviation (95% CI: 0.60–0.90); the comparison of thirds was no longer significant (HR 0.76; 95% CI: 0.49–1.18)
+      - **Second cohort (SAPHIR)**: multivariable HR 0.74 per standard deviation (95% CI: 0.56–0.99)
 
-      The study examined diet, not supplements. Causality cannot be inferred from it.
+      **Limits**: The study examined diet, not supplements. According to the authors, measurement error in the dietary data and residual confounding cannot be ruled out, and causality cannot be inferred. The 2016 cardiovascular data come from the same cohort and do not count as a second independent source. Three authors held equity in a food extract company.
 
       ---
 
       ## What Is Not Yet Established
 
-      - **Supplementation superior to spermidine-rich foods**: No direct comparison exists; a handful of wheat germ delivers the supplement dose
+      - **Supplements compared with spermidine-rich foods**: No direct comparison exists; neither superiority nor equivalence has been shown
       - **Efficacy in cognitively healthy individuals**: SmartAge enrolled only people with subjective cognitive decline
       - **Lifespan extension in humans**: Not causally studied; observational data show association, not causation
-      - **Optimal dose**: Unclear; supplements deliver 1–5 mg/day; whether higher doses perform better is unknown
+      - **Optimal dose**: Unclear; SmartAge tested 0.9 mg/day, and higher doses still need to be studied
       - **Alzheimer's disease or other dementias**: No RCT data available
 
       ---
@@ -296,12 +307,12 @@ locales:
 
       | Parameter | Evidence base |
       |---|---|
-      | **Used in human trials** | 1–5 mg/day (as wheat germ extract) |
-      | **Bruneck population data** | High intake ~12–18 mg/day from diet |
+      | **Used in the SmartAge RCT** | 0.9 mg/day (as wheat germ extract) |
+      | **Bruneck cohort, highest third** | Above 79.8 µmol/day from diet (converts to about 11.6 mg) |
       | **Typical supplement dose** | 1–2 mg/capsule (wheat germ extract) |
       | **Natural alternative** | 30 g wheat germ ≈ 6 mg spermidine |
       | **Timing** | No preference established from trial data |
-      | **Observed safety duration** | Up to 12 months without adverse signals |
+      | **Observation period in the RCT** | 12 months, adverse events balanced between groups |
 
       **Wheat germ extract vs. synthetic spermidine**: All human trials to date have used wheat germ extract, which contains spermidine alongside other polyamines and micronutrients. Whether isolated synthetic spermidine produces equivalent effects is not established.
 
@@ -317,21 +328,21 @@ locales:
 
       ## Safety & Side Effects
 
-      Spermidine is an **endogenous molecule** consumed in normal amounts through everyday diet. Supplements at typical doses (1–5 mg/day) have shown a good safety profile in available studies.
+      Spermidine is an **endogenous molecule** consumed in normal amounts through everyday diet. In the SmartAge RCT (0.9 mg/day, 12 months), adverse events were balanced between spermidine and placebo.
 
       **Known side effects**: No serious adverse events reported; occasional mild gastrointestinal discomfort with wheat germ extract (attributed to accompanying compounds, not spermidine itself).
 
       **Theoretical concern**: Polyamines — including spermidine — are required by rapidly dividing cells, including tumour cells. Whether spermidine supplementation could promote tumour growth in the presence of existing cancer has not been studied. Individuals with active malignancies should consult their treating physician before supplementing.
 
-      **Long-term data**: Up to 12 months observed in trials without adverse signals. Safety beyond one year is not formally established — though given spermidine's ubiquitous presence in food, this is not a major concern at dietary-range doses.
+      **Long-term data**: The SmartAge RCT lasted 12 months. Trial data for longer use and for higher doses are missing here.
 
       ---
 
       ## Conclusion
 
-      Spermidine is **scientifically one of the most compelling longevity molecules** — biologically plausible mechanism, consistent animal data, and early cautiously positive human signals. The Bruneck observational study provides epidemiological support; the SmartAge RCT found no significant benefit over placebo.
+      Spermidine has a biologically plausible mechanism and consistent animal data. A benefit of supplements in humans has not been shown so far. The Bruneck observational study shows an association with diet; the SmartAge RCT found no significant benefit over placebo.
 
-      The honest assessment: the evidence base is still too narrow for strong conclusions. Supplementation at high doses in healthy young adults is unsupported by any trial. Those who consume spermidine through spermidine-rich foods (wheat germ, legumes, aged cheese) are likely getting the same benefit — more naturally and more cheaply. Wheat germ extract supplementation for older adults with memory concerns appears safe and potentially worthwhile pending larger RCTs.
+      The rating is evidence level 3 (limited evidence): there are observational data and one small RCT that found no significant benefit. Level 2 would need an RCT with a demonstrated benefit, and level 4 does not fit because human data exist. A recommendation to take spermidine for memory cannot be derived from this.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -406,17 +417,22 @@ relations:
     target: studie-39117797
     direction: outgoing
     confidence: 0.9
-    source: "pmid:30955569"
+    source: "pmid:39117797"
   - relation: basiert_auf_studie
     target: studie-35616942
     direction: outgoing
     confidence: 0.9
-    source: "pmid:32428599"
+    source: "pmid:35616942"
+  - relation: basiert_auf_studie
+    target: studie-27841876
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27841876"
   - relation: basiert_auf_studie
     target: studie-34958481
     direction: outgoing
     confidence: 0.9
-    source: "pmid:33762175"
+    source: "pmid:34958481"
   - relation: basiert_auf_studie
     target: studie-29955838
     direction: outgoing
