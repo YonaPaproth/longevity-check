@@ -17,170 +17,188 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-26"
 
 efsa_notes:
   de: >-
-    Keine EFSA Health Claims für Urolithin A. Synthetisches Urolithin A (Mitopure von Amazentis) hat Novel-Food-Zulassung in der EU erhalten (2022). Natürlich aus Granatapfel gewonnenes UA in einer regulatorischen Grauzone.
+    Für Urolithin A ist kein Health Claim in der EU zugelassen. Eine EU-Zulassung als neuartiges Lebensmittel (Novel Food) konnten wir nicht belegen; die frühere Angabe einer Zulassung im Jahr 2022 wurde entfernt. Die Schweizer Behörde BLV stufte Urolithin A am 29.07.2025 als neuartiges, zulassungspflichtiges Lebensmittel ein. In Großbritannien lag der Zulassungsantrag von Amazentis im September 2025 dem Fachausschuss ACNFP zur Bewertung vor. Stand der Prüfung: Dezember 2026.
   en: >-
-    No EFSA health claims approved for urolithin A. Synthetic urolithin A (Mitopure by Amazentis) received Novel Food authorization in the EU (2022). Naturally derived urolithin A from pomegranate remains in regulatory limbo.
+    No health claim is authorised for urolithin A in the EU. We could not confirm an EU novel food authorisation; the earlier statement that one was granted in 2022 has been removed. The Swiss authority FSVO classified urolithin A on 29 July 2025 as a novel food that requires authorisation. In the UK, the application by Amazentis was before the advisory committee ACNFP for assessment in September 2025. Status checked: December 2026.
 
 key_studies:
-  - ref: pmid-27400265
-    targets: [alterung, muskel, verdauung]
+  - ref: pmid-35584623
+    targets: [muskel]
     finding:
       de: >-
-        Nature Medicine: Urolithin A wird im Zusammenhang mit Alterungsforschung diskutierte Lebensspanne in C. elegans um ~45 % und war mit Veränderungen verbundene Muskelkraft in alten Ratten. Erstnachweis der Mitophagie-Induktion.
+        RCT (ATLAS), n=88 untrainierte, übergewichtige Erwachsene von 40 bis 64 Jahren, 4 Monate 500 mg oder 1.000 mg Urolithin A pro Tag vs. Placebo. Primärer Endpunkt (maximale Leistung auf dem Fahrrad): kein signifikanter Unterschied. Sekundär stieg die Kraft der hinteren Oberschenkelmuskulatur gegenüber Placebo (mittleres Drehmoment +12 % bei 500 mg, P = 0,027; +9,8 % bei 1.000 mg, P = 0,029), während sie unter Placebo um 9,8 % sank. Vordere Oberschenkelmuskulatur und Handkraft unterschieden sich nicht signifikant. Peak VO2 und Gehstrecke verbesserten sich bei 1.000 mg nur im Vergleich zum eigenen Ausgangswert (Peak VO2 vs. Placebo: P = 0,058). Finanziert vom Hersteller Amazentis, mehrere Autoren sind dort angestellt.
       en: >-
-        Nature Medicine: Urolithin A extended lifespan in C. elegans by ~45% and improved muscle strength in aged rodents. First demonstration of mitophagy induction by this metabolite.
+        RCT (ATLAS), n=88 untrained, overweight adults aged 40 to 64, 4 months of 500 mg or 1,000 mg urolithin A per day vs. placebo. Primary endpoint (peak power output on a bicycle): no significant difference. Among secondary outcomes, hamstring strength rose compared with placebo (average torque +12% at 500 mg, P = 0.027; +9.8% at 1,000 mg, P = 0.029), while it fell by 9.8% on placebo. Quadriceps and hand-grip strength did not differ significantly. Peak VO2 and walking distance improved at 1,000 mg only against the group's own baseline (peak VO2 vs. placebo: P = 0.058). Funded by the manufacturer Amazentis, which employs several of the authors.
+  - ref: pmid-35050355
+    targets: [muskel]
+    finding:
+      de: >-
+        RCT (ENERGIZE), n=66 Erwachsene von 65 bis 90 Jahren, 4 Monate 1.000 mg Urolithin A pro Tag vs. Placebo. Beide primären Endpunkte ohne signifikanten Unterschied: 6-Minuten-Gehstrecke (+60,8 m vs. +42,5 m) und maximale ATP-Produktion im Handmuskel (+0,07 vs. +0,06 mM/s). Die Muskelausdauer in Hand und Unterschenkel (sekundär) war nach 2 Monaten signifikant besser, nach 4 Monaten nicht mehr. Einschränkung: Die primären Endpunkte wurden nach Studienbeginn geändert, für multiple Tests wurde nicht korrigiert, und der Sponsor Amazentis war an Design, Auswertung und Manuskript beteiligt.
+      en: >-
+        RCT (ENERGIZE), n=66 adults aged 65 to 90, 4 months of 1,000 mg urolithin A per day vs. placebo. Neither primary endpoint differed significantly: 6-minute walk distance (+60.8 m vs. +42.5 m) and maximal ATP production in the hand muscle (+0.07 vs. +0.06 mM/s). Muscle endurance in the hand and lower leg (secondary) was significantly better after 2 months, but no longer after 4 months. Limitation: the primary endpoints were changed after the study began, there was no correction for multiple testing, and the sponsor Amazentis was involved in design, analysis and manuscript.
+  - ref: pmid-42559151
+    targets: [muskel]
+    finding:
+      de: >-
+        Systematische Übersicht mit Meta-Analyse, 5 kleine RCTs, n=236. Gepoolt werden konnte nur die 6-Minuten-Gehstrecke aus zwei Studien (ENERGIZE und ATLAS): +17,03 m gegenüber Placebo (95% CI: -5,33 bis 39,40; P = 0,135), also nicht signifikant und mit niedriger Vertrauenswürdigkeit (GRADE). Ergebnisse zu Kraft, Ausdauer und Biomarkern bewerten die Autoren als explorativ. Die Übersicht wertet die beiden oben genannten Studien erneut aus und ist daher keine unabhängige Bestätigung.
+      en: >-
+        Systematic review with meta-analysis, 5 small RCTs, n=236. Only the 6-minute walk distance from two trials (ENERGIZE and ATLAS) could be pooled: +17.03 m compared with placebo (95% CI: -5.33 to 39.40; P = 0.135), so not significant and with low certainty (GRADE). The authors regard the results for strength, endurance and biomarkers as exploratory. The review re-analyses the two trials listed above and is therefore not independent confirmation.
+  - ref: pmid-42853569
+    targets: [herz-kreislauf, kognition]
+    finding:
+      de: >-
+        RCT, n=50 Erwachsene von 40 bis 64 Jahren mit Adipositas, 4 Wochen 1.000 mg Urolithin A pro Tag vs. Placebo. Primärer Endpunkt (Gefäßfunktion, flussvermittelte Dilatation der Armarterie): kein signifikanter Unterschied (P = 0,33). Die aufgabenbezogene Hirndurchblutungsreaktion war höher, die Leistung in den kognitiven Aufgaben änderte sich nicht signifikant. Einschränkung: kurze Dauer, 7 Personen schieden aus.
+      en: >-
+        RCT, n=50 adults aged 40 to 64 with obesity, 4 weeks of 1,000 mg urolithin A per day vs. placebo. Primary endpoint (vascular function, flow-mediated dilation of the brachial artery): no significant difference (P = 0.33). The task-related blood flow response in the brain was higher, but performance on the cognitive tasks did not change significantly. Limitation: short duration, 7 people dropped out.
+  - ref: pmid-32694802
+    targets: [muskel]
+    finding:
+      de: >-
+        Erste klinische Studie am Menschen, gesunde, wenig aktive ältere Personen, Einzeldosen oder 4 Wochen tägliche Einnahme. Primärer Endpunkt war die Sicherheit, sie wird als günstig beschrieben. 500 mg und 1.000 mg veränderten Acylcarnitine im Blut und die Aktivität mitochondrialer Gene im Muskel (sekundär). Das ist ein molekulares Signal, kein direkter Nachweis von Mitophagie und kein klinischer Nutzen. Mehrere Autoren arbeiten für Amazentis. Geprüft wurde nur das Abstract.
+      en: >-
+        First clinical trial in humans, healthy, sedentary older people, single doses or 4 weeks of daily intake. The primary outcome was safety, which is described as favourable. 500 mg and 1,000 mg changed acylcarnitines in blood and the activity of mitochondrial genes in muscle (secondary). This is a molecular signal, not direct proof of mitophagy and not a clinical benefit. Several authors work for Amazentis. Only the abstract was checked.
+  - ref: pmid-34117375
+    finding:
+      de: >-
+        Randomisierte Crossover-Studie, n=100 gesunde Erwachsene in den USA: 24 Stunden nach einem Glas Granatapfelsaft hatten rund 40 % hohe Urolithin-A-Spiegel (als Glucuronid), 27 % niedrige und 33 % keine nachweisbaren. 500 mg Urolithin A führten zu einer mehr als sechsfach höheren Gesamtexposition als der Saft. Gemessen wurden Blutspiegel, kein gesundheitlicher Nutzen. Finanziert von Amazentis.
+      en: >-
+        Randomised crossover trial, n=100 healthy adults in the US: 24 hours after a glass of pomegranate juice, about 40% had high urolithin A levels (as glucuronide), 27% low and 33% no detectable levels. 500 mg of urolithin A led to more than six times the total exposure of the juice. The study measured blood levels, not health benefits. Funded by Amazentis.
+  - ref: pmid-27400265
+    targets: [alterung, muskel]
+    finding:
+      de: >-
+        Präklinische Studie: Urolithin A löste in Zellen und Tieren Mitophagie aus und verlängerte die Lebensspanne des Fadenwurms C. elegans. In zwei Mausmodellen für altersbedingten Muskelabbau und bei jungen Ratten verbesserte es die körperliche Belastbarkeit. Einschränkung: keine Daten am Menschen. Mehrere Autoren arbeiten für Amazentis. Geprüft wurde nur das Abstract.
+      en: >-
+        Preclinical study: urolithin A induced mitophagy in cells and animals and extended the lifespan of the roundworm C. elegans. It improved exercise capacity in two mouse models of age-related muscle decline and in young rats. Limitation: no human data. Several authors work for Amazentis. Only the abstract was checked.
   - ref: study-urolithin-a-clinicaltrials-2026
     finding:
       de: >-
-        Laufende Studie (ClinicalTrials NCT06274749): Untersucht Effekte von Urolithin-A-Supplementierung auf den Glukosestoffwechsel bei gesunden Erwachsenen ab 55 Jahren. Noch keine Ergebnisse veröffentlicht.
+        Registrierte RCT des US-amerikanischen National Institute on Aging (NCT06274749): 1 g Urolithin A pro Tag oder Placebo über 8 Wochen, geplant mit 180 Personen ab 55 Jahren mit einem BMI ab 27. Untersucht wird der Glukosestoffwechsel. Uns sind noch keine Ergebnisse bekannt.
       en: >-
-        Ongoing trial (NCT06274749): Examining effects of urolithin A supplementation on glucose metabolism in healthy adults age 55+. Results not yet published.
+        Registered RCT by the US National Institute on Aging (NCT06274749): 1 g urolithin A per day or placebo for 8 weeks, planned with 180 people aged 55 or older with a BMI of at least 27. It examines glucose metabolism. We are not aware of any results yet.
 
 locales:
   de:
     summary: >-
-      Urolithin A wird aus Granatapfel-Polyphenolen durch Darmbakterien gebildet und wird beim Menschen im Zusammenhang mit Mitophagie untersucht.
+      Darmbakterien bilden Urolithin A aus Pflanzenstoffen, etwa aus Granatapfel. Kleine Studien zeigen Signale bei der Muskelfunktion, verfehlten aber die primären Leistungsendpunkte.
     evidenceSummary: >-
-      Zwei RCTs (Andreux 2019, Liu 2022) zeigen Verbesserung der Mitochondrienfunktion und Muskelausdauer bei älteren Erwachsenen. Mitophagie-Induktion erstmals beim Menschen durch einen Nahrungsstoff belegt. Noch kleine Studiengruppen.
+      Zwei viermonatige RCTs (Liu 2022, n=66; Singh 2022, n=88) verfehlten ihre primären Leistungsendpunkte. Sekundär zeigten sich Verbesserungen der Muskelausdauer nach zwei Monaten und der Kraft der hinteren Oberschenkelmuskulatur. Muskelproben liefern molekulare Hinweise auf Mitophagie, aber keinen direkten Nachweis. Beide Studien wurden vom Hersteller finanziert.
     body: |
       ## Was ist Urolithin A?
-      
-      Urolithin A ist kein Pflanzenstoff, sondern ein **Darmmikrobiom-Metabolit**. Der Körper produziert es, wenn Darmbakterien **Ellagsäure** (aus Granatäpfeln, Walnüssen, Himbeeren) abbauen.
-      
-      Das macht Urolithin A biologisch einzigartig: Es ist der erste bekannte Nahrungsstoff, dessen Metabolit beim Menschen mit **Mitophagie** in Verbindung gebracht wurde – die selektive Beseitigung alter und beschädigter Mitochondrien, um die Mitochondrien-Qualität zu erhalten.
-      
-      ## Mitophagie: warum sie für gesundes Altern relevant ist
-      
-      Mitochondrien sind die Energiefabriken der Zellen. Mit dem Alter akkumulieren **beschädigte Mitochondrien** – sie produzieren weniger Energie und mehr reaktive Sauerstoffspezies. Mitophagie räumt diese auf und sorgt für Erneuerung.
-      
-      Geschwächte Mitophagie ist mit Muskelschwund, neurobiologischen Problemen und allgemeiner Alterung assoziiert. Urolithin A wird in diesem Zusammenhang als möglicher Auslöser dieses Selbstreinigungsmechanismus untersucht.
-      
-      ## Was sagen die Studien wirklich?
-      
-      ### Belegt
-      - **Mitophagie-Induktion beim Menschen**: Erstmals 2019 durch Muskelbiopsie gezeigt (Andreux et al.)
-      - **Mitochondrien-Biomarker**: Verbesserungen in RCTs (mtDNA/nDNA-Ratio, ATP-Produktion)
-      - **Muskelausdauer**: Signifikante Verbesserung bei älteren Erwachsenen in 4-Monats-RCT
-      
-      ### Noch früh
-      - Langzeiteffekte unklar (längster RCT: 4 Monate)
-      - Wirkung bei jüngeren, gesunden Menschen weniger klar
-      - Kaum Daten zu kognitiven oder kardiovaskulären Endpunkten
-      
+
+      Urolithin A steckt nicht fertig in Lebensmitteln. Es ist ein **Stoffwechselprodukt der Darmflora**: Bestimmte Darmbakterien bilden es aus Ellagitanninen und **Ellagsäure**, die in Granatäpfeln, Beeren und Walnüssen vorkommen.
+
+      Bekannt wurde der Stoff durch Laborstudien zur **Mitophagie**. So heißt der Vorgang, bei dem Zellen beschädigte Mitochondrien abbauen und verwerten.
+
+      ## Warum Mitophagie interessant ist
+
+      Mitochondrien liefern den Zellen Energie. Im Alter arbeiten sie im Muskel oft schlechter, und auch die Mitophagie lässt nach. Beides wird mit nachlassender Muskelfunktion in Verbindung gebracht. Ob sich daran beim Menschen mit Urolithin A etwas spürbar ändern lässt, ist offen.
+
+      ## Was sagen die Studien?
+
+      ### Hinweise aus kleinen Studien
+      - **Muskelkraft**: In einer Studie mit 88 übergewichtigen Erwachsenen mittleren Alters stieg die Kraft der hinteren Oberschenkelmuskulatur nach 4 Monaten gegenüber Placebo (500 mg: +12 %, 1.000 mg: +9,8 %). Vordere Oberschenkelmuskulatur und Handkraft unterschieden sich nicht signifikant (Singh et al. 2022).
+      - **Muskelausdauer**: Bei 66 älteren Erwachsenen war sie nach 2 Monaten besser als unter Placebo, nach 4 Monaten nicht mehr signifikant (Liu et al. 2022).
+      - **Molekulare Signale**: Muskelproben zeigten eine veränderte Aktivität mitochondrialer Gene (Andreux et al. 2019) und mehr Proteine, die an der Mitophagie beteiligt sind (Singh et al. 2022, zum Teil nur an 6 Personen gemessen). Das passt zu einer Aktivierung der Mitophagie, misst sie aber nicht direkt.
+
+      ### Nicht erreicht
+      - **Primäre Endpunkte**: Weder die 6-Minuten-Gehstrecke und die maximale ATP-Produktion (Liu et al. 2022) noch die maximale Leistung auf dem Fahrrad (Singh et al. 2022) waren signifikant besser als unter Placebo.
+      - **Gehstrecke in der Meta-Analyse**: Auch zusammengerechnet ergab sich kein signifikanter Unterschied (+17 m; 95% CI: -5 bis 39 m; Dao et al. 2026).
+      - **Gefäßfunktion**: 4 Wochen mit 1.000 mg brachten bei 50 Erwachsenen mit Adipositas keine signifikante Verbesserung. Auch die Leistung in kognitiven Aufgaben änderte sich nicht signifikant (da Costa Pinaffi-Langley et al. 2026).
+
       ### Nicht belegt
-      - Lebensverlängerung beim Menschen
-      
-      ## Das Darmmikrobiom-Problem
-      
-      Nur etwa **30–40 % der Menschen** besitzen die richtigen Darmbakterien (*Gordonibacter urolithinfaciens*, *Ellagibacter isourolithinifaciens*), um Ellagsäure effizient zu Urolithin A umzuwandeln. Granatapfelsaft allein reicht für den Rest der Menschen nicht – daher ist ein direktes Supplement hier sinnvoller als bei vielen anderen Stoffen.
-      
+      - Ein längeres Leben beim Menschen. Die Daten zur Lebensspanne stammen vom Fadenwurm C. elegans.
+      - Schutz vor Stürzen, Gebrechlichkeit oder altersbedingten Leiden
+      - Wirkungen über 4 Monate hinaus
+
+      ## Einschränkungen der Studien
+
+      Die Studien sind klein und kurz. Die positiven Ergebnisse stammen aus sekundären Endpunkten. Ein signifikanter Laborwert oder Krafttest bedeutet noch keinen spürbaren Nutzen im Alltag. Beide viermonatigen Studien finanzierte Amazentis, der Hersteller von Mitopure, und mehrere Autoren arbeiten dort. Größere, unabhängige Studien fehlen.
+
+      ## Warum Granatapfel nicht allen gleich viel Urolithin A liefert
+
+      In einer US-Studie mit 100 gesunden Erwachsenen hatten nach einem Glas Granatapfelsaft nur rund **40 %** hohe Urolithin-A-Spiegel. 27 % bildeten wenig, 33 % keine nachweisbaren Mengen. Ein Supplement umgeht diesen Unterschied und führt zu höheren Blutspiegeln (Singh et al. 2022, Crossover-Studie). Ob daraus ein größerer gesundheitlicher Nutzen folgt, wurde nicht untersucht.
+
+      ## Dosierung in den Studien
+
+      Verwendet wurden **500 mg oder 1.000 mg pro Tag** über 4 Wochen bis 4 Monate. Welche Dosis besser ist, lässt sich nicht sagen. Das ist eine Beschreibung der Studien, keine Einnahmeempfehlung.
+
       ## Ist Urolithin A sicher?
-      
-      Beide RCTs berichten keine ernsthaften Nebenwirkungen. Als **wahrscheinlich sicher** einzustufen bei 500–1.000 mg/Tag. Synthethisches Urolithin A (Marke Mitopure) hat in der EU Novel-Food-Zulassung – ein Qualitätsindikator für die regulatorische Prüfung.
+
+      Wir stufen Urolithin A bei 500 bis 1.000 mg pro Tag über bis zu 4 Monate als **wahrscheinlich sicher** ein. In der Studie mit älteren Erwachsenen gab es keine schwerwiegenden unerwünschten Ereignisse, und die Häufigkeit unerwünschter Ereignisse war ähnlich wie unter Placebo (Liu et al. 2022). Auch in der zweiten Studie wurde es gut vertragen (Singh et al. 2022). Für seltene Nebenwirkungen und eine längere Einnahme reichen die Daten nicht aus.
+
+      **Vorsicht** ist geboten in Schwangerschaft und Stillzeit, bei Autoimmunerkrankungen und bei Einnahme von Immunsuppressiva. Dafür liegen uns keine ausreichenden Daten vor. Dass keine Wechselwirkungen bekannt sind, heißt nicht, dass es keine gibt.
+
+      ## Rechtlicher Status
+
+      In der EU ist kein Health Claim für Urolithin A zugelassen. Eine Zulassung als neuartiges Lebensmittel (Novel Food) in der EU konnten wir nicht belegen. Die Schweizer Behörde BLV stufte den Stoff 2025 als neuartig und zulassungspflichtig ein.
+
+      ## Fazit
+
+      Urolithin A ist biologisch interessant, der Nutzen für Menschen ist aber nicht gesichert. Kleine, vom Hersteller finanzierte Studien zeigen einzelne Verbesserungen bei Muskelkraft und Muskelausdauer, verfehlten aber ihre primären Endpunkte.
 
   en:
     summary: >-
-      Urolithin A is a gut microbiome metabolite from pomegranate polyphenols, emerging in aging research as a mitophagy inducer.
+      Gut bacteria make urolithin A from plant compounds such as those in pomegranate. Small trials show some signals for muscle function, but the primary performance endpoints were not met.
     evidenceSummary: >-
-      Two RCTs (Andreux 2019, Liu 2022) show improvements in mitochondrial function and muscle endurance in older adults. Mitophagy induction first demonstrated in humans via dietary compound. Study populations remain small.
+      Two four-month RCTs (Liu 2022, n=66; Singh 2022, n=88) missed their primary performance endpoints. Secondary outcomes showed better muscle endurance after two months and better hamstring strength. Muscle samples give molecular hints of mitophagy but no direct proof. Both trials were funded by the manufacturer.
     body: |
       ## What Is Urolithin A?
 
-      Urolithin A is not a plant compound but a **gut microbiome metabolite**—a molecule your body produces when gut bacteria break down **ellagic acid** (found in pomegranates, walnuts, raspberries). This makes urolithin A biologically unique: it is the first known dietary-derived metabolite linked to **mitophagy** in humans—the selective removal of damaged mitochondria to maintain healthy energy-producing cellular powerhouses.
+      Urolithin A is not present ready-made in food. It is a **metabolite of the gut microbiome**: certain gut bacteria make it from ellagitannins and **ellagic acid**, which are found in pomegranates, berries and walnuts.
 
-      ## Mitophagy: Why It Matters for Healthy Aging
+      The compound became known through laboratory studies on **mitophagy**, the process by which cells break down and recycle damaged mitochondria.
 
-      Mitochondria are the cellular engines that generate ATP (energy) and regulate cell death and survival. With age, **damaged mitochondria accumulate**—producing less energy and generating excess reactive oxygen species (ROS). Mitophagy is a cellular "quality control" mechanism that removes these worn-out organelles and replaces them with fresh, functional ones.
+      ## Why Mitophagy Is of Interest
 
-      Declining mitophagy is linked to muscle wasting, neurological degeneration, metabolic dysfunction, and accelerated aging across tissues. Urolithin A is being investigated as a potential trigger for this renewal process, making it a focus of serious longevity research.
+      Mitochondria supply cells with energy. In older age they often work less well in muscle, and mitophagy declines too. Both are linked to declining muscle function. Whether urolithin A can change this in people in a way they notice is an open question.
 
-      ## What the Science Actually Shows
+      ## What Do the Studies Show?
 
-      **Evidence Level: 2/5**—Early-stage human trials with mechanistic support, but limited long-term data.
+      ### Signals From Small Trials
+      - **Muscle strength**: In a trial of 88 overweight middle-aged adults, hamstring strength rose after 4 months compared with placebo (500 mg: +12%, 1,000 mg: +9.8%). Quadriceps and hand-grip strength did not differ significantly (Singh et al. 2022).
+      - **Muscle endurance**: In 66 older adults it was better than placebo after 2 months, but no longer significantly so after 4 months (Liu et al. 2022).
+      - **Molecular signals**: Muscle samples showed changed activity of mitochondrial genes (Andreux et al. 2019) and more proteins involved in mitophagy (Singh et al. 2022, partly measured in only 6 people). This fits an activation of mitophagy but does not measure it directly.
 
-      ### Proven
-      - **Mitophagy induction in humans**: First demonstrated in 2019 via muscle biopsy (Andreux et al.). This is significant—most "anti-aging" compounds show effects only in cell cultures or animal models. Urolithin A crossed this barrier into human muscle tissue.
-      - **Mitochondrial biomarkers improve**: In RCTs, markers like mtDNA/nDNA ratio and ATP synthetic capacity increased significantly at 500 mg daily.
-      - **Muscle endurance improves**: A 4-month RCT (n=66, older adults) showed statistically significant gains in muscle power and stamina versus placebo.
-      - **Well tolerated**: No serious adverse events reported in published trials at 500–1,000 mg daily.
-
-      ### Still Early
-      - **Lifespan extension**: No human lifespan data yet. The ~45% lifespan extension in C. elegans is compelling but does not directly translate to humans.
-      - **Cognitive and cardiovascular endpoints**: Minimal data. The longest completed RCT ran only 4 months—insufficient to assess brain aging or heart disease prevention.
-      - **Younger, healthy populations**: Most studies recruited adults 55+ with existing metabolic risk. Effects in younger, healthy people remain unclear.
-      - **Individual variation**: ~40% of people lack efficient gut bacteria to convert ellagic acid. Supplementing bypasses this, but optimal dosing for different microbiota profiles is unknown.
+      ### Not Achieved
+      - **Primary endpoints**: Neither the 6-minute walk distance and maximal ATP production (Liu et al. 2022) nor peak power output on a bicycle (Singh et al. 2022) was significantly better than with placebo.
+      - **Walking distance in the meta-analysis**: Pooling the trials did not show a significant difference either (+17 m; 95% CI: -5 to 39 m; Dao et al. 2026).
+      - **Vascular function**: 4 weeks of 1,000 mg brought no significant improvement in 50 adults with obesity. Performance on cognitive tasks did not change significantly either (da Costa Pinaffi-Langley et al. 2026).
 
       ### Not Proven
-      - Extends human lifespan or healthspan
-      - Prevents age-related disease in humans
-      - Benefits younger, healthy people
+      - A longer life in humans. The lifespan data come from the roundworm C. elegans.
+      - Protection against falls, frailty or age-related conditions
+      - Effects beyond 4 months
 
-      ## The Gut Microbiome Problem: Why Direct Supplementation Matters
+      ## Limitations of the Studies
 
-      Here's the catch: eating pomegranates doesn't guarantee you'll produce urolithin A. Only **30–40% of humans** possess the specific bacteria (*Gordonibacter urolithinfaciens*, *Ellagibacter isourolithinifaciens*) needed to convert ellagic acid efficiently. The other 60% simply excrete it unused.
+      The trials are small and short. The positive results come from secondary outcomes. A significant lab value or strength test does not yet mean a noticeable benefit in daily life. Both four-month trials were funded by Amazentis, the maker of Mitopure, and several authors work there. Larger, independent trials are missing.
 
-      This is why urolithin A supplementation is one of the rare cases where the isolated compound outperforms the whole-food source. Synthetic urolithin A (Mitopure, by Amazentis) bypasses the microbiome lottery entirely, delivering consistent dosing and reliable effect.
+      ## Why Pomegranate Does Not Give Everyone the Same Amount
 
-      ## Regulatory Status in Europe
+      In a US study of 100 healthy adults, only about **40%** had high urolithin A levels after a glass of pomegranate juice. 27% made little and 33% made no detectable amount. A supplement bypasses this difference and leads to higher blood levels (Singh et al. 2022, crossover trial). Whether this brings a greater health benefit was not studied.
 
-      Synthetic urolithin A (Mitopure) received **Novel Food authorization from the EU in 2022**—a significant regulatory approval. This means it passed toxicology, bioavailability, and safety scrutiny from European food safety authorities. Naturally derived urolithin A from pomegranate remains in regulatory limbo.
+      ## Doses Used in the Studies
 
-      The EFSA (European Food Safety Authority) has not granted any health claims for urolithin A. No labels can legally claim "supports mitochondrial function" or "promotes healthy aging" in the EU.
+      The trials used **500 mg or 1,000 mg per day** for 4 weeks to 4 months. Which dose is better cannot be said. This describes the studies and is not a recommendation to take it.
 
-      ## Safety Profile
+      ## Is Urolithin A Safe?
 
-      Current trial data shows:
-      - No serious adverse events at 500–1,000 mg daily
-      - Rare mild gastrointestinal effects in some users
-      - No interactions with common medications reported
-      - Likely safe for most healthy adults
+      We rate urolithin A as **likely safe** at 500 to 1,000 mg per day for up to 4 months. In the trial of older adults there were no serious adverse events, and adverse events were about as frequent as with placebo (Liu et al. 2022). It was also well tolerated in the second trial (Singh et al. 2022). The data are not sufficient for rare side effects or longer use.
 
-      **Caution for**: Pregnant or nursing women (no safety data), patients on immunosuppressants (mitophagy involves immune signaling; unknown interaction risk), those with autoimmune disease (insufficient data).
+      **Caution** is advised during pregnancy and breastfeeding, with autoimmune disease and when taking immunosuppressants. We do not have sufficient data for these groups. That no interactions are known does not mean that there are none.
 
-      ## How Mitophagy Signaling Actually Works
+      ## Regulatory Status
 
-      The mechanism matters because it tells us whether urolithin A is just a biomarker tweak or something genuinely fixing cellular damage. Here's the cascade: urolithin A binds to and activates SIRT3 and PINK1, key signaling proteins that mark damaged mitochondria for removal. When PINK1 accumulates on a sick mitochondrion, it recruits Parkin, which ubiquitinates the mitochondrial surface. This tags the organelle for autophagic destruction. Fresh mitochondria are then synthesized (mitochondrial biogenesis) via PGC-1α activation.
-
-      This is not a mysterious "anti-aging signal." It's a real, specific biochemical pathway—one that declines with aging precisely because PINK1 and Parkin signaling weakens. If urolithin A reliably restarts this pathway, it's mechanistically plausible that it could slow age-related mitochondrial decline.
-
-      The problem is proof-of-concept != clinical benefit. Animal models and biopsies show the pathway works. Real-world translation—whether this actually prevents sarcopenia, cognitive decline, or early death—requires evidence we don't have.
-
-      ## Comparison to Other Mitochondrial Supplements
-
-      Urolithin A is not alone in the "mitochondrial health" space. NAD+ precursors (NMN, NR) and CoQ10 also support ATP production. PQQ and CoQ10 claims focus on mitochondrial biogenesis. But urolithin A is unique in its specific mitophagy signal—no other widely available supplement has demonstrated PINK1/Parkin activation in human tissue biopsies.
-
-      That said, mitochondrial dysfunction is multifactorial. A damaged mitochondrion has problems with electron transport, calcium handling, ROS production, and metabolic flexibility. Removing it (mitophagy) is one strategy; improving its function directly (NAD+ restoration, CoQ10) is another. Most aging biologists suspect that combination strategies—exercise, mitochondrial biogenesis support, antioxidant defense, AND selective autophagy—will prove more powerful than any single compound.
-
-      ## Study Limitations Worth Knowing
-
-      The two key RCTs (Andreux 2019, Liu 2022) were small (n=40 and n=66) and short (8 weeks and 4 months). Effect sizes on muscle power were ~15–20% above placebo—meaningful but not transformative. Both studies used older adults with some baseline dysfunction (sedentary, metabolic risk), so younger, healthier people may respond differently or not at all.
-
-      The studies measured *biomarkers* (mtDNA/nDNA, citrate synthase activity) as primary outcomes, not clinical endpoints like fracture risk, fall prevention, or survival. Biomarkers can move without clinical benefit—a well-known translation problem in aging research. Until a 2-year RCT shows reduced fall incidence or improved long-term strength, the clinical significance remains provisional.
-
-      Mitopure (the branded product) was used in most trials, so results may not generalize to cheaper, poorly-characterized pomegranate-derived urolithin A products sold online. Manufacturing consistency and bioavailability vary widely in supplement markets.
-
-      ## Realistic Expectations for Dosing and Timeline
-
-      If you choose to supplement:
-      - **Standard dose**: 500 mg daily (most studied dose)
-      - **Higher dose trials**: Up to 1,000 mg daily (tolerated but not more extensively studied)
-      - **Timeline**: Expect 4–8 weeks before noticing subjective changes; biomarker changes visible on muscle biopsy by 4 weeks
-      - **Best combined with**: Regular resistance training (which also triggers mitophagy and biogenesis—the combination may be synergistic)
-      - **Timing**: No data on optimal timing relative to meals or exercise, though some animal data suggest post-exercise administration may amplify signals
-
-      Cost is notably high—$50–100/month for quality products. For that price, you're betting on early-stage science, not proven disease prevention.
+      No health claim is authorised for urolithin A in the EU. We could not confirm an EU authorisation as a novel food. The Swiss authority FSVO classified the substance in 2025 as novel and subject to authorisation.
 
       ## The Bottom Line
 
-      Urolithin A represents the frontier of aging research—the first food-derived metabolite to trigger mitophagy in human muscle and show measurable improvements in mitochondrial function and muscle performance. The mechanisms are real; the early data are encouraging.
-
-      However, we still lack long-term human trials and proof of disease prevention or lifespan extension. Compounds that extend lifespan in animals often fail in humans. Urolithin A *may* prove different—the early signals are strong—but certainty requires decades of human follow-up.
-
-      **Best suited for**: Older adults (55+) interested in experimental mitochondrial health strategies and willing to wait for clearer evidence. Those already training hard and eating well who want to optimize recovery. Less clear for younger people or those expecting immediate health gains. A genuine scientific prospect, not yet proven longevity intervention.
+      Urolithin A is biologically interesting, but its benefit for people is not established. Small, manufacturer-funded trials show some improvements in muscle strength and muscle endurance, but missed their primary endpoints.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -223,6 +241,36 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-35584623
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:35584623"
+  - relation: basiert_auf_studie
+    target: studie-35050355
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:35050355"
+  - relation: basiert_auf_studie
+    target: studie-42559151
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:42559151"
+  - relation: basiert_auf_studie
+    target: studie-42853569
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:42853569"
+  - relation: basiert_auf_studie
+    target: studie-32694802
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:32694802"
+  - relation: basiert_auf_studie
+    target: studie-34117375
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:34117375"
   - relation: basiert_auf_studie
     target: studie-27400265
     direction: outgoing
