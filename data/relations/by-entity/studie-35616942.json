@@ -3,19 +3,18 @@
   "relations": [
     {
       "relation": "untersucht",
-      "target": "fertilitat",
+      "target": "kognition",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:35616942",
       "evidence_level": "expert_review"
     },
     {
-      "relation": "untersucht",
-      "target": "kognition",
-      "direction": "outgoing",
+      "relation": "basiert_auf_studie",
+      "target": "spermidine",
+      "direction": "incoming",
       "confidence": 0.9,
-      "source": "pmid:35616942",
-      "evidence_level": "expert_review"
+      "source": "pmid:35616942"
     }
   ]
 }

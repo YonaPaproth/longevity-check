@@ -125,28 +125,40 @@
       "target": "studie-39117797",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:30955569"
+      "source": "pmid:39117797",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-35616942",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:32428599"
+      "source": "pmid:35616942",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-27841876",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27841876",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-34958481",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:33762175"
+      "source": "pmid:34958481",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-29955838",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:29955838"
+      "source": "pmid:29955838",
+      "evidence_level": "expert_review"
     }
   ]
 }

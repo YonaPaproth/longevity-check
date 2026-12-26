@@ -1,0 +1,28 @@
+{
+  "entity": "studie-27841876",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "herz-kreislauf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27841876",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "alterung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27841876",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "spermidine",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:27841876"
+    }
+  ]
+}
