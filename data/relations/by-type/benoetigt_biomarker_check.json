@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 144,
+  "count": 143,
   "relations": [
     {
       "subject": "5-htp",
@@ -757,12 +757,6 @@
     },
     {
       "subject": "tmg",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "trehalose",
       "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"

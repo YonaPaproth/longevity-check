@@ -14,127 +14,144 @@ meta:
   evidenceLevel: "3"
   safety_rating: likely-safe
   efsa_health_claims_allowed: false
-  typical_dose_mg: 3000
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-26"
 
 efsa_notes:
   de: >-
-    Keine EFSA Health Claims. Trehalose ist als Lebensmittelzusatz in der EU zugelassen (E 955 in einigen Ländern). Als Supplement regulatorisch unbedenklich.
+    Trehalose ist in der EU seit 2001 als neuartige Lebensmittelzutat zugelassen (Entscheidung 2001/721/EG). Für Trehalose gibt es keine zugelassene gesundheitsbezogene Angabe.
   en: >-
-    No approved EFSA health claims. Trehalose is approved as a food additive in the EU (E 955 in some countries). As a supplement, it is considered safe from a regulatory standpoint.
+    Trehalose has been authorised in the EU as a novel food ingredient since 2001 (Decision 2001/721/EC). There is no authorised health claim for trehalose.
 
 key_studies:
   - ref: pmid-14730359
-    targets: [verdauung]
+    targets: [neuroprotektiv]
     finding:
       de: >-
-        Trehalose induzierte Autophagie und reduzierte Proteinaggregation im Maus-Huntington-Modell signifikant.
+        Tierstudie (transgene Huntington-Mäuse; nur Abstract geprüft): Orale Trehalose verringerte Proteinaggregate, verbesserte die Motorik und verlängerte die Lebensdauer. Die Autoren führen dies auf eine Stabilisierung des veränderten Proteins zurück.
       en: >-
-        Trehalose induced autophagy and significantly reduced protein aggregation in a mouse model of Huntington disease.
+        Animal study (transgenic Huntington mice; abstract only): oral trehalose reduced protein aggregates, improved motor function and extended lifespan. The authors attribute this to stabilisation of the altered protein.
+  - ref: pmid-28202842
+    targets: [blutzucker]
+    finding:
+      de: >-
+        Doppelblinde RCT (n=34, BMI ab 23, 12 Wochen; nur Abstract geprüft): Mit 10 g Trehalose pro Tag sank der 2-Stunden-Glukosewert gegenüber dem eigenen Ausgangswert. Vergleichssubstanz war Zucker. Die Studie stammt vom Hersteller.
+      en: >-
+        Double-blind RCT (n=34, BMI 23 or above, 12 weeks; abstract only): with 10 g of trehalose per day, 2-hour glucose fell against the group's own baseline. The comparator was sugar. The trial came from the manufacturer.
+  - ref: pmid-32646428
+    targets: [blutzucker]
+    finding:
+      de: >-
+        Doppelblinde RCT (n=50 gesunde Erwachsene, 78 Tage): Mit 3,3 g Trehalose pro Tag gab es insgesamt keinen Unterschied zu Zucker beim 2-Stunden-Glukosewert. Nur in einer Untergruppe mit höheren Ausgangswerten lag er niedriger. Die Studie stammt vom Hersteller; alle Teilnehmenden waren dort beschäftigt.
+      en: >-
+        Double-blind RCT (n=50 healthy adults, 78 days): with 3.3 g of trehalose per day, there was no overall difference from sugar in 2-hour glucose. It was lower only in a subgroup with higher baseline values. The trial came from the manufacturer, and all participants were its employees.
+  - ref: pmid-27208415
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Doppelblinde RCT (n=32, 50 bis 77 Jahre, 12 Wochen): Mit 100 g Trehalose pro Tag blieb die Gefäßsteifigkeit gegenüber Maltose unverändert. Die Funktion kleiner Gefäße verbesserte sich nur bei Personen mit stabilem Gewicht.
+      en: >-
+        Double-blind RCT (n=32, aged 50 to 77, 12 weeks): with 100 g of trehalose per day, arterial stiffness did not change compared with maltose. Small-vessel function improved only in people with stable weight.
 
 locales:
   de:
     summary: >-
       Trehalose ist ein natürlicher Zweifachzucker, der in präklinischen Modellen für Autophagie und Alterung untersucht wird. Humanstudien sind bisher rar.
     evidenceSummary: >-
-      Trehalose aktiviert Autophagie über mTOR-unabhängige Wege in Tiermodellen. Humanstudien zu gesundes Altern fehlen. Einige Studien zeigen positive metabolische Effekte bei Menschen.
+      In Zellmodellen aktiviert Trehalose Autophagie, unter anderem über TFEB. Ob übliche orale Mengen dies beim Menschen bewirken, ist nicht gezeigt. Kleine RCTs mit 3,3 bis 100 g pro Tag fanden meist keine Unterschiede zwischen den Gruppen oder nur Effekte in Untergruppen. Studien zu gesundem Altern fehlen.
     body: |
       ## Was ist Trehalose?
       
       Trehalose ist ein natürlicher **Disaccharid** (Zweifachzucker), bestehend aus zwei Glukosemolekülen. Er kommt in Pilzen, Insekten, Pflanzen und Hefe vor – und wird mit Schutzmechanismen in Verbindung gebracht diese bei extremer Hitze, Trockenheit oder Kälte.
       
-      Für gesundes-Alten-Forscher interessant: Trehalose ist einer der wenigen Wirkstoffe, der **Autophagie über einen mTOR-unabhängigen Weg** aktiviert. Autophagie ist der zelluläre Selbstreinigungsprozess, bei dem beschädigte Proteine und Organellen abgebaut werden – zentral für gesundes Altern.
+      Für die Altersforschung interessant: In Zellmodellen aktiviert Trehalose **Autophagie**, unter anderem über den Regulator TFEB ([Rusmini et al. 2019](https://doi.org/10.1080/15548627.2018.1535292), nur Abstract geprüft). Autophagie ist der zelluläre Selbstreinigungsprozess, bei dem beschädigte Proteine und Organellen abgebaut werden. Ob übliche orale Mengen dies beim Menschen bewirken, ist nicht gezeigt.
       
       ## Was sagen die Studien wirklich?
       
-      ### Das Positive
-      - Aktiviert Autophagie in Zellkulturen und Tiermodellen konsistent
-      - Kann Proteinfaltung beeinflussen und Aggregation reduzieren (relevant in neurobiologischen Kontexten)
-      - Erste Humanstudien zeigen positive metabolische Effekte
-      - Synergieeffekte mit Intervallfasten möglich
-      
-      ### Das Problem
-      - Sehr wenige Humanstudien, keine gesundes-Alten-RCTs
-      - Hohe Dosen nötig (3–10 g/Tag), was als Supplement teuer wird
+      ### Zell- und Tierversuche
+      - Zellmodelle: Trehalose aktiviert Autophagie, unter anderem über TFEB
+      - Huntington-Mäuse: Orale Trehalose verringerte Proteinaggregate, verbesserte die Motorik und verlängerte die Lebensdauer (Tanaka et al. 2004, PMID: 14730359). Die Autoren führen dies auf eine Stabilisierung des veränderten Proteins zurück
+
+      ### Humanstudien
+      Drei kleine RCTs über rund 12 Wochen liegen vor:
+      - Mit 10 g pro Tag (n=34) sank der 2-Stunden-Glukosewert gegenüber dem eigenen Ausgangswert (PMID: 28202842)
+      - Mit 3,3 g pro Tag (n=50) gab es insgesamt keinen Unterschied zu Zucker (PMID: 32646428)
+      - Mit 100 g pro Tag (n=32) blieb die Gefäßsteifigkeit unverändert; die Funktion kleiner Gefäße verbesserte sich nur bei Personen mit stabilem Gewicht (PMID: 27208415)
+
+      Zwei der drei Studien stammen vom Hersteller.
+
+      ### Einschränkungen
+      - Sehr wenige Humanstudien, keine RCTs zu gesundem Altern
+      - Eine wirksame Dosis ist nicht belegt; in Studien wurden 3,3 bis 100 g pro Tag eingesetzt
       - Kalorisch (Zucker!) – relevant bei metabolischen Erkrankungen
       - Manche Studien in vitro, Übertragbarkeit fraglich
       
-      > **Fazit:** Trehalose ist ein nischenartiger, aber wissenschaftlich interessanter gesundes-Alten-Kandidat. Für Healthy-Aging-Enthusiasten mit Interesse an Autophagie-Optimierung spannend – aber noch zu früh für klare Empfehlungen.
+      > **Fazit:** Trehalose ist für die Forschung interessant, vor allem wegen Befunden aus Zell- und Tierversuchen. Beim Menschen zeigten kleine Studien meist keine Unterschiede oder nur Effekte in Untergruppen. Für eine Empfehlung reicht das nicht.
       
       ## Ist Trehalose sicher?
       
-      Als Lebensmittelbestandteil seit Jahrtausenden sicher. In der EU als Lebensmittelzusatz zugelassen. Bei hohen Dosen kalorische Last beachten.
+      Menschen mit dem seltenen Trehalase-Mangel können Trehalose schlecht spalten und Blähungen oder Durchfall bekommen ([Arola et al. 1999](https://doi.org/10.1080/003655299750025372), nur Abstract geprüft). Trehalose liefert Glukose; wer den Blutzucker im Blick behalten muss, sollte das berücksichtigen. Bei hohen Dosen kalorische Last beachten.
+
+      In der EU ist Trehalose seit 2001 als neuartige Lebensmittelzutat zugelassen ([Entscheidung 2001/721/EG](https://eur-lex.europa.eu/eli/dec/2001/721/oj/deu)). Eine zugelassene gesundheitsbezogene Angabe gibt es nicht.
 
   en:
     summary: >-
-      Trehalose is a natural disaccharide investigated for autophagy activation in animal models. Human evidence is limited, but early data suggest metabolic benefits.
+      Trehalose is a natural disaccharide studied for autophagy in cell and animal models. Human trials are few and small, with mostly null or subgroup-only results.
     evidenceSummary: >-
-      Trehalose activates autophagy via mTOR-independent pathways in animal models. Human aging studies are lacking. Some data show positive metabolic effects in humans, though well-designed RCTs are needed.
+      In cell models, trehalose activates autophagy, among other routes through TFEB. Whether usual oral amounts do this in people has not been shown. Small RCTs using 3.3 to 100 g per day mostly found no between-group difference or effects only in subgroups. Trials on healthy ageing are missing.
     body: |
       ## What Is Trehalose?
 
       Trehalose is a natural **disaccharide** (two-part sugar) composed of two glucose molecules. Found in mushrooms, insects, plants, and yeast, it is associated with protective mechanisms in these organisms when exposed to extreme heat, drought, or cold stress. In nature, trehalose acts as a molecular "emergency buffer," stabilizing proteins and membranes to help cells survive harsh conditions.
 
-      For longevity researchers, trehalose's key appeal is that it is **one of the few substances that activates autophagy via an mTOR-independent pathway**. To understand why this matters, a brief detour into cell biology is helpful.
+      For research on ageing, trehalose is of interest because it activates **autophagy** in cell models, among other routes through the regulator TFEB ([Rusmini et al. 2019](https://doi.org/10.1080/15548627.2018.1535292), abstract only). Whether usual oral amounts do this in people has not been shown.
 
       Autophagy—literally "self-eating"—is a fundamental cellular housekeeping process. Within the cell, lysosomes (cellular compartments filled with digestive enzymes) engulf and break down damaged, misfolded, or obsolete proteins and organelles. This constant recycling is essential for cellular health: it clears protein aggregates implicated in Alzheimer's and Parkinson's disease, removes dysfunctional mitochondria, and allows cells to redirect resources toward repair and maintenance. Aging is associated with a decline in autophagic efficiency; reactivating autophagy is a central goal of longevity research.
 
-      The key insight: most well-known autophagy activators—rapamycin, metformin, caloric restriction, intermittent fasting—work by inhibiting mTOR (mechanistic target of rapamycin), a master growth regulator. When mTOR is suppressed, cells "interpret" this as resource scarcity and upregulate autophagy. Trehalose is unusual because it activates autophagy independently of mTOR, suggesting a distinct cellular trigger. This potential synergy with mTOR inhibitors is theoretically compelling.
-
       ## What Does the Research Actually Show?
 
-      ### The Promising Evidence
+      ### Cell and Animal Studies
 
-      Animal studies consistently demonstrate that trehalose activates autophagy in cultured cells and in living organisms. In a landmark 2004 study, researchers led by Masatoshi Tanaka administered trehalose to transgenic mice engineered to model Huntington disease—a fatal neurodegenerative disorder characterized by the accumulation of misfolded huntingtin protein. The treated mice showed robust autophagy activation and a marked reduction in protein aggregation, along with improvements in motor function and modest lifespan extension. This finding was significant because Huntington disease has long served as a proving ground for autophagy-activating therapies.
+      In a 2004 study, Motomasa Tanaka and colleagues gave oral trehalose to transgenic mice that model Huntington disease (PMID: 14730359). The mice had fewer protein aggregates, better motor function and a longer lifespan. The authors attributed this to trehalose stabilising the altered protein. This is animal evidence only.
 
-      Cardiac aging is another focus. A 2014 study by Wohlgemuth and colleagues found that trehalose supplementation slowed age-related cardiac dysfunction in rats. The mechanism appeared to involve enhanced autophagy and improved mitochondrial quality control—deteriorating mitochondrial function is a hallmark of cardiac aging. Treated animals showed better cardiac performance on stress tests and improved bioenergetic capacity compared to controls.
+      Animal models, especially in controlled laboratory settings, do not always translate to humans. Mice live two years; humans live eight decades. A protective dose in mice may not be achievable or practical in humans.
 
-      These animal studies suggest trehalose might be useful for aging-related diseases characterized by protein aggregation or mitochondrial decline. However, animal models, especially in controlled laboratory settings, do not always translate to humans. Mice live two years; humans live eight decades. A protective dose in mice may not be achievable or practical in humans.
+      ### Human Trials
 
-      ### The Human Evidence—Thin, But Promising
+      Three small RCTs of about 12 weeks are available:
+      - With 10 g per day (n=34), 2-hour glucose fell against the group's own baseline (PMID: 28202842)
+      - With 3.3 g per day (n=50), there was no overall difference from sugar (PMID: 32646428)
+      - With 100 g per day (n=32), arterial stiffness did not change, and small-vessel function improved only in people with stable weight (PMID: 27208415)
 
-      The human data is sparse. A pilot study found that trehalose supplementation in a small cohort of overweight adults was associated with modest improvements in fasting glucose, glucose tolerance (measured via oral glucose tolerance test), and arterial stiffness—all relevant cardiovascular and metabolic markers. The doses used were around 5–10 g daily for several weeks. These results are encouraging but preliminary: the study was small, lacked a well-matched control group, and did not measure autophagy biomarkers directly (such as LC3-II/LC3-I ratio, a validated marker of autophagic flux).
+      Two of the three trials came from the manufacturer.
 
-      Crucially, no long-term human aging studies exist. We do not know whether trehalose extends human lifespan, delays frailty, or reduces the incidence of age-related disease. We do not have confirmation that the doses used in supplements (typically 2–5 g daily) actually induce autophagy in human tissues, nor do we know whether any autophagy activation translates to meaningful health gains. This is the central gap: the animal-to-human translation remains speculative.
+      Crucially, no long-term human aging studies exist. We do not know whether trehalose extends human lifespan, delays frailty, or reduces the incidence of age-related disease. We do not have confirmation that the doses used in supplements actually induce autophagy in human tissues, nor do we know whether any autophagy activation translates to meaningful health gains. This is the central gap: the animal-to-human translation remains speculative.
 
       ### The Regulatory Picture
 
-      Trehalose is not a novel substance. It has been used as a food ingredient and sweetener for decades, particularly in Japan and increasingly worldwide. The European Food Safety Authority (EFSA) has assessed trehalose and determined that it is safe for general consumption as a food additive (approved as E 955 in some EU countries). However, EFSA has not approved any health claims related to autophagy, aging, or longevity—a reflection of the limited human evidence. As a supplement sold in the EU, trehalose falls into a regulatory gray zone: it is not a pharmaceutical drug and thus is not subject to clinical efficacy standards, but it also cannot legally carry health claims.
+      Trehalose has been authorised in the EU as a novel food ingredient since 2001 ([Decision 2001/721/EC](https://eur-lex.europa.eu/eli/dec/2001/721/oj/eng)). There is no authorised health claim for trehalose, so supplements cannot legally carry one.
 
       ## Safety &amp; Practical Considerations
 
-      **Tolerability:** Trehalose is well-tolerated at typical doses. The main adverse effect is gastrointestinal: at very high intakes (&gt;10 g daily), some individuals experience bloating, gas, or osmotic diarrhea, as trehalose is absorbed slowly in the small intestine. People with galactosemia (a rare genetic disorder) should avoid trehalose, as it is metabolized to galactose.
+      **Tolerability:** Trehalose is well-tolerated at typical doses. The main adverse effect is gastrointestinal: at very high intakes (&gt;10 g daily), some individuals experience bloating, gas, or osmotic diarrhea, as trehalose is absorbed slowly in the small intestine. People with the rare trehalase deficiency digest trehalose poorly and may get bloating or diarrhoea ([Arola et al. 1999](https://doi.org/10.1080/003655299750025372), abstract only). Trehalose is a source of glucose, which matters for people who need to manage their blood glucose.
 
-      **Cost:** Effective doses are high—3–10 g daily depending on the goal. Quality trehalose supplements typically cost €20–30 per month, which over a lifetime represents a non-trivial expense for an unproven intervention.
+      **Dose:** No effective dose has been established; trials used 3.3 to 100 g per day.
 
       **Relative Efficacy:** For autophagy activation, the human evidence for intermittent fasting, caloric restriction, and aerobic exercise is far stronger. These interventions also offer broader health benefits. If your goal is specifically to activate autophagy and you are willing to experiment, trehalose may be worth exploring; but it is not a substitute for these proven strategies.
 
       ## The Verdict
 
-      Trehalose is a niche but legitimate candidate in the longevity toolkit. The mechanistic rationale is sound: mTOR-independent autophagy activation is a theoretically valuable pathway, and animal data are consistent. However, the human evidence remains preliminary, costs are real, and overselling trehalose as an anti-aging supplement would be premature. It is suitable for longevity enthusiasts with an interest in autophagy optimization and tolerance for experimental supplementation, but not a standard recommendation for healthy aging. The field should continue investigating trehalose in rigorous human studies; until then, manage expectations and prioritize proven lifestyle interventions.
+      Trehalose is of scientific interest, mainly because of findings in cell and animal models. In people, small trials mostly found no between-group difference or effects only in subgroups. This is not enough for a recommendation for healthy ageing. Rigorous human studies are needed; until then, manage expectations and prioritize proven lifestyle interventions.
 
 relations:
   - relation: wird_eingesetzt_fuer
     target: blutzucker
     direction: outgoing
     confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: alterung
-    direction: outgoing
-    confidence: 0.7
-  - relation: wirkt_ueber
-    target: mtor-hemmung
-    direction: outgoing
-    confidence: 0.7
   - relation: wirkt_ueber
     target: autophagie
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: hat_regulatorischen_status
     target: efsa-nicht-zugelassen
     direction: outgoing
@@ -144,3 +161,18 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:14730359"
+  - relation: basiert_auf_studie
+    target: studie-28202842
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28202842"
+  - relation: basiert_auf_studie
+    target: studie-32646428
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:32646428"
+  - relation: basiert_auf_studie
+    target: studie-27208415
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27208415"

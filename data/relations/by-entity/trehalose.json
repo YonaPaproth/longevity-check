@@ -9,31 +9,10 @@
       "source": "expert-review"
     },
     {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "alterung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "mtor-hemmung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
       "relation": "wirkt_ueber",
       "target": "autophagie",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
       "source": "expert-review"
     },
     {
@@ -50,6 +29,30 @@
       "confidence": 0.9,
       "source": "pmid:14730359",
       "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-28202842",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:28202842",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-32646428",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:32646428",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-27208415",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27208415",
+      "evidence_level": "human_rct"
     }
   ]
 }
