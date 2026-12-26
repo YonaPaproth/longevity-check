@@ -10,20 +10,6 @@
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "immunsystem",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "stress",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "alterung",
       "direction": "outgoing",
       "confidence": 0.7,
@@ -48,20 +34,6 @@
       "target": "senolytisch",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "telomer-erhaltung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
       "source": "expert-review"
     },
     {
@@ -92,14 +64,14 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:30616998",
-      "evidence_level": "human_rct"
+      "evidence_level": "human_observational"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-39004102",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:32131541",
+      "source": "pmid:39004102",
       "evidence_level": "expert_review"
     },
     {
@@ -109,6 +81,22 @@
       "confidence": 0.9,
       "source": "pmid:28416161",
       "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-38041783",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38041783",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-42218768",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:42218768",
+      "evidence_level": "human_rct"
     }
   ]
 }

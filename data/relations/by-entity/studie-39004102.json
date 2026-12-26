@@ -2,6 +2,13 @@
   "entity": "studie-39004102",
   "relations": [
     {
+      "relation": "basiert_auf_studie",
+      "target": "fisetin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:39004102"
+    },
+    {
       "relation": "untersucht",
       "target": "neuroprotektiv",
       "direction": "outgoing",

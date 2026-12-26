@@ -401,7 +401,8 @@ function enrichRelations(relations: Array<Record<string, unknown>>): Array<Recor
       for (const [studyId, meta] of studyRegistry) {
         const studieKey = `studie-${meta.pmid || studyId.replace('pmid-', '')}`;
         if (studieKey === targetId || studyId === targetId) {
-          if (meta.study_type) {
+          // An explicit level in the YAML wins (e.g. an uncontrolled trial that PubMed types as "Clinical Trial")
+          if (meta.study_type && !rel.evidence_level) {
             enriched.evidence_level = STUDY_TYPE_TO_EVIDENCE[meta.study_type] ?? 'expert_review';
           }
           break;

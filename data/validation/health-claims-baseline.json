@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1488,
-    "high": 640,
+    "total": 1485,
+    "high": 637,
     "medium": 848
   },
   "entries": [
@@ -4273,14 +4273,6 @@
       "excerpt": "Safran ist das getrocknete Narbengewebe von *Crocus sativus*. Als Gewürz ist er extrem teuer; als Supplement wird meist standardisierter Extrakt eingesetzt. In der Forschung geht …"
     },
     {
-      "fingerprint": "571cea195c04728b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/fisetin.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Review: Fisetin schützt Neuronen vor oxidativem Stress und Entzündung in Tiermodellen (inkl. Alzheimer-Mausmodell). Aktiviert Sirtuin-1 und AMPK.\""
-    },
-    {
       "fingerprint": "572c953b31bb55c0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5017,6 +5009,14 @@
       "excerpt": "Qunol verwendet eine patentierte wasserlösliche Formulierung, die laut Hersteller die Absorption von Ubiquinol um das Dreifache gegenüber Standard-CoQ10 verbessert. Als aktive, re…"
     },
     {
+      "fingerprint": "67320599bed37e1f",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/fisetin.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"Review: in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effe…"
+    },
+    {
       "fingerprint": "67cf21ab92e682b1",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5431,6 +5431,14 @@
       "file": "src/content/ingredients/beta-alanin.mdx",
       "match": "erhöht",
       "excerpt": "summary: \"Beta-Alanin erhöht durch höhere Muskelcarnosin-Spiegel die Pufferkapazität bei hochintensiven Belastungen und ist daher eher ein Sportthema als ein Longevity-Tool.\""
+    },
+    {
+      "fingerprint": "71dbc0e832561abd",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/fisetin.mdx",
+      "match": "Stress",
+      "excerpt": "finding: \"Übersichtsarbeit: In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen vor oxidativem Stress und Entzündung. Eine neuere Mausstudie fand kaum Effekt…"
     },
     {
       "fingerprint": "71eae5d05fd9e225",
@@ -5849,14 +5857,6 @@
       "excerpt": "explanation: \"Glutamine can help with gut stress and recovery; evidence for healthy individuals is mixed.\""
     },
     {
-      "fingerprint": "7b0f6d276fe14962",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/fisetin.mdx",
-      "match": "longevity",
-      "excerpt": "In neurodegeneration models, Maher (2020, PMID 32131541) reviewed evidence that fisetin protects neurons from oxidative stress and inflammation, activates Sirtuin-1 and AMPK (cano…"
-    },
-    {
       "fingerprint": "7b7b9e001346f392",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6233,14 +6233,6 @@
       "excerpt": "verdictNote: \"Gute Wahl für Schlaf-Kontexte mit GABA-Fokus, solange man keine streng qualitätsorientierte Evidenz erwartet.\""
     },
     {
-      "fingerprint": "8355a828ac162847",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/fisetin.mdx",
-      "match": "schützt",
-      "excerpt": "finding: \"Review: Fisetin schützt Neuronen vor oxidativem Stress und Entzündung in Tiermodellen (inkl. Alzheimer-Mausmodell). Aktiviert Sirtuin-1 und AMPK.\""
-    },
-    {
       "fingerprint": "83c4bd801f5f5f35",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6551,14 +6543,6 @@
       "file": "src/content/en/ingredients/dl-phenylalanin.mdx",
       "match": "depression",
       "excerpt": "Evidence predominantly dates from the 1970s-80s. Beckmann (1979) showed DLPA as non-inferior to imipramine for depression in a small double-blind trial. For pain relief via enkeph…"
-    },
-    {
-      "fingerprint": "8a98b8220dd23848",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/fisetin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Review: Fisetin protects neurons from oxidative stress and inflammation in animal models (including Alzheimer's models) and activates longevity-associated pathways Sirtu…"
     },
     {
       "fingerprint": "8abcdb588db40965",
@@ -7759,6 +7743,14 @@
       "file": "src/content/en/ingredients/ashwagandha.mdx",
       "match": "cortisol",
       "excerpt": "summary: \"Ashwagandha is an Ayurvedic adaptogen backed by multiple RCTs for stress and cortisol reduction. Sleep and testosterone effects are promising but come from small studies…"
+    },
+    {
+      "fingerprint": "a381884373043a3a",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/fisetin.mdx",
+      "match": "stress",
+      "excerpt": "A review by Maher (2024, PMID 39004102) reports that in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recen…"
     },
     {
       "fingerprint": "a400a831e7af00b6",
@@ -9217,14 +9209,6 @@
       "excerpt": "- **Ergebnis**: Signifikante Reduktion von Angst- (p=0,04) und Depressivitäts-Scores (p=0,02) in der Verum-Gruppe. Schlafqualität signifikant verbessert (p=0,04)"
     },
     {
-      "fingerprint": "c1741a54ef7a9586",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/fisetin.mdx",
-      "match": "stress",
-      "excerpt": "In neurodegeneration models, Maher (2020, PMID 32131541) reviewed evidence that fisetin protects neurons from oxidative stress and inflammation, activates Sirtuin-1 and AMPK (cano…"
-    },
-    {
       "fingerprint": "c20665803ce85425",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10343,14 +10327,6 @@
       "file": "src/content/en/ingredients/tmg.mdx",
       "match": "stress",
       "excerpt": "As an osmolyte, TMG accumulates in cells under stress (heat, dehydration, hyperosmolarity) and helps maintain cell volume and protein stability. This mechanism is robust in cellul…"
-    },
-    {
-      "fingerprint": "dc640a359f4b251d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/fisetin.mdx",
-      "match": "longevity",
-      "excerpt": "finding: \"Review: Fisetin protects neurons from oxidative stress and inflammation in animal models (including Alzheimer's models) and activates longevity-associated pathways Sirtu…"
     },
     {
       "fingerprint": "dc99ddc5d1ce5000",
