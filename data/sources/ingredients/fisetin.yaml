@@ -44,13 +44,6 @@ key_studies:
         RCT (60 Männer mit Adipositas, 44 ausgewertet, vier Gruppen, 12 Wochen): Mit 200 mg Fisetin pro Tag waren Entzündungs- und Insulinwerte niedriger als zu Beginn. Nur etwa 11 Personen pro Gruppe und 27 % Abbrüche; Alterung und seneszente Zellen wurden nicht untersucht.
       en: >-
         RCT (60 men with obesity, 44 analysed, four groups, 12 weeks): with 200 mg of fisetin per day, inflammatory and insulin values were lower than at the start. Only about 11 people per group and 27% dropout; ageing and senescent cells were not studied.
-  - ref: pmid-30616998
-    targets: [alterung, entzuendung]
-    finding:
-      de: >-
-        Offene Pilotstudie ohne Kontrollgruppe (n=14, Lungenfibrose) mit Dasatinib + Quercetin, nicht mit Fisetin: Gehstrecke und Beweglichkeit besserten sich; die Wirkung auf Entzündungsmarker im Blut blieb unklar.
-      en: >-
-        Open-label pilot study without a control group (n=14, pulmonary fibrosis) using dasatinib + quercetin, not fisetin: walking distance and mobility improved; effects on circulating inflammatory markers were inconclusive.
   - ref: pmid-39004102
     targets: [neuroprotektiv, oxidativer-stress, alterung]
     finding:
@@ -148,8 +141,6 @@ locales:
 
       One RCT in men with obesity (PMID 42218768; 44 analysed, 200 mg per day for 12 weeks) found lower inflammatory and insulin values. It did not study ageing or senescent cells.
 
-      Justice et al. (2019, PMID 30616998) gave dasatinib + quercetin, not fisetin, to 14 people with idiopathic pulmonary fibrosis in an open-label pilot without controls. Physical function improved; effects on blood markers were inconclusive. A separate uncontrolled pilot ([Hickson et al. 2019](https://doi.org/10.1016/j.ebiom.2019.08.069), n=9, abstract only) found fewer senescent cells in fat tissue. Neither trial shows an effect of fisetin.
-
       The gap between preclinical and human evidence is worth being explicit about: mice used in fisetin studies receive doses of ~100 mg/kg — far higher than typical human supplement doses — and have a fundamentally different lifespan trajectory and senescence kinetics compared to long-lived humans.
 
       ## Safety Profile
@@ -211,12 +202,6 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:30279143"
-  - relation: basiert_auf_studie
-    target: studie-30616998
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:30616998"
-    evidence_level: human_observational
   - relation: basiert_auf_studie
     target: studie-39004102
     direction: outgoing
