@@ -74,14 +74,14 @@ const homeHref = dict.nav.home;
       </a>
       <!-- Desktop nav -->
       <nav class="hidden md:flex gap-6 text-sm items-center">
-        {navLinks.map(link => (
+        {navLinks.map((link, index) => (
           link.items ? (
-            <div class="relative group">
-              <button class="text-slate-600 hover:text-teal-700 flex items-center gap-1 cursor-pointer">
+            <div class="relative" data-nav-dropdown>
+              <button type="button" aria-expanded="false" aria-controls={`nav-dropdown-${index}`} class="text-slate-600 hover:text-teal-700 flex items-center gap-1 cursor-pointer">
                 {link.label}
                 <svg class="w-3 h-3 opacity-50" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
               </button>
-              <div class="absolute left-0 top-full pt-2 hidden group-hover:block z-50">
+              <div id={`nav-dropdown-${index}`} class="absolute left-0 top-full pt-2 hidden z-50">
                 <div class="bg-white rounded-xl border border-slate-200 shadow-lg p-2 min-w-[220px]">
                   {link.items.map(item => (
                     <a href={item.href} class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-teal-50 hover:text-teal-700 no-underline transition-colors">
@@ -147,6 +147,53 @@ const homeHref = dict.nav.home;
       menu?.classList.toggle('hidden', isOpen);
       iconOpen?.classList.toggle('hidden', !isOpen);
       iconClose?.classList.toggle('hidden', isOpen);
+    });
+
+    // Desktop dropdowns. CSS hover alone never opens them on touch devices or by keyboard.
+    const dropdowns = Array.from(document.querySelectorAll<HTMLElement>('[data-nav-dropdown]')).map(root => {
+      const button = root.querySelector('button')!;
+      const panel = document.getElementById(button.getAttribute('aria-controls')!)!;
+      // A pinned menu was opened by click, tap or key and stays open when the mouse leaves.
+      let pinned = false;
+      const isOpen = () => !panel.classList.contains('hidden');
+      const open = (pin: boolean) => {
+        dropdowns.forEach(other => { if (other.root !== root) other.close(); });
+        pinned = pin;
+        panel.classList.remove('hidden');
+        button.setAttribute('aria-expanded', 'true');
+      };
+      const close = () => {
+        pinned = false;
+        panel.classList.add('hidden');
+        button.setAttribute('aria-expanded', 'false');
+      };
+
+      button.addEventListener('click', () => (pinned ? close() : open(true)));
+      root.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse' && !isOpen()) open(false);
+      });
+      root.addEventListener('pointerleave', event => {
+        if (event.pointerType === 'mouse' && !pinned) close();
+      });
+      root.addEventListener('focusout', event => {
+        if (event.relatedTarget instanceof Node && !root.contains(event.relatedTarget)) close();
+      });
+
+      return { root, button, panel, isOpen, close };
+    });
+
+    document.addEventListener('pointerdown', event => {
+      dropdowns.forEach(({ root, close }) => {
+        if (!root.contains(event.target as Node)) close();
+      });
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      dropdowns.filter(({ isOpen }) => isOpen()).forEach(({ button, panel, close }) => {
+        // Return focus to the button only if it was inside the panel being hidden.
+        if (panel.contains(document.activeElement)) button.focus();
+        close();
+      });
     });
   </script>
 
