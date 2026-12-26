@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1495,
-    "high": 645,
-    "medium": 850
+    "total": 1488,
+    "high": 640,
+    "medium": 848
   },
   "entries": [
     {
@@ -2865,14 +2865,6 @@
       "excerpt": "NAC hat eine solide Grundlage als Glutathion-Vorläufer mit etablierter klinischer Nutzung. Die GlyNAC-Forschung ist der spannendste Ansatz im Longevity-Kontext, aber noch früh und…"
     },
     {
-      "fingerprint": "38eaf2a0d7987614",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/trehalose.mdx",
-      "match": "longevity",
-      "excerpt": "For longevity researchers, trehalose's key appeal is that it is **one of the few substances that activates autophagy via an mTOR-independent pathway**. To understand why this matt…"
-    },
-    {
       "fingerprint": "39c2df4fc5a09967",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4081,14 +4073,6 @@
       "excerpt": "supplementNote: 'Taurin (1–3 g/Tag) ist sicher und gut verträglich. Für Veganer besonders sinnvoll, da über die Nahrung kaum zugeführt.',"
     },
     {
-      "fingerprint": "535ed30b5e59b9c5",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/trehalose.mdx",
-      "match": "anti-aging",
-      "excerpt": "Trehalose is a niche but legitimate candidate in the longevity toolkit. The mechanistic rationale is sound: mTOR-independent autophagy activation is a theoretically valuable pathw…"
-    },
-    {
       "fingerprint": "536edc078832d91a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4905,14 +4889,6 @@
       "excerpt": "- Longevity effects in adequately nourished individuals"
     },
     {
-      "fingerprint": "64d01b7c4681ea3e",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/trehalose.mdx",
-      "match": "stress",
-      "excerpt": "Cardiac aging is another focus. A 2014 study by Wohlgemuth and colleagues found that trehalose supplementation slowed age-related cardiac dysfunction in rats. The mechanism appear…"
-    },
-    {
       "fingerprint": "64edf7cb9234c01e",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5207,22 +5183,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Stimmung",
       "excerpt": "Neu hinzugekommen ist eine **GRADE-bewertete systematische Review und Meta-Analyse von 34 RCTs (2026)**. Das stärkt die Gesamtaussage für Stimmung, Depression und teils Angst deut…"
-    },
-    {
-      "fingerprint": "6be1c83f50428725",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/trehalose.mdx",
-      "match": "longevity",
-      "excerpt": "Trehalose is a niche but legitimate candidate in the longevity toolkit. The mechanistic rationale is sound: mTOR-independent autophagy activation is a theoretically valuable pathw…"
-    },
-    {
-      "fingerprint": "6be1c83f50428725",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/trehalose.mdx",
-      "match": "longevity",
-      "excerpt": "Trehalose is a niche but legitimate candidate in the longevity toolkit. The mechanistic rationale is sound: mTOR-independent autophagy activation is a theoretically valuable pathw…"
     },
     {
       "fingerprint": "6bfd485bd96c0e62",
@@ -6143,14 +6103,6 @@
       "file": "src/content/ingredients/mangan.mdx",
       "match": "Stress",
       "excerpt": "efsa_notes: \"Für Mangan sind in der EU Claims zu Energiestoffwechsel, Bindegewebe, Knochen und Schutz vor oxidativem Stress zugelassen. Diese Claims rechtfertigen keine beliebig h…"
-    },
-    {
-      "fingerprint": "7f9b524136e1cbc6",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/trehalose.mdx",
-      "match": "sicher",
-      "excerpt": "Als Lebensmittelbestandteil seit Jahrtausenden sicher. In der EU als Lebensmittelzusatz zugelassen. Bei hohen Dosen kalorische Last beachten."
     },
     {
       "fingerprint": "7fbfe3199c40532d",
@@ -11599,14 +11551,6 @@
       "file": "src/content/ingredients/betain.mdx",
       "match": "sicher",
       "excerpt": "Betain gilt in üblichen Dosierungen (bis ~6 g/Tag) als **wahrscheinlich sicher** für gesunde Erwachsene. In Studien werden keine schwerwiegenden Nebenwirkungen berichtet; gelegent…"
-    },
-    {
-      "fingerprint": "f6deaab4b9575a8b",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/trehalose.mdx",
-      "match": "neurodegenerative",
-      "excerpt": "Animal studies consistently demonstrate that trehalose activates autophagy in cultured cells and in living organisms. In a landmark 2004 study, researchers led by Masatoshi Tanaka…"
     },
     {
       "fingerprint": "f6e4c44832cd1fa8",
