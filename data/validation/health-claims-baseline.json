@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1482,
-    "high": 635,
+    "total": 1478,
+    "high": 631,
     "medium": 847
   },
   "entries": [
@@ -735,14 +735,6 @@
       "file": "src/content/ingredients/coq10.mdx",
       "match": "Herzinsuffizienz",
       "excerpt": "finding: \"Kohortenstudie (n=236 CHF-Patienten): Niedriger CoQ10-Spiegel war ein unabhängiger Prädiktor für erhöhte Mortalität bei chronischer Herzinsuffizienz. Verstärkt klinische…"
-    },
-    {
-      "fingerprint": "0c1e05e3043dbb0c",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "anti-aging",
-      "excerpt": "This is not a mysterious \"anti-aging signal.\" It's a real, specific biochemical pathway—one that declines with aging precisely because PINK1 and Parkin signaling weakens. If uroli…"
     },
     {
       "fingerprint": "0c7e7c84f1575053",
@@ -4073,14 +4065,6 @@
       "excerpt": "finding: \"Review: Gut-brain axis is bidirectional. Gut bacteria produce serotonin precursors (approximately 90% of body serotonin is produced in the gut), modulate the stress axis…"
     },
     {
-      "fingerprint": "53cbba17ff154785",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "longevity",
-      "excerpt": "**Best suited for**: Older adults (55+) interested in experimental mitochondrial health strategies and willing to wait for clearer evidence. Those already training hard and eating…"
-    },
-    {
       "fingerprint": "53d4a1d6d9b1d251",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4159,14 +4143,6 @@
       "file": "src/content/en/products/jarrow-phosphatidylserine-100.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Phosphatidylserine can support memory, stress response, and attention.\""
-    },
-    {
-      "fingerprint": "55d9a024293271b4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "anti-aging",
-      "excerpt": "- **Mitophagy induction in humans**: First demonstrated in 2019 via muscle biopsy (Andreux et al.). This is significant—most \"anti-aging\" compounds show effects only in cell cultu…"
     },
     {
       "fingerprint": "55ec95c57bfd0c57",
@@ -5785,14 +5761,6 @@
       "excerpt": "evidenceSummary: \"Essential antioxidant function and EFSA-approved claims are well-documented. High-dose supplementation (400+ IU) showed increased prostate cancer risk in SELECT …"
     },
     {
-      "fingerprint": "79ca96e32273a119",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "longevity",
-      "excerpt": "Declining mitophagy is linked to muscle wasting, neurological degeneration, metabolic dysfunction, and accelerated aging across tissues. Urolithin A is being investigated as a pot…"
-    },
-    {
       "fingerprint": "7a2b67158c48ccba",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5911,14 +5879,6 @@
       "file": "src/content/ingredients/folsaeure.mdx",
       "match": "sicher",
       "excerpt": "Bei 200–400 µg/Tag: **wahrscheinlich sicher** für alle. Obere tolerierbare Zufuhrmenge (EFSA): 1.000 µg/Tag synthetische Folsäure (keine Obergrenze für natürliches Folat). Hauptri…"
-    },
-    {
-      "fingerprint": "7cdb404d01ee1d46",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/urolithin-a.mdx",
-      "match": "sicher",
-      "excerpt": "Beide RCTs berichten keine ernsthaften Nebenwirkungen. Als **wahrscheinlich sicher** einzustufen bei 500–1.000 mg/Tag. Synthethisches Urolithin A (Marke Mitopure) hat in der EU No…"
     },
     {
       "fingerprint": "7d070b64f1584ae9",
@@ -11551,6 +11511,14 @@
       "file": "src/content/ingredients/l-tyrosin.mdx",
       "match": "Stress",
       "excerpt": "- **In Studien (kognitiv, akuter Stress):** 100–150 mg/kg Körpergewicht – bei 70 kg also ~7–10 g, was sehr hohe Dosen wären."
+    },
+    {
+      "fingerprint": "f7f41974df6bee32",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/urolithin-a.mdx",
+      "match": "sicher",
+      "excerpt": "Wir stufen Urolithin A bei 500 bis 1.000 mg pro Tag über bis zu 4 Monate als **wahrscheinlich sicher** ein. In der Studie mit älteren Erwachsenen gab es keine schwerwiegenden uner…"
     },
     {
       "fingerprint": "f80eda7c9be1d635",
