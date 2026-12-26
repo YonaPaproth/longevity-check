@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 142,
+  "count": 141,
   "relations": [
     {
       "subject": "5-htp",
@@ -422,12 +422,6 @@
     },
     {
       "subject": "l-theanin",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-tyrosin",
       "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"

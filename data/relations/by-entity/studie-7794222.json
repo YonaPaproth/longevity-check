@@ -2,6 +2,14 @@
   "entity": "studie-7794222",
   "relations": [
     {
+      "relation": "untersucht",
+      "target": "kognition",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:7794222",
+      "evidence_level": "human_rct"
+    },
+    {
       "relation": "basiert_auf_studie",
       "target": "l-tyrosin",
       "direction": "incoming",

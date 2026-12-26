@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1482,
-    "high": 635,
-    "medium": 847
+    "total": 1472,
+    "high": 634,
+    "medium": 838
   },
   "entries": [
     {
@@ -313,6 +313,14 @@
       "excerpt": "- „Verbessert Gedächtnis oder kognitive Funktion\""
     },
     {
+      "fingerprint": "06027f6509c2bc72",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Stress",
+      "excerpt": "In Tierversuchen kann akuter **Stress** Noradrenalin und Dopamin im Gehirn verringern. Die Hypothese lautet, dass zusätzliches Tyrosin die Synthese dann stützt. Die hier genannten…"
+    },
+    {
       "fingerprint": "061a42b70118a13d",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -583,14 +591,6 @@
       "file": "src/content/claims/magnesium-hilft-beim-schlafen.mdx",
       "match": "Schlaf",
       "excerpt": "Magnesium spielt bei Nervenfunktion, Muskelentspannung und allgemeinem Stoffwechsel eine wichtige Rolle. Ob zusätzliche Supplementierung im Alltag vieler Menschen einen klaren Nut…"
-    },
-    {
-      "fingerprint": "0a52f1291bc43541",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "L-Tyrosin is a conditionally essential amino acid synthesized in the body from **L-Phenylalanine**. Although your body can produce L-Tyrosin endogenously, under certain stress con…"
     },
     {
       "fingerprint": "0a66095306daebb1",
@@ -889,6 +889,14 @@
       "excerpt": "Riboflavin appears in various \"longevity supplement\" lists, typically because it supports mitochondrial function. However, there is **no human evidence** that supplementation exte…"
     },
     {
+      "fingerprint": "0efc2f9cefbee82e",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Stress",
+      "excerpt": "summary: \"L-Tyrosin ist eine Vorstufe von Dopamin, Noradrenalin und Adrenalin. Kleine Studien fanden nach hohen Dosen einzelne kognitive Vorteile unter akutem Stress wie Kälte, Lä…"
+    },
+    {
       "fingerprint": "0f0c9efc58ddbb28",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -935,6 +943,14 @@
       "file": "src/content/en/products/life-extension-lithium-1000.mdx",
       "match": "longevity",
       "excerpt": "verdictNote: \"Gentle low-dose option for neuro and longevity enthusiasts.\""
+    },
+    {
+      "fingerprint": "101c5fdd6a998d81",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Longevity",
+      "excerpt": "L-Tyrosin kann nach hohen Dosen einzelne kognitive Einbußen bei akutem Stress abmildern, etwa bei Kälte oder in einer durchwachten Nacht. Das zeigen kleine, kurze Studien, meist m…"
     },
     {
       "fingerprint": "106568f88c7b0589",
@@ -1257,14 +1273,6 @@
       "excerpt": "Luteolin is a flavonoid with genuine mechanistic appeal, particularly for neuroinflammation and mast cell biology. Preclinical evidence is solid. However, clinical evidence in hum…"
     },
     {
-      "fingerprint": "1730798aefb87dcc",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"RCT (military setting): L-Tyrosin attenuated cognitive performance decline under extreme stress conditions (sleep deprivation, physical exertion) in studies.\""
-    },
-    {
       "fingerprint": "1733cc71fd6bc454",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1585,14 +1593,6 @@
       "excerpt": "More recent meta-analyses and systematic reviews suggest tryptophan is less consistently effective than once hoped. A 2009 review by Richard et al. examining the role of tryptopha…"
     },
     {
-      "fingerprint": "1d513a5a2047a780",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "Multiple controlled studies—many involving military personnel or simulated extreme conditions—demonstrate that **L-Tyrosin can attenuate cognitive performance decline under acute …"
-    },
-    {
       "fingerprint": "1da9f26fb6063f98",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -1871,6 +1871,14 @@
       "file": "src/content/en/products/life-extension-bacopa.mdx",
       "match": "stress",
       "excerpt": "1 capsule with breakfast; optionally add a second capsule in the evening during high-stress periods."
+    },
+    {
+      "fingerprint": "23ef3d3a150254ee",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Stress",
+      "excerpt": "evidenceSummary: \"Kleine kontrollierte Studien (8 bis 21 Personen) fanden unter akutem Stress einzelne kognitive Vorteile, meist nach Einzeldosen von 100–150 mg/kg. Ohne Belastung…"
     },
     {
       "fingerprint": "24b3350079a5ec6d",
@@ -2265,6 +2273,14 @@
       "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung und synergistische Effekte mit K…"
     },
     {
+      "fingerprint": "2c18388ed3122475",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Stimmung",
+      "excerpt": "finding: \"RCT mit 21 Kadetten in einem militärischen Gefechtslehrgang: Zehn erhielten fünf Tage lang ein proteinreiches Getränk mit 2 g L-Tyrosin täglich, elf ein kalorisch gleich…"
+    },
+    {
       "fingerprint": "2c2d41f01b363bd1",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2641,14 +2657,6 @@
       "excerpt": "L-citrulline is an interesting supplement with a plausible mechanism and solid short-term study data. For athletes performing high-intensity efforts who want to optimize endurance…"
     },
     {
-      "fingerprint": "34c499959104585b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "- Die stärksten Effekte traten auf, wenn das **Katecholamin-System bereits belastet** war (d. h. unter Stress, wenig Schlaf, hoher kognitiver Last)."
-    },
-    {
       "fingerprint": "34cf72d5bf334a25",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2695,14 +2703,6 @@
       "file": "src/content/en/ingredients/rapamycin.mdx",
       "match": "longevity",
       "excerpt": "Rapamycin is the **scientifically best-supported longevity drug** — but it is a drug, not a supplement. The animal data are uniquely strong, the initial human data encouraging, bu…"
-    },
-    {
-      "fingerprint": "3592caf7fbbca1a8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stimmung",
-      "excerpt": "- Keine robusten Langzeitdaten zu kognitiver Funktion oder Stimmung bei dauerhafter Einnahme."
     },
     {
       "fingerprint": "35bb6894bba0f164",
@@ -2863,6 +2863,14 @@
       "file": "src/content/en/claims/ashwagandha-eliminates-stress.mdx",
       "match": "stress",
       "excerpt": "The core finding — that ashwagandha reduces cortisol and perceived stress during supplementation — is supported by moderate-quality evidence. The marketing language surrounding it…"
+    },
+    {
+      "fingerprint": "3a55ccb27dbde653",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "longevity",
+      "excerpt": "High doses of L-Tyrosin may soften some cognitive losses under acute stress, for example in the cold or during a night without sleep. This comes from small, short studies, mostly …"
     },
     {
       "fingerprint": "3adc7daef9b294fb",
@@ -3105,28 +3113,12 @@
       "excerpt": "'oxidativer-stress': '🔬 Oxidativer Stress',"
     },
     {
-      "fingerprint": "3e8bac7fd0a7143f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "summary: \"L-Tyrosin is an amino acid precursor of dopamine, noradrenaline, and adrenaline. Studies show cognitive benefits under acute stress and sleep deprivation.\""
-    },
-    {
       "fingerprint": "3ea958e1fd53db5a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/products/jarrow-ashwagandha-ksm66-300.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Multiple RCTs confirm stress-reducing effects of KSM-66.\""
-    },
-    {
-      "fingerprint": "3ee5c6c4cd0c201b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Mehrere RCTs belegen unter akutem Stress (Schlafentzug, Kälte, kognitive Belastung) kognitive Vorteile von L-Tyrosin. Im Ruhezustand ohne Stressoren sind die Eff…"
     },
     {
       "fingerprint": "3f0dc12212e249ca",
@@ -3193,14 +3185,6 @@
       "excerpt": "Die Studie von Dolečková et al. (2025) zeigt, dass 120 mg/Tag genauso wirksam sein kann wie höhere Dosen. 240 mg bieten nach aktuellem Stand keinen klar stärkeren Effekt."
     },
     {
-      "fingerprint": "407c4d9e94f2028b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "summary: \"L-Tyrosin ist eine Aminosäure-Vorstufe von Dopamin, Noradrenalin und Adrenalin. In Studien zeigte sie kognitive Vorteile unter akutem Stress und Schlafentzug.\""
-    },
-    {
       "fingerprint": "40a7f11959d7dec8",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3239,14 +3223,6 @@
       "file": "src/content/ingredients/rhodiola.mdx",
       "match": "Cortisol",
       "excerpt": "| Stärke | Akute mentale Erschöpfung | Chronischer Stress, Cortisol |"
-    },
-    {
-      "fingerprint": "4147cc69231672f8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "- Mehrere kontrollierte Studien – viele mit Militärpersonal oder in simulierten Extrembedingungen – zeigen, dass **L-Tyrosin kognitive Leistungsabfälle unter akutem Stress abmilde…"
     },
     {
       "fingerprint": "41a9cce16532a7b5",
@@ -3601,6 +3577,14 @@
       "excerpt": "Bei 4–12 mg/Tag gilt es als **wahrscheinlich sicher**. Möglicherweise orange Verfärbung von Haut oder Stuhl (harmlos). Da fettlöslich, unbedingt mit einer fettreichen Mahlzeit ein…"
     },
     {
+      "fingerprint": "4946b61367d33500",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "L-Tyrosin has attracted supplement interest because dopamine and noradrenaline play a role in **concentration, working memory and the stress response**. The hypothesis: more tyros…"
+    },
+    {
       "fingerprint": "49519522a2204add",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3631,14 +3615,6 @@
       "file": "src/content/ingredients/l-glutamin.mdx",
       "match": "belegt für",
       "excerpt": "summary: \"L-Glutamin ist die häufigste freie Aminosäure im Körper. Stark klinisch belegt für Intensivpatienten; bei Gesunden ist die Evidenz für orale Supplementierung begrenzter.\""
-    },
-    {
-      "fingerprint": "49a5634eb210718a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "**Unter Stress** steigt der Noradrenalin-Verbrauch stark an (Sympathikus-Aktivierung). Wenn die Tyrosin-Verfügbarkeit dabei begrenzend wird, kann zusätzliches L-Tyrosin die Neuros…"
     },
     {
       "fingerprint": "4a3f1d78bd4b8a1c",
@@ -4057,14 +4033,6 @@
       "excerpt": "supplementNote: 'Taurin (1–3 g/Tag) ist sicher und gut verträglich. Für Veganer besonders sinnvoll, da über die Nahrung kaum zugeführt.',"
     },
     {
-      "fingerprint": "536edc078832d91a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "- **In cognitive stress studies:** 100–150 mg/kg body weight—at 70 kg this translates to ~7–10 g, which is very high and impractical for most users"
-    },
-    {
       "fingerprint": "53c47098e120703d",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4409,6 +4377,14 @@
       "excerpt": "finding: \"Sekundäranalyse der FAZST+IDEAL Kohorten (n=2.370 Paare): Weibliche Multivitamin-Einnahme war mit 22% höherer Lebendgeburtenrate assoziiert (aRR=1.22, 95% CI 1.05–1.41).…"
     },
     {
+      "fingerprint": "5a0d386c571f4fb1",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Konzentration",
+      "excerpt": "Als Supplement hat L-Tyrosin Interesse geweckt, weil Dopamin und Noradrenalin für **Konzentration, Arbeitsgedächtnis und Stressreaktion** eine Rolle spielen. Die Hypothese: Mehr T…"
+    },
+    {
       "fingerprint": "5a303831f3204822",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4503,14 +4479,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "wirksam",
       "excerpt": "finding: \"Frühe Meta-Analyse: Safran war Placebo überlegen und in kleinen Studien ähnlich wirksam wie Antidepressiva bei leichter bis moderater Depression.\""
-    },
-    {
-      "fingerprint": "5e3c2abd35882b33",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Controlled test (cold and noise stressors): In studies, L-Tyrosin attenuated stress reactions and performance decline.\""
     },
     {
       "fingerprint": "5ea5cfef55ef1c0f",
@@ -4639,14 +4607,6 @@
       "file": "src/content/en/ingredients/nac.mdx",
       "match": "stress",
       "excerpt": "finding: \"RCT (n=24, older adults): GlyNAC (glycine + NAC) significantly improved glutathione levels, oxidative stress markers, mitochondrial function, and body composition.\""
-    },
-    {
-      "fingerprint": "60fcf2b0da40fb4e",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "Under stress, noradrenaline consumption increases sharply (sympathetic activation). If Tyrosin availability becomes limiting during high catecholamine turnover, additional L-Tyros…"
     },
     {
       "fingerprint": "611972ad528550b8",
@@ -5001,6 +4961,14 @@
       "excerpt": "finding: \"Review: in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effe…"
     },
     {
+      "fingerprint": "676ccb400235a8a6",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "evidenceSummary: \"Small controlled studies (8 to 21 people) found some cognitive benefits under acute stress, mostly after single doses of 100–150 mg/kg. Without a stressor, two s…"
+    },
+    {
       "fingerprint": "67cf21ab92e682b1",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5063,14 +5031,6 @@
       "file": "src/content/research-review/2026-07-18.mdx",
       "match": "Stress",
       "excerpt": "Das Setting ist klar: AMS ist ein bekanntes Problem bei schnellem Aufstieg auf größere Höhen (typischerweise > 2.500 m), ausgelöst durch Hypoxie und Entzündungsreaktionen. Der Que…"
-    },
-    {
-      "fingerprint": "69517de1a30c7e42",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "longevity",
-      "excerpt": "L-Tyrosin is an interesting option for people facing acute, short-term stress who need to maintain cognitive performance—such as during sleep-deprived periods, intensive exam phas…"
     },
     {
       "fingerprint": "695498ef1fe7f40a",
@@ -5633,14 +5593,6 @@
       "excerpt": "Die Tabletten enthalten getrocknetes Kelp-Pulver, das pro Portion 325 mcg Jod liefert. Ideal für Personen, die wenig Meeresfrüchte essen, aber natürliche Quellen bevorzugen."
     },
     {
-      "fingerprint": "75e94e54398fc116",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "L-Tyrosin ist ein interessantes Supplement für Menschen, die unter akutem, kurzfristigem Stress kognitiv leistungsfähig bleiben möchten – etwa bei Schlafentzug, einer intensiven P…"
-    },
-    {
       "fingerprint": "7603d8a6907cb1fc",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5969,14 +5921,6 @@
       "excerpt": "- P5P (B6): aktive Form, die auch bei eingeschränkter Leberleistung wirkt"
     },
     {
-      "fingerprint": "7d540c19fec2cb8e",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "sicher",
-      "excerpt": "L-Tyrosin gilt in üblichen Nahrungsmengen und Supplement-Dosierungen (bis ~3 g/Tag) als **wahrscheinlich sicher** für gesunde Erwachsene. Als natürliche Aminosäure ist es Teil der…"
-    },
-    {
       "fingerprint": "7df075f572f910aa",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6113,6 +6057,14 @@
       "excerpt": "- Gesundes Altern und Longevity: Mechanistische Plausibilität (Mitochondrien-Energetik, oxidativer Stress), keine humanen Langzeitdaten"
     },
     {
+      "fingerprint": "80a578019e0f8c9b",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Stress",
+      "excerpt": "L-Tyrosin kann nach hohen Dosen einzelne kognitive Einbußen bei akutem Stress abmildern, etwa bei Kälte oder in einer durchwachten Nacht. Das zeigen kleine, kurze Studien, meist m…"
+    },
+    {
       "fingerprint": "80d6dbd3e4e691d9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6167,14 +6119,6 @@
       "file": "src/content/ingredients/lion-s-mane.mdx",
       "match": "Schlafqualität",
       "excerpt": "- **Ergebnis**: Signifikante Reduktion von Angst- (p=0,04) und Depressivitäts-Scores (p=0,02) in der Verum-Gruppe. Schlafqualität signifikant verbessert (p=0,04)"
-    },
-    {
-      "fingerprint": "81f2049fdda7b367",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "In several RCTs, **working memory, reaction time, and vigilance** improved with supplementation compared to placebo. The strongest effects emerged when the **catecholamine system …"
     },
     {
       "fingerprint": "821de3925e949fe0",
@@ -6447,14 +6391,6 @@
       "file": "src/content/en/products/jarrow-ashwagandha-ksm66-300.mdx",
       "match": "stress",
       "excerpt": "1–2 capsules in the evening, or in the morning during high-stress periods. Consult a doctor before use if you have thyroid issues."
-    },
-    {
-      "fingerprint": "898ea092f7d41dae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Longevity",
-      "excerpt": "L-Tyrosin ist ein interessantes Supplement für Menschen, die unter akutem, kurzfristigem Stress kognitiv leistungsfähig bleiben möchten – etwa bei Schlafentzug, einer intensiven P…"
     },
     {
       "fingerprint": "89944453ce79247d",
@@ -7017,14 +6953,6 @@
       "excerpt": "finding: \"Magnesiumergänzung verbesserte Stressparameter und Schlafqualität; Mangel und Stress verstärken sich gegenseitig in einem negativen Kreislauf.\""
     },
     {
-      "fingerprint": "94de9acf3e2b7f2f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "L-Tyrosin has attracted supplement interest because dopamine and noradrenaline are essential for **concentration, working memory, stress response, and cognitive flexibility**. The…"
-    },
-    {
       "fingerprint": "950cc8a1a082f364",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7167,14 +7095,6 @@
       "file": "src/content/en/research-review/2026-07-04.mdx",
       "match": "anti-aging",
       "excerpt": "That makes it interesting for MikroScore because it pulls resveratrol out of the vague anti-aging bucket and into a concrete clinical context. Even if generalizability is limited,…"
-    },
-    {
-      "fingerprint": "987ff973ec5eaab1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Multiple RCTs document cognitive benefits of L-Tyrosin under acute stress (sleep deprivation, cold, cognitive load). At rest without stressors, effects are barel…"
     },
     {
       "fingerprint": "988255f128ade354",
@@ -7487,14 +7407,6 @@
       "file": "src/content/en/claims/saffron-worth-the-price-for-health.mdx",
       "match": "stress",
       "excerpt": "- \"stress\""
-    },
-    {
-      "fingerprint": "9f696e111621b6d5",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Schlaf",
-      "excerpt": "- Die stärksten Effekte traten auf, wenn das **Katecholamin-System bereits belastet** war (d. h. unter Stress, wenig Schlaf, hoher kognitiver Last)."
     },
     {
       "fingerprint": "9f6c6ba12684cf78",
@@ -7953,6 +7865,14 @@
       "excerpt": "finding: \"Systematische Review und Meta-Analyse bei Prädiabetes: orale Magnesiumsupplementierung verbesserte glykämische und kardiometabolische Parameter in einer Population mit h…"
     },
     {
+      "fingerprint": "a7af8f2a052e425e",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "High doses of L-Tyrosin may soften some cognitive losses under acute stress, for example in the cold or during a night without sleep. This comes from small, short studies, mostly …"
+    },
+    {
       "fingerprint": "a7bc77f77e8e5bb3",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8063,14 +7983,6 @@
       "file": "src/content/ingredients/betain.mdx",
       "match": "ersetzt",
       "excerpt": "Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es erste Hinwe…"
-    },
-    {
-      "fingerprint": "aac9a4ec6033c3f1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Konzentration",
-      "excerpt": "Als Supplement hat L-Tyrosin Interesse geweckt, weil Dopamin und Noradrenalin für **Konzentration, Arbeitsgedächtnis, Stressreaktion und kognitive Flexibilität** wichtig sind. Die…"
     },
     {
       "fingerprint": "ab4c4eec96f75cea",
@@ -8553,22 +8465,6 @@
       "excerpt": "For **resveratrol**, the standout this week is a **systematic review and meta-analysis** on assisted reproduction outcomes. It is a narrow indication, but methodologically much st…"
     },
     {
-      "fingerprint": "b5fbc82765c0218f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "L-Tyrosin is an interesting option for people facing acute, short-term stress who need to maintain cognitive performance—such as during sleep-deprived periods, intensive exam phas…"
-    },
-    {
-      "fingerprint": "b5fbc82765c0218f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "match": "stress",
-      "excerpt": "L-Tyrosin is an interesting option for people facing acute, short-term stress who need to maintain cognitive performance—such as during sleep-deprived periods, intensive exam phas…"
-    },
-    {
       "fingerprint": "b63bae938c79020b",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -8905,6 +8801,14 @@
       "excerpt": "Panax Ginseng—commonly known as Korean ginseng or Asian ginseng—is one of the oldest documented adaptogenic herbs in traditional Chinese and Korean medicine. Used for over 2,000 y…"
     },
     {
+      "fingerprint": "bc043130db329b3b",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "In animal experiments, acute stress can lower noradrenaline and dopamine in the brain. The hypothesis is that extra tyrosine then supports synthesis. The human studies cited here …"
+    },
+    {
       "fingerprint": "bc269464b095ca9f",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8935,6 +8839,14 @@
       "file": "src/pages/en/nutrient-check.astro",
       "match": "stress",
       "excerpt": "<label class=\"option-label\"><input type=\"radio\" name=\"q9\" value=\"mittel\" class=\"option-input\" /><span>Moderate activity, normal daily stress</span></label>"
+    },
+    {
+      "fingerprint": "bc58fe1d6388b09a",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "Stress",
+      "excerpt": "- **In Studien (kognitiv, akuter Stress):** meist einmalig 100–150 mg/kg Körpergewicht. Bei 70 kg entspricht das 7–10,5 g."
     },
     {
       "fingerprint": "bcab9cbf216030d6",
@@ -9865,14 +9777,6 @@
       "excerpt": "- Softgel-Verkapselung schützt vor Oxidation"
     },
     {
-      "fingerprint": "d09e3354c85613af",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "gut belegt",
-      "excerpt": "L-Tyrosin ist ein interessantes Supplement für Menschen, die unter akutem, kurzfristigem Stress kognitiv leistungsfähig bleiben möchten – etwa bei Schlafentzug, einer intensiven P…"
-    },
-    {
       "fingerprint": "d0aab7ecd612fab7",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10031,6 +9935,14 @@
       "file": "src/content/en/ingredients/reishi.mdx",
       "match": "stress",
       "excerpt": "evidenceSummary: \"Reishi is heavily supported by preclinical and traditional data, particularly for immune function and stress resilience. However, robust clinical evidence for re…"
+    },
+    {
+      "fingerprint": "d77dfdf663285897",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "summary: \"L-Tyrosin is a precursor of dopamine, noradrenaline and adrenaline. Small studies found some cognitive benefits after high doses under acute stress such as cold, noise o…"
     },
     {
       "fingerprint": "d7fa8d4920e520a3",
@@ -10271,6 +10183,14 @@
       "file": "src/content/products/igennus-vitamin-d3-k2.mdx",
       "match": "Fokus",
       "excerpt": "summary: \"4000 IE Vitamin D3 plus 100 mcg MK-7 in Triglyceridöl, entwickelt von britischen Kliniker:innen mit Fokus auf Stabilität.\""
+    },
+    {
+      "fingerprint": "dbbd8434521d11f1",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "sicher",
+      "excerpt": "MikroScore stuft L-Tyrosin für gesunde Erwachsene als **wahrscheinlich sicher** ein. Als Aminosäure ist es Teil der normalen Ernährung. In der Studie mit 17 jungen und 17 älteren …"
     },
     {
       "fingerprint": "dbc558a6bdeffe56",
@@ -11545,14 +11465,6 @@
       "excerpt": "'oxidativer-stress': 'Oxidative Stress',"
     },
     {
-      "fingerprint": "f7eb4d424c7eeb06",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stress",
-      "excerpt": "- **In Studien (kognitiv, akuter Stress):** 100–150 mg/kg Körpergewicht – bei 70 kg also ~7–10 g, was sehr hohe Dosen wären."
-    },
-    {
       "fingerprint": "f80eda7c9be1d635",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -11623,6 +11535,14 @@
       "file": "src/content/products/life-extension-glycine-1000.mdx",
       "match": "Schlafqualität",
       "excerpt": "explanation: \"Glycin weist Daten für Schlafqualität, Blutzucker und Kollagensynthese auf, besonders bei 3 g täglich.\""
+    },
+    {
+      "fingerprint": "f9671f4555fe9bb0",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "- **In cognitive stress studies:** mostly a single 100–150 mg/kg body weight. At 70 kg this is 7–10.5 g."
     },
     {
       "fingerprint": "f9bee1fda0332189",
