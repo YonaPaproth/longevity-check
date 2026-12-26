@@ -13,56 +13,62 @@ meta:
   evidenceLevel: "3"
   safety_rating: insufficient-data
   efsa_health_claims_allowed: false
-  typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-26"
 
 efsa_notes:
   de: >-
-    Keine EFSA Health Claims für Fisetin. Als Nahrungsergänzungsmittel in der EU erhältlich. Keine Novel-Food-Einstufung. Klinische Phase-2-Studien laufen (z.B. NCT03555435 der Mayo Clinic).
+    Für Fisetin gibt es keine zugelassene gesundheitsbezogene Angabe. Der Novel-Food-Status ist zu prüfen. Die Mayo Clinic untersucht Fisetin in zwei placebokontrollierten Studien mit je 40 geplanten Teilnehmenden (NCT03675724, NCT03430037). Ergebnisse sind nicht veröffentlicht.
   en: >-
-    No EFSA health claims are approved for fisetin. Available as a dietary supplement in the EU without Novel Food restrictions. Phase 2 clinical trials are ongoing (e.g., NCT03555435, Mayo Clinic).
+    There is no authorised health claim for fisetin. Its Novel Food status needs to be checked. The Mayo Clinic is testing fisetin in two placebo-controlled trials with 40 planned participants each (NCT03675724, NCT03430037). No results have been published.
 
 key_studies:
   - ref: pmid-30279143
-    targets: [alterung, oxidativer-stress, schlaf]
+    targets: [alterung, oxidativer-stress]
     finding:
       de: >-
-        Tierstudie (Mäuse): Fisetin war das potenteste Senolytikum aus 10 getesteten Flavonoiden. Verlängerte Lebenserwartung um 10 % und verbesserte Gesundheitsmarker.
+        Zell- und Tierstudie: Fisetin war das wirksamste von 10 geprüften Flavonoiden gegen seneszente Zellen. In einer kleinen Gruppe alter Mäuse (8 bis 9 pro Gruppe) verlängerte es die mittlere Lebensspanne. Eine deutlich größere Studie bestätigte das nicht.
       en: >-
-        Animal study (mice): Fisetin was the most potent senolytic among 10 flavonoids tested, extending remaining lifespan by ~10% and improving health markers across multiple organ systems.
-  - ref: pmid-30616998
-    targets: [alterung, entzuendung]
+        Cell and animal study: fisetin was the most effective of 10 flavonoids tested against senescent cells. In a small group of old mice (8 to 9 per group) it extended median lifespan. A much larger study did not confirm this.
+  - ref: pmid-38041783
+    targets: [alterung]
     finding:
       de: >-
-        Pilot-Studie mit Dasatinib+Quercetin (verwandter Senolytika-Ansatz): Reduktion seneszenter Zellmarker im Fettgewebe. Basis für größere Studien mit Fisetin.
+        Mehrzentrische Tierstudie des US-Programms ITP: Fisetin ab dem 20. Lebensmonat, durchgehend oder in Intervallen, veränderte die Lebensspanne weder bei Männchen noch bei Weibchen. Seneszente Zellen nahmen nicht messbar ab.
       en: >-
-        Pilot study using dasatinib+quercetin (related senolytic approach): demonstrated measurable reductions in senescent cell markers in adipose tissue, providing proof-of-concept for the senolytic strategy in humans.
+        Multi-centre animal study by the US ITP programme: fisetin from 20 months of age, continuous or intermittent, did not change lifespan in males or females. Senescent cells were not measurably reduced.
+  - ref: pmid-42218768
+    targets: [entzuendung, blutzucker]
+    finding:
+      de: >-
+        RCT (60 Männer mit Adipositas, 44 ausgewertet, vier Gruppen, 12 Wochen): Mit 200 mg Fisetin pro Tag waren Entzündungs- und Insulinwerte niedriger als zu Beginn. Nur etwa 11 Personen pro Gruppe und 27 % Abbrüche; Alterung und seneszente Zellen wurden nicht untersucht.
+      en: >-
+        RCT (60 men with obesity, 44 analysed, four groups, 12 weeks): with 200 mg of fisetin per day, inflammatory and insulin values were lower than at the start. Only about 11 people per group and 27% dropout; ageing and senescent cells were not studied.
   - ref: pmid-39004102
     targets: [neuroprotektiv, oxidativer-stress, alterung]
     finding:
       de: >-
-        Review: Fisetin schützt Neuronen vor oxidativem Stress und Entzündung in Tiermodellen (inkl. Alzheimer-Mausmodell). Aktiviert Sirtuin-1 und AMPK.
+        Übersichtsarbeit: In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen vor oxidativem Stress und Entzündung. Eine neuere Mausstudie fand kaum Effekte. Belege beim Menschen fehlen.
       en: >-
-        Review: Fisetin protects neurons from oxidative stress and inflammation in animal models (including Alzheimer's models) and activates longevity-associated pathways Sirtuin-1 and AMPK.
+        Review: in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effects. Human evidence is missing.
   - ref: pmid-28416161
-    targets: [verdauung]
+    targets: [alterung]
     finding:
       de: >-
-        Review senolytischer Strategien: Fisetin als Kandidat mit günstigem Nebenwirkungsprofil im Vergleich zu pharmakologischen Senolytics.
+        Übersichtsarbeit: Die Autoren nennen Fisetin wegen seines günstigen Nebenwirkungsprofils einen vielversprechenden Kandidaten. Das ist eine Einschätzung, kein Studienvergleich.
       en: >-
-        Review of senolytic strategies: Fisetin identified as a promising candidate with a favorable side-effect profile compared to pharmacological senolytics such as dasatinib.
+        Review: the authors call fisetin a promising candidate because of its favourable side-effect profile. This is an opinion, not a trial comparison.
 
 locales:
   de:
     summary: >-
-      Fisetin ist ein Flavonoid mit senolytischer Wirkung in Tierversuchen – es beseitigt seneszente ('Zombie'-)Zellen. Humanstudien laufen, belastbare Ergebnisse fehlen noch.
+      Fisetin ist ein Flavonoid, das in Zell- und einigen Mausstudien gegen seneszente ('Zombie'-)Zellen wirkte. Ergebnisse zur Lebensspanne sind widersprüchlich, ein Nutzen beim Menschen ist nicht belegt.
     evidenceSummary: >-
-      Tierstudien zeigen Lebensverlängerung und Beseitigung seneszenter Zellen. Ein kleines Pilot-RCT bei älteren Menschen zeigt Reduktion seneszenter Zellmarker im Blut. Anwendung für gesundes Altern beim gesunden Menschen nicht belegt.
+      Bei Mäusen sind die Ergebnisse zur Lebensspanne widersprüchlich. Beim Menschen gibt es nur wenige kleine Studien: Eine RCT bei Männern mit Adipositas (44 ausgewertet, 200 mg pro Tag) fand niedrigere Entzündungs- und Insulinwerte. Ein Nutzen für gesundes Altern ist nicht belegt.
     body: |
       ## Was ist Fisetin?
       
-      Fisetin ist ein **Flavonoid** (Polyphenol), das natürlich in Erdbeeren, Äpfeln, Zwiebeln und Gurken vorkommt – jedoch in so geringen Mengen, dass therapeutische Konzentrationen nur durch Supplementierung erreichbar sind.
+      Fisetin ist ein **Flavonoid** (Polyphenol), das natürlich in Erdbeeren, Äpfeln, Zwiebeln und Gurken vorkommt. Erdbeeren enthalten etwa 160 µg Fisetin pro Gramm, also rund 16 mg pro 100 g. Eine Kapsel mit 100 mg entspricht damit etwa 600 g Erdbeeren.
       
       Das Besondere an Fisetin: Es gehört zur aufkommenden Klasse der **Senolytics** – Substanzen, die darauf abzielen, **seneszente Zellen** selektiv zu eliminieren. Seneszente Zellen sind Zellen, die aufgehört haben sich zu teilen, aber nicht absterben. Sie schütten entzündliche Signalmoleküle aus (SASP – Senescence-Associated Secretory Phenotype) und gelten als einer der zentralen Treiber des Alterns.
       
@@ -70,21 +76,21 @@ locales:
       
       Im Laufe des Lebens akkumulieren seneszente Zellen im Körper. Sie entstehen durch DNA-Schäden, Telomerverkürzung oder oxidativen Stress. Normalerweise räumt das Immunsystem sie weg – mit zunehmendem Alter gelingt das immer schlechter.
       
-      Senolytics versprechen, diese Zellen selektiv zu beseitigen. Das Konzept hat sich in Tierversuchen eindrucksvoll bestätigt: Mäuse, denen regelmäßig seneszente Zellen entnommen wurden, lebten 25–35 % länger bei besserer Gesundheit.
+      Senolytics sollen diese Zellen selektiv beseitigen. Bei gentechnisch veränderten Mäusen verlängerte das gezielte Abtöten p16-positiver Zellen die mittlere Lebensspanne um 24 bis 27 % ([Baker et al. 2016](https://doi.org/10.1038/nature16932)). Fisetin wurde dabei nicht eingesetzt.
       
       ## Was sagen die Studien wirklich?
       
-      ### Tierversuche (eindrucksvoll)
-      - Fisetin verlängerte Lebensspanne bei Mäusen um ~10 %
-      - Beseitigte seneszente Zellen effizienter als 10 andere getestete Flavonoide
-      - Verbesserte kognitive Funktion in Alzheimer-Mausmodellen
+      ### Zell- und Tierversuche (widersprüchlich)
+      - Fisetin war das wirksamste von 10 geprüften Flavonoiden gegen seneszente Zellen. In einer kleinen Gruppe alter Mäuse (8 bis 9 pro Gruppe) verlängerte es die mittlere Lebensspanne (Yousefzadeh et al. 2018, PMID: 30279143)
+      - Mehrzentrische Tierstudie des US-Programms ITP: Fisetin ab dem 20. Lebensmonat, durchgehend oder in Intervallen, veränderte die Lebensspanne weder bei Männchen noch bei Weibchen. Seneszente Zellen nahmen nicht messbar ab (Harrison et al. 2024, PMID: 38041783)
+      - In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen (Maher 2024, PMID: 39004102). Eine neuere Mausstudie fand kaum Effekte ([Fang et al. 2025](https://doi.org/10.1007/s11357-024-01308-8), nur Abstract geprüft)
       
       ### Humanstudien (sehr früh)
-      - Phase-1-Pilot-Studien der Mayo Clinic laufen (NCT03555435)
+      - Die Mayo Clinic untersucht Fisetin in zwei placebokontrollierten Studien mit je 40 geplanten Teilnehmenden (NCT03675724, NCT03430037). Ergebnisse sind nicht veröffentlicht
       - Keine publizierten, belastbaren RCTs bei gesunden Menschen zum Zeitpunkt dieser Bewertung
-      - Biomarker-Verbesserungen in frühen Pilotdaten, aber noch keine klinischen Endpunkte
+      - Eine RCT bei Männern mit Adipositas (44 ausgewertet, 200 mg pro Tag) fand niedrigere Entzündungs- und Insulinwerte (PMID: 42218768). Alterung wurde nicht untersucht
       
-      > **Fazit:** Fisetin ist das am besten belegte natürliche Senolytikum im Tierversuch. Als gesundes-Alten-Supplement beim Menschen ist es noch spekulativ. Wer es einsetzt, macht ein informiertes Experiment.
+      > **Fazit:** Fisetin wirkt in Zellversuchen und einigen Mausstudien gegen seneszente Zellen. Eine deutlich größere Lebensspannenstudie an Mäusen fand keinen Effekt. Für Menschen ist ein Nutzen nicht belegt.
       
       ## Ist Fisetin sicher?
       
@@ -92,17 +98,17 @@ locales:
       
       ## Einnahmeprotokoll in Studien
       
-      Aktuelle Forschungsprotokolle nutzen **gepulste Gaben** (z.B. 20 mg/kg über 2 aufeinanderfolgende Tage, alle 4 Wochen) statt täglicher Einnahme – passend zur Senolytik-Idee, bei der man Zellen beseitigt und dann pausiert. Tägliche Einnahme hat keine belegte zusätzliche Wirkung.
+      Aktuelle Forschungsprotokolle nutzen **gepulste Gaben** (z.B. 20 mg/kg an 2 aufeinanderfolgenden Tagen) statt täglicher Einnahme – passend zur Senolytik-Idee, bei der man Zellen beseitigt und dann pausiert. Tägliche Einnahme hat keine belegte zusätzliche Wirkung.
 
   en:
     summary: >-
-      Fisetin is a flavonoid senolytic that clears senescent ('zombie') cells in animal studies. Human trials are ongoing; robust clinical evidence is still lacking.
+      Fisetin is a flavonoid that acted against senescent ('zombie') cells in cell and some mouse studies. Lifespan results conflict, and a benefit in people has not been shown.
     evidenceSummary: >-
-      Animal studies show lifespan extension and clearance of senescent cells. Small pilot studies in humans suggest reductions in senescent cell biomarkers. Benefits for healthy aging in humans remain unproven; Phase 2 RCTs are ongoing.
+      Lifespan results in mice conflict. Human data are limited to a few small studies: one RCT in men with obesity (44 analysed, 200 mg per day) found lower inflammatory and insulin values. A benefit for healthy ageing has not been shown.
     body: |
       ## What Is Fisetin?
 
-      Fisetin is a **flavonoid** (polyphenol) found naturally in strawberries, apples, onions, and cucumbers — but in concentrations so low that therapeutic doses are achievable only through supplementation. A 100 g serving of strawberries, the richest common dietary source, contains roughly 160 µg of fisetin; a 100 mg supplement capsule therefore delivers around 600× the typical dietary amount.
+      Fisetin is a **flavonoid** (polyphenol) found naturally in strawberries, apples, onions, and cucumbers. Strawberries contain about 160 µg of fisetin per gram, or roughly 16 mg per 100 g. A 100 mg capsule therefore equals about 600 g of strawberries.
 
       What sets fisetin apart from most antioxidant flavonoids is its membership in an emerging class of compounds called **senolytics** — agents designed to selectively eliminate **senescent cells**. Senescent cells are cells that have permanently stopped dividing but refuse to undergo programmed death. Instead, they persist in tissues and release a destructive cocktail of pro-inflammatory cytokines, matrix metalloproteinases, and growth factors known as the **Senescence-Associated Secretory Phenotype (SASP)**. Accumulating evidence places SASP-driven chronic low-grade inflammation — sometimes called "inflammaging" — at the center of numerous age-related conditions, from osteoarthritis and cardiovascular disease to neurodegeneration and frailty.
 
@@ -110,29 +116,30 @@ locales:
 
       Cells enter senescence in response to DNA damage, telomere shortening, oxidative stress, or aberrant oncogene activation. In youth, the immune system — particularly natural killer (NK) cells — efficiently clears senescent cells before they can accumulate. With age, this immunosurveillance declines, and the senescent cell burden grows.
 
-      Animal experiments have made this concept concrete: in a landmark 2016 study, periodic genetic elimination of p16INK4a-positive senescent cells extended healthy lifespan in mice by 25–35% and delayed multiple age-related pathologies. This set the stage for the pharmaceutical search for small-molecule senolytics.
+      In genetically modified mice, targeted killing of p16-positive cells extended median lifespan by 24 to 27% ([Baker et al. 2016](https://doi.org/10.1038/nature16932)). Fisetin was not used. Such findings prompted the search for small-molecule senolytics.
 
       ## What the Evidence Actually Shows
 
-      ### Animal Studies (Compelling)
+      ### Cell and Animal Studies (Conflicting)
 
-      The pivotal study for fisetin was published by Yousefzadeh et al. (2018, PMID 30279143), which systematically screened 10 flavonoids for senolytic potency in cultured human cells and in aged mice. Fisetin emerged as the **most potent senolytic of the group**. In old mice, fisetin treatment:
+      Yousefzadeh et al. (2018, PMID 30279143) screened 10 flavonoids in senescent mouse and human cells and tested fisetin in mice. Fisetin was the most effective of the 10 against senescent cells. In old mice, fisetin treatment:
       - Reduced levels of p16INK4a and p21 — canonical senescence markers — in multiple tissues
-      - Extended **remaining lifespan by approximately 10%** when treatment was initiated late in life
-      - Improved physical function scores and reduced frailty indices
-      - Reduced the SASP in circulating blood
+      - Extended median lifespan in a small group (8 to 9 mice per group)
+      - Reduced SASP markers in several tissues
 
-      A 2017 review by Kirkland & Tchkonia (PMID 28416161) placed fisetin among the most promising natural senolytic candidates, highlighting its favorable safety profile relative to dasatinib, a tyrosine kinase inhibitor used in oncology that also shows senolytic activity but carries substantially more toxicity.
+      A much larger study did not confirm the lifespan result. In this multi-centre animal study by the US ITP programme, fisetin from 20 months of age, continuous or intermittent, did not change lifespan in males or females, and senescent cells were not measurably reduced (Harrison et al. 2024, PMID 38041783).
 
-      In neurodegeneration models, Maher (2020, PMID 32131541) reviewed evidence that fisetin protects neurons from oxidative stress and inflammation, activates Sirtuin-1 and AMPK (canonical longevity pathways), and improves spatial memory and reduces amyloid burden in Alzheimer mouse models. AMPK and Sirtuin-1 are the same pathways targeted by metformin and caloric restriction — lending the mechanism biological plausibility.
+      In a 2017 review (PMID 28416161), Kirkland and Tchkonia call fisetin a promising candidate because of its favourable side-effect profile. This is an opinion, not a trial comparison.
+
+      A review by Maher (2024, PMID 39004102) reports that in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effects ([Fang et al. 2025](https://doi.org/10.1007/s11357-024-01308-8), abstract only). Human evidence is missing.
 
       ### Human Studies (Very Early Stage)
 
       Here the picture changes substantially. As of this review, there are **no published, adequately powered RCTs in healthy adults** demonstrating clinical longevity or anti-aging endpoints for fisetin.
 
-      The most prominent ongoing investigation is the Mayo Clinic **AFFIRM-LITE trial (NCT03555435)**: a Phase 2 RCT testing fisetin at 20 mg/kg body weight over 2 consecutive days per month in older adults with elevated frailty markers. Primary endpoints include physical function measures and biomarkers of senescent cell burden (p16INK4a, p21 in skin and adipose biopsies). Results are not yet published.
+      The Mayo Clinic is testing fisetin in two placebo-controlled trials with 40 planned participants each (NCT03675724, NCT03430037). No results have been published.
 
-      A related proof-of-concept study by Justice et al. (2019, PMID 30616726) tested the senolytic combination **dasatinib + quercetin** (D+Q) — not fisetin — in patients with idiopathic pulmonary fibrosis. The trial demonstrated measurable reductions in senescent cell markers in adipose tissue biopsies and improvements in physical function over 3 weeks, providing the first human evidence that pharmacological senolysis is achievable. This makes the fisetin hypothesis more plausible but does not confirm it directly.
+      One RCT in men with obesity (PMID 42218768; 44 analysed, 200 mg per day for 12 weeks) found lower inflammatory and insulin values. It did not study ageing or senescent cells.
 
       The gap between preclinical and human evidence is worth being explicit about: mice used in fisetin studies receive doses of ~100 mg/kg — far higher than typical human supplement doses — and have a fundamentally different lifespan trajectory and senescence kinetics compared to long-lived humans.
 
@@ -147,31 +154,23 @@ locales:
 
       ## Dosing and Bioavailability
 
-      Typical supplement capsules contain 100–500 mg, often marketed for daily use — a protocol not supported by clinical trial evidence. Ongoing research uses pulsed, weight-based dosing (approximately 20 mg/kg for 2 consecutive days per month, translating to roughly 1,400 mg/day for a 70 kg adult). Daily fisetin supplementation has no demonstrated advantage over pulsed protocols.
+      Typical supplement capsules contain 100–500 mg, often marketed for daily use — a protocol without clinical evidence for healthy ageing. Ongoing research uses pulsed, weight-based dosing (approximately 20 mg/kg on 2 consecutive days, translating to roughly 1,400 mg/day for a 70 kg adult). Daily fisetin supplementation has no demonstrated advantage over pulsed protocols.
 
       Bioavailability is modest. Fisetin is lipophilic and absorption improves when taken with dietary fat. Some commercial formulations use phospholipid complexes (e.g., phytosomal fisetin) to improve absorption, though clinical evidence for enhanced efficacy of these formulations is limited.
 
       ## EFSA and Regulatory Status
 
-      Fisetin has **no EFSA-approved health claims**. It is sold as a dietary supplement in the EU without Novel Food classification, as it occurs naturally in common foods. Regulatory approval of any senolytic or anti-aging claim would require robust clinical evidence that does not yet exist.
+      There is no authorised health claim for fisetin. Its Novel Food status needs to be checked. Approval of any senolytic or anti-aging claim would require robust clinical evidence that does not yet exist.
 
       ## Bottom Line
 
-      Fisetin is the **best-characterized natural senolytic in preclinical research**, with a mechanistically coherent rationale and impressive animal data. In humans, the evidence base consists of Phase 1/2 safety and biomarker studies — promising in direction but far from conclusive on clinical outcomes.
+      Fisetin acts against senescent cells in cell experiments and some mouse studies. A much larger mouse lifespan study found no effect. A benefit in people has not been shown.
 
       Taking fisetin today — particularly using pulsed protocols that mirror clinical trial designs — is an **informed experiment** in the truest sense. The downside risk appears low given the dietary safety history; the potential upside, if the senolytic mechanism translates to humans, could be meaningful. But the uncertainty is real, and anyone supplementing fisetin should understand the substantial gap between mouse lifespan data and human clinical outcomes.
 
 relations:
   - relation: wird_eingesetzt_fuer
     target: kognition
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: immunsystem
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: stress
     direction: outgoing
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
@@ -190,14 +189,6 @@ relations:
     target: senolytisch
     direction: outgoing
     confidence: 0.7
-  - relation: wirkt_ueber
-    target: telomer-erhaltung
-    direction: outgoing
-    confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: kontraindiziert_bei
     target: kontra-blutgerinnungsstoerung
     direction: outgoing
@@ -212,17 +203,22 @@ relations:
     confidence: 0.9
     source: "pmid:30279143"
   - relation: basiert_auf_studie
-    target: studie-30616998
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:30616998"
-  - relation: basiert_auf_studie
     target: studie-39004102
     direction: outgoing
     confidence: 0.9
-    source: "pmid:32131541"
+    source: "pmid:39004102"
   - relation: basiert_auf_studie
     target: studie-28416161
     direction: outgoing
     confidence: 0.9
     source: "pmid:28416161"
+  - relation: basiert_auf_studie
+    target: studie-38041783
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38041783"
+  - relation: basiert_auf_studie
+    target: studie-42218768
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:42218768"

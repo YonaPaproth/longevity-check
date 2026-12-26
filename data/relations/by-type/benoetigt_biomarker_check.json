@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 143,
+  "count": 142,
   "relations": [
     {
       "subject": "5-htp",
@@ -285,12 +285,6 @@
     {
       "subject": "ergothionein",
       "target": "glutathion-spiegel",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "fisetin",
-      "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"
     },
