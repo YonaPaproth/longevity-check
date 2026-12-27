@@ -132,6 +132,13 @@ function isUnderNotProvenHeading(lines, lineNumber, line) {
   return false;
 }
 
+/** The sentence of a line that contains the given column, including its closing punctuation. */
+export function sentenceAt(line, column) {
+  const { text, index } = segment(line, column, SENTENCE_BREAK);
+  const end = column - index + text.length;
+  return text + (line.slice(end).match(/^[.!?]["”“»*)]*/)?.[0] ?? '');
+}
+
 /**
  * @param {{ lines: string[], lineNumber: number, column: number, match: string, rule: string }} input
  *   lineNumber is 1-based; column is the 0-based offset of the match in its line.

@@ -153,6 +153,15 @@ the output and listed with `--json`. If a true negative is still flagged, extend
 that file and add a positive and an adversarial case to
 `test-validators/claim-negation.test.mjs`.
 
+**Reviewed exceptions in the claims audit.** Accurate sentences that are neither
+claims nor negations (a trial population, a referral to a doctor) go into
+`data/validation/claim-exceptions.json`, not into a new pattern or the baseline.
+An entry covers one exact sentence for one rule, word and file; editing the
+sentence voids it. Copy `file`, `rule`, `match` and `sentence` from the audit's
+`--json` output and add a `reason`. Agents propose entries with `approvedBy` and
+`approvedAt` set to `null`; these change nothing. Only a named person approves,
+and an agent records that approval only on that person's explicit instruction.
+
 **Drift check runs in isolation.** `pnpm validate:drift` copies Git-known
 files (including uncommitted and untracked, excluding ignored files) into
 a temporary directory and runs generators only there. The working tree

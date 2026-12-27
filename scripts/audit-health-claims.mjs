@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { optionValue, resolveRoot } from './lib/repo-root.mjs';
-import { isNegatedOrNullResult } from './lib/claim-negation.mjs';
+import { isNegatedOrNullResult, sentenceAt } from './lib/claim-negation.mjs';
+import { EXCEPTIONS_FILE, exceptionKey, loadExceptions, normalizeSentence } from './lib/claim-exceptions.mjs';
 import { compareToBaseline, readBaseline, writeBaseline } from './lib/baseline.mjs';
 
 // Health-claim wording audit.
@@ -285,6 +286,15 @@ const files = getTargets(options.paths);
 const findings = [];
 const skipped = [];
 const negated = [];
+const excepted = [];
+const usedExceptions = new Set();
+let exceptions;
+try {
+  exceptions = loadExceptions(path.join(root, EXCEPTIONS_FILE));
+} catch (error) {
+  console.error(`Invalid ${EXCEPTIONS_FILE}: ${error.message}`);
+  process.exit(3);
+}
 
 for (const file of files) {
   const raw = fs.readFileSync(file, 'utf8');
@@ -315,9 +325,18 @@ for (const file of files) {
           continue;
         }
 
+        const sentence = normalizeSentence(sentenceAt(rawLines[line - 1], column));
+        const key = exceptionKey({ file: path.relative(root, file).split(path.sep).join('/'), rule: rule.id, match: match[0], sentence });
+        if (exceptions.approved.has(key)) {
+          usedExceptions.add(key);
+          excepted.push({ file: path.relative(root, file), line, rule: rule.id, match: match[0], sentence, approvedBy: exceptions.approved.get(key).approvedBy });
+          continue;
+        }
+
         findings.push({
           file: path.relative(root, file),
           line,
+          sentence,
           severity: rule.severity,
           rule: rule.id,
           reason: rule.reason,
@@ -350,6 +369,11 @@ function fingerprintOf(f) {
 
 const fingerprinted = findings.map((f) => ({ ...f, fingerprint: fingerprintOf(f) }));
 let comparison = null;
+
+// Only a full scan can tell that an approved sentence no longer exists.
+const unusedExceptions = options.paths.length
+  ? []
+  : [...exceptions.approved].filter(([key]) => !usedExceptions.has(key)).map(([, e]) => ({ file: e.file, sentence: e.sentence }));
 
 if (options.baseline) {
   const baselinePath = path.resolve(root, options.baseline);
@@ -388,6 +412,9 @@ if (options.json) {
     skipped,
     negatedCount: negated.length,
     negated,
+    excepted,
+    pendingExceptions: exceptions.pending.size,
+    unusedExceptions,
   }, null, 2));
   process.exit(exitCode);
 }
@@ -397,6 +424,8 @@ console.log(`Scanned files: ${files.length}`);
 console.log(`Findings: ${summary.total} (high: ${summary.high}, medium: ${summary.medium})`);
 console.log(`Skipped by allowlist/context: ${skipped.length}`);
 console.log(`Skipped as negated or null result: ${negated.length} (list: --json)`);
+console.log(`Skipped by reviewed exception: ${excepted.length} (awaiting human approval: ${exceptions.pending.size}, unused: ${unusedExceptions.length})`);
+for (const e of unusedExceptions) console.log(`  unused exception, remove it: ${e.file}: ${clip(e.sentence, 100)}`);
 console.log(POLICY_NOTE);
 console.log(LANGUAGE_NOTE);
 if (comparison) {
