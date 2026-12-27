@@ -17,13 +17,6 @@
     },
     {
       "relation": "benoetigt_biomarker_check",
-      "target": "l-reuteri-6475",
-      "direction": "incoming",
-      "confidence": 0.5,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
       "target": "vitamin-d3",
       "direction": "incoming",
       "confidence": 0.6,

@@ -1,6 +1,6 @@
 {
   "type": "hat_interaktion_mit",
-  "count": 66,
+  "count": 67,
   "relations": [
     {
       "subject": "5-htp",
@@ -217,6 +217,13 @@
       "target": "nac",
       "confidence": 0.7,
       "source": "expert-review"
+    },
+    {
+      "subject": "l-reuteri-6475",
+      "target": "kontra-immunsuppression",
+      "confidence": 0.7,
+      "source": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety",
+      "note": "Vorsichtshinweis für Probiotika allgemein, keine formale Gegenanzeige"
     },
     {
       "subject": "l-theanin",
