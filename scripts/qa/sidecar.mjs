@@ -2,6 +2,9 @@
 // never raise it, and it knows nothing about human approval.
 import { coverageGaps, report } from './review.mjs';
 
+/** Names are compared by their parts, so "Claude-2" is still the author "claude". */
+export const isAuthor = (reviewer, author) => reviewer.toLowerCase().split('-').includes(author);
+
 const refuse = (status, ...errors) => ({ status, outcome: null, errors, warnings: [] });
 
 /**
@@ -18,7 +21,7 @@ export function checkSidecar(text, expected, { currentHead = expected.head, repo
   const r = parsed.data;
   if (r.base !== expected.base || r.head !== expected.head) return refuse('stale', `review is for ${r.base}..${r.head}, packet is for ${expected.base}..${expected.head}`);
   if (currentHead !== r.head) return refuse('stale', `the pull request has moved to ${currentHead}`);
-  if (r.reviewer.toLowerCase().split('-').includes(expected.author)) return refuse('rejected', `reviewer "${r.reviewer}" is the author`);
+  if (isAuthor(r.reviewer, expected.author)) return refuse('rejected', `reviewer "${r.reviewer}" is the author`);
 
   const errors = [];
   const warnings = [];

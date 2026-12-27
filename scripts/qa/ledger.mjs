@@ -8,14 +8,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { sha256 } from './evidence.mjs';
 import { add, budgetApproved, NOTHING, spend } from './policy.mjs';
-import { overBudget, sha } from './review.mjs';
-import { checkSidecar } from './sidecar.mjs';
+import { overBudget, report, sha } from './review.mjs';
+import { checkSidecar, isAuthor } from './sidecar.mjs';
 
 /** A refused request. Nothing was written. */
 export class Refused extends Error {
   constructor(code, message) { super(message); this.code = code; }
 }
 const requireThat = (ok, code, message) => { if (!ok) throw new Refused(code, message); };
+const slim = (findings) => findings.map(({ id, claim, file, source, category, severity, disposition }) => ({ id, claim, file, source, category, severity, disposition }));
 const open = (findings) => findings.filter((f) => f.disposition !== 'resolved');
 
 export class Ledger {
@@ -124,10 +125,27 @@ export class Ledger {
     return JSON.parse(text);
   }
 
+  /** All reviews in order, beginning with the earlier review a pull request started from. */
+  history(pr) {
+    const { prior_report: prior, reviews } = this.view(pr);
+    return [prior, ...reviews.map((r) => r.report)].filter(Boolean).map((hash) => this.report(hash));
+  }
+
   nextRound(pr) { return this.#pr(this.events(), pr).reviews.length + 1; }
 
+  /**
+   * Reads a review of the published dossier, made before this pull request existed. Its findings become the starting
+   * point of round one. The first fix of them is not one of the counted corrections.
+   */
+  static priorReview(text, policy) {
+    const parsed = report.safeParse(JSON.parse(text));
+    requireThat(parsed.success, 'rejected', 'the earlier review does not match the sidecar schema');
+    requireThat(!isAuthor(parsed.data.reviewer, policy.author), 'rejected', 'the earlier review was written by the author');
+    return { text, report: parsed.data, claimKeys: {}, policy_sha256: null }; // nothing is carried over from it
+  }
+
   /** Makes a packet the current one. Whether it carries a correction is measured, not declared. */
-  register({ packet, claimKeys }) {
+  register({ packet, claimKeys }, prior = null) {
     const { pr, issue, base, head, round, packet_id } = packet;
     let result = 'registered';
     this.#transact((events) => {
@@ -138,6 +156,9 @@ export class Ledger {
       requireThat(!p.openRun, 'busy', `review ${p.openRun?.run} of PR ${pr} is still open; record or fail it first`);
       requireThat(round === p.reviews.length + 1, 'stale', `this is a round ${round} packet, round ${p.reviews.length + 1} is next`);
       const last = p.reviews.at(-1);
+      requireThat(!prior || !last, 'rejected', 'an earlier review can only be used before the first review of this PR');
+      requireThat(last || !p.packet?.prior_report || sha256(prior?.text ?? '') === p.packet.prior_report, 'open-findings',
+        'this pull request started from an earlier review; pass the same one again');
       let correction = false;
       if (last && open(last.findings).length) {
         // Include files the previous packet had: reverting one to its base content takes it out of the diff.
@@ -152,6 +173,7 @@ export class Ledger {
         type: 'packet', pr, packet_id, base, head, round, correction, policy_sha256: packet.policy_sha256,
         required: packet.claims.map((c) => c.id), carried: packet.carried_from_previous_review,
         source_files: packet.files.source.map((f) => f.file), claim_keys: claimKeys,
+        ...(prior ? { prior_report: this.#keep(prior.text), prior: slim(prior.report.findings) } : {}),
       }];
     });
     return result;
@@ -188,7 +210,7 @@ export class Ledger {
 
   #expected(p) {
     const last = p.reviews.at(-1);
-    return { base: p.packet.base, head: p.packet.head, author: this.policy.author, required: p.packet.required, known: p.packet.carried, prior: last?.findings ?? [] };
+    return { base: p.packet.base, head: p.packet.head, author: this.policy.author, required: p.packet.required, known: p.packet.carried, prior: last?.findings ?? p.packet.prior ?? [] };
   }
 
   /**
@@ -211,7 +233,7 @@ export class Ledger {
       return [{
         type: 'recorded', ...settled, report: hash, base: r.base, head: r.head, reviewer: r.reviewer, model: r.model, model_version: r.modelVersion,
         reported: result.reported, outcome: result.outcome, gaps: result.gaps, warnings: result.warnings,
-        findings: r.findings.map(({ id, claim, file: f, source, category, severity, disposition }) => ({ id, claim, file: f, source, category, severity, disposition })),
+        findings: slim(r.findings),
       }];
     });
     return result;
@@ -249,7 +271,7 @@ export class Ledger {
       const p = this.#pr(events, pr);
       requireThat(!p.openRun, 'busy', 'a review is still open; record or fail it first');
       const last = p.reviews.at(-1);
-      const undecided = open(last?.findings ?? []).map((f) => f.id).sort();
+      const undecided = open(last?.findings ?? p.packet?.prior ?? []).map((f) => f.id).sort();
       requireThat(decision === 'reject' || JSON.stringify([...findings].sort()) === JSON.stringify(undecided), 'open-findings',
         undecided.length ? `name exactly the open findings being accepted: ${undecided.join(', ')}` : 'there are no open findings to accept');
       return [{
@@ -267,7 +289,8 @@ export class Ledger {
     const last = p.reviews.at(-1) ?? null;
     const decision = p.decisions.at(-1) ?? null;
     const moved = (head) => (currentHead === null ? null : head !== currentHead);
-    const undecided = open(last?.findings ?? []);
+    const known = last?.findings ?? p.packet?.prior ?? [];
+    const undecided = open(known);
     const exhausted = [
       ...Object.keys(NOTHING).filter((k) => p.spent[k] >= budget.per_pr[k]),
       ...Object.keys(NOTHING).filter((k) => this.#spentOnIssue(events, p.issue)[k] >= budget.per_issue[k]).map((k) => `issue ${k}`),
@@ -292,7 +315,8 @@ export class Ledger {
       packet: p.packet && { id: p.packet.packet_id, base: p.packet.base, head: p.packet.head, round: p.packet.round },
       failure: p.run?.type === 'failed' ? { reason: p.run.reason, errors: p.run.errors, report: p.run.report ?? null } : null,
       reviews: p.reviews.map((r) => ({ head: r.head, base: r.base, outcome: r.outcome, report: r.report })),
-      findings: last?.findings ?? [],
+      prior_report: p.packets.find((k) => k.prior_report)?.prior_report ?? null,
+      findings: known,
       corrections: { used: p.corrections, max: maxCorrections },
       budget: { approved: budgetApproved(this.policy), spent: p.spent, limit: budget.per_pr, estimated: p.runs.some((r) => !r.usage_known), exhausted },
     };
@@ -302,7 +326,7 @@ export class Ledger {
 /** The part of a view that may be posted publicly: no finding ids, claims, sources or review text. */
 export function publicSummary(view) {
   const { pr, issue, state, independent, human, corrections } = view;
-  const counts = { open: independent?.open ?? 0, total: view.findings.length };
+  const counts = { open: open(view.findings).length, total: view.findings.length };
   return {
     pr, issue, state, simulated: view.simulated,
     independent_review: independent ? { outcome: independent.outcome, head: independent.head, stale: independent.stale } : 'none',

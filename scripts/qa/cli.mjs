@@ -17,6 +17,7 @@ const USAGE = `Usage: pnpm qa <command> [options]
 
   authorize   --pr N --issue N --actor LOGIN
   packet      --pr N --out DIR [--issue N] [--base SHA --head SHA] [--no-ledger] [--text-copies]
+              [--prior FILE]                  start from a review of the published dossier
   verify      --dir DIR                       is a written packet still unchanged?
   start       --pr N --packet ID --mode dry-run|manual|api --reserve JSON [--retry]
   record      --pr N --review FILE [--usage JSON]
@@ -41,7 +42,7 @@ async function main(argv) {
     parsed = parseArgs({ args: argv[0] === '--' ? argv.slice(1) : argv, allowPositionals: true, options: {
       root: text, store: text, pr: text, issue: text, actor: text, out: text, base: text, head: text, dir: text, packet: text, mode: text,
       reserve: text, usage: text, review: { ...text, multiple: true }, reason: text, decision: text, reference: text, 'current-head': text,
-      'accept-finding': { ...text, multiple: true }, find: text, add: text, meta: text,
+      'accept-finding': { ...text, multiple: true }, find: text, add: text, meta: text, prior: text,
       'no-ledger': flag, 'text-copies': flag, retry: flag, public: flag, json: flag,
     } });
   } catch (error) { throw new UsageError(error.message); }
@@ -78,9 +79,10 @@ async function main(argv) {
       const commits = v.head ? { base: v.base, head: v.head, mainMoved: null } : repo.pullRequest(pr, { base: v.base });
       const offLedger = v['no-ledger'];
       const issue = offLedger ? number('issue') : ledger.view(pr).issue;
-      const built = buildPacket({ repo, policy, issue, pr, base: commits.base, head: commits.head, evidence, ...(offLedger ? {} : { round: ledger.nextRound(pr), previous: ledger.previous(pr) }) });
+      const prior = v.prior ? Ledger.priorReview(fs.readFileSync(v.prior, 'utf8'), policy) : null;
+      const built = buildPacket({ repo, policy, issue, pr, base: commits.base, head: commits.head, evidence, ...(offLedger ? { previous: prior } : { round: ledger.nextRound(pr), previous: ledger.previous(pr) ?? prior }) });
       if (fs.existsSync(out) && fs.readdirSync(out).length) throw new Refused('exists', `${out} is not empty; every packet needs a new directory`);
-      const registered = offLedger ? 'not in the ledger' : ledger.register(built);
+      const registered = offLedger ? 'not in the ledger' : ledger.register(built, prior);
       const bytes = writePacket(out, built, { evidence, textCopies: v['text-copies'] });
       return print({ packet_id: built.packet.packet_id, base: commits.base, head: commits.head, round: built.packet.round, ledger: registered, claims: built.packet.claims.length, carried: built.packet.carried_from_previous_review.length, files: Object.fromEntries(Object.entries(built.packet.files).map(([k, f]) => [k, f.length])), bytes, main_moved_since_base: commits.mainMoved });
     }
@@ -114,7 +116,7 @@ async function main(argv) {
       return print(v.public ? publicSummary(view) : view);
     }
     case 'regression': {
-      const reports = v.review ? v.review.map((f) => report.parse(JSON.parse(fs.readFileSync(f, 'utf8')))) : ledger.view(number('pr')).reviews.map((r) => ledger.report(r.report));
+      const reports = v.review ? v.review.map((f) => report.parse(JSON.parse(fs.readFileSync(f, 'utf8')))) : ledger.history(number('pr'));
       if (!reports.length) throw new Refused('missing', 'there is no recorded review yet');
       const result = regressionReport(reports, repo);
       return print(v.json ? result : regressionMarkdown(result));

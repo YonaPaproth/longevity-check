@@ -342,6 +342,30 @@ test('second review: prior findings need a disposition, checked claims are carri
   assert.equal(good.view(7).state, 'independent-pass');
 });
 
+test('a review of the published dossier is the starting point of its correction', () => {
+  const ledger = authorized();
+  const text = JSON.stringify({ version: 1, base, head: base, reviewer: 'Codex', model: 'mock', modelVersion: '1', outcome: 'fail', evidence: [], findings: [finding] });
+  assert.throws(() => Ledger.priorReview(text.replace('Codex', 'Claude'), policy), refused('rejected'));
+  assert.throws(() => Ledger.priorReview('{}', policy), refused('rejected'));
+  const prior = Ledger.priorReview(text, policy);
+  const from = (head) => buildPacket({ repo, policy, issue: 44, pr: 7, base, head, round: 1, previous: prior });
+  const built = from(head1);
+  assert.deepEqual(built.packet.prior_findings.map((f) => f.id), ['sample-size']);
+  assert.deepEqual(built.packet.carried_from_previous_review, []);
+  ledger.register(built, prior);
+  assert.equal(ledger.view(7).findings.length, 1);
+  assert.throws(() => ledger.register(build(ledger, head2)), refused('open-findings'), 'its findings cannot be dropped by a rebuild');
+  const send = (over) => {
+    ledger.start({ pr: 7, packetId: built.packet.packet_id, mode: 'dry-run', reserve, currentHead: head1, retry: true });
+    return ledger.record({ pr: 7, text: review(built.packet, over), currentHead: head1 });
+  };
+  assert.equal(send({}).status, 'rejected');
+  assert.equal(send({ findings: [resolved] }).outcome, 'pass');
+  assert.equal(ledger.view(7).corrections.used, 0);
+  assert.deepEqual(regressionReport(ledger.history(7), repo).totals, { resolved: 1 });
+  assert.throws(() => ledger.register(from(head2), prior), refused('stale'));
+});
+
 test('regression report: resolved, still open, new, missing and regressed', () => {
   const at = (head, ...findings) => ({ base, head, outcome: 'fail', findings });
   const f = (id, disposition = 'open', over = {}) => ({ ...finding, id, disposition, ...over });

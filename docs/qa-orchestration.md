@@ -6,7 +6,8 @@ commits. `docs/qa-pilot.md` still holds the review protocol and the benchmark ru
 
 ## What the pilots showed
 
-Seven independent reviews came back for L-Tyrosine (3), Fisetin (2) and Omega-3 (2). Spermidine and Urolithin A were
+Seven independent reviews came back for L-Tyrosine (3), Fisetin (2) and Omega-3 (2). Four more, on the published pages of vitamin B12, silicon, L. reuteri
+6475 and copper, came back later and all pass the format check. Spermidine and Urolithin A were
 merged without one on file, so they only inform the packet.
 
 | Observed | Answer here |
@@ -54,6 +55,10 @@ pnpm qa decide --pr 60 --actor YonaPaproth --decision accept --head SHA --refere
 
 `manual` means a person takes the packet to the reviewer, as in the pilots. `dry-run` marks everything as simulated.
 `api` is refused until the budget is approved, and nothing here could make such a call anyway.
+
+A dossier can be reviewed as published, before a pull request exists. Give that review to the first packet of the correcting pull
+request with `--prior FILE`. Its findings then need a disposition, and `qa regression` starts with it. That first fix is not one of the two
+counted corrections. Building the packet for the published dossier itself is not supported yet.
 
 ## Review results
 
@@ -151,7 +156,8 @@ handling, worktree or agent start here, and none should be added.
 
 Nothing below is authorized. Every step except starting Codex can be done by the tool or the coordinating thread.
 
-1. **Dossier:** L. reuteri 6475. Four cited studies, and wave 3 already names it. One pull request, coordinated with #28.
+1. **Dossier:** the correcting pull request for one of the four dossiers above, chosen by Yona. Its first packet starts from the
+   review that already exists, so the pilot tests whether known findings get resolved.
 2. **Send:** `qa packet --text-copies`, then upload the packet to a new private Drive folder and compare checksums. A reviewed folder is
    never changed.
 3. **Review:** Yona starts Codex in the cloud app with the folder and the pull request. Codex works read-only and files the sidecar in the
