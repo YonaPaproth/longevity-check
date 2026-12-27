@@ -191,10 +191,6 @@ relations:
     target: leberwerte
     direction: outgoing
     confidence: 0.6
-  - relation: hat_interaktion_mit
-    target: cholin
-    direction: outgoing
-    confidence: 0.7
   - relation: kontraindiziert_bei
     target: kontra-blutgerinnungsstoerung
     direction: outgoing

@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1454,
-    "high": 625,
+    "total": 1452,
+    "high": 623,
     "medium": 829
   },
   "entries": [
@@ -3481,14 +3481,6 @@
       "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
     },
     {
-      "fingerprint": "4807e05e9fe838e0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "wirksam",
-      "excerpt": "Nicht alle Cholin-Supplements sind gleich wirksam:"
-    },
-    {
       "fingerprint": "4821beb628dd0750",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4031,14 +4023,6 @@
       "file": "src/content/claims/safran-preis-gesundheit.mdx",
       "match": "Stress",
       "excerpt": "Die stärksten Human-Daten liegen bei **depressiven Symptomen** und teils bei **Stress, Angst oder PMS**. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen Vorteile geg…"
-    },
-    {
-      "fingerprint": "5524b68b576d4aae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "gut belegt",
-      "excerpt": "**Lebergesundheit:** Cholinmangel induziert Leberzellschäden und Fettleber beim Menschen — das ist mechanistisch gut belegt und klinisch reproduzierbar. Supplementierung reversibl…"
     },
     {
       "fingerprint": "554c5ef701afd837",
