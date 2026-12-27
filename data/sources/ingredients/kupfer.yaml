@@ -229,11 +229,6 @@ relations:
     source: "efsa-register"
     note: "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
   - relation: wirkt_ueber
-    target: atp-synthese
-    direction: outgoing
-    confidence: 0.7
-    source: "efsa-register"
-  - relation: wirkt_ueber
     target: antioxidative-abwehr
     direction: outgoing
     confidence: 0.7
