@@ -3,13 +3,6 @@
   "relations": [
     {
       "relation": "kontraindiziert_bei",
-      "target": "omega-3",
-      "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
       "target": "folsaeure",
       "direction": "incoming",
       "confidence": 0.7,

@@ -15,243 +15,302 @@ meta:
   category: other
   evidenceLevel: "1"
   safety_rating: safe
+  safety_scope:
+    de: "mehr Vorhofflimmern, vor allem über 1 g/Tag"
+    en: "more atrial fibrillation, mainly above 1 g/day"
   efsa_health_claims_allowed: true
   typical_dose_mg: 1000
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-27"
 
 efsa_notes:
   de: >-
-    EFSA hat zugelassene Claims für EPA+DHA (250 mg/Tag): normale Herzfunktion, normale Gehirnfunktion (DHA), normale Sehkraft (DHA). Belegt unter strengsten EU-Maßstäben.
+    Zugelassen (Verordnung (EU) Nr. 432/2012): normale Herzfunktion (250 mg EPA+DHA/Tag), normale Gehirnfunktion und Sehkraft (je 250 mg DHA/Tag), normale Triglyceridwerte (2 g EPA+DHA/Tag), normaler Blutdruck (3 g EPA+DHA/Tag). Die Angaben beschreiben den Erhalt normaler Funktionen, keine Vorbeugung von Krankheiten.
   en: >-
-    EFSA has approved claims for EPA+DHA (250 mg/day): normal heart function, normal brain function (DHA), normal vision (DHA). Substantiated under the EU's most rigorous standards.
+    Authorised (Regulation (EU) No 432/2012): normal heart function (250 mg EPA+DHA/day), normal brain function and vision (250 mg DHA/day each), normal triglyceride levels (2 g EPA+DHA/day), normal blood pressure (3 g EPA+DHA/day). The claims describe maintaining normal function, not preventing disease.
 
 key_studies:
   - ref: pmid-30415628
     targets: [herz-kreislauf]
     finding:
       de: >-
-        RCT (n=8.179): Hochdosiertes EPA 4 g/Tag reduzierte schwere kardiovaskuläre Ereignisse um 25% vs. Placebo bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie.
+        RCT (REDUCE-IT, n=8.179, Median 4,9 Jahre) bei Menschen mit Gefäßerkrankung oder Diabetes plus Risikofaktoren, erhöhten Triglyceriden und Statin: 4 g/Tag Icosapent-Ethyl, ein hochreines EPA-Arzneimittel, senkten den primären Endpunkt gegenüber Mineralöl (17,2 vs. 22,0 %; HR 0,75; 95%-KI 0,68–0,83). Der Endpunkt umfasste Herz-Kreislauf-Tod, nicht tödlichen Herzinfarkt oder Schlaganfall, Gefäßeingriffe am Herzen und instabile Angina. Krankenhausaufnahmen wegen Vorhofflimmern oder -flattern waren häufiger (3,1 vs. 2,1 %). Finanziert vom Hersteller Amarin. Nicht auf übliche Fischölkapseln übertragbar.
       en: >-
-        RCT (n=8,179): High-dose EPA 4 g/day reduced major cardiovascular events by 25% vs. placebo in patients with elevated triglycerides on statin therapy.
+        RCT (REDUCE-IT, n=8,179, median 4.9 years) in people with cardiovascular disease, or diabetes plus risk factors, with raised triglycerides on a statin: 4 g/day icosapent ethyl, a highly purified EPA medicine, lowered the primary endpoint versus mineral oil (17.2 vs. 22.0%; HR 0.75; 95% CI 0.68–0.83). The endpoint combined cardiovascular death, nonfatal heart attack or stroke, coronary revascularisation and unstable angina. Hospital admissions for atrial fibrillation or flutter were more frequent (3.1 vs. 2.1%). Funded by the manufacturer, Amarin. Does not transfer to ordinary fish oil capsules.
   - ref: pmid-30415637
     targets: [herz-kreislauf]
     finding:
       de: >-
-        RCT (n=25.871): Omega-3 1 g/Tag ohne signifikante Reduktion kardiovaskulärer Ereignisse in der Primärprävention, aber weniger Myokardinfarkte (–28%).
+        RCT (VITAL, n=25.871, Median 5,3 Jahre) in der Primärprävention: 1 g Fischöl/Tag (840 mg Omega-3) senkte den primären Endpunkt nicht (HR 0,92; 95%-KI 0,80–1,06), auch nicht Krebs oder Gesamtsterblichkeit. Herzinfarkte waren als sekundärer Endpunkt seltener (HR 0,72; 95%-KI 0,59–0,90), allerdings ohne Korrektur für multiples Testen. Öffentlich finanziert (NIH), Präparate von Herstellern gestellt.
       en: >-
-        RCT (n=25,871): Omega-3 1 g/day showed no significant reduction in overall cardiovascular events in primary prevention, but myocardial infarctions fell by 28%.
+        RCT (VITAL, n=25,871, median 5.3 years) in primary prevention: 1 g fish oil/day (840 mg omega-3) did not lower the primary endpoint (HR 0.92; 95% CI 0.80–1.06), nor cancer or all-cause mortality. Myocardial infarction, a secondary endpoint, was less frequent (HR 0.72; 95% CI 0.59–0.90), but without correction for multiple testing. Publicly funded (NIH), study products donated by manufacturers.
   - ref: pmid-33190147
     targets: [herz-kreislauf]
     finding:
       de: >-
-        RCT (n=13.078): Hochdosiertes EPA+DHA (4 g/Tag) keine signifikante Reduktion schwerer CV-Ereignisse vs. Kontrollöl. Kontroverse zum Vergleich mit REDUCE-IT (unterschiedliche Placebos).
+        RCT (STRENGTH, n=13.078) bei hohem Herz-Kreislauf-Risiko und Statin: 4 g/Tag EPA+DHA als Carbonsäuren unterschieden sich beim primären Endpunkt nicht von Maisöl (12,0 vs. 12,2 %; HR 0,99; 95%-KI 0,90–1,09). Die Studie wurde wegen geringer Erfolgsaussicht vorzeitig beendet. Magen-Darm-Beschwerden traten häufiger auf (24,7 vs. 14,7 %). Finanziert von AstraZeneca.
       en: >-
-        RCT (n=13,078): High-dose EPA+DHA (4 g/day) showed no significant reduction in major CV events vs. control oil. Controversy persists about differing placebo oils compared with REDUCE-IT.
-  - ref: pmid-42277453
+        RCT (STRENGTH, n=13,078) in people at high cardiovascular risk on a statin: 4 g/day EPA+DHA as carboxylic acids did not differ from corn oil on the primary endpoint (12.0 vs. 12.2%; HR 0.99; 95% CI 0.90–1.09). The trial was stopped early because benefit was unlikely. Gastrointestinal complaints were more frequent (24.7 vs. 14.7%). Funded by AstraZeneca.
+  - ref: pmid-32114706
     targets: [herz-kreislauf]
     finding:
       de: >-
-        Netzwerk-Meta-Analyse: Vergleich von Nutraceuticals auf Endothelfunktion (FMD) bei CVD/Hypertonie. Omega-3 verbesserte FMD signifikant (MD: 1,83), lag aber deutlich hinter Magnesium (MD: 8,17; hohe Evidenzqualität), Vitamin D3 (MD: 7,84; hoch) und Leinsamen (MD: 7,39; niedrig). Omega-3 erhielt nur sehr niedrige Evidenzqualität (CoE: Very low). Zeigt: Omega-3 wirkt auf Gefäßfunktion, ist aber nicht die stärkste Option.
+        Cochrane-Review (86 RCTs, 162.796 Teilnehmende): Mehr langkettiges Omega-3 hatte kaum oder keinen Effekt auf Gesamtsterblichkeit (RR 0,97) und Herz-Kreislauf-Ereignisse (RR 0,96; 95%-KI 0,92–1,01), beides mit hoher Vertrauenswürdigkeit. Koronare Ereignisse gingen möglicherweise leicht zurück (RR 0,91; niedrige Vertrauenswürdigkeit). Triglyceride sanken dosisabhängig um etwa 15 %.
       en: >-
-        Network meta-analysis: Comparison of nutraceuticals on endothelial function (FMD) in CVD/hypertension. Omega-3 improved FMD significantly (MD: 1.83) but ranked well behind magnesium (MD: 8.17; high CoE), vitamin D3 (MD: 7.84; high), and flaxseed (MD: 7.39; low). Omega-3 received only very low certainty of evidence. Shows: omega-3 affects vascular function but is not the strongest option.
+        Cochrane review (86 RCTs, 162,796 participants): more long-chain omega-3 had little or no effect on all-cause mortality (RR 0.97) and cardiovascular events (RR 0.96; 95% CI 0.92–1.01), both high-certainty evidence. Coronary events may fall slightly (RR 0.91; low certainty). Triglycerides fell by about 15% in a dose-dependent way.
+  - ref: pmid-34612056
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Meta-Analyse von 7 großen RCTs (n=81.210): Omega-3 ging mit mehr Vorhofflimmern einher (HR 1,25; 95%-KI 1,07–1,46). Über 1 g/Tag war der Anstieg größer (HR 1,49; 95%-KI 1,04–2,15) als bis 1 g/Tag (HR 1,12; 95%-KI 1,03–1,22). Mit einer umfassenderen Auswertung der ASCEND-Studie war der Befund bis 1 g/Tag nicht mehr signifikant (HR 1,08; 95%-KI 0,99–1,17).
+      en: >-
+        Meta-analysis of 7 large RCTs (n=81,210): omega-3 was associated with more atrial fibrillation (HR 1.25; 95% CI 1.07–1.46). The increase was larger above 1 g/day (HR 1.49; 95% CI 1.04–2.15) than at up to 1 g/day (HR 1.12; 95% CI 1.03–1.22). With a more complete analysis of the ASCEND trial, the result at up to 1 g/day was no longer significant (HR 1.08; 95% CI 0.99–1.17).
+  - ref: pmid-35762321
+    finding:
+      de: >-
+        Biomarker-Auswertung der REDUCE-IT-Studie: Unter Mineralöl stiegen Entzündungs- und Lipidmarker nach 12 Monaten (z. B. hsCRP im Median +21,9 %, LDL-Cholesterin +10,9 %), unter Icosapent-Ethyl änderten sie sich kaum. Ein Teil des Gruppenunterschieds könnte daher vom Vergleichsöl stammen. Laut Autoren ist unklar, wie stark das die klinischen Ergebnisse beeinflusst.
+      en: >-
+        Biomarker analysis of REDUCE-IT: with mineral oil, inflammatory and lipid markers rose at 12 months (e.g. median hsCRP +21.9%, LDL cholesterol +10.9%), with icosapent ethyl they barely changed. Part of the difference between groups could therefore come from the comparator oil. The authors call the effect on the clinical results uncertain.
+  - ref: pmid-31699704
+    targets: [entzuendung]
+    finding:
+      de: >-
+        Teilstudie von VITAL (n=1.561 derselben Teilnehmenden, 1 Jahr): 1 g Fischöl/Tag (460 mg EPA und 380 mg DHA) senkte Interleukin-6, TNF-Rezeptor 2 und hsCRP nicht. Gesunde ältere Erwachsene, keine Aussage zu entzündlichen Erkrankungen oder höheren Dosen.
+      en: >-
+        VITAL substudy (n=1,561 of the same participants, 1 year): 1 g fish oil/day (460 mg EPA and 380 mg DHA) did not lower interleukin-6, TNF receptor 2 or hsCRP. General population of older adults, so no conclusion for inflammatory disease or higher doses.
+  - ref: pmid-22696350
+    targets: [kognition]
+    finding:
+      de: >-
+        Cochrane-Review (3 RCTs, 3.536 geistig gesunde Menschen ab 60 mit Abschlussdaten, 6 bis 40 Monate): kein Vorteil von Omega-3 gegenüber Placebo in kognitiven Tests. Keine der Studien untersuchte, ob weniger Demenz auftrat.
+      en: >-
+        Cochrane review (3 RCTs, 3,536 cognitively healthy people aged 60 and over with follow-up data, 6 to 40 months): no benefit of omega-3 over placebo on cognitive tests. None of the trials examined whether fewer people developed dementia.
+  - ref: pmid-38468309
+    targets: [kognition]
+    finding:
+      de: >-
+        Meta-Analyse (24 RCTs, n=9.660, ab 40 Jahren, ohne Demenz): Omega-3 veränderte weder die globale Kognition (primärer Endpunkt; SMD 0,04; 95%-KI -0,11 bis 0,19) noch einen von fünf Teilbereichen, auch nicht die Exekutivfunktion. Nur in Dosis- und Zeitmodellen gab es für die Exekutivfunktion einen Aufwärtstrend. Er belegt keine wirksame Dosis. Gefördert von einer koreanischen Stiftung und öffentlichen Mitteln.
+      en: >-
+        Meta-analysis (24 RCTs, n=9,660, aged 40 and over, without dementia): omega-3 changed neither global cognition (primary outcome; SMD 0.04; 95% CI -0.11 to 0.19) nor any of five separate domains, including executive function. Only dose and duration models showed an upward trend for executive function. This does not establish an effective dose. Funded by a Korean foundation and public money.
+  - ref: pmid-20638827
+    finding:
+      de: >-
+        Vergleichsstudie (n=72, 2 Wochen, rund 3,3 g EPA+DHA/Tag): Gegenüber natürlichem Fischöl lag die Bioverfügbarkeit bei re-veresterten Triglyceriden bei 124 %, bei Ethylestern bei 73 %. Kurzzeitige Blutwerte, kein Gesundheitsnutzen. Geprüft am Abstract.
+      en: >-
+        Comparison trial (n=72, 2 weeks, about 3.3 g EPA+DHA/day): relative to natural fish oil, bioavailability was 124% for re-esterified triglycerides and 73% for ethyl esters. Short-term blood levels, not a health benefit. Checked against the abstract.
 
 locales:
   de:
     summary: >-
-      Omega-3-Fettsäuren (EPA + DHA) gehören zu den am besten untersuchten Supplements. Evidenz für Triglyceride und kardiovaskuläre Hochrisikopatienten stark; bei Gesunden geringer.
+      EPA und DHA senken Triglyceride dosisabhängig. Bei Herz-Kreislauf-Ereignissen sind die großen Studien uneinheitlich. Vor allem über 1 g/Tag tritt häufiger Vorhofflimmern auf.
     evidenceSummary: >-
-      Mehrere große RCTs belegen Triglycerid-Senkung (25–30%) und kardiovaskulären Nutzen bei Hochrisikopatienten. REDUCE-IT (n=8.179) zeigte 25% Reduktion schwerer CV-Ereignisse mit hochdosiertem EPA. VITAL und STRENGTH relativieren diesen Nutzen für niedrigeres Risikoprofil.
+      Evidenzstufe 1 gilt hier nur für die Triglyceride, nicht für Herz-Kreislauf-Ereignisse, Kognition oder Entzündung. In kontrollierten Studien waren die Triglyceride unter Omega-3 im Mittel etwa 15 % niedriger, abhängig von der Dosis. Ein EPA-Arzneimittel (4 g/Tag) senkte in REDUCE-IT Herz-Kreislauf-Ereignisse bei Hochrisikopatienten, EPA+DHA in gleicher Dosis (STRENGTH) und 1 g Fischöl/Tag in der Primärprävention (VITAL) senkten den primären Endpunkt nicht. Meta-Analysen zeigen mehr Vorhofflimmern, vor allem über 1 g/Tag.
     body: |
       ## Was sind Omega-3-Fettsäuren?
-      
-      EPA (Eicosapentaensäure) und DHA (Docosahexaensäure) sind langkettige Omega-3-Fettsäuren, die hauptsächlich in fettem Meeresfisch (Lachs, Makrele, Sardinen) und Algenöl vorkommen. Der Körper kann sie in begrenztem Umfang aus pflanzlichem ALA (z. B. Leinöl) selbst herstellen – die Konversionsrate liegt aber bei nur **ca. 5–8% für EPA und unter 0,5–5% für DHA**. Für Veganer und Personen ohne regelmäßigen Fischkonsum ist direkte Supplementierung daher sinnvoll.
-      
-      Omega-3 ist eines der seltenen Supplements, bei dem die Evidenzlage wirklich stark ist – für bestimmte Anwendungen.
-      
+
+      EPA (Eicosapentaensäure) und DHA (Docosahexaensäure) sind langkettige Omega-3-Fettsäuren. Sie kommen vor allem in fettem Meeresfisch (Lachs, Makrele, Sardinen) und in Algenöl vor. Aus pflanzlicher Alpha-Linolensäure (z. B. Leinöl) bildet der Körper nur wenig EPA und noch weniger DHA. Wer keinen Fisch isst, kann EPA und DHA über Algenöl aufnehmen.
+
       ## Was sagen die Studien?
-      
-      ### Klar belegt
-      
-      **Triglyzeridsenking:** Das ist einer der am besten belegten Effekte überhaupt. Metaanalysen zeigen zuverlässig eine **Triglyzerid-Reduktion von 25–30%** bei Dosen von 2–4 g EPA+DHA täglich. Selbst bei niedrigeren Dosen (1 g/Tag) sind moderate Effekte konsistent nachweisbar.
-      
-      **Kardiovaskulärer Nutzen bei Hochrisikopatienten:** Die REDUCE-IT-Studie (Bhatt 2019, n=8.179) zeigte bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie: Hochdosiertes EPA (4 g/Tag als Vascepa) reduzierte schwere kardiovaskuläre Ereignisse um **25% gegenüber Placebo** (HR 0,75; 95%-CI 0,68–0,83). Das ist ein dramatisches Ergebnis für ein Supplement.
-      
-      **Gehirn- und Sehfunktion:** EFSA-zugelassene Claims für DHA belegt durch starke Humandaten (250 mg/Tag ausreichend für diese Claims).
-      
-      **Primärprävention – differenziertes Bild:** Die VITAL-Studie (Manson 2019, n=25.871) zeigte bei 1 g/Tag in der Primärprävention keinen signifikanten Effekt auf kardiovaskuläre Ereignisse insgesamt, aber eine **Reduktion von Herzinfarkten um 28%** (HR 0,72; 95%-CI 0,59–0,90).
-      
-      ### Weniger klar
-      
-      **REDUCE-IT vs. STRENGTH:** Die Diskrepanz zwischen beiden Studien ist wissenschaftlich noch nicht abschließend erklärt. STRENGTH (Nicholls 2020, n=13.078) mit EPA+DHA-Kombination (4 g/Tag) fand keinen signifikanten Vorteil – möglicherweise wegen unterschiedlicher Placebo-Öle oder EPA-vs.-DHA-Unterschieden.
-      
-      **Vorhofflimmern-Risiko als echter Trade-off:** Eine Meta-Analyse 2026 zu DHA/EPA, kardiovaskulären Outcomes und Vorhofflimmern (PMID 42144851) unterstreicht, warum Omega-3 differenziert gelesen werden muss: Der Wirkstoff bleibt bei Triglyceriden und ausgewählten Herz-Kreislauf-Endpunkten stark, aber die Literatur zwingt zunehmend dazu, möglichen Nutzen gegen ein potenziell erhöhtes Vorhofflimmern-Risiko abzuwägen. Für Hochrisikopatienten kann die Bilanz trotzdem positiv sein — für pauschale "jeder sollte möglichst viel Fischöl nehmen"-Botschaften ist die Lage zu komplex.
-      
-      **Endothelfunktion — gut, aber nicht die beste Option:** Eine Netzwerk-Meta-Analyse 2026 (Norouzzadeh et al., PMID 42277453) verglich erstmals direkt mehrere Nutraceuticals hinsichtlich ihrer Wirkung auf die Endothelfunktion (FMD) bei Patienten mit CVD oder Hypertonie. Omega-3 verbesserte die FMD signifikant (MD: 1,83) — lag aber deutlich hinter **Magnesium** (MD: 8,17), **Vitamin D3** (MD: 7,84) und **Leinsamen** (MD: 7,39). Die Evidenzqualität für Omega-3 wurde als „very low" eingestuft. Das heißt nicht, dass Omega-3 unwirksam ist — aber wer primär die Gefäßfunktion verbessern will, hat laut dieser Analyse stärkere Optionen.
-      
-      **Gesunde Personen ohne Risikofaktoren:** Bei normalem Triglyzerid-Spiegel und niedrigem kardiovaskulären Risiko ist der messbare Zusatznutzen durch Supplementierung geringer als bei Risikopatienten.
-      
-      **Longevity / Lebensverlängerung beim gesunden Menschen:** Nicht direkt belegt. Entzündungshemmende Effekte sind gut dokumentiert, aber ob sie sich in reduzierter Mortalität niederschlagen, ist unklar.
-      
+
+      ### Triglyceride: etwa 15 % niedriger
+
+      Im Cochrane-Review waren die Triglyceride unter Omega-3 im Mittel um **etwa 15 %** niedriger, bei höherer Dosis stärker (Abdelhamid 2020, hohe Vertrauenswürdigkeit).
+
+      Triglyceride sind ein Laborwert. Ihre Senkung bedeutet nicht automatisch weniger Herzinfarkte, wie die nächsten Studien zeigen.
+
+      ### Uneinheitlich: Herz-Kreislauf-Ereignisse
+
+      | Studie | Wer und was | Primärer Endpunkt |
+      |---|---|---|
+      | **REDUCE-IT** (n=8.179) | Hochrisiko, Statin, erhöhte Triglyceride; 4 g/Tag Icosapent-Ethyl (reines EPA, Arzneimittel) gegen Mineralöl | HR 0,75 (0,68–0,83), **signifikant** |
+      | **STRENGTH** (n=13.078) | Hochrisiko, Statin, erhöhte Triglyceride; 4 g/Tag EPA+DHA gegen Maisöl | HR 0,99 (0,90–1,09), nicht signifikant |
+      | **VITAL** (n=25.871) | Allgemeinbevölkerung ab 50 bzw. 55 Jahren; 1 g/Tag Fischöl gegen Placebo | HR 0,92 (0,80–1,06), nicht signifikant |
+
+      **Warum unterscheiden sich REDUCE-IT und STRENGTH?** Das ist offen. Möglich sind Unterschiede zwischen reinem EPA und EPA+DHA oder beim Vergleichsöl. In REDUCE-IT stiegen unter Mineralöl mehrere Risikomarker an, etwa LDL-Cholesterin um 10,9 % und hsCRP um 21,9 % (Ridker 2022). Ein Teil des Vorteils könnte daher vom Placebo stammen. Wie groß dieser Anteil ist, lässt sich nicht sagen. Beide Studien wurden von Herstellern finanziert.
+
+      **Herzinfarkte in VITAL:** Sie waren unter Omega-3 seltener (HR 0,72; 95%-KI 0,59–0,90). Das war ein sekundärer Endpunkt ohne Korrektur für multiples Testen. Weil der primäre Endpunkt nicht erreicht wurde, ist das ein Hinweis und kein Beleg.
+
+      **Gesamtbild:** Der Cochrane-Review über 86 Studien findet kaum oder keinen Effekt auf Gesamtsterblichkeit und Herz-Kreislauf-Ereignisse. Bei koronaren Ereignissen ist ein kleiner Nutzen möglich, die Vertrauenswürdigkeit ist niedrig.
+
+      ### Kognition und Entzündung
+
+      **Kognition:** Bei geistig gesunden Menschen ab 60 fand ein Cochrane-Review keinen Vorteil (Sydenham 2012). Auch eine neuere Meta-Analyse von 24 Studien fand insgesamt keinen Effekt, weder auf die globale Kognition noch auf fünf Teilbereiche (Suh 2024). In Modellrechnungen zeigte sich ein Aufwärtstrend bei der Exekutivfunktion, daraus lässt sich keine Dosis ableiten. Ob Omega-3 Demenz vorbeugt, ist nicht belegt.
+
+      **Entzündungsmarker:** In VITAL änderte 1 g Fischöl/Tag (460 mg EPA und 380 mg DHA) Interleukin-6, TNF-Rezeptor 2 und hsCRP nach einem Jahr nicht (Costenbader 2019). Entzündliche Erkrankungen wie Rheuma haben wir für dieses Dossier nicht geprüft.
+
+      **Lebensverlängerung:** Nicht belegt. In VITAL unterschied sich die Gesamtsterblichkeit nicht (HR 1,02; 95%-KI 0,90–1,15).
+
+      ## Risiken: Vorhofflimmern
+
+      Eine Meta-Analyse von sieben großen Studien fand unter Omega-3 mehr Vorhofflimmern (HR 1,25; 95%-KI 1,07–1,46). **Über 1 g/Tag war der Anstieg deutlicher (HR 1,49) als bis 1 g/Tag (HR 1,12)** (Gencer 2021). In STRENGTH waren es 2,2 % gegenüber 1,3 %. Bis 1 g/Tag ist der Befund weniger sicher: Mit vollständigeren Daten einer der Studien war er nicht mehr signifikant.
+
+      Die Europäische Arzneimittel-Agentur empfahl 2023, Vorhofflimmern als häufige Nebenwirkung in die Produktinformation von Arzneimitteln mit Omega-3-Säure-Ethylestern aufzunehmen. Das Risiko ist dosisabhängig und bei 4 g/Tag am höchsten ([EMA, September 2023](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-25-28-september-2023)).
+
+      **Ärztlich abklären sollten höhere Dosen vor allem Menschen mit** Vorhofflimmern, Herz-Kreislauf-Erkrankung, Gerinnungshemmern oder einer geplanten Operation. Die EFSA sieht bei bis zu 5 g/Tag kein erhöhtes Blutungsrisiko ([EFSA 2012](https://www.efsa.europa.eu/en/press/news/120727)). In REDUCE-IT waren schwere Blutungen mit 2,7 % gegenüber 2,1 % etwas häufiger, statistisch nicht gesichert (p=0,06). Magen-Darm-Beschwerden waren in STRENGTH häufiger (24,7 gegenüber 14,7 %).
+
       ## Auf welche Qualität achten?
-      
-      Der Markt ist unübersichtlich. Diese Qualitätsmerkmale sind entscheidend:
-      
+
       | Merkmal | Was bedeutet das? |
       |---|---|
-      | **EPA+DHA-Gehalt pro Kapsel** | Viele günstige Produkte enthalten nur 300 mg EPA+DHA pro 1.000-mg-Kapsel – der Rest ist anderes Fett |
-      | **TOTOX-Wert** | Maß für Oxidationsgrad; sollte unter 26 liegen – ranziges Öl ist kontraproduktiv |
-      | **Fettsäureform** | Triglycerid-Form (TG) wird besser absorbiert als Ethylester-Form (EE) |
-      | **IFOS-Zertifizierung** | Unabhängige Qualitätsprüfung für Fischöl-Supplements |
-      
-      Ein aktuelles RCT (Loukil 2026, n=72) zeigt, dass Krilöl EPA- und DHA-Plasmaspiegel ca. **1,5-fach stärker erhöht** als Fischöl bei gleicher Omega-3-Dosis – bedingt durch die bessere Bioverfügbarkeit der Phospholipid-Form. Relevant für Produktwahl bei erhöhtem Bedarf oder schlechter Resorption.
-      
-      ## Vegane Alternativen
-      
-      Algenöl liefert DHA direkt an der Quelle (Fische akkumulieren Omega-3 durch Algenfütterung). EPA-Gehalt in Algenöl ist bei vielen Produkten geringer als in Fischöl – auf die genaue EPA+DHA-Zusammensetzung auf dem Etikett achten.
-      
+      | **EPA+DHA pro Tagesdosis** | Entscheidend ist die Menge EPA+DHA, nicht die Menge Fischöl |
+      | **TOTOX-Wert** | Maß für die Oxidation des Öls, niedriger ist besser |
+      | **Fettsäureform** | Re-veresterte Triglyceride wurden in einer 2-Wochen-Studie besser aufgenommen als Ethylester (124 % gegenüber 73 % von natürlichem Fischöl; Dyerberg 2010) |
+      | **Unabhängige Prüfung** | Zum Beispiel ein IFOS-Zertifikat, am besten für die gekaufte Charge |
+
+      **Krillöl** kann die Omega-3-Werte im Blut stärker erhöhen als Fischöl. Ein gesundheitlicher Vorteil folgt daraus nicht. Mehr dazu in unserem [Claims-Check zu Krillöl](/claims/krilloel-besser-als-fischoel).
+
+      **Algenöl** ist die vegane Quelle für DHA. Der EPA-Gehalt unterscheidet sich je nach Produkt, ein Blick auf das Etikett lohnt sich.
+
       ## Dosierung
-      
-      - **Allgemeine Gesundheit / Triglyzeride:** 1–2 g EPA+DHA/Tag
-      - **Kardiovaskuläre Risikopatienten (ärztlich begleitet):** 2–4 g EPA/Tag (in klinischen Studien eingesetzt)
-      - **Schwangerschaft / Stillzeit:** Mind. 200 mg DHA/Tag laut EFSA
-      
-      Omega-3 gilt als gut verträglich. Bei höheren Dosen gelegentlich Aufstoßen (fischiger Nachgeschmack) – enterisch beschichtete Kapseln helfen. Blutverdünnende Wirkung bei sehr hohen Dosen (&gt;3 g/Tag) vor Operationen beachten.
-      
+
+      - **Allgemein:** 250 mg EPA+DHA pro Tag sind die Menge, auf die sich die EU-Angabe zur normalen Herzfunktion bezieht.
+      - **Schwangerschaft und Stillzeit:** 200 mg DHA zusätzlich zu den 250 mg EPA+DHA für Erwachsene.
+      - **Triglyceride:** Die EU-Angabe zu normalen Triglyceridwerten setzt 2 g EPA+DHA pro Tag voraus. Bei erhöhten Werten gehört die Behandlung in ärztliche Hand.
+      - **Studiendosis:** Die angezeigten 1.000 mg entsprechen 1 g Fischöl pro Tag wie in VITAL, das sind 840 mg EPA+DHA. Das ist keine Empfehlung und weniger als die 2 g EPA+DHA der Triglycerid-Angabe. Auch bis 1 g/Tag ist ein Risiko für Vorhofflimmern nicht ausgeschlossen.
+      - **Obergrenze:** Nahrungsergänzungsmittel und angereicherte Lebensmittel, die mit den Angaben zu Triglyceriden oder Blutdruck werben, müssen darauf hinweisen, dass nicht mehr als 5 g EPA+DHA pro Tag ergänzt werden sollen.
+
+      Mehr ist nicht automatisch besser, denn mit der Dosis steigt auch das Risiko für Vorhofflimmern.
+
       ## Limitierungen
-      
-      - Die **REDUCE-IT-Kontroverse** (Mineralöl-Placebo vs. echter Blindingeffekt) ist noch nicht wissenschaftlich abschließend geklärt
-      - Viele Studien haben kurze Laufzeiten von unter 2 Jahren; Langzeiteffekte auf Mortalität schwer messbar
-      - Qualitätsunterschiede zwischen Produkten sind erheblich – Ergebnisse aus klinischen Studien mit hochreinen Studienpräparaten übertragen sich nicht unbedingt auf günstige Supermarktprodukte
-      
-      ## EFSA-Status
-      
-      EFSA hat für Omega-3-Fettsäuren mehrere Health Claims zugelassen – zu den wenigen Supplements, bei denen EU-weit anerkannte Claims bestehen. Details sind im [EFSA-Register für Health Claims](https://www.efsa.europa.eu/en/topics/topic/nutrition) einsehbar:
-      
-      - **EPA + DHA** tragen zur normalen Herzfunktion bei (250 mg/Tag)
-      - **DHA** trägt zur Aufrechterhaltung normaler Gehirnfunktion bei (250 mg/Tag)
-      - **DHA** trägt zur Aufrechterhaltung normaler Sehkraft bei (250 mg/Tag)
-      - **DHA-Supplementierung der Mutter** trägt zur normalen Entwicklung des Gehirns und der Augen des Fötus und des gestillten Säuglings bei
-      
+
+      - Die Ergebnisse von REDUCE-IT gelten für ein verschreibungspflichtiges EPA-Präparat bei Hochrisikopatienten, nicht für Fischölkapseln bei Gesunden.
+      - Die Studien unterscheiden sich in Dosis, Form, Vergleichsöl und Begleittherapie.
+      - Der Cochrane-Review und die Meta-Analyse zu Vorhofflimmern werten zum Teil dieselben Studien aus. Sie sind keine unabhängigen Belege.
+
+      ## EU-Status
+
+      Die EFSA bewertet gesundheitsbezogene Angaben, zugelassen werden sie von der EU-Kommission. Zugelassen sind unter anderem ([Verordnung (EU) Nr. 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng/pdf)):
+
+      - **EPA und DHA** tragen zu einer normalen Herzfunktion bei (250 mg EPA+DHA/Tag)
+      - **DHA** trägt zur Erhaltung einer normalen Gehirnfunktion bei (250 mg DHA/Tag)
+      - **DHA** trägt zur Erhaltung normaler Sehkraft bei (250 mg DHA/Tag)
+      - **DHA und EPA** tragen zur Aufrechterhaltung normaler Triglyceridwerte im Blut bei (2 g EPA+DHA/Tag)
+      - **DHA und EPA** tragen zur Aufrechterhaltung eines normalen Blutdrucks bei (3 g EPA+DHA/Tag)
+
+      Die Mengen sagen, ab welcher Tagesaufnahme die Wirkung laut Verordnung eintritt. Ob ein Produkt die Angabe tragen darf, hängt von weiteren Bedingungen ab: Für Gehirn und Sehkraft muss es mindestens 40 mg DHA pro 100 g und pro 100 kcal enthalten. Für das Herz muss es mindestens eine „Quelle von Omega-3-Fettsäuren“ im Sinne des EU-Rechts sein. Für Triglyceride und Blutdruck muss es die volle Tagesmenge liefern, und die Angaben sind bei Lebensmitteln für Kinder nicht erlaubt.
+
+      Für Schwangere und Stillende gibt es eigene Angaben: Die Aufnahme von DHA durch die Mutter trägt zur normalen Entwicklung von Gehirn und Augen beim Fötus und beim gestillten Säugling bei ([Verordnung (EU) Nr. 440/2011](https://www.legislation.gov.uk/eur/2011/440/data.htm)).
+
+      Diese Angaben beschreiben den Erhalt normaler Funktionen. Sie sagen nicht, dass Omega-3 Krankheiten verhindert oder die Denkleistung steigert.
+
       ## Fazit
-      
-      Omega-3 (EPA + DHA) ist eines der vergleichsweise wenigen Supplements, das für spezifische Anwendungen wirklich stark belegt ist. Bei Triglyzeriden und kardiovaskulärem Risiko ist die Evidenz überzeugend. Für Gesunde ohne Risikofaktoren ist der messbare Zusatznutzen durch Supplementierung kleiner – aber das Sicherheitsprofil bei 1–2 g/Tag ist exzellent.
+
+      In kontrollierten Studien waren die Triglyceride unter Omega-3 im Mittel etwa 15 % niedriger, abhängig von der Dosis. Dass Fischölkapseln Herz-Kreislauf-Ereignisse verhindern, ist dagegen nicht belegt: Der klare Vorteil in REDUCE-IT stammt von einem hochdosierten EPA-Arzneimittel, und auch dort ist unklar, wie stark das Placebo das Ergebnis beeinflusst hat. Wer wenig Fisch isst, kann mit 250 mg EPA+DHA pro Tag die Zufuhr absichern. Dosen über 1 g/Tag sollten wegen des Risikos für Vorhofflimmern einen guten Grund haben.
 
   en:
     summary: >-
-      Omega-3 fatty acids (EPA + DHA) are among the most thoroughly studied supplements. Evidence is strong for triglycerides and high-risk cardiovascular patients; smaller for healthy individuals.
+      EPA and DHA lower triglycerides in a dose-dependent way. Large trials disagree on cardiovascular events. Atrial fibrillation is more frequent, mainly above 1 g/day.
     evidenceSummary: >-
-      Multiple large RCTs confirm triglyceride reduction (25–30%) and cardiovascular benefit in high-risk patients. REDUCE-IT (n=8,179) showed 25% reduction in major CV events with high-dose EPA. VITAL and STRENGTH moderate this benefit for lower-risk profiles.
+      Evidence level 1 applies here to triglycerides only, not to cardiovascular events, cognition or inflammation. In controlled trials triglycerides were about 15% lower on average with omega-3, depending on dose. An EPA medicine (4 g/day) reduced cardiovascular events in high-risk patients in REDUCE-IT; EPA+DHA at the same dose (STRENGTH) and 1 g fish oil/day in primary prevention (VITAL) did not lower the primary endpoint. Meta-analyses show more atrial fibrillation, mainly above 1 g/day.
     body: |
       ## What Are Omega-3 Fatty Acids?
-      
-      EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid) are long-chain omega-3 fatty acids found mainly in fatty marine fish (salmon, mackerel, sardines) and algae oil. The body can produce them in limited amounts from plant-based ALA (e.g., flaxseed oil), but the conversion rate is only **~5–8% for EPA and less than 0.5–5% for DHA**. Direct supplementation therefore makes sense for vegans and those who eat little or no fish.
-      
-      Omega-3 is one of the rare supplements where the evidence base is genuinely strong — for specific applications.
-      
+
+      EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid) are long-chain omega-3 fatty acids. They are found mainly in fatty marine fish (salmon, mackerel, sardines) and in algae oil. The body makes only a little EPA, and even less DHA, from plant-based alpha-linolenic acid (e.g. flaxseed oil). People who eat no fish can get EPA and DHA from algae oil.
+
       ## What Do the Studies Show?
-      
-      ### Clearly established
-      
-      **Triglyceride reduction:** One of the best-documented effects of any supplement. Meta-analyses consistently show a **25–30% reduction in triglycerides** at doses of 2–4 g EPA+DHA per day. Even at lower doses (1 g/day) moderate effects are reproducible.
-      
-      **Cardiovascular benefit in high-risk patients:** The REDUCE-IT trial (Bhatt 2019, n=8,179) in patients with elevated triglycerides on statin therapy: high-dose EPA (4 g/day as Vascepa/icosapentaenoic acid ethyl ester) reduced major cardiovascular events by **25% vs. placebo** (HR 0.75; 95% CI 0.68–0.83). A dramatic result for a supplement.
-      
-      **Brain and visual function:** EFSA-approved claims for DHA, supported by robust human data (250 mg/day sufficient for these claims).
-      
-      **Primary prevention — nuanced picture:** The VITAL trial (Manson 2019, n=25,871) found no significant overall effect of 1 g/day in primary prevention, but a **28% reduction in myocardial infarctions** (HR 0.72; 95% CI 0.59–0.90).
-      
-      ### Less certain
-      
-      **REDUCE-IT vs. STRENGTH:** The discrepancy between these trials has not been fully explained. STRENGTH (Nicholls 2020, n=13,078) with an EPA+DHA combination (4 g/day) found no significant advantage — possibly due to different control oils or EPA-vs.-DHA differences.
-      
-      **Atrial fibrillation risk is a real trade-off:** A 2026 meta-analysis of DHA/EPA, cardiovascular outcomes, and atrial fibrillation (PMID 42144851) reinforces why omega-3 must be read carefully: the ingredient remains strong for triglycerides and selected cardiovascular endpoints, but the literature increasingly forces a balancing of benefit against possible atrial fibrillation risk. For high-risk patients the overall equation may still be favorable — but the evidence no longer supports simplistic “everyone should take as much fish oil as possible” messaging.
-      
-      **Healthy individuals without risk factors:** In people with normal triglycerides and low cardiovascular risk, the measurable additional benefit from supplementation is smaller.
-      
-      **Longevity / lifespan extension in healthy people:** Not directly established. Anti-inflammatory effects are well documented, but whether they translate into reduced mortality is unclear.
-      
+
+      ### Triglycerides: about 15% lower
+
+      In the Cochrane review, triglycerides were on average **about 15%** lower with omega-3, more so at higher doses (Abdelhamid 2020, high-certainty evidence).
+
+      Triglycerides are a laboratory value. Lowering them does not automatically mean fewer heart attacks, as the next trials show.
+
+      ### Mixed: cardiovascular events
+
+      | Trial | Who and what | Primary endpoint |
+      |---|---|---|
+      | **REDUCE-IT** (n=8,179) | High risk, statin, raised triglycerides; 4 g/day icosapent ethyl (pure EPA, a medicine) vs. mineral oil | HR 0.75 (0.68–0.83), **significant** |
+      | **STRENGTH** (n=13,078) | High risk, statin, raised triglycerides; 4 g/day EPA+DHA vs. corn oil | HR 0.99 (0.90–1.09), not significant |
+      | **VITAL** (n=25,871) | General population from age 50 (men) or 55 (women); 1 g/day fish oil vs. placebo | HR 0.92 (0.80–1.06), not significant |
+
+      **Why do REDUCE-IT and STRENGTH differ?** This is unresolved. Differences between pure EPA and EPA+DHA, or between the comparator oils, are possible. In REDUCE-IT several risk markers rose with mineral oil, for example LDL cholesterol by 10.9% and hsCRP by 21.9% (Ridker 2022). Part of the benefit could therefore come from the placebo. How large that part is cannot be said. Both trials were funded by manufacturers.
+
+      **Heart attacks in VITAL:** They were less frequent with omega-3 (HR 0.72; 95% CI 0.59–0.90). This was a secondary endpoint without correction for multiple testing. Because the primary endpoint was not met, it is a signal and not proof.
+
+      **Overall picture:** The Cochrane review of 86 trials finds little or no effect on all-cause mortality and cardiovascular events. A small benefit for coronary events is possible, with low certainty.
+
+      ### Cognition and inflammation
+
+      **Cognition:** In cognitively healthy people aged 60 and over, a Cochrane review found no benefit (Sydenham 2012). A newer meta-analysis of 24 trials also found no overall effect, neither on global cognition nor on five separate domains (Suh 2024). Modelling showed an upward trend for executive function, but no dose can be derived from it. Whether omega-3 prevents dementia is not established.
+
+      **Inflammatory markers:** In VITAL, 1 g fish oil/day (460 mg EPA and 380 mg DHA) did not change interleukin-6, TNF receptor 2 or hsCRP after one year (Costenbader 2019). We did not review inflammatory diseases such as rheumatoid arthritis for this dossier.
+
+      **Lifespan extension:** Not established. All-cause mortality did not differ in VITAL (HR 1.02; 95% CI 0.90–1.15).
+
+      ## Risks: Atrial Fibrillation
+
+      A meta-analysis of seven large trials found more atrial fibrillation with omega-3 (HR 1.25; 95% CI 1.07–1.46). **The increase was larger above 1 g/day (HR 1.49) than at up to 1 g/day (HR 1.12)** (Gencer 2021). In STRENGTH the rates were 2.2% versus 1.3%. The result at up to 1 g/day is less certain: with more complete data from one of the trials it was no longer significant.
+
+      In 2023 the European Medicines Agency recommended listing atrial fibrillation as a common side effect in the product information of medicines containing omega-3-acid ethyl esters. The risk is dose-dependent and highest at 4 g/day ([EMA, September 2023](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-25-28-september-2023)).
+
+      **People who should ask a doctor before taking higher doses** include those with atrial fibrillation or cardiovascular disease, those on anticoagulants, and those facing surgery. EFSA sees no increased bleeding risk at up to 5 g/day ([EFSA 2012](https://www.efsa.europa.eu/en/press/news/120727)). In REDUCE-IT serious bleeding was slightly more frequent at 2.7% versus 2.1%, which was not statistically significant (p=0.06). Gastrointestinal complaints were more frequent in STRENGTH (24.7% versus 14.7%).
+
       ## What to Look for in Quality
-      
-      The market is noisy. These quality markers matter:
-      
+
       | Feature | What it means |
       |---|---|
-      | **EPA+DHA content per capsule** | Many cheap products contain only 300 mg EPA+DHA per 1,000 mg capsule — the rest is other fats |
-      | **TOTOX value** | Measure of oxidation; should be below 26 — rancid oil is counterproductive |
-      | **Fatty acid form** | Triglyceride form (TG) is better absorbed than ethyl ester form (EE) |
-      | **IFOS certification** | Independent quality testing for fish oil supplements |
-      
-      A 2026 RCT (Loukil, n=72) shows that krill oil raises plasma EPA and DHA approximately **1.5× more** than fish oil at the same omega-3 dose — due to the superior bioavailability of the phospholipid form. Relevant for product choice when bioavailability is a concern.
-      
-      ## Vegan Alternatives
-      
-      Algae oil delivers DHA directly at the source (fish accumulate omega-3 through algae consumption). EPA content in algae oil is lower in many products than in fish oil — check the exact EPA+DHA composition on the label.
-      
+      | **EPA+DHA per daily dose** | What counts is the amount of EPA+DHA, not the amount of fish oil |
+      | **TOTOX value** | Measure of how oxidised the oil is; lower is better |
+      | **Fatty acid form** | Re-esterified triglycerides were absorbed better than ethyl esters in a 2-week trial (124% vs. 73% of natural fish oil; Dyerberg 2010) |
+      | **Independent testing** | For example an IFOS certificate, ideally for the batch you buy |
+
+      **Krill oil** can raise blood omega-3 levels more than fish oil. This does not show a health advantage. More in our [krill oil claims check](/en/claims/krill-oil-better-than-fish-oil).
+
+      **Algae oil** is the vegan source of DHA. EPA content varies by product, so check the label.
+
       ## Dosage
-      
-      - **General health / triglycerides:** 1–2 g EPA+DHA/day
-      - **High-risk cardiovascular patients (under medical supervision):** 2–4 g EPA/day (used in clinical trials)
-      - **Pregnancy / breastfeeding:** At least 200 mg DHA/day per EFSA
-      
-      Omega-3 is generally well tolerated. At higher doses, fishy aftertaste can occur — enteric-coated capsules help. Blood-thinning effects at very high doses (&gt;3 g/day) should be discussed with a doctor before surgery.
-      
+
+      - **General:** 250 mg EPA+DHA per day is the amount behind the EU claim on normal heart function.
+      - **Pregnancy and breastfeeding:** 200 mg DHA in addition to the 250 mg EPA+DHA for adults.
+      - **Triglycerides:** The EU claim on normal triglyceride levels requires 2 g EPA+DHA per day. Raised values should be treated by a doctor.
+      - **Study dose:** The 1,000 mg shown stands for 1 g fish oil per day as in VITAL, which is 840 mg EPA+DHA. It is not a recommendation and is less than the 2 g EPA+DHA behind the triglyceride claim. A risk of atrial fibrillation is not ruled out at up to 1 g/day either.
+      - **Upper limit:** Food supplements and fortified foods that use the triglyceride or blood pressure claims must state that no more than 5 g EPA+DHA per day should be supplemented.
+
+      More is not automatically better, because the risk of atrial fibrillation rises with dose.
+
       ## Limitations
-      
-      - The **REDUCE-IT controversy** (mineral oil placebo vs. genuine blinding) has not been scientifically resolved
-      - Many studies have short durations under 2 years; long-term mortality effects are difficult to measure
-      - Quality differences between products are substantial — results from clinical trials with highly purified study preparations don't automatically apply to inexpensive supermarket products
-      
-      ## EFSA Status
-      
-      EFSA has approved several health claims for omega-3 fatty acids — among the few supplements with EU-recognised claims:
-      
-      - **EPA + DHA** contribute to normal cardiac function (250 mg/day)
-      - **DHA** contributes to maintenance of normal brain function (250 mg/day)
-      - **DHA** contributes to maintenance of normal vision (250 mg/day)
-      - **DHA maternal supplementation** contributes to normal brain and eye development of the foetus and breast-fed infant
-      
+
+      - The REDUCE-IT results apply to a prescription EPA product in high-risk patients, not to fish oil capsules in healthy people.
+      - The trials differ in dose, form, comparator oil and background treatment.
+      - The Cochrane review and the atrial fibrillation meta-analysis partly use the same trials. They are not independent evidence.
+
+      ## EU Status
+
+      EFSA assesses health claims; the European Commission authorises them. Authorised claims include ([Regulation (EU) No 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng/pdf)):
+
+      - **EPA and DHA** contribute to the normal function of the heart (250 mg EPA+DHA/day)
+      - **DHA** contributes to maintenance of normal brain function (250 mg DHA/day)
+      - **DHA** contributes to the maintenance of normal vision (250 mg DHA/day)
+      - **DHA and EPA** contribute to the maintenance of normal blood triglyceride levels (2 g EPA+DHA/day)
+      - **DHA and EPA** contribute to the maintenance of normal blood pressure (3 g EPA+DHA/day)
+
+      The amounts state the daily intake at which the regulation says the effect is obtained. Whether a product may carry a claim depends on further conditions: for brain and vision it must contain at least 40 mg DHA per 100 g and per 100 kcal. For the heart it must be at least a "source of omega-3 fatty acids" as defined in EU law. For triglycerides and blood pressure it must supply the full daily amount, and these claims may not be used for foods targeting children.
+
+      There are separate claims for pregnancy and breastfeeding: maternal DHA intake contributes to the normal development of the brain and eyes of the foetus and breastfed infants ([Regulation (EU) No 440/2011](https://www.legislation.gov.uk/eur/2011/440/data.htm)).
+
+      These claims describe maintaining normal function. They do not say that omega-3 prevents disease or improves mental performance.
+
       ## Summary
-      
-      Omega-3 (EPA + DHA) is one of the relatively few supplements with strong evidence for specific applications. For triglycerides and cardiovascular risk, the evidence is compelling. For healthy individuals without risk factors, the additional measurable benefit from supplementation is smaller — but the safety profile at 1–2 g/day is excellent.
+
+      In controlled trials triglycerides were about 15% lower on average with omega-3, depending on dose. That fish oil capsules prevent cardiovascular events is not established: the clear benefit in REDUCE-IT came from a high-dose EPA medicine, and even there it is unclear how much the placebo influenced the result. People who eat little fish can cover their intake with 250 mg EPA+DHA per day. Doses above 1 g/day should have a good reason, because of the risk of atrial fibrillation.
 
 relations:
-  - relation: wird_eingesetzt_fuer
-    target: kognition
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: entzuendung
-    direction: outgoing
-    confidence: 0.7
   - relation: wird_eingesetzt_fuer
     target: herz-kreislauf
     direction: outgoing
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
-    target: muskel
+    target: kognition
     direction: outgoing
     confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: alterung
-    direction: outgoing
-    confidence: 0.7
+    source: efsa-register
+    note: "Zugelassene EU-Angabe zum Erhalt der normalen Funktion (250 mg DHA/Tag), kein Beleg für eine Verbesserung"
   - relation: wird_eingesetzt_fuer
     target: augen
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
-  - relation: benoetigt_biomarker_check
-    target: glutathion-spiegel
-    direction: outgoing
-    confidence: 0.6
-  - relation: kontraindiziert_bei
-    target: kontra-schwangerschaft
-    direction: outgoing
-    confidence: 0.7
+    source: efsa-register
+    note: "Zugelassene EU-Angabe zum Erhalt der normalen Funktion (250 mg DHA/Tag), kein Beleg für eine Verbesserung"
   - relation: hat_regulatorischen_status
     target: efsa-zugelassen
     direction: outgoing
@@ -265,30 +324,44 @@ relations:
     target: studie-30415637
     direction: outgoing
     confidence: 0.9
-    source: "pmid:31537771"
-  - relation: basiert_auf_studie
-    target: studie-32114706
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:33387437"
+    source: "pmid:30415637"
   - relation: basiert_auf_studie
     target: studie-33190147
     direction: outgoing
     confidence: 0.9
-    source: "pmid:31980092"
+    source: "pmid:33190147"
   - relation: basiert_auf_studie
-    target: studie-42144851
+    target: studie-32114706
     direction: outgoing
     confidence: 0.9
-    source: "pmid:42144851"
+    source: "pmid:32114706"
   - relation: basiert_auf_studie
-    target: studie-42144109
+    target: studie-34612056
     direction: outgoing
     confidence: 0.9
-    source: "pmid:42144109"
-  - relation: wird_eingesetzt_fuer
-    target: schmerz
+    source: "pmid:34612056"
+  - relation: basiert_auf_studie
+    target: studie-35762321
     direction: outgoing
-    confidence: 0.6
-    evidence_strength: moderat
-    note: "Entzuendungshemmende Effekte koennen chronische Schmerzen modulieren"
+    confidence: 0.9
+    source: "pmid:35762321"
+  - relation: basiert_auf_studie
+    target: studie-31699704
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31699704"
+  - relation: basiert_auf_studie
+    target: studie-22696350
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22696350"
+  - relation: basiert_auf_studie
+    target: studie-38468309
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38468309"
+  - relation: basiert_auf_studie
+    target: studie-20638827
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20638827"

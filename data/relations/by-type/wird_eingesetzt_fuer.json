@@ -1,6 +1,6 @@
 {
   "type": "wird_eingesetzt_fuer",
-  "count": 529,
+  "count": 525,
   "relations": [
     {
       "subject": "5-htp",
@@ -2000,47 +2000,23 @@
     },
     {
       "subject": "omega-3",
-      "target": "kognition",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "omega-3",
-      "target": "entzuendung",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "omega-3",
       "target": "herz-kreislauf",
       "confidence": 0.7,
       "source": "expert-review"
     },
     {
       "subject": "omega-3",
-      "target": "muskel",
+      "target": "kognition",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "omega-3",
-      "target": "alterung",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zum Erhalt der normalen Funktion (250 mg DHA/Tag), kein Beleg für eine Verbesserung"
     },
     {
       "subject": "omega-3",
       "target": "augen",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "omega-3",
-      "target": "schmerz",
-      "confidence": 0.6,
-      "evidence_strength": "moderat",
-      "source": "expert-review",
-      "note": "Entzuendungshemmende Effekte koennen chronische Schmerzen modulieren"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zum Erhalt der normalen Funktion (250 mg DHA/Tag), kein Beleg für eine Verbesserung"
     },
     {
       "subject": "phosphatidylserin",

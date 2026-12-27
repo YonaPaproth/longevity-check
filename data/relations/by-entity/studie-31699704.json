@@ -1,20 +1,21 @@
 {
-  "entity": "studie-31980092",
+  "entity": "studie-31699704",
   "relations": [
     {
       "relation": "basiert_auf_studie",
       "target": "omega-3",
       "direction": "incoming",
       "confidence": 0.9,
-      "source": "pmid:31980092"
+      "source": "pmid:31699704",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "untersucht",
-      "target": "herz-kreislauf",
+      "target": "entzuendung",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:31980092",
-      "evidence_level": "expert_review"
+      "source": "pmid:31699704",
+      "evidence_level": "human_rct"
     }
   ]
 }

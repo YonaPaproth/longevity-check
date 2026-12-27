@@ -2,7 +2,7 @@
   "id": "omega-3",
   "type": "ingredient",
   "name": "Omega-3 (EPA + DHA)",
-  "summary": "Omega-3-Fettsäuren (EPA + DHA) gehören zu den am besten untersuchten Supplements. Evidenz für Triglyceride und kardiovaskuläre Hochrisikopatienten stark; bei Gesunden geringer.",
+  "summary": "EPA und DHA senken Triglyceride dosisabhängig. Bei Herz-Kreislauf-Ereignissen sind die großen Studien uneinheitlich. Vor allem über 1 g/Tag tritt häufiger Vorhofflimmern auf.",
   "aliases": [
     "Fischöl",
     "Omega-3-Fettsäuren",
@@ -13,7 +13,11 @@
   "category": "other",
   "evidenceLevel": 1,
   "safety": "safe",
+  "safety_scope": {
+    "de": "mehr Vorhofflimmern, vor allem über 1 g/Tag",
+    "en": "more atrial fibrillation, mainly above 1 g/day"
+  },
   "efsa_approved": true,
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-12-27",
   "typical_dose_mg": 1000
 }

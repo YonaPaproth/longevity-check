@@ -3,20 +3,6 @@
   "relations": [
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "kognition",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "entzuendung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "herz-kreislauf",
       "direction": "outgoing",
       "confidence": 0.7,
@@ -24,45 +10,19 @@
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "muskel",
+      "target": "kognition",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "alterung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zum Erhalt der normalen Funktion (250 mg DHA/Tag), kein Beleg für eine Verbesserung"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "augen",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "glutathion-spiegel",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
-      "target": "kontra-schwangerschaft",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zum Erhalt der normalen Funktion (250 mg DHA/Tag), kein Beleg für eine Verbesserung"
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -84,45 +44,72 @@
       "target": "studie-30415637",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:31537771"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-32114706",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:33387437"
+      "source": "pmid:30415637",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-33190147",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:31980092"
+      "source": "pmid:33190147",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-42144851",
+      "target": "studie-32114706",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42144851",
+      "source": "pmid:32114706",
       "evidence_level": "meta_analysis"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-42144109",
+      "target": "studie-34612056",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42144109"
+      "source": "pmid:34612056",
+      "evidence_level": "meta_analysis"
     },
     {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "schmerz",
+      "relation": "basiert_auf_studie",
+      "target": "studie-35762321",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "evidence_strength": "moderat",
-      "note": "Entzuendungshemmende Effekte koennen chronische Schmerzen modulieren",
-      "source": "expert-review"
+      "confidence": 0.9,
+      "source": "pmid:35762321",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-31699704",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31699704",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-22696350",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:22696350",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-38468309",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38468309",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-20638827",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:20638827",
+      "evidence_level": "human_rct"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 140,
+  "count": 138,
   "relations": [
     {
       "subject": "5-htp",
@@ -549,18 +549,6 @@
     {
       "subject": "nr",
       "target": "nad-spiegel",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "omega-3",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "omega-3",
-      "target": "glutathion-spiegel",
       "confidence": 0.6,
       "source": "expert-review"
     },

@@ -2,12 +2,20 @@
   "entity": "studie-33190147",
   "relations": [
     {
+      "relation": "basiert_auf_studie",
+      "target": "omega-3",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:33190147",
+      "evidence_level": "human_rct"
+    },
+    {
       "relation": "untersucht",
       "target": "herz-kreislauf",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:33190147",
-      "evidence_level": "expert_review"
+      "evidence_level": "human_rct"
     }
   ]
 }
