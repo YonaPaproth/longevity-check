@@ -2,12 +2,20 @@
   "entity": "studie-31605025",
   "relations": [
     {
+      "relation": "basiert_auf_studie",
+      "target": "l-reuteri-6475",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:31605025",
+      "evidence_level": "expert_review"
+    },
+    {
       "relation": "untersucht",
       "target": "knochen",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:31605025",
-      "evidence_level": "human_rct"
+      "evidence_level": "expert_review"
     }
   ]
 }

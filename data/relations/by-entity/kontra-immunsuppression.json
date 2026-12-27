@@ -2,11 +2,12 @@
   "entity": "kontra-immunsuppression",
   "relations": [
     {
-      "relation": "kontraindiziert_bei",
+      "relation": "hat_interaktion_mit",
       "target": "l-reuteri-6475",
       "direction": "incoming",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "confidence": 0.7,
+      "source": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety",
+      "note": "Vorsichtshinweis für Probiotika allgemein, keine formale Gegenanzeige"
     }
   ]
 }

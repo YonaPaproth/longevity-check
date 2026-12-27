@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 7
     explanation:
-      de: "Stammspezifischer RCT (n=90, 12 Monate, Journal of Internal Medicine) mit signifikanter Knochenverlust-Reduktion. Für ein Probiotikum ungewöhnlich starke Evidenz."
-      en: "Strain-specific RCT (n=90, 12 months, Journal of Internal Medicine) showed significant reduction in bone loss. Unusually strong evidence for a probiotic."
+      de: "Gemischte Studienlage: Eine RCT mit 90 älteren Frauen fand weniger Knochenverlust am Schienbein, eine größere mit 239 jüngeren Frauen über 2 Jahre keinen Effekt. Ob der Stamm Knochenbrüche verhindert, ist ungeklärt."
+      en: "Mixed evidence: one RCT in 90 older women found less bone loss in the shinbone; a larger one in 239 younger women found no effect over 2 years. Whether the strain prevents fractures remains unknown."
   valueForMoney:
     score: 5
     explanation:
@@ -53,37 +53,37 @@ ratings:
 
 locales:
   de:
-    summary: "10 Mrd. KBE L. reuteri ATCC PTA 6475 pro Kapsel — der exakte Stamm aus dem Knochen-RCT."
-    verdictNote: "Das Original — exakt der Stamm aus dem Nilsson-RCT. Premium-Preis, aber keine gleichwertige Alternative verfügbar."
+    summary: "10 Mrd. KBE L. reuteri ATCC PTA 6475 pro Kapsel — der Stamm aus zwei Knochenstudien mit gemischtem Ergebnis."
+    verdictNote: "Der Stamm aus den Studien. Ob er Knochen schützt, ist offen: Eine kleine RCT war positiv, eine größere fand keinen Effekt."
     body:
       description: "BioGaia Osfortis enthält 10 Milliarden KBE des patentierten Stammes L. reuteri ATCC PTA 6475 pro Kapsel. BioGaia hat diesen Stamm entwickelt und hält die Patente — es gibt keine generischen Alternativen mit demselben Stamm. Das Produkt wurde speziell für Knochengesundheit bei postmenopausalen Frauen konzipiert."
       pros:
-        - "Exakt der Stamm aus dem Nilsson-RCT — keine Interpretation nötig"
+        - "Exakt der Stamm, der in zwei RCTs untersucht wurde"
         - "BioGaia als Originalhersteller garantiert Stammidentität"
-        - "10^10 KBE — exakte Dosierung aus der Studie"
+        - "10^10 KBE, die Tagesdosis aus der Studie von 2018 und die hohe Dosis aus der Studie von 2024"
         - "Pharmazeutische Qualitätsstandards eines börsennotierten Biotech-Unternehmens"
-        - "Gut erforscht: 4+ publizierte Studien zu diesem spezifischen Stamm"
+        - "Zwei placebokontrollierte Studien am Menschen zu genau diesem Stamm"
       cons:
         - "1,00 €/Tag ist der höchste Tagespreis in unserem Probiotika-Segment"
         - "Nur 30 Kapseln = 1 Monat"
-        - "Evidenz bisher nur für ältere Frauen mit niedriger BMD — Übertragbarkeit auf andere Gruppen unklar"
+        - "Die größere RCT über 2 Jahre fand bei Frauen kurz nach der Menopause keinen Effekt"
         - "In der EU nicht in allen Ländern gleich gut verfügbar"
-      usage: "1 Kapsel täglich, unabhängig von Mahlzeiten. Mindestens 12 Monate einnehmen (Studiendauer). Knochengesundheit ist ein Langzeitthema — kurzfristige Einnahme ist nicht aussagekräftig."
+      usage: "1 Kapsel täglich, unabhängig von Mahlzeiten. Die Studien dauerten 12 und 24 Monate. Bei schwerer Krankheit oder geschwächtem Immunsystem vorher ärztlich besprechen. Kein Ersatz für eine verordnete Osteoporose-Behandlung."
   en:
-    summary: "10 billion CFU L. reuteri ATCC PTA 6475 per capsule — the exact strain from the bone health RCT."
-    verdictNote: "The original — exact strain from the Nilsson RCT. Premium price, but no comparable alternative available."
+    summary: "10 billion CFU L. reuteri ATCC PTA 6475 per capsule — the strain from two bone trials with mixed results."
+    verdictNote: "The strain used in the trials. Whether it protects bone is open: one small RCT was positive, a larger one found no effect."
     body:
       description: "BioGaia Osfortis contains 10 billion CFU of the patented strain L. reuteri ATCC PTA 6475 per capsule. BioGaia developed this strain and holds the patents — there are no generic alternatives using the same strain. The product is specifically designed for bone health in postmenopausal women."
       pros:
-        - "Exact strain from the Nilsson RCT — no interpretation needed"
+        - "The exact strain studied in two RCTs"
         - "BioGaia as original manufacturer guarantees strain identity"
-        - "10^10 CFU — exact dosage used in the study"
+        - "10^10 CFU, the daily dose from the 2018 trial and the high dose from the 2024 trial"
         - "Pharmaceutical quality standards from a publicly listed biotech company"
-        - "Well-researched: 4+ published studies on this specific strain"
+        - "Two placebo-controlled trials in people on exactly this strain"
       cons:
         - "€1.00/day is the highest daily cost in our probiotic segment"
         - "Only 30 capsules = 1 month supply"
-        - "Evidence limited to older women with low BMD — transferability to other groups unclear"
+        - "The larger two-year RCT found no effect in early postmenopausal women"
         - "Availability varies across EU countries"
-      usage: "1 capsule daily, independent of meals. Take for at least 12 months (study duration). Bone health is a long-term topic — short-term use is not meaningful."
+      usage: "1 capsule daily, independent of meals. The trials lasted 12 and 24 months. With severe illness or a weakened immune system, talk to a doctor first. Not a replacement for prescribed osteoporosis treatment."
 ---

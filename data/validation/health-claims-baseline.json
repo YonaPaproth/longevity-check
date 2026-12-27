@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1433,
-    "high": 610,
+    "total": 1427,
+    "high": 604,
     "medium": 823
   },
   "entries": [
@@ -1687,14 +1687,6 @@
       "file": "src/content/products/nutricost-nac-600.mdx",
       "match": "ideal",
       "excerpt": "- **Wahrscheinlich nicht ideal für DE-Einkauf** bzw. nicht so unkompliziert lokal verfügbar"
-    },
-    {
-      "fingerprint": "1fd0a6ec54a9b3ba",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri 6475 wirkt diesem Prozess entgegen durch:"
     },
     {
       "fingerprint": "1fd73698f2452a5c",
@@ -4313,14 +4305,6 @@
       "excerpt": "- **SIRT1 activation**: NAD+-dependent deacetylase that promotes stress resistance, mitochondrial biogenesis, and DNA repair"
     },
     {
-      "fingerprint": "5c4057ccb206a6cf",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri ATCC PTA 6475 ist ein spezifischer Probiotika-Stamm, der über die **Darm-Knochen-Achse** wirkt. Der Mechanismus: Das Darmmikrobiom beeinflusst die Knochengesundheit übe…"
-    },
-    {
       "fingerprint": "5cfe3d5bbeda5deb",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -5025,14 +5009,6 @@
       "excerpt": "Eine Metaanalyse von 31 randomisierten Studien (n=1.168) relativiert die kleinen Crossover-Studien weiter oben: Eine Einzeldosis von 200 mg, 30 bis 60 Minuten vor dem Test, verbes…"
     },
     {
-      "fingerprint": "6c4a5bb4149ca3ce",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "Drei Tierstudien stützen den Mechanismus konsistent: Postmenopausales Modell (Britton 2014), intakte Weibchen (McCabe 2013) und Diabetes-Modell (Zhang 2015). Die translationale Ke…"
-    },
-    {
       "fingerprint": "6c79658afb5db0b7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5497,14 +5473,6 @@
       "excerpt": "**Direkte Longevity-Wirkung:** Keine RCT-Evidenz, dass Magnesiumsupplementierung bei ausreichend Versorgten die Lebensdauer verlängert."
     },
     {
-      "fingerprint": "77331f797d432b40",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "diabetes",
-      "excerpt": "Three animal studies consistently support the mechanism: a postmenopausal model (Britton 2014), intact females (McCabe 2013) and a diabetes model (Zhang 2015). The translational c…"
-    },
-    {
       "fingerprint": "77458524d412fa4a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5895,14 +5863,6 @@
       "file": "src/content/en/ingredients/alpha-gpc.mdx",
       "match": "stress",
       "excerpt": "Alpha-GPC is a legitimate nootropic with reasonable mechanistic support and modest clinical evidence in aging populations. It is not a cognitive enhancement shortcut for healthy, …"
-    },
-    {
-      "fingerprint": "815b76f0a6664103",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
     },
     {
       "fingerprint": "81827c018832956c",
@@ -8663,14 +8623,6 @@
       "file": "src/content/research-review/2026-06-20.mdx",
       "match": "Diabetes",
       "excerpt": "summary: \"Taurin an der Schnittstelle von Stoffwechsel & Aging; Phosphatidylserin verbessert Gefäßfunktion bei Typ-2-Diabetes (RCT); Astaxanthin senkt TNF-α und MCP-1 bei Herzinsu…"
-    },
-    {
-      "fingerprint": "be85f073b12595fa",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Animal model: L. reuteri 6475 blocked diabetic bone loss in type 1 diabetes mice via the Wnt10b signalling pathway.\""
     },
     {
       "fingerprint": "beec4c206707edfc",

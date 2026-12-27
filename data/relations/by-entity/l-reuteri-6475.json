@@ -5,71 +5,25 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "knochen",
       "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "immunsystem",
-      "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "entzuendung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "alterung",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "nfkb-hemmung",
-      "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "darmbarriere-staerkung",
-      "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "source": "pmid:38865129",
+      "note": "Gemischte Studienlage: eine kleine RCT positiv (PMID 29926979), eine größere ohne Effekt (PMID 38865129)"
     },
     {
       "relation": "wirkt_ueber",
       "target": "wnt-signalweg",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.4,
+      "source": "pmid:26135835",
+      "note": "Hypothese aus Mausversuchen, beim Menschen nicht gezeigt"
     },
     {
-      "relation": "benoetigt_biomarker_check",
-      "target": "vitamin-d-spiegel",
-      "direction": "outgoing",
-      "confidence": 0.5,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
+      "relation": "hat_interaktion_mit",
       "target": "kontra-immunsuppression",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "confidence": 0.7,
+      "source": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety",
+      "note": "Vorsichtshinweis für Probiotika allgemein, keine formale Gegenanzeige"
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -82,17 +36,49 @@
       "relation": "basiert_auf_studie",
       "target": "studie-29926979",
       "direction": "outgoing",
-      "confidence": 0.95,
+      "confidence": 0.9,
       "source": "pmid:29926979",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-38865129",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38865129",
       "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-23389860",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "pmid:24700406",
-      "evidence_level": "human_rct"
+      "confidence": 0.9,
+      "source": "pmid:23389860",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-24677054",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24677054",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-31605025",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31605025",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-26135835",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:26135835",
+      "evidence_level": "expert_review"
     }
   ]
 }
