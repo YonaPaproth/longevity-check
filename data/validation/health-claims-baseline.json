@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1472,
-    "high": 628,
+    "total": 1471,
+    "high": 627,
     "medium": 844
   },
   "entries": [
@@ -1367,14 +1367,6 @@
       "file": "src/content/ingredients/eisen.mdx",
       "match": "Stress",
       "excerpt": "- **Oxidativer Stress**: Freies (nicht transferrin-gebundenes) Eisen katalysiert die Bildung reaktiver Sauerstoffspezies (Fenton-Reaktion) — oxidative Schäden an DNA, Lipiden und …"
-    },
-    {
-      "fingerprint": "1903055646b3fd96",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/spermidine.mdx",
-      "match": "wirkt",
-      "excerpt": "**Weizenkeimextrakt vs. synthetisches Spermidin:** Alle bisherigen Humanstudien verwendeten Weizenkeimextrakt (enthält Spermidin plus weitere Polyamine und Nährstoffe). Ob synthet…"
     },
     {
       "fingerprint": "192e691b80811a6c",

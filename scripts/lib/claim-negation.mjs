@@ -42,6 +42,10 @@ const NOUN = '[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]*';
 const NEGATED_USE = new RegExp(
   `(?:, |(?<![${LETTER}])(?:ist|sind) )(?:und |aber )?keine (?:Vorbeugung|Behandlung|Therapie|Heilung)(?: (?:von|der|des|gegen) ${NOUN}(?:(?:, | und | oder )${NOUN})*)?(?=[.!"“”*)]*\\s*$)`,
 );
+// "Ob sie besser wirkt, wurde nicht geprüft.": the whole sentence is one untested question.
+const OPEN_QUESTION = /^\W*Ob [^,;:]*, (?:wurde|ist|war|bleibt|blieb) (?:bisher |bislang |noch |aber |jedoch )*(?:nicht (?:gepr[üu]ft|untersucht|getestet|belegt|bekannt|gekl[äa]rt)|offen|unklar|ungekl[äa]rt)[.!"“”*)]*\s*$/;
+// "Die Autoren raten von Fisetin als Anti-Aging-Mittel ab.": the word sits between "von" and the closing "ab".
+const ADVICE_AGAINST = new RegExp(`(?<![${LETTER}])(?:r[äa]t|raten|riet|rieten) (?:[^,;:]* )?von [^,;:]* ab(?=[.!"“”*)]*\\s*$)`);
 const PREPOSITION = word('bei|gegen|f[üu]r|zur|zum|durch|dank|trotz|ohne|mit');
 const NOT_PROVEN_HEADING = /^#{2,6}\s+(?:Nicht belegt|Nicht nachgewiesen|Not Proven)\s*$/i;
 
@@ -109,6 +113,14 @@ function isNegatedUse(sentence, index) {
   return Boolean(use) && index >= use.index && index < use.index + use[0].length;
 }
 
+/** The sentence only states an untested question, or advises against the flagged use. */
+function isOpenQuestionOrAdviceAgainst(sentence, index) {
+  if (word('nicht nur|nur|kein\\w*|ohne|statt|anstatt|außer').test(sentence)) return false;
+  if (OPEN_QUESTION.test(sentence)) return true;
+  const advice = sentence.match(ADVICE_AGAINST);
+  return Boolean(advice) && !word('nicht').test(advice[0]) && index > advice.index && index < advice.index + advice[0].length;
+}
+
 /** One-sentence list item directly under a "Nicht belegt" / "Not Proven" heading. */
 function isUnderNotProvenHeading(lines, lineNumber, line) {
   if (!/^\s*[-*]\s/.test(line)) return false;
@@ -131,7 +143,7 @@ export function isNegatedOrNullResult({ lines, lineNumber, column, match, rule }
   if (PARTIAL_NEGATION.test(sentence.text) || DENIED_NEGATION.test(sentence.text)) return false;
   const denied = isInDeniedStatement(sentence.text, sentence.index);
   if (denied !== null) return denied;
-  if (isNegatedUse(sentence.text, sentence.index)) return true;
+  if (isNegatedUse(sentence.text, sentence.index) || isOpenQuestionOrAdviceAgainst(sentence.text, sentence.index)) return true;
   const clause = segment(sentence.text, sentence.index, CLAUSE_BREAK);
   if (VERB_LIKE.test(match)) return isDirectlyNegated(clause.text, clause.index, match);
   return isTopicOfNullResult(clause.text, clause.index, match) || isUnderNotProvenHeading(lines, lineNumber, line);
