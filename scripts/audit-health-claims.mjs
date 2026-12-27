@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { optionValue, resolveRoot } from './lib/repo-root.mjs';
+import { isNegatedOrNullResult } from './lib/claim-negation.mjs';
 import { compareToBaseline, readBaseline, writeBaseline } from './lib/baseline.mjs';
 
 // Health-claim wording audit.
@@ -283,9 +284,11 @@ const options = parseArgs();
 const files = getTargets(options.paths);
 const findings = [];
 const skipped = [];
+const negated = [];
 
 for (const file of files) {
   const raw = fs.readFileSync(file, 'utf8');
+  const rawLines = raw.split('\n');
   for (const rule of RULES) {
     for (const pattern of rule.patterns) {
       pattern.lastIndex = 0;
@@ -302,6 +305,13 @@ for (const file of files) {
             rule: rule.id,
             match: match[0],
           });
+          continue;
+        }
+
+        // Accurate negative or null results are not claims. Listed separately so reviewers can check the exemption.
+        const column = match.index - (raw.lastIndexOf('\n', match.index - 1) + 1);
+        if (isNegatedOrNullResult({ lines: rawLines, lineNumber: line, column, match: match[0], rule: rule.id })) {
+          negated.push({ file: path.relative(root, file), line, rule: rule.id, match: match[0], excerpt: clip(lineText) });
           continue;
         }
 
@@ -376,6 +386,8 @@ if (options.json) {
     skippedCount: skipped.length,
     findings: fingerprinted,
     skipped,
+    negatedCount: negated.length,
+    negated,
   }, null, 2));
   process.exit(exitCode);
 }
@@ -384,6 +396,7 @@ console.log(`Health-claim wording audit\n`);
 console.log(`Scanned files: ${files.length}`);
 console.log(`Findings: ${summary.total} (high: ${summary.high}, medium: ${summary.medium})`);
 console.log(`Skipped by allowlist/context: ${skipped.length}`);
+console.log(`Skipped as negated or null result: ${negated.length} (list: --json)`);
 console.log(POLICY_NOTE);
 console.log(LANGUAGE_NOTE);
 if (comparison) {

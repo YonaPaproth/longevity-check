@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1478,
-    "high": 631,
-    "medium": 847
+    "total": 1472,
+    "high": 628,
+    "medium": 844
   },
   "entries": [
     {
@@ -1895,14 +1895,6 @@
       "file": "src/content/ingredients/ergothionein.mdx",
       "match": "sicher",
       "excerpt": "## Ist Ergothionein sicher?"
-    },
-    {
-      "fingerprint": "2574bc40d42074ba",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity-Effekte bei ausreichend versorgten Personen"
     },
     {
       "fingerprint": "2580684464636411",
@@ -3921,14 +3913,6 @@
       "excerpt": "Chromium is **mechanistically reasonable but clinically underwhelming**. In the supplement industry, it is consistently overhyped as a glucose control or weight loss solution. The…"
     },
     {
-      "fingerprint": "4f92919d2a8253c3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/research-review/2026-12-19.mdx",
-      "match": "Stress",
-      "excerpt": "- Gesamtcholesterin (SMD −0,34; −0,61 bis −0,06) und LDL-Cholesterin (SMD −0,33; −0,61 bis −0,04) niedriger. Keine signifikanten Effekte auf Körpergewicht, BMI, HDL, Triglyceride,…"
-    },
-    {
       "fingerprint": "5043a61a8c10faa8",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5729,28 +5713,12 @@
       "excerpt": "- Anti-aging effects from GSH supplements in humans."
     },
     {
-      "fingerprint": "792c6a7418544b19",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/pages/produkte/[slug].astro",
-      "match": "sicher",
-      "excerpt": "Nicht sicher in DE verfügbar"
-    },
-    {
       "fingerprint": "79542a43c0015436",
       "severity": "high",
       "rule": "unapproved-effect",
       "file": "src/content/products/thorne-iron-bisglycinate-25.mdx",
       "match": "gut belegt",
       "excerpt": "explanation: \"Eisen ist bei diagnostiziertem Mangel oder erhöhtem Bedarf gut belegt. Ohne Mangel ist es aber kein Daily-Supplement, sondern eine gezielte Intervention.\""
-    },
-    {
-      "fingerprint": "795db62c06ffab12",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity-Endpunkte beim Menschen"
     },
     {
       "fingerprint": "79b0279c05307191",
@@ -9785,14 +9753,6 @@
       "excerpt": "Journal: *Diabetes Res Clin Pract*"
     },
     {
-      "fingerprint": "d014ec570843825d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "sicher",
-      "excerpt": "finding: \"Systematische Übersichtsarbeit mit Meta-Analyse (13 Studien im Review, 7 in der Meta-Analyse): Bei depressiven Patienten lag die gepoolte Remissionsrate bei 0,65 (95%-KI…"
-    },
-    {
       "fingerprint": "d01be91254044667",
       "severity": "high",
       "rule": "disease-treatment",
@@ -9823,14 +9783,6 @@
       "file": "src/content/products/sunday-natural-coq10-ubiquinol-100.mdx",
       "match": "schützt",
       "excerpt": "- Softgel-Verkapselung schützt vor Oxidation"
-    },
-    {
-      "fingerprint": "d09e3354c85613af",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "gut belegt",
-      "excerpt": "L-Tyrosin ist ein interessantes Supplement für Menschen, die unter akutem, kurzfristigem Stress kognitiv leistungsfähig bleiben möchten – etwa bei Schlafentzug, einer intensiven P…"
     },
     {
       "fingerprint": "d0aab7ecd612fab7",

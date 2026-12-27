@@ -3,66 +3,17 @@
   "relations": [
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "energie",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "kognition",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "muskel",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "alterung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "atp-synthese",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "source": "pmid:35584623"
     },
     {
       "relation": "wirkt_ueber",
       "target": "autophagie",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "source": "pmid:27400265"
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -126,6 +77,22 @@
       "confidence": 0.9,
       "source": "pmid:27400265",
       "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-40839339",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:40839339",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-41174221",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:41174221",
+      "evidence_level": "human_rct"
     }
   ]
 }
