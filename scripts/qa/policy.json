@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "enabled": true,
+  "owner": "YonaPaproth",
+  "author": "claude",
+  "max_corrections": 2,
+  "max_active_reviews": 2,
+  "lease_hours": 24,
+  "evidence_status_max_age_days": 30,
+  "budget": {
+    "approved_by": null,
+    "approved_at": null,
+    "per_pr": { "input": 600000, "cached": 6000000, "output": 60000, "cents": 1000, "seconds": 5400 },
+    "per_issue": { "input": 1800000, "cached": 18000000, "output": 180000, "cents": 3000, "seconds": 16200 }
+  },
+  "acceptance_criteria": [
+    "Each cited PMID, DOI or official document is the publication described. Check for corrections and retractions.",
+    "Population, sample size, design, intervention, dose, duration, comparator and endpoints match the source.",
+    "Effect sizes, confidence intervals and p-values match the source. Primary, secondary and exploratory results stay apart.",
+    "Species, association versus causation, and diet versus supplement are stated correctly.",
+    "Limitations, funding and shared cohorts are neither hidden nor overstated.",
+    "German and English say the same thing.",
+    "YAML, study registry, pages, graph and product pages agree.",
+    "Regulatory statements match the official document. Traditional use is not presented as proven efficacy.",
+    "Removed statements were unsupported, and no supported statement was lost.",
+    "Anything the accessible text cannot support is marked unverifiable, not passed."
+  ]
+}

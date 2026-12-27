@@ -44,6 +44,22 @@ export const report = z.strictObject({
   return unique && (outcome === 'pass' ? !unresolved : outcome !== 'fail' || unresolved);
 });
 
+const count = z.int().nonnegative();
+export const usage = z.strictObject({ input: count, output: count, cents: count, seconds: count });
+
+/** Required claims without evidence that was at least read as an abstract. A metadata record proves no statement. */
+export function coverageGaps(required, evidence) {
+  return required.filter(id => {
+    const entries = evidence.filter(e => e.claim === id);
+    return !entries.length || entries.some(e => !['abstract', 'full-text'].includes(e.access));
+  });
+}
+
+/** Budget dimensions in which `amount` does not fit into what is left. */
+export function overBudget(limits, spent, amount) {
+  return Object.keys(limits).filter(k => !(amount[k] <= limits[k] - spent[k]));
+}
+
 // Only identical parsed JSON objects (including key order and number spelling
 // via whitespace-only comparison) can qualify for formatting risk.
 function compact(json) {

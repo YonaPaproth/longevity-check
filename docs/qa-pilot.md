@@ -1,5 +1,7 @@
 # Shadow QA (#44), phase one
 
+Phase two adds packets, a durable ledger and budgets: see [qa-orchestration.md](qa-orchestration.md).
+
 Only an explicitly dispatched local simulation. Existing CI uses pinned read-only
 jobs and a separate trusted baseline guard. Keep those checks and human review.
 There is no installed reviewer, dispatcher, approval, branch writer or paid call
@@ -81,8 +83,8 @@ No risk tier changes merge or production authority.
 
 ## Cost and decision record
 
-Proposed aggregate ceiling per issue pending owner approval is 30k input and
-6k output tokens, $3 and 15 minutes, whichever binds first. Reserve worst
+The first proposed ceiling (30k input, 6k output tokens, $3, 15 minutes) proved
+too small in the pilots; scripts/qa/policy.json holds the new proposal. Reserve worst
 case before each call including retries and settle actual usage against one
 durable ledger. Stop if provider pricing, hard bounds or private storage
 cannot be enforced. Use zero automatic retries. Record provider/model,
