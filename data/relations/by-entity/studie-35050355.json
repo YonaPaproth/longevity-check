@@ -1,0 +1,20 @@
+{
+  "entity": "studie-35050355",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "muskel",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:35050355",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "urolithin-a",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:35050355"
+    }
+  ]
+}

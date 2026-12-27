@@ -3,7 +3,7 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 218,
+    "modified": 217,
     "new": 102
   },
   "entries": [
@@ -14,7 +14,7 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|14cb8a6fc2d383cc",
+      "fingerprint": "modified|data/index.json|c1923a3a21ae58d4",
       "kind": "modified",
       "file": "data/index.json",
       "changedLines": 79
@@ -794,12 +794,6 @@
       "changedLines": 14
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/urolithin-a.json|5426d5413773ae2c",
-      "kind": "modified",
-      "file": "data/relations/by-entity/urolithin-a.json",
-      "changedLines": 3
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/vitamin-a.json|c009b703633acd97",
       "kind": "modified",
       "file": "data/relations/by-entity/vitamin-a.json",
@@ -872,13 +866,13 @@
       "changedLines": 3
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|c5a3fc98b21930c9",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|b9ccdd42094cc216",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
       "changedLines": 382
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|52c58611f93ace46",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|139af59938ae8d63",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
       "changedLines": 836
@@ -890,7 +884,7 @@
       "changedLines": 66
     },
     {
-      "fingerprint": "modified|data/study-index.json|e74ca91897f646dd",
+      "fingerprint": "modified|data/study-index.json|d64a597a6d459858",
       "kind": "modified",
       "file": "data/study-index.json",
       "changedLines": 135

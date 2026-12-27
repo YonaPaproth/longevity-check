@@ -22,14 +22,14 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
-    score: 7
+    score: 5
     explanation:
-      de: "Erste Humanstudien zeigen verbesserte Mitochondrienfunktion in Muskelgewebe."
-      en: "Initial human studies show improved mitochondrial function in muscle tissue."
+      de: "Zwei viermonatige RCTs verfehlten ihre primären Endpunkte. Verbesserungen bei Muskelkraft und Muskelausdauer zeigten sich nur sekundär. Neuere Studien sind klein und kurz (Evidenzstufe 3, vorläufig)."
+      en: "Two four-month RCTs missed their primary endpoints. Gains in muscle strength and endurance appeared only in secondary outcomes. Newer trials are small and short (evidence level 3, provisional)."
   valueForMoney:
     score: 5
     explanation:
@@ -53,29 +53,31 @@ ratings:
 
 locales:
   de:
-    summary: "Mitopure® Urolithin A mit 500 mg pro Portion – eines der wenigen legal verfügbaren Mitophagie-Supplements in der EU."
-    verdictNote: "Mitopure ist klinisch getestet und liefert reproduzierbare Mitophagie-Marker, wenn auch teuer."
+    summary: "Mitopure® Urolithin A mit 500 mg pro Portion. Der Rohstoff wurde klinisch untersucht, der gesundheitliche Nutzen ist aber nicht gesichert."
+    verdictNote: "Mitopure ist klinisch untersucht, verfehlte in den beiden größten Muskelstudien aber die primären Endpunkte. Dafür ist der Preis hoch."
     body:
-      description: "Life Extension lizenziert Mitopure von Amazentis und kapselt 500 mg reines Urolithin A. Studien zeigten verbesserte Mitochondriendichte und Muskelausdauer nach 16 Wochen."
+      description: "Life Extension lizenziert Mitopure von Amazentis und kapselt 500 mg reines Urolithin A. 500 mg entsprechen der niedrigeren Dosis einer viermonatigen Studie mit 88 übergewichtigen Erwachsenen. Dort stieg die Kraft der hinteren Oberschenkelmuskulatur gegenüber Placebo (sekundärer Endpunkt), die maximale Leistung auf dem Fahrrad als primärer Endpunkt änderte sich nicht signifikant."
       pros:
-        - "Einziger klinisch getesteter Urolithin-A-Rohstoff"
+        - "Rohstoff, der in mehreren klinischen Studien verwendet wurde"
         - "GMP-Produktion in Europa"
-        - "Stabile Kapseln mit oxidationsgeist auf Schutz ausgerichtetem Inhalt"
+        - "Kapseln mit Schutz vor Oxidation"
       cons:
         - "Sehr hoher Tagespreis"
-        - "Erste Effekte erst nach mehreren Wochen"
-      usage: "1 Kapsel täglich mit einer Mahlzeit; konsequente Einnahme über mindestens 8–12 Wochen einplanen."
+        - "Primäre Endpunkte der größten Studien verfehlt, Nutzen nicht gesichert"
+        - "EU-Zulassung als neuartiges Lebensmittel (Novel Food) konnten wir nicht belegen"
+      usage: "1 Kapsel täglich mit einer Mahlzeit. In den viermonatigen Studien wurden 500 mg oder 1.000 mg pro Tag verwendet. Ein spürbarer Nutzen im Alltag ist nicht belegt."
   en:
-    summary: "Mitopure® Urolithin A at 500 mg per serving — one of the few legally available mitophagy supplements in the EU."
-    verdictNote: "Mitopure is clinically tested and delivers reproducible mitophagy markers, though at a high price."
+    summary: "Mitopure® Urolithin A at 500 mg per serving. The ingredient has been studied in clinical trials, but its health benefit is not established."
+    verdictNote: "Mitopure has been studied in clinical trials but missed the primary endpoints in the two largest muscle trials. The price is high for that."
     body:
-      description: "Life Extension licenses Mitopure from Amazentis and encapsulates 500 mg pure urolithin A. Studies showed improved mitochondrial density and muscle endurance after 16 weeks."
+      description: "Life Extension licenses Mitopure from Amazentis and encapsulates 500 mg pure urolithin A. 500 mg matches the lower dose in a four-month trial of 88 overweight adults. Hamstring strength rose there compared with placebo (secondary endpoint), while peak power output on a bicycle, the primary endpoint, did not change significantly."
       pros:
-        - "The only clinically tested urolithin A ingredient"
+        - "Ingredient used in several clinical trials"
         - "GMP production in Europe"
-        - "Stable capsules with protection against oxidation"
+        - "Capsules with protection against oxidation"
       cons:
         - "Very high daily cost"
-        - "Effects typically emerge only after several weeks"
-      usage: "1 capsule daily with a meal; plan for at least 8–12 weeks of consistent use."
+        - "Largest trials missed their primary endpoints, benefit not established"
+        - "We could not confirm an EU novel food authorisation"
+      usage: "1 capsule daily with a meal. The four-month trials used 500 mg or 1,000 mg per day. A noticeable benefit in daily life has not been shown."
 ---
