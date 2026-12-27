@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1435,
-    "high": 611,
-    "medium": 824
+    "total": 1430,
+    "high": 608,
+    "medium": 822
   },
   "entries": [
     {
@@ -2593,14 +2593,6 @@
       "excerpt": "evidenceSummary: \"RCTs zeigen moderate Reduktion von CRP, IL-6 und TNF-α sowie Effekte auf Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Long…"
     },
     {
-      "fingerprint": "34eebb68f28388f0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "- Specific longevity or cognitive enhancement claims beyond deficiency correction"
-    },
-    {
       "fingerprint": "34ffa9ff06f24ece",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3647,14 +3639,6 @@
       "file": "src/content/ingredients/resveratrol.mdx",
       "match": "Anti-Aging",
       "excerpt": "- **Anti-Aging bei Normgewichtigen ohne metabolisches Syndrom**: Kein RCT-Beleg"
-    },
-    {
-      "fingerprint": "4bfdbb9531086cf0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "Copper supplementation for otherwise healthy individuals with adequate dietary intake offers no evidence-based longevity benefit and carries unnecessary risk of disrupting mineral…"
     },
     {
       "fingerprint": "4c053b6bbe7e1ac4",
@@ -5839,14 +5823,6 @@
       "file": "src/content/ingredients/mangan.mdx",
       "match": "Stress",
       "excerpt": "efsa_notes: \"Für Mangan sind in der EU Claims zu Energiestoffwechsel, Bindegewebe, Knochen und Schutz vor oxidativem Stress zugelassen. Diese Claims rechtfertigen keine beliebig h…"
-    },
-    {
-      "fingerprint": "7fbfe3199c40532d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "stress",
-      "excerpt": "- Contribution to the protection of cells from oxidative stress"
     },
     {
       "fingerprint": "7fd9bd03c75a9650",
@@ -10129,14 +10105,6 @@
       "excerpt": "'depression': 'Stimmung',"
     },
     {
-      "fingerprint": "e14d6a4bb99f3ca4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/kupfer.mdx",
-      "match": "Stress",
-      "excerpt": "efsa_notes: \"Für Kupfer sind in der EU Claims zu Bindegewebe, Energiestoffwechsel, Pigmentierung, Nervensystem, Immunsystem und Schutz vor oxidativem Stress zugelassen. Hohe Langz…"
-    },
-    {
       "fingerprint": "e169ceea459f14f1",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10823,14 +10791,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Safran wird vor allem für Stimmung, Stress und PMS untersucht. Die Humanstudien sind interessant, aber klein und nicht stark genug für große Gesundheitsversprechen.\""
-    },
-    {
-      "fingerprint": "f01d4badc1d07eae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "Copper is a **balance nutrient** rather than a longevity or performance supplement. Its value lies in maintaining adequate intake for essential functions, not in high-dose supplem…"
     },
     {
       "fingerprint": "f039c3af8721d2a7",
