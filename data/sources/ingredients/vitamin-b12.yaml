@@ -51,9 +51,9 @@ key_studies:
   - ref: pmid-29543316
     finding:
       de: >-
-        Cochrane-Review (3 RCTs, 153 Personen, 3 bis 4 Monate; nur Abstract geprüft): Orales B12 (1.000 bis 2.000 µg pro Tag) hob den Blutspiegel ähnlich gut wie Injektionen. Die Sicherheit dieser Aussage ist gering. Keine Studie berichtete, ob sich Beschwerden besserten.
+        Cochrane-Review (3 RCTs, 153 Personen, 3 bis 4 Monate; nur Abstract geprüft): Orales B12 (1.000 bis 2.000 µg pro Tag) hob den Blutspiegel ähnlich gut wie Injektionen. Die Sicherheit dieser Aussage ist gering. Laut Review berichtete keine der Studien über Beschwerden.
       en: >-
-        Cochrane review (3 RCTs, 153 people, 3 to 4 months; abstract only): oral B12 (1,000 to 2,000 µg per day) raised blood levels about as well as injections, with low certainty. No trial reported whether symptoms improved.
+        Cochrane review (3 RCTs, 153 people, 3 to 4 months; abstract only): oral B12 (1,000 to 2,000 µg per day) raised blood levels about as well as injections, with low certainty. According to the review, none of the trials reported on symptoms.
   - ref: pmid-20488910
     finding:
       de: >-
@@ -126,8 +126,8 @@ locales:
 
       ### Eingeschränkt belegt
 
-      - **Tabletten oder Spritze:** Hochdosiertes orales B12 (1.000 bis 2.000 µg pro Tag) hob den Blutspiegel in kleinen Studien ähnlich gut wie Injektionen. Ob es Beschwerden, vor allem der Nerven, gleich gut bessert, wurde nicht untersucht (Cochrane-Review, Wang 2018)
-      - **Nervenschäden bei Typ-2-Diabetes:** In einer placebokontrollierten Studie mit 90 Personen unter Metformin besserten sich mit 1.000 µg Methylcobalamin pro Tag über ein Jahr mehrere Nerven- und Schmerzwerte ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)). Eine Metaanalyse fand für Methylcobalamin allein keinen Vorteil bei Schmerzen, die meisten Studien hatten ein hohes Verzerrungsrisiko ([Sawangjit et al. 2020](https://doi.org/10.1089/acm.2020.0068), beide nur Abstract geprüft)
+      - **Tabletten oder Spritze:** Hochdosiertes orales B12 (1.000 bis 2.000 µg pro Tag) hob den Blutspiegel in kleinen Studien ähnlich gut wie Injektionen. Laut Cochrane-Review berichtete keine der Studien über Beschwerden (Wang 2018). Zwei kleine Studien beschreiben ähnliche Besserungen der Nervenbefunde mit Tabletten und Spritzen ([Kuzminski et al. 1998](https://pubmed.ncbi.nlm.nih.gov/9694707/), [Bolaman et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14749150/), beide nur Abstract geprüft). Sie sind zu klein, um eine gleich gute Wirkung zu zeigen
+      - **Nervenschäden bei Typ-2-Diabetes:** In einer placebokontrollierten Studie mit 90 Personen unter Metformin besserten sich mit 1.000 µg Methylcobalamin pro Tag über ein Jahr mehrere Nerven- und Schmerzwerte ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)). Alle hatten bereits Nervenschäden und B12-Werte unter 400 pmol/L. Auf Personen mit höheren Werten lässt sich das nicht übertragen. Eine Metaanalyse fand für Methylcobalamin allein keinen Vorteil bei Schmerzen, die meisten Studien hatten ein hohes Verzerrungsrisiko ([Sawangjit et al. 2020](https://doi.org/10.1089/acm.2020.0068), nur Abstract geprüft)
       - **Hirnatrophie:** In der VITACOG-Studie (Smith 2010) schrumpfte das Gehirn bei leichter kognitiver Beeinträchtigung mit einer Kombination aus Folsäure, B12 und B6 langsamer: 0,76 % statt 1,08 % pro Jahr. Der Unterschied war bei hohem Homocystein am größten. Das ist ein MRT-Messwert, kein Nachweis für einen Schutz vor Demenz
 
       ### Nicht belegt
@@ -144,7 +144,7 @@ locales:
       ## Dosierung
 
       - **Bedarf:** Die DGE schätzt 4 µg pro Tag für Jugendliche ab 13 Jahren und Erwachsene als ausreichend ein
-      - **Nahrungsergänzung:** Das BfR empfiehlt höchstens 25 µg pro Tagesdosis ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/))
+      - **Nahrungsergänzung:** Das BfR empfiehlt für Jugendliche ab 15 Jahren und Erwachsene höchstens 25 µg pro Tagesdosis eines Präparats ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/))
       - **Nachgewiesener Mangel:** Dosis und Form richten sich nach der Ursache und gehören in ärztliche Hand. Die 1.000 bis 2.000 µg pro Tag aus den Studien sind Behandlungsdosen, keine allgemeine Empfehlung
 
       > **Wichtig:** Bei Autoimmungastritis, nach vollständiger Magenentfernung oder nach vollständiger Entfernung des letzten Dünndarmabschnitts empfiehlt [NICE](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) lebenslange B12-Injektionen in den Muskel. Tabletten sind dann kein gleichwertiger Ersatz. Bei Kribbeln, Taubheit, Gangunsicherheit oder Gedächtnisproblemen bitte zeitnah ärztlich abklären lassen und nicht erst selbst ein Präparat ausprobieren.
@@ -157,7 +157,7 @@ locales:
 
       ## Limitierungen
 
-      - Die Studien zu Tabletten gegen Spritzen sind klein, kurz und berichten nur Laborwerte
+      - Die Studien zu Tabletten gegen Spritzen sind klein und kurz. Sie zeigen nicht, dass beide Beschwerden gleich gut bessern
       - VITACOG prüfte drei Vitamine zusammen, und nur ein Teil der Teilnehmenden wurde per MRT ausgewertet
       - Die Studien zu Herz und geistiger Leistung prüften vor allem Personen ohne nachgewiesenen B12-Mangel
 
@@ -224,8 +224,8 @@ locales:
 
       ### Limited evidence
 
-      - **Tablets or injections:** in small trials, high-dose oral B12 (1,000 to 2,000 µg per day) raised blood levels about as well as injections. Whether it relieves symptoms equally well, above all nerve symptoms, was not studied (Cochrane review, Wang 2018)
-      - **Nerve damage in type 2 diabetes:** in a placebo-controlled trial of 90 people taking metformin, several nerve and pain measures improved with 1,000 µg of methylcobalamin per day over one year ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)). A meta-analysis found no advantage of methylcobalamin alone for pain, and most trials had a high risk of bias ([Sawangjit et al. 2020](https://doi.org/10.1089/acm.2020.0068), both abstract only)
+      - **Tablets or injections:** in small trials, high-dose oral B12 (1,000 to 2,000 µg per day) raised blood levels about as well as injections. According to the Cochrane review, none of the trials reported on symptoms (Wang 2018). Two small trials describe similar improvement in nerve findings with tablets and injections ([Kuzminski et al. 1998](https://pubmed.ncbi.nlm.nih.gov/9694707/), [Bolaman et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14749150/), both abstract only). They are too small to show that both work equally well
+      - **Nerve damage in type 2 diabetes:** in a placebo-controlled trial of 90 people taking metformin, several nerve and pain measures improved with 1,000 µg of methylcobalamin per day over one year ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)). All of them already had nerve damage and B12 levels below 400 pmol/L. The result cannot be applied to people with higher levels. A meta-analysis found no advantage of methylcobalamin alone for pain, and most trials had a high risk of bias ([Sawangjit et al. 2020](https://doi.org/10.1089/acm.2020.0068), abstract only)
       - **Brain atrophy:** in the VITACOG trial (Smith 2010), the brain shrank more slowly in people with mild cognitive impairment on a combination of folic acid, B12 and B6: 0.76% instead of 1.08% per year. The difference was largest with high homocysteine. This is an MRI measure, not proof of protection against dementia
 
       ### Not established
@@ -242,7 +242,7 @@ locales:
       ## Dosage
 
       - **Requirement:** the German Nutrition Society (DGE) estimates that 4 µg per day is adequate from the age of 13
-      - **Food supplements:** BfR, the German risk assessment institute, recommends no more than 25 µg per daily dose ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/), in German)
+      - **Food supplements:** BfR, the German risk assessment institute, recommends no more than 25 µg per daily dose of a product for adolescents aged 15 and over and adults ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/), in German)
       - **Confirmed deficiency:** dose and route depend on the cause and are a medical decision. The 1,000 to 2,000 µg per day used in trials are treatment doses, not a general recommendation
 
       > **Important:** for autoimmune gastritis, after total removal of the stomach or after complete removal of the last part of the small intestine, [NICE](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) recommends lifelong B12 injections into the muscle. Tablets are not an equal replacement in these cases. Tingling, numbness, unsteady walking or memory problems should be assessed by a doctor promptly, before trying a supplement.
@@ -255,7 +255,7 @@ locales:
 
       ## Limitations
 
-      - The trials comparing tablets with injections are small, short and report laboratory values only
+      - The trials comparing tablets with injections are small and short. They do not show that both relieve symptoms equally well
       - VITACOG tested three vitamins together, and only some participants were analysed by MRI
       - The trials on heart and cognition mostly included people without confirmed B12 deficiency
 
@@ -292,11 +292,6 @@ relations:
     confidence: 0.7
     source: "efsa-register"
     note: "Zugelassene EU-Angabe zur normalen psychischen Funktion; eine Metaanalyse fand keinen Effekt auf die geistige Leistung (PMID 24965307)"
-  - relation: wirkt_ueber
-    target: atp-synthese
-    direction: outgoing
-    confidence: 0.7
-    source: "efsa-register"
   - relation: wirkt_ueber
     target: methylierung
     direction: outgoing
