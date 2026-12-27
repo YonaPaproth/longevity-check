@@ -123,11 +123,13 @@ Consequences:
 
 - **No GitHub Action for now.** This repository is public, so run logs are too. Codex's own GitHub review also posts publicly.
   Both would expose findings that must stay private.
-- **`codex exec` on Yona's machine is the closest fit.** `qa schema` prints the JSON Schema for `--output-schema`. Whether Codex
-  accepts every keyword in it is untested.
-- **Neither tool gives a hard spending cap.** The ledger can refuse the next run, not stop a running one. A wrapper needs a wall-clock
-  kill, and the API account needs its own spending limit.
-- A read-only sandbox may have no network. Put open texts in the packet first, and expect "unverifiable" for the rest.
+- **Codex runs in its cloud app, started by Yona.** It shares only Google Drive and GitHub with this project, as in the pilots. So the
+  packet goes to a private Drive folder, Codex reads the pull request from GitHub, and the review comes back through Drive. This is
+  `manual` mode. `codex exec` stays an option for later; `qa schema` prints a JSON Schema for it, untested with Codex.
+- **Codex must not post the review on GitHub.** Pull request comments are public.
+- **Neither tool gives a hard spending cap.** The ledger can refuse the next run, not stop a running one. With the cloud app the plan's
+  allowance is the only outer limit.
+- Put open texts in the packet. Codex could not open some official pages in the pilots; expect "unverifiable" for those.
 
 ## Relation to #9
 
@@ -145,17 +147,24 @@ handling, worktree or agent start here, and none should be added.
 - CI status, `validate:claim-reviews` and `audit:citations` are not read by the ledger. A person checks them.
 - `AGENTS.md` is unchanged. Making this workflow binding needs Yona's approval.
 
-## Proposal: first automated live pilot
+## Proposal: first live pilot
 
-Nothing below is authorized.
+Nothing below is authorized. Every step except starting Codex can be done by the tool or the coordinating thread.
 
 1. **Dossier:** L. reuteri 6475. Four cited studies, and wave 3 already names it. One pull request, coordinated with #28.
-2. **Setup:** packet from `main` with open texts from the evidence store. `codex exec`, read-only and ephemeral, on Yona's machine, started
-   by Yona. A small wrapper adds a wall-clock kill and turns the token counts into `--usage`.
-3. **Limits:** one PR, two corrections, the per-PR limits in the policy ($10, 90 minutes), plus a spending limit on the API account.
-4. **Comparison:** Yona or Sarah reviews the same packet without seeing the result. Add two planted errors to a private copy.
-5. **Stop if** a planted critical error is missed, private text leaves the machine, usage cannot be measured, or a limit is passed.
-6. **Report:** findings by type, false alarms, unverifiable share, tokens, cost, time and human steps. One dossier shows whether the
-   process works, not how reliable the reviewer is.
+2. **Send:** `qa packet --text-copies`, then upload the packet to a new private Drive folder and compare checksums. A reviewed folder is
+   never changed.
+3. **Review:** Yona starts Codex in the cloud app with the folder and the pull request. Codex works read-only and files the sidecar in the
+   same folder, as a `.json.txt` file.
+4. **Return:** the thread downloads the sidecar, runs `qa record` and `qa regression`, and reports the result. The upload and download use the
+   Drive connector; the tool itself has no Drive access.
+5. **Limits:** two corrections, and the per-PR token and time limits in the policy. The app may show no token count. Then the full reservation is
+   charged and the real use stays unknown; time can be measured by hand. No API key and no paid API call.
+6. **Comparison:** Yona or Sarah reviews the same packet without seeing the result. Planted errors go into a separate private packet, never
+   into the pull request.
+7. **Stop if** a planted critical error is missed, private text becomes public, or a limit is passed.
+8. **Report:** findings by type, false alarms, unverifiable share, time and human steps. One dossier shows whether the process works, not how
+   reliable the reviewer is.
 
-Needed from Yona first: the budget in `policy.json`, API key or plan login, and permission to send the packet and open texts to OpenAI.
+Needed from Yona first: approval to start this dossier. Starting Codex stays a manual step, so this pilot automates everything around the
+review, not the start.
