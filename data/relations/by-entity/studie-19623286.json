@@ -2,17 +2,9 @@
   "entity": "studie-19623286",
   "relations": [
     {
-      "relation": "untersucht",
-      "target": "kognition",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:19623286",
-      "evidence_level": "expert_review"
-    },
-    {
-      "relation": "untersucht",
-      "target": "energie",
-      "direction": "outgoing",
+      "relation": "basiert_auf_studie",
+      "target": "vitamin-b12",
+      "direction": "incoming",
       "confidence": 0.9,
       "source": "pmid:19623286",
       "evidence_level": "expert_review"

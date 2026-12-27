@@ -1,0 +1,21 @@
+{
+  "entity": "studie-24965307",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "vitamin-b12",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:24965307",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "untersucht",
+      "target": "kognition",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24965307",
+      "evidence_level": "meta_analysis"
+    }
+  ]
+}

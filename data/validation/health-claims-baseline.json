@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1442,
-    "high": 615,
-    "medium": 827
+    "total": 1435,
+    "high": 611,
+    "medium": 824
   },
   "entries": [
     {
@@ -487,14 +487,6 @@
       "file": "src/content/ingredients/vitamin-b6.mdx",
       "match": "Fokus",
       "excerpt": "- Mehr Fokus, Stimmung oder Energie bei ausreichend versorgten Erwachsenen"
-    },
-    {
-      "fingerprint": "089a3e398f0a8c7d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/pure-therapeutics-methyl-multi.mdx",
-      "match": "ideal",
-      "excerpt": "verdictNote: \"Well-designed multi with methylated B vitamins — ideal for MTHFR variants and anyone who prefers active forms.\""
     },
     {
       "fingerprint": "08ae0bac5825c071",
@@ -2527,14 +2519,6 @@
       "file": "src/content/en/ingredients/phosphatidylserin.mdx",
       "match": "cortisol",
       "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
-      "fingerprint": "32e7440770f3a1a4",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "Behandlung",
-      "excerpt": "- B12-Mangel verursacht schwere, bei früher Behandlung reversible Erkrankungen (klare kausale Evidenz)"
     },
     {
       "fingerprint": "32f856341e195a55",
@@ -4695,14 +4679,6 @@
       "file": "src/pages/produkte/index.astro",
       "match": "Longevity",
       "excerpt": "<BaseLayout title=\"Produktvergleich\" description=\"Longevity-Supplements im Vergleich: NMN, Ashwagandha, Omega-3, Magnesium & mehr – redaktionell bewertet nach Preis, Qualität und …"
-    },
-    {
-      "fingerprint": "64c8370d38125596",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/vitamin-b12.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity effects in adequately nourished individuals"
     },
     {
       "fingerprint": "64edf7cb9234c01e",
@@ -7185,14 +7161,6 @@
       "excerpt": "Das stärkste Evidenzgebiet. Die RCT von Chandrasekhar et al. (n=64, 60 Tage): Serum-Cortisol –27,9%, PSS-Score signifikant verbessert. Andere KSM-66-Studien zeigen konsistent –14–…"
     },
     {
-      "fingerprint": "9e616aea1267d1d3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "verbessert",
-      "excerpt": "- Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht"
-    },
-    {
       "fingerprint": "9e82e719e80dd805",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8305,14 +8273,6 @@
       "excerpt": "- label: \"Human study on L-theanine, stress and cognitive function\""
     },
     {
-      "fingerprint": "b74d9acdeba18002",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/pure-therapeutics-methyl-multi.mdx",
-      "match": "ideal",
-      "excerpt": "verdictNote: \"Durchdachtes Multi mit methylierten B-Vitaminen — ideal für MTHFR-Betroffene und alle, die aktive Formen bevorzugen.\""
-    },
-    {
       "fingerprint": "b772d4abcf61932e",
       "severity": "high",
       "rule": "disease-treatment",
@@ -9215,14 +9175,6 @@
       "file": "src/content/en/products/do-not-age-nmn-500.mdx",
       "match": "longevity",
       "excerpt": "summary: \"British NMN brand with high visibility in the longevity community. Lab tests available, but no independent certification.\""
-    },
-    {
-      "fingerprint": "c9a2da12e0fb627e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "gut belegt",
-      "excerpt": "- Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht"
     },
     {
       "fingerprint": "c9d1d1a439494ad1",
@@ -11479,14 +11431,6 @@
       "file": "src/content/ingredients/ginseng.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Ginseng ist einer der alten Klassiker für Energie und Stress. Die Evidenz ist nicht leer, aber heterogen und stark abhängig vom Extrakt.\""
-    },
-    {
-      "fingerprint": "fce8ff4da1840e9a",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "sicher",
-      "excerpt": "Vitamin B12 ist **sicher** – keine bekannte Toxizität bei hohen oralen Dosen. Überschuss wird renal ausgeschieden. Keine relevanten Wechselwirkungen."
     },
     {
       "fingerprint": "fde928c84c742b2e",
