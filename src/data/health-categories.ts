@@ -174,6 +174,11 @@ export const contraCategories: HealthCategory[] = [
     en: { name: 'MAO Inhibitors', title: 'Caution with MAO Inhibitors', description: 'Supplements with interactions with MAO inhibitors.', emoji: '💊' },
   },
   {
+    slug: 'kontra-phenelzin',
+    de: { name: 'Phenelzin', title: 'Gegenanzeige bei Phenelzin', description: 'Wirkstoffe, die die Fachinformation des MAO-Hemmers Phenelzin als Gegenanzeige nennt.', emoji: '💊' },
+    en: { name: 'Phenelzine', title: 'Contraindicated with Phenelzine', description: 'Supplements that the label of the MAO inhibitor phenelzine lists as contraindicated.', emoji: '💊' },
+  },
+  {
     slug: 'kontra-nierenerkrankung',
     de: { name: 'Nierenerkrankungen', title: 'Vorsicht bei Nierenerkrankungen', description: 'Wirkstoffe mit potenzieller Nephrotoxizität oder Nierenwechselwirkung.', emoji: '🫘' },
     en: { name: 'Kidney Disease', title: 'Caution with Kidney Disease', description: 'Supplements with potential nephrotoxicity or kidney interactions.', emoji: '🫘' },

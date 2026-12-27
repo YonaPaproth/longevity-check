@@ -1,4 +1,5 @@
 ---
+import { evidenceLabel } from '../../../../lib/evidence-levels';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import EvidenceBadge from '../../../../components/EvidenceBadge.astro';
 import EvidenceResearchIllustration from '../../../../components/illustrations/EvidenceResearchIllustration.astro';
@@ -13,14 +14,6 @@ const categoryLabels: Record<string, string> = {
   'adaptogens':     'Adaptogens',
   'metabolic':      'Metabolic',
   'other':          'Other',
-};
-
-const evidenceLabels: Record<string, string> = {
-  '1': 'Strong Evidence',
-  '2': 'Moderate Evidence',
-  '3': 'Weak Evidence',
-  '4': 'Animal Studies Only',
-  '5': 'No Studies',
 };
 
 const safetyLabels: Record<string, string> = {
@@ -99,7 +92,7 @@ const evidenceLevels = [...new Set(ingredients.map(i => i.data.evidenceLevel))].
         {evidenceLevels.map(lvl => (
           <button data-filter="evidence" data-value={lvl}
             class="filter-chip text-xs rounded-full px-3 py-1 border font-medium transition-colors border-slate-300 bg-white text-slate-600 hover:border-teal-400 hover:text-teal-700">
-            {evidenceLabels[lvl] ?? lvl}
+            {evidenceLabel(lvl, 'en')}
           </button>
         ))}
       </div>
@@ -146,7 +139,7 @@ const evidenceLevels = [...new Set(ingredients.map(i => i.data.evidenceLevel))].
               ing.data.safety_rating === 'caution' ? 'bg-orange-100 text-orange-700' :
               'bg-slate-100 text-slate-500'
             ]}>
-              {safetyLabels[ing.data.safety_rating] ?? ing.data.safety_rating}
+              {safetyLabels[ing.data.safety_rating] ?? ing.data.safety_rating}{ing.data.safety_scope && ` (${ing.data.safety_scope})`}
             </span>
           </div>
         </a>

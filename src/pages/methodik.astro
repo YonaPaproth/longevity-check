@@ -1,6 +1,20 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { WEIGHTS } from '../utils/scoring';
+import { EVIDENCE_LEVELS, type EvidenceLevel } from '../lib/evidence-levels';
+
+const examples: Record<EvidenceLevel, string> = {
+  '1': 'Omega-3 für Triglyceride',
+  '2': 'NMN für NAD+-Spiegel',
+  '3': 'Resveratrol (metabolisch)',
+  '4': 'Spermidine Autophagie',
+  '5': '„Quantum Longevity"-Produkte',
+};
+const evidenceRows = (Object.keys(examples) as EvidenceLevel[]).map((level) => ({
+  dots: '●'.repeat(6 - Number(level)) + '○'.repeat(Number(level) - 1),
+  definition: `Stufe ${level} (${EVIDENCE_LEVELS[level].de.label}): ${EVIDENCE_LEVELS[level].de.definition}`,
+  example: examples[level],
+}));
 ---
 
 <BaseLayout title="Methodik" description="Wie MikroScore Supplements bewertet: transparent und nachvollziehbar.">
@@ -18,11 +32,9 @@ import { WEIGHTS } from '../utils/scoring';
           <tr><th>Stufe</th><th>Bedeutung</th><th>Beispiel</th></tr>
         </thead>
         <tbody>
-          <tr><td>●●●●●</td><td>Mehrere konsistente RCTs (randomisierte Studien) am Menschen</td><td>Omega-3 für Triglyceride</td></tr>
-          <tr><td>●●●●○</td><td>Einzelne RCT (randomisierte Studie) am Menschen</td><td>NMN für NAD+-Spiegel</td></tr>
-          <tr><td>●●●○○</td><td>Observationelle Humanstudien</td><td>Resveratrol (metabolisch)</td></tr>
-          <tr><td>●●○○○</td><td>Nur Tier- oder In-vitro-Studien</td><td>Spermidine Autophagie</td></tr>
-          <tr><td>●○○○○</td><td>Keine Studien / nur Testimonials</td><td>„Quantum Longevity"-Produkte</td></tr>
+          {evidenceRows.map(({ dots, definition, example }) => (
+            <tr><td>{dots}</td><td>{definition}</td><td>{example}</td></tr>
+          ))}
         </tbody>
       </table>
 

@@ -169,6 +169,8 @@ export function buildFullGraph(
   // ── Infer mechanism → symptom/contraindication edges ────────────────────
   // If ingredient A wirkt_ueber mechanism M AND wird_eingesetzt_fuer symptom S,
   // then infer M → beeinflusst → S (deduplicated, lower confidence)
+  // Taking a drug is not something a mechanism influences, so these get no inferred edge.
+  const drugIntake = new Set(['kontra-mao-hemmer', 'kontra-phenelzin']);
   const mechToTargets = new Map<string, Set<string>>();
 
   for (const [, edge] of edgeMap) {
@@ -180,7 +182,7 @@ export function buildFullGraph(
     for (const [, e2] of edgeMap) {
       if (e2.source !== ingredientId) continue;
       if (e2.relation !== 'wird_eingesetzt_fuer' && e2.relation !== 'kontraindiziert_bei') continue;
-      if (!nodeMap.has(e2.target)) continue;
+      if (!nodeMap.has(e2.target) || drugIntake.has(e2.target)) continue;
 
       if (!mechToTargets.has(mechanismId)) mechToTargets.set(mechanismId, new Set());
       mechToTargets.get(mechanismId)!.add(e2.target);

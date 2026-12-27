@@ -53,10 +53,11 @@ and in the KG entity JSON.
 | `external_ids` | object | Optional reviewed identity, see below |
 | `aliases`                   | string[] | Trade names, alternate spellings, common search terms   |
 | `category`                  | string  | `nad-precursors \| senolytics \| antioxidants \| adaptogens \| metabolic \| other` |
-| `evidenceLevel`             | string  | `"1"–"5"` (1 = multiple consistent RCTs, 5 = no studies) |
+| `evidenceLevel`             | string  | `"1"–"5"`: 1 = Multiple consistent RCTs in humans. Meta-analyses available. Effect is well-replicated. 2 = At least one solid RCT in humans. Effect is plausible but needs more replication. 3 = Observational studies or small RCTs only. Human evidence is preliminary. 4 = Animal or in vitro data only. No convincing human evidence. 5 = No relevant studies, or evidence is limited to testimonials and case reports. |
 | `safety_rating`             | string  | `safe \| likely-safe \| caution \| insufficient-data`   |
+| `safety_scope.de`, `safety_scope.en` | string | Optional limit of the safety rating, shown next to it |
 | `efsa_health_claims_allowed`| boolean | Whether EFSA has approved any health claims              |
-| `typical_dose_mg`           | number  | Single dose in mg as used in key studies                |
+| `typical_dose_mg`           | number  | Single dose in mg as used in key studies; omit if they do not support one |
 | `publishedAt`               | string  | ISO date YYYY-MM-DD                                      |
 | `updatedAt`                 | string  | ISO date YYYY-MM-DD                                      |
 

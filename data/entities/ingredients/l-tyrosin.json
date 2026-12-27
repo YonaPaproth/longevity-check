@@ -2,18 +2,19 @@
   "id": "l-tyrosin",
   "type": "ingredient",
   "name": "L-Tyrosin",
-  "summary": "L-Tyrosin ist eine Aminosäure-Vorstufe von Dopamin, Noradrenalin und Adrenalin. In Studien zeigte sie kognitive Vorteile unter akutem Stress und Schlafentzug.",
+  "summary": "L-Tyrosin ist eine Vorstufe von Dopamin, Noradrenalin und Adrenalin. Kleine Studien fanden nach hohen Dosen einzelne kognitive Vorteile unter akutem Stress wie Kälte, Lärm oder Schlafentzug.",
   "aliases": [
     "L-Tyrosine",
     "Tyrosin",
-    "Tyrosine",
-    "N-Acetyl-L-Tyrosin",
-    "NALT"
+    "Tyrosine"
   ],
   "category": "other",
-  "evidenceLevel": 2,
+  "evidenceLevel": 3,
   "safety": "likely-safe",
+  "safety_scope": {
+    "de": "nur Einzeldosen, Langzeit ungeklärt",
+    "en": "single doses only, long-term unknown"
+  },
   "efsa_approved": false,
-  "updatedAt": "2026-07-21",
-  "typical_dose_mg": 2000
+  "updatedAt": "2026-12-27"
 }

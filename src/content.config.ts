@@ -14,11 +14,7 @@ const ratingDimension = z.object({
 });
 
 const evidenceLevel = z.enum(['1', '2', '3', '4', '5']);
-// 1 = Multiple RCTs in humans, consistent
-// 2 = Single RCT in humans
-// 3 = Observational human studies
-// 4 = Animal / in-vitro only
-// 5 = No studies / testimonials only
+// Definitions and labels: src/lib/evidence-levels.ts
 
 // ── Wirkstoff-Dossier collection ─────────────────────────────────────────────
 
@@ -35,6 +31,7 @@ const ingredients = defineCollection({
     efsa_health_claims_allowed: z.boolean(),
     efsa_notes: z.string().optional(),
     safety_rating: z.enum(['safe', 'likely-safe', 'caution', 'insufficient-data']),
+    safety_scope: z.string().optional(),
     typical_dose_mg: z.number().optional(),
     publishedAt: z.coerce.date(),
     updatedAt: z.coerce.date().optional(),
@@ -153,6 +150,7 @@ const enIngredients = defineCollection({
     efsa_health_claims_allowed: z.boolean(),
     efsa_notes: z.string().optional(),
     safety_rating: z.enum(['safe', 'likely-safe', 'caution', 'insufficient-data']),
+    safety_scope: z.string().optional(),
     typical_dose_mg: z.number().optional(),
     publishedAt: z.coerce.date(),
     updatedAt: z.coerce.date().optional(),

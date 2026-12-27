@@ -16,6 +16,7 @@ export async function GET() {
       efsaClaimsAllowed: d.efsa_health_claims_allowed,
       efsaNotes: d.efsa_notes ?? null,
       safetyRating: d.safety_rating,
+      safetyScope: d.safety_scope ?? null,
       typicalDoseMg: d.typical_dose_mg ?? null,
       aliases: d.aliases,
       keyStudies: (d.key_studies ?? []).map(s => ({
