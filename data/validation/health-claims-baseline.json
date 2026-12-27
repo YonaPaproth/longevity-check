@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1472,
+    "total": 1467,
     "high": 634,
-    "medium": 838
+    "medium": 833
   },
   "entries": [
     {
@@ -663,14 +663,6 @@
       "file": "src/content/research-review/2026-06-27.mdx",
       "match": "Arthrose",
       "excerpt": "Parallel dazu liefert *Osteoarthritis and Cartilage* — eines der wichtigsten Fachzeitschriften für Gelenkerkrankungen — einen **doppelblinden, randomisierten, placebokontrollierte…"
-    },
-    {
-      "fingerprint": "0aee23794ca6e3ca",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "Stress",
-      "excerpt": "- Gute Evidenz für Stress-Situationen"
     },
     {
       "fingerprint": "0b38b06d94ccd9c2",
@@ -3009,6 +3001,14 @@
       "excerpt": "Diese Woche dominieren **Meta-Analysen und Systematic Reviews** — die höchste Evidenzstufe. **Vitamin D** bekommt eine Umbrella-Review zu Entzündungsmarkern, **Curcumin** erschein…"
     },
     {
+      "fingerprint": "3d49d14295662176",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
+      "match": "Stress",
+      "excerpt": "explanation: \"Begrenzte Evidenz (Stufe 3): Kleine, kurze Studien fanden einzelne kognitive Vorteile unter akutem Stress, meist mit 100–150 mg/kg.\""
+    },
+    {
       "fingerprint": "3d6ce623aa54a6b7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4105,14 +4105,6 @@
       "excerpt": "explanation: \"Multivitamins demonstrate benefit for closing nutritional gaps, especially under athletic stress.\""
     },
     {
-      "fingerprint": "555ea549b984eb20",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "stress",
-      "excerpt": "summary: \"L-tyrosine 1000 mg — dopamine precursor for focus and stress resilience.\""
-    },
-    {
       "fingerprint": "5599441d7a14811d",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4191,14 +4183,6 @@
       "file": "src/content/en/ingredients/gynostemma.mdx",
       "match": "longevity",
       "excerpt": "The clearest human evidence comes from metabolic intervention trials. Müller et al. (2012) conducted a randomized controlled trial in obese subjects, providing Gynostemma tea for …"
-    },
-    {
-      "fingerprint": "568b9307c841d3b7",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "stress",
-      "excerpt": "- Good evidence for stress situations"
     },
     {
       "fingerprint": "56f595988e3be5c3",
@@ -5015,14 +4999,6 @@
       "file": "src/content/en/ingredients/dl-phenylalanin.mdx",
       "match": "depression",
       "excerpt": "finding: \"Double-blind study (n=40): DLPA was non-inferior to imipramine (150 mg) for depression. Small sample, replication needed.\""
-    },
-    {
-      "fingerprint": "691eaf4459ae3fc8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "stress",
-      "excerpt": "Alpha Flow delivers 1000 mg of pure L-tyrosine — the amino acid that serves as a precursor to dopamine, noradrenaline, and adrenaline. Tyrosine levels drop under stress, which is …"
     },
     {
       "fingerprint": "694fb3a1bffbbb6e",
@@ -7097,14 +7073,6 @@
       "excerpt": "That makes it interesting for MikroScore because it pulls resveratrol out of the vague anti-aging bucket and into a concrete clinical context. Even if generalizability is limited,…"
     },
     {
-      "fingerprint": "988255f128ade354",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "Fokus",
-      "excerpt": "summary: \"L-Tyrosin 1000 mg als Dopamin-Vorstufe für Fokus und Stressresistenz.\""
-    },
-    {
       "fingerprint": "98f2aaa9c6636b5a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8385,14 +8353,6 @@
       "excerpt": "For someone serious about longevity who wants to optimize fiber intake without guesswork, psyllium is one of the few supplements where the evidence actually justifies the price an…"
     },
     {
-      "fingerprint": "b4c9afd910c43208",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "Stress",
-      "excerpt": "1 Kapsel morgens auf leeren Magen, 30 Minuten vor dem Frühstück. Bei hohem Stress: 2× täglich."
-    },
-    {
       "fingerprint": "b4d851a7d0d08290",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9257,14 +9217,6 @@
       "excerpt": "## Ist Vitamin E sicher?"
     },
     {
-      "fingerprint": "c6cfa52265fefd8e",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "Stress",
-      "excerpt": "Alpha Flow liefert 1000 mg reines L-Tyrosin — die Aminosäure, die als Vorstufe für Dopamin, Noradrenalin und Adrenalin dient. Besonders unter Stress sinken die Tyrosin-Spiegel, wa…"
-    },
-    {
       "fingerprint": "c6e5e0a2a9879536",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9897,6 +9849,14 @@
       "excerpt": "{/* Generated from data/sources/products/jarrow-ideal-bowel-support.yaml — do not edit directly */}"
     },
     {
+      "fingerprint": "d61791c73bb2a2db",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
+      "match": "Stress",
+      "excerpt": "Alpha Flow liefert 1000 mg reines L-Tyrosin — die Aminosäure, die als Vorstufe für Dopamin, Noradrenalin und Adrenalin dient. Kleine Studien fanden unter akutem Stress einzelne ko…"
+    },
+    {
       "fingerprint": "d6b1977e821409c3",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9943,6 +9903,14 @@
       "file": "src/content/en/ingredients/l-tyrosin.mdx",
       "match": "stress",
       "excerpt": "summary: \"L-Tyrosin is a precursor of dopamine, noradrenaline and adrenaline. Small studies found some cognitive benefits after high doses under acute stress such as cold, noise o…"
+    },
+    {
+      "fingerprint": "d7f51b2480338a34",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-tyrosin.mdx",
+      "match": "stress",
+      "excerpt": "- **Endpoints and statistics:** each study ran many individual tests, and only some were significant. The abstracts of the five stress studies name no primary endpoint and no corr…"
     },
     {
       "fingerprint": "d7fa8d4920e520a3",
@@ -10255,14 +10223,6 @@
       "file": "src/content/en/products/sports-research-d3-k2-5000.mdx",
       "match": "ideal",
       "excerpt": "Sports Research combines vegan vitamin D3 from lichen (5000 IU) with vitamin K2 as MK-7 (100 µg) in a coconut oil softgel. The oil base is ideal for fat-soluble vitamins, enabling…"
-    },
-    {
-      "fingerprint": "dd380635fc00b29b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"L-tyrosine has good evidence for cognitive performance under stress (military studies, cold, sleep deprivation).\""
     },
     {
       "fingerprint": "dd438a0ea15240c3",
@@ -11145,6 +11105,14 @@
       "excerpt": "The strongest evidence domain. The Chandrasekhar et al. RCT (n=64, 60 days): serum cortisol –27.9%, PSS score significantly improved. Other KSM-66 studies consistently show 14–27%…"
     },
     {
+      "fingerprint": "f06609a65362677d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
+      "match": "stress",
+      "excerpt": "explanation: \"Limited evidence (level 3): small, short studies found some cognitive benefits under acute stress, mostly with 100–150 mg/kg.\""
+    },
+    {
       "fingerprint": "f089e563b5123e44",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -11215,14 +11183,6 @@
       "file": "src/content/en/ingredients/bacopa.mdx",
       "match": "stress",
       "excerpt": "evidenceSummary: \"Bacopa is studied for memory, attention, and stress in multiple human trials. Evidence is notably stronger than many plant-derived nootropics, but effects remain…"
-    },
-    {
-      "fingerprint": "f29abe544512c7b0",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "stress",
-      "excerpt": "1 capsule in the morning on an empty stomach, 30 minutes before breakfast. Under high stress: twice daily."
     },
     {
       "fingerprint": "f2b702b645862cb7",
@@ -11409,14 +11369,6 @@
       "excerpt": "verdictNote: \"Hoch dosierter Reishi für Immun- und Schlaf-Kontexte mit 1-g-Portion.\""
     },
     {
-      "fingerprint": "f6a0c821a4696df6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
-      "match": "Stress",
-      "excerpt": "explanation: \"L-Tyrosin hat gute Evidenz für kognitive Leistung unter Stress (Militärstudien, Kälte, Schlafentzug).\""
-    },
-    {
       "fingerprint": "f6ab6b9b65377ff8",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -11559,6 +11511,14 @@
       "file": "src/pages/ernaehrungs-check.astro",
       "match": "verbessert",
       "excerpt": "mittel:  'Eisenreiche Lebensmittel mit Vitamin C kombinieren (verbessert Aufnahme). Bei anhaltender Müdigkeit Ferritin testen.',"
+    },
+    {
+      "fingerprint": "f9e109ebe72c050a",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/alpha-flow-l-tyrosine-1000-mg.mdx",
+      "match": "stress",
+      "excerpt": "Alpha Flow delivers 1000 mg of pure L-tyrosine — the amino acid that serves as a precursor to dopamine, noradrenaline, and adrenaline. Small studies found some cognitive benefits …"
     },
     {
       "fingerprint": "f9ee2e4c2b83f202",
