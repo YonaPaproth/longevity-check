@@ -3,13 +3,6 @@
   "relations": [
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "omega-3",
-      "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "magnesium",
       "direction": "incoming",
       "confidence": 0.5,

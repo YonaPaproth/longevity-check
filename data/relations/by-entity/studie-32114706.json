@@ -2,20 +2,20 @@
   "entity": "studie-32114706",
   "relations": [
     {
+      "relation": "basiert_auf_studie",
+      "target": "omega-3",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:32114706",
+      "evidence_level": "meta_analysis"
+    },
+    {
       "relation": "untersucht",
       "target": "herz-kreislauf",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:32114706",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "untersucht",
-      "target": "blutdruck",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:32114706",
-      "evidence_level": "human_observational"
+      "evidence_level": "meta_analysis"
     }
   ]
 }
