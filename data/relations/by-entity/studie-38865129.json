@@ -1,0 +1,21 @@
+{
+  "entity": "studie-38865129",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "l-reuteri-6475",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:38865129",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "knochen",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38865129",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

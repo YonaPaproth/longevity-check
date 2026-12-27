@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 138,
+  "count": 133,
   "relations": [
     {
       "subject": "5-htp",
@@ -158,18 +158,6 @@
     },
     {
       "subject": "calcium",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
-      "target": "homocystein",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
       "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"
@@ -403,21 +391,9 @@
       "source": "expert-review"
     },
     {
-      "subject": "kupfer",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
       "subject": "l-citrullin",
       "target": "leberwerte",
       "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
-      "target": "vitamin-d-spiegel",
-      "confidence": 0.5,
       "source": "expert-review"
     },
     {
@@ -753,13 +729,7 @@
       "subject": "vitamin-b12",
       "target": "homocystein",
       "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "source": "pmid:19623286"
     },
     {
       "subject": "vitamin-b2",

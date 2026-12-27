@@ -1,6 +1,6 @@
 {
   "type": "hat_interaktion_mit",
-  "count": 69,
+  "count": 67,
   "relations": [
     {
       "subject": "5-htp",
@@ -117,12 +117,6 @@
     },
     {
       "subject": "curcumin",
-      "target": "cholin",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "curcumin",
       "target": "nac",
       "confidence": 0.7,
       "source": "expert-review"
@@ -212,10 +206,24 @@
       "source": "expert-review"
     },
     {
+      "subject": "kupfer",
+      "target": "zink",
+      "confidence": 0.9,
+      "source": "pmid:37070154",
+      "note": "Langfristig hohe Zinkzufuhr kann einen Kupfermangel auslösen"
+    },
+    {
       "subject": "l-citrullin",
       "target": "nac",
       "confidence": 0.7,
       "source": "expert-review"
+    },
+    {
+      "subject": "l-reuteri-6475",
+      "target": "kontra-immunsuppression",
+      "confidence": 0.7,
+      "source": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety",
+      "note": "Vorsichtshinweis für Probiotika allgemein, keine formale Gegenanzeige"
     },
     {
       "subject": "l-theanin",
@@ -298,19 +306,7 @@
     },
     {
       "subject": "nac",
-      "target": "vitamin-b12",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "nac",
       "target": "vitamin-d3-k2",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "phosphatidylserin",
-      "target": "cholin",
       "confidence": 0.7,
       "source": "expert-review"
     },
@@ -389,15 +385,10 @@
     },
     {
       "subject": "vitamin-b12",
-      "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "vitamin-b1",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "target": "kontra-diabetes-medikamente",
+      "confidence": 0.9,
+      "source": "pmid:20488910",
+      "note": "Metformin senkt den B12-Spiegel: Wert kontrollieren, keine Gegenanzeige"
     },
     {
       "subject": "vitamin-c",

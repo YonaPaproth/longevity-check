@@ -314,10 +314,6 @@ relations:
     direction: outgoing
     confidence: 0.6
   - relation: hat_interaktion_mit
-    target: cholin
-    direction: outgoing
-    confidence: 0.7
-  - relation: hat_interaktion_mit
     target: nac
     direction: outgoing
     confidence: 0.7

@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1454,
-    "high": 625,
-    "medium": 829
+    "total": 1424,
+    "high": 602,
+    "medium": 822
   },
   "entries": [
     {
@@ -487,14 +487,6 @@
       "file": "src/content/ingredients/vitamin-b6.mdx",
       "match": "Fokus",
       "excerpt": "- Mehr Fokus, Stimmung oder Energie bei ausreichend versorgten Erwachsenen"
-    },
-    {
-      "fingerprint": "089a3e398f0a8c7d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/pure-therapeutics-methyl-multi.mdx",
-      "match": "ideal",
-      "excerpt": "verdictNote: \"Well-designed multi with methylated B vitamins — ideal for MTHFR variants and anyone who prefers active forms.\""
     },
     {
       "fingerprint": "08ae0bac5825c071",
@@ -1697,14 +1689,6 @@
       "excerpt": "- **Wahrscheinlich nicht ideal für DE-Einkauf** bzw. nicht so unkompliziert lokal verfügbar"
     },
     {
-      "fingerprint": "1fd0a6ec54a9b3ba",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri 6475 wirkt diesem Prozess entgegen durch:"
-    },
-    {
       "fingerprint": "1fd73698f2452a5c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1783,14 +1767,6 @@
       "file": "src/content/en/ingredients/hydroxytyrosol.mdx",
       "match": "stress",
       "excerpt": "**Realistic Expectations**: Hydroxytyrosol is not a substitute for lifestyle. It works synergistically with aerobic exercise, stress management, adequate sleep, and a diet rich in…"
-    },
-    {
-      "fingerprint": "22548487f2d82245",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "anti-aging",
-      "excerpt": "Silicon is heavily marketed for anti-aging and joint health, particularly in beauty and wellness supplements. Marketing often emphasizes its structural role in collagen and bone, …"
     },
     {
       "fingerprint": "22c1183f3fccf5b9",
@@ -2537,14 +2513,6 @@
       "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
     },
     {
-      "fingerprint": "32e7440770f3a1a4",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "Behandlung",
-      "excerpt": "- B12-Mangel verursacht schwere, bei früher Behandlung reversible Erkrankungen (klare kausale Evidenz)"
-    },
-    {
       "fingerprint": "32f856341e195a55",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2615,14 +2583,6 @@
       "file": "src/content/ingredients/curcumin.mdx",
       "match": "Longevity",
       "excerpt": "evidenceSummary: \"RCTs zeigen moderate Reduktion von CRP, IL-6 und TNF-α sowie Effekte auf Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Long…"
-    },
-    {
-      "fingerprint": "34eebb68f28388f0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "- Specific longevity or cognitive enhancement claims beyond deficiency correction"
     },
     {
       "fingerprint": "34ffa9ff06f24ece",
@@ -3345,14 +3305,6 @@
       "excerpt": "Entscheidend: In Modellorganismen (C. elegans, Drosophila, Mäuse) ist der Autophagie-Induktionsmechanismus gut belegt. **Autophagie-Hemmung hebt den Lebensspannen-Effekt vollständ…"
     },
     {
-      "fingerprint": "459751835b4eae39",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "finding: \"RCT (n=8.179): Hochdosiertes EPA 4 g/Tag reduzierte schwere kardiovaskuläre Ereignisse um 25% vs. Placebo bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie.\""
-    },
-    {
       "fingerprint": "4632fbffdda2290f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3479,14 +3431,6 @@
       "file": "src/content/ingredients/glycin.mdx",
       "match": "Schlaf",
       "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
-      "fingerprint": "4807e05e9fe838e0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "wirksam",
-      "excerpt": "Nicht alle Cholin-Supplements sind gleich wirksam:"
     },
     {
       "fingerprint": "4821beb628dd0750",
@@ -3649,14 +3593,6 @@
       "excerpt": "explanation: \"L-theanine reduces stress and improves attention according to multiple human studies.\""
     },
     {
-      "fingerprint": "4b6ea928e279f9f1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "longevity",
-      "excerpt": "Silicon is biologically plausible but clinically underwhelming. It is not a top-tier longevity or performance supplement. The evidence base is narrow, the EFSA has not approved cl…"
-    },
-    {
       "fingerprint": "4b927290529faab5",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3695,14 +3631,6 @@
       "file": "src/content/ingredients/resveratrol.mdx",
       "match": "Anti-Aging",
       "excerpt": "- **Anti-Aging bei Normgewichtigen ohne metabolisches Syndrom**: Kein RCT-Beleg"
-    },
-    {
-      "fingerprint": "4bfdbb9531086cf0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "Copper supplementation for otherwise healthy individuals with adequate dietary intake offers no evidence-based longevity benefit and carries unnecessary risk of disrupting mineral…"
     },
     {
       "fingerprint": "4c053b6bbe7e1ac4",
@@ -4033,14 +3961,6 @@
       "excerpt": "Die stärksten Human-Daten liegen bei **depressiven Symptomen** und teils bei **Stress, Angst oder PMS**. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen Vorteile geg…"
     },
     {
-      "fingerprint": "5524b68b576d4aae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "gut belegt",
-      "excerpt": "**Lebergesundheit:** Cholinmangel induziert Leberzellschäden und Fettleber beim Menschen — das ist mechanistisch gut belegt und klinisch reproduzierbar. Supplementierung reversibl…"
-    },
-    {
       "fingerprint": "554c5ef701afd837",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4367,14 +4287,6 @@
       "file": "src/content/en/ingredients/pterostilben.mdx",
       "match": "stress",
       "excerpt": "- **SIRT1 activation**: NAD+-dependent deacetylase that promotes stress resistance, mitochondrial biogenesis, and DNA repair"
-    },
-    {
-      "fingerprint": "5c4057ccb206a6cf",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri ATCC PTA 6475 ist ein spezifischer Probiotika-Stamm, der über die **Darm-Knochen-Achse** wirkt. Der Mechanismus: Das Darmmikrobiom beeinflusst die Knochengesundheit übe…"
     },
     {
       "fingerprint": "5cfe3d5bbeda5deb",
@@ -4737,14 +4649,6 @@
       "excerpt": "<BaseLayout title=\"Produktvergleich\" description=\"Longevity-Supplements im Vergleich: NMN, Ashwagandha, Omega-3, Magnesium & mehr – redaktionell bewertet nach Preis, Qualität und …"
     },
     {
-      "fingerprint": "64c8370d38125596",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/vitamin-b12.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity effects in adequately nourished individuals"
-    },
-    {
       "fingerprint": "64edf7cb9234c01e",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5087,14 +4991,6 @@
       "file": "src/content/ingredients/l-theanin.mdx",
       "match": "Stress",
       "excerpt": "Eine Metaanalyse von 31 randomisierten Studien (n=1.168) relativiert die kleinen Crossover-Studien weiter oben: Eine Einzeldosis von 200 mg, 30 bis 60 Minuten vor dem Test, verbes…"
-    },
-    {
-      "fingerprint": "6c4a5bb4149ca3ce",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "Drei Tierstudien stützen den Mechanismus konsistent: Postmenopausales Modell (Britton 2014), intakte Weibchen (McCabe 2013) und Diabetes-Modell (Zhang 2015). Die translationale Ke…"
     },
     {
       "fingerprint": "6c79658afb5db0b7",
@@ -5561,14 +5457,6 @@
       "excerpt": "**Direkte Longevity-Wirkung:** Keine RCT-Evidenz, dass Magnesiumsupplementierung bei ausreichend Versorgten die Lebensdauer verlängert."
     },
     {
-      "fingerprint": "77331f797d432b40",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "diabetes",
-      "excerpt": "Three animal studies consistently support the mechanism: a postmenopausal model (Britton 2014), intact females (McCabe 2013) and a diabetes model (Zhang 2015). The translational c…"
-    },
-    {
       "fingerprint": "77458524d412fa4a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5769,14 +5657,6 @@
       "excerpt": "Ideal Bowel Support delivers 10 billion CFU of Lactobacillus plantarum 299v per capsule. The strain comes from Swedish biotech company Probi and is encapsulated in acid-resistant …"
     },
     {
-      "fingerprint": "7d2ffaee929e53e3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "stress",
-      "excerpt": "If you have weak hair, brittle nails, or poor skin quality, and you are curious about silicon, the risk profile is low. A 3–6 month trial at a typical dose (10–15 mg daily of bioa…"
-    },
-    {
       "fingerprint": "7d3303c85a193d0c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5913,14 +5793,6 @@
       "excerpt": "efsa_notes: \"Für Mangan sind in der EU Claims zu Energiestoffwechsel, Bindegewebe, Knochen und Schutz vor oxidativem Stress zugelassen. Diese Claims rechtfertigen keine beliebig h…"
     },
     {
-      "fingerprint": "7fbfe3199c40532d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "stress",
-      "excerpt": "- Contribution to the protection of cells from oxidative stress"
-    },
-    {
       "fingerprint": "7fd9bd03c75a9650",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5967,22 +5839,6 @@
       "file": "src/content/en/ingredients/alpha-gpc.mdx",
       "match": "stress",
       "excerpt": "Alpha-GPC is a legitimate nootropic with reasonable mechanistic support and modest clinical evidence in aging populations. It is not a cognitive enhancement shortcut for healthy, …"
-    },
-    {
-      "fingerprint": "815b76f0a6664103",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
-    },
-    {
-      "fingerprint": "816438bc2f405eb3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / lifespan extension in healthy people:** Not directly established. Anti-inflammatory effects are well documented, but whether they translate into reduced mortality is…"
     },
     {
       "fingerprint": "81827c018832956c",
@@ -6311,14 +6167,6 @@
       "file": "src/content/products/thorne-red-yeast-rice-cholesterol.mdx",
       "match": "Therapie",
       "excerpt": "- Nicht ohne ärztliche Begleitung einnehmen, besonders bei bestehender Statin-Therapie"
-    },
-    {
-      "fingerprint": "8a132ad9399faf9f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "erhöht",
-      "excerpt": "Ein aktuelles RCT (Loukil 2026, n=72) zeigt, dass Krilöl EPA- und DHA-Plasmaspiegel ca. **1,5-fach stärker erhöht** als Fischöl bei gleicher Omega-3-Dosis – bedingt durch die bess…"
     },
     {
       "fingerprint": "8a200442e30cda3c",
@@ -6663,14 +6511,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "Stress",
       "excerpt": "**Zu früh.** L-Theanin ist wissenschaftlich interessant, aber keine klar abgesicherte Lösung gegen Stress. Zulässig und sauber ist nur eine vorsichtige Einordnung der begrenzten S…"
-    },
-    {
-      "fingerprint": "9106b2c89bb1aa37",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "**Kardiovaskulärer Nutzen bei Hochrisikopatienten:** Die REDUCE-IT-Studie (Bhatt 2019, n=8.179) zeigte bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie: Hochdosiertes …"
     },
     {
       "fingerprint": "91388dfc05a1f8df",
@@ -7257,14 +7097,6 @@
       "excerpt": "Das stärkste Evidenzgebiet. Die RCT von Chandrasekhar et al. (n=64, 60 Tage): Serum-Cortisol –27,9%, PSS-Score signifikant verbessert. Andere KSM-66-Studien zeigen konsistent –14–…"
     },
     {
-      "fingerprint": "9e616aea1267d1d3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "verbessert",
-      "excerpt": "- Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht"
-    },
-    {
       "fingerprint": "9e82e719e80dd805",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7463,14 +7295,6 @@
       "file": "src/content/products/biogena-ubiquinol-50.mdx",
       "match": "schützt",
       "excerpt": "- Softgel schützt das oxidationsempfindliche Ubiquinol"
-    },
-    {
-      "fingerprint": "a21f1da74aba0032",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / Lebensverlängerung beim gesunden Menschen:** Nicht direkt belegt. Entzündungshemmende Effekte sind gut dokumentiert, aber ob sie sich in reduzierter Mortalität niede…"
     },
     {
       "fingerprint": "a22ea9f9f668550d",
@@ -7777,14 +7601,6 @@
       "excerpt": "- **Anti-aging in normal-weight individuals without metabolic disease**: No RCT evidence"
     },
     {
-      "fingerprint": "a7f2f0c42aa6c5be",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "wirkt",
-      "excerpt": "finding: \"Netzwerk-Meta-Analyse: Vergleich von Nutraceuticals auf Endothelfunktion (FMD) bei CVD/Hypertonie. Omega-3 verbesserte FMD signifikant (MD: 1,83), lag aber deutlich hint…"
-    },
-    {
       "fingerprint": "a80b8f0eed6e3260",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7871,14 +7687,6 @@
       "file": "src/content/en/products/pure-encapsulations-zinc-30.mdx",
       "match": "ideal",
       "excerpt": "- Hypoallergenic formula, ideal for allergy-prone individuals"
-    },
-    {
-      "fingerprint": "ab7155676abb5f53",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sports-research-omega-3-fish-oil-1250.mdx",
-      "match": "Konzentration",
-      "excerpt": "explanation: \"Omega-3 hat exzellente Evidenz für Herz-Kreislauf, Entzündung und Kognition. Hohe EPA/DHA-Konzentration.\""
     },
     {
       "fingerprint": "aba4dddcd456306d",
@@ -8401,14 +8209,6 @@
       "excerpt": "- label: \"Human study on L-theanine, stress and cognitive function\""
     },
     {
-      "fingerprint": "b74d9acdeba18002",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/pure-therapeutics-methyl-multi.mdx",
-      "match": "ideal",
-      "excerpt": "verdictNote: \"Durchdachtes Multi mit methylierten B-Vitaminen — ideal für MTHFR-Betroffene und alle, die aktive Formen bevorzugen.\""
-    },
-    {
       "fingerprint": "b772d4abcf61932e",
       "severity": "high",
       "rule": "disease-treatment",
@@ -8799,14 +8599,6 @@
       "file": "src/content/research-review/2026-06-20.mdx",
       "match": "Diabetes",
       "excerpt": "summary: \"Taurin an der Schnittstelle von Stoffwechsel & Aging; Phosphatidylserin verbessert Gefäßfunktion bei Typ-2-Diabetes (RCT); Astaxanthin senkt TNF-α und MCP-1 bei Herzinsu…"
-    },
-    {
-      "fingerprint": "be85f073b12595fa",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Animal model: L. reuteri 6475 blocked diabetic bone loss in type 1 diabetes mice via the Wnt10b signalling pathway.\""
     },
     {
       "fingerprint": "beec4c206707edfc",
@@ -9311,14 +9103,6 @@
       "file": "src/content/en/products/do-not-age-nmn-500.mdx",
       "match": "longevity",
       "excerpt": "summary: \"British NMN brand with high visibility in the longevity community. Lab tests available, but no independent certification.\""
-    },
-    {
-      "fingerprint": "c9a2da12e0fb627e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "gut belegt",
-      "excerpt": "- Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht"
     },
     {
       "fingerprint": "c9d1d1a439494ad1",
@@ -10273,14 +10057,6 @@
       "excerpt": "'depression': 'Stimmung',"
     },
     {
-      "fingerprint": "e14d6a4bb99f3ca4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/kupfer.mdx",
-      "match": "Stress",
-      "excerpt": "efsa_notes: \"Für Kupfer sind in der EU Claims zu Bindegewebe, Energiestoffwechsel, Pigmentierung, Nervensystem, Immunsystem und Schutz vor oxidativem Stress zugelassen. Hohe Langz…"
-    },
-    {
       "fingerprint": "e169ceea459f14f1",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10969,14 +10745,6 @@
       "excerpt": "summary: \"Safran wird vor allem für Stimmung, Stress und PMS untersucht. Die Humanstudien sind interessant, aber klein und nicht stark genug für große Gesundheitsversprechen.\""
     },
     {
-      "fingerprint": "f01d4badc1d07eae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "Copper is a **balance nutrient** rather than a longevity or performance supplement. Its value lies in maintaining adequate intake for essential functions, not in high-dose supplem…"
-    },
-    {
       "fingerprint": "f039c3af8721d2a7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -11575,14 +11343,6 @@
       "file": "src/content/ingredients/ginseng.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Ginseng ist einer der alten Klassiker für Energie und Stress. Die Evidenz ist nicht leer, aber heterogen und stark abhängig vom Extrakt.\""
-    },
-    {
-      "fingerprint": "fce8ff4da1840e9a",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "sicher",
-      "excerpt": "Vitamin B12 ist **sicher** – keine bekannte Toxizität bei hohen oralen Dosen. Überschuss wird renal ausgeschieden. Keine relevanten Wechselwirkungen."
     },
     {
       "fingerprint": "fde928c84c742b2e",

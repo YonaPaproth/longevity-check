@@ -1,6 +1,6 @@
 {
   "type": "wird_eingesetzt_fuer",
-  "count": 525,
+  "count": 511,
   "relations": [
     {
       "subject": "5-htp",
@@ -478,31 +478,7 @@
     },
     {
       "subject": "cholin",
-      "target": "blutdruck",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
-      "target": "herz-kreislauf",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
-      "target": "verdauung",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
       "target": "leber",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
-      "target": "neuroprotektiv",
       "confidence": 0.7,
       "source": "expert-review"
     },
@@ -1404,19 +1380,22 @@
       "subject": "kupfer",
       "target": "energie",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "subject": "kupfer",
-      "target": "verdauung",
+      "target": "immunsystem",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "subject": "kupfer",
       "target": "oxidativer-stress",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "subject": "l-carnitin",
@@ -1507,32 +1486,9 @@
     {
       "subject": "l-reuteri-6475",
       "target": "knochen",
-      "confidence": 0.9,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
-      "target": "immunsystem",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
-      "target": "verdauung",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
-      "target": "entzuendung",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
-      "target": "alterung",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "source": "pmid:38865129",
+      "note": "Gemischte Studienlage: eine kleine RCT positiv (PMID 29926979), eine größere ohne Effekt (PMID 38865129)"
     },
     {
       "subject": "l-theanin",
@@ -2478,21 +2434,17 @@
     },
     {
       "subject": "silicium",
-      "target": "gelenke",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "silicium",
       "target": "haut",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.6,
+      "source": "pmid:16205932",
+      "note": "Kleine RCT: zwei Rauigkeitswerte besser als mit Placebo; keine zugelassene EU-Angabe"
     },
     {
       "subject": "silicium",
       "target": "knochen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.5,
+      "source": "pmid:18547426",
+      "note": "RCT ohne signifikante Änderung der Knochendichte; keine zugelassene EU-Angabe"
     },
     {
       "subject": "silymarin",
@@ -2744,43 +2696,15 @@
       "subject": "vitamin-b12",
       "target": "energie",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "subject": "vitamin-b12",
       "target": "kognition",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "herz-kreislauf",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "verdauung",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "alterung",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "leber",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "neuroprotektiv",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen psychischen Funktion; eine Metaanalyse fand keinen Effekt auf die geistige Leistung (PMID 24965307)"
     },
     {
       "subject": "vitamin-b2",

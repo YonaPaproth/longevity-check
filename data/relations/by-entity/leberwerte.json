@@ -150,13 +150,6 @@
     },
     {
       "relation": "benoetigt_biomarker_check",
-      "target": "vitamin-b12",
-      "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
       "target": "schisandra",
       "direction": "incoming",
       "confidence": 0.6,
@@ -451,13 +444,6 @@
     },
     {
       "relation": "benoetigt_biomarker_check",
-      "target": "kupfer",
-      "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
       "target": "selen",
       "direction": "incoming",
       "confidence": 0.6,
@@ -529,13 +515,6 @@
     {
       "relation": "benoetigt_biomarker_check",
       "target": "gotu-kola",
-      "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "cholin",
       "direction": "incoming",
       "confidence": 0.6,
       "source": "expert-review"

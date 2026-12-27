@@ -15,314 +15,299 @@ meta:
   category: metabolic
   evidenceLevel: "1"
   safety_rating: safe
+  safety_scope:
+    de: "orale Einnahme in üblichen Mengen"
+    en: "oral use in usual amounts"
   efsa_health_claims_allowed: true
-  typical_dose_mg: 1
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-27"
 
 efsa_notes:
   de: >-
-    EFSA hat zahlreiche Health Claims für Vitamin B12 zugelassen: normale Funktion des Nervensystems, Bildung roter Blutkörperchen, normaler Energiestoffwechsel, Verringerung von Müdigkeit. Gilt für Produkte mit signifikantem Beitrag zur Tageszufuhr.
+    Zugelassen (Verordnung (EU) Nr. 432/2012), wenn das Lebensmittel mindestens eine Vitamin-B12-Quelle ist: normaler Energiestoffwechsel, Nervensystem, Homocystein-Stoffwechsel, psychische Funktion, Bildung roter Blutkörperchen, Immunsystem, Verringerung von Müdigkeit und Ermüdung, Zellteilung.
   en: >-
-    EFSA has approved numerous health claims for vitamin B12: normal nervous system function, formation of red blood cells, normal energy metabolism, reduction of fatigue. Applies to products with a significant contribution to daily intake.
+    Authorised (Regulation (EU) No 432/2012) if the food is at least a source of vitamin B12: normal energy-yielding metabolism, nervous system, homocysteine metabolism, psychological function, red blood cell formation, immune system, reduction of tiredness and fatigue, cell division.
 
 key_studies:
   - ref: pmid-28660890
     targets: [kognition]
     finding:
       de: >-
-        Umfassender Review: B12-Mangel betrifft ca. 6% der unter 60-Jährigen und bis zu 20% der über 60-Jährigen. Folgen: Polyneuropathie, kognitive Störungen, megaloblastäre Anämie. Orale Supplementierung effektiv.
+        Übersichtsarbeit (nur Abstract geprüft): Ein Mangel mit klassischen Blut- und Nervenschäden ist eher selten. Ein subklinischer Mangel betrifft je nach Definition 2,5 bis 26 % der Bevölkerung, seine klinische Bedeutung ist unklar. Behandelt wird hochdosiert oral oder per Injektion.
       en: >-
-        Comprehensive review: B12 deficiency affects ~6% of those under 60 and up to 20% of those over 60. Consequences: polyneuropathy, cognitive impairment, megaloblastic anaemia. Oral supplementation effective.
-  - ref: pmid-19623286
-    targets: [kognition, energie]
+        Review (abstract only): deficiency with classic blood and nerve damage is relatively uncommon. Subclinical deficiency affects 2.5 to 26% of the population depending on the definition, and its clinical relevance is unclear. Treatment is high-dose oral or by injection.
+  - ref: pmid-19116323
     finding:
       de: >-
-        Review: Hauptursachen in Deutschland – vegane/vegetarische Ernährung, atrophische Gastritis (Alter), Metformin-Einnahme. Methylmalonsäure ist der sensitivste diagnostische Marker.
+        Übersichtsarbeit (nur Abstract geprüft): In großen Erhebungen in den USA und Großbritannien hatten rund 6 % der Menschen ab 60 einen Mangel (unter 148 pmol/L). Im höheren Alter lagen etwa 20 % im Grenzbereich (148 bis 221 pmol/L). Das ist kein nachgewiesener Mangel.
       en: >-
-        Review: main causes include vegan/vegetarian diet, atrophic gastritis (age-related), and metformin use. Methylmalonic acid is the most sensitive diagnostic marker.
+        Review (abstract only): in large surveys in the US and UK, about 6% of people aged 60 and over were deficient (below 148 pmol/L). Later in life, about 20% had marginal values (148 to 221 pmol/L), which is not the same as deficiency.
+  - ref: pmid-19623286
+    finding:
+      de: >-
+        Narrative Übersichtsarbeit: Risikogruppen sind unter anderem ältere und vegetarisch lebende Menschen. Holotranscobalamin gilt den Autoren als frühester Laborwert, Methylmalonsäure als funktioneller Marker. Nervenschäden können unumkehrbar sein.
+      en: >-
+        Narrative review: risk groups include older people and vegetarians. The authors describe holotranscobalamin as the earliest laboratory marker and methylmalonic acid as a functional marker. Nerve damage can be irreversible.
+  - ref: pmid-29543316
+    finding:
+      de: >-
+        Cochrane-Review (3 RCTs, 153 Personen, 3 bis 4 Monate; nur Abstract geprüft): Orales B12 (1.000 bis 2.000 µg pro Tag) hob den Blutspiegel ähnlich gut wie Injektionen. Die Sicherheit dieser Aussage ist gering. Laut Review berichtete keine der Studien über Beschwerden.
+      en: >-
+        Cochrane review (3 RCTs, 153 people, 3 to 4 months; abstract only): oral B12 (1,000 to 2,000 µg per day) raised blood levels about as well as injections, with low certainty. According to the review, none of the trials reported on symptoms.
+  - ref: pmid-20488910
+    finding:
+      de: >-
+        RCT (390 Erwachsene mit Typ-2-Diabetes unter Insulin, 4,3 Jahre): Mit Metformin hatten am Ende 7,2 Prozentpunkte mehr Personen einen B12-Mangel als mit Placebo (95-%-KI 2,3 bis 12,1).
+      en: >-
+        RCT (390 adults with type 2 diabetes on insulin, 4.3 years): at the end, B12 deficiency was 7.2 percentage points more common with metformin than with placebo (95% CI 2.3 to 12.1).
   - ref: pmid-20838622
     targets: [kognition]
     finding:
       de: >-
-        RCT (n=168): B-Vitamine (inkl. B12) verlangsamten bei erhöhtem Homocystein die Hirnatrophie bei milder kognitiver Beeinträchtigung um 53%. Effekt nur bei hohem Homocystein-Ausgangswert.
+        RCT bei leichter kognitiver Beeinträchtigung (271 Personen über 70 randomisiert, 168 mit MRT ausgewertet, 24 Monate): Mit Folsäure (0,8 mg), B12 (0,5 mg) und B6 (20 mg) schrumpfte das Gehirn um 0,76 % pro Jahr, mit Placebo um 1,08 % (P=0,001). Bei Homocystein über 13 µmol/L war der Unterschied am größten (53 %). Ein Effekt von B12 allein oder ein Schutz vor Demenz lässt sich nicht ableiten. Ein Autor ist Miterfinder von zwei Patenten zu Folsäure.
       en: >-
-        RCT (n=168): B vitamins (including B12) slowed brain atrophy in mild cognitive impairment with elevated homocysteine by 53%. Effect only in those with high baseline homocysteine.
+        RCT in mild cognitive impairment (271 people over 70 randomised, 168 analysed by MRI, 24 months): with folic acid (0.8 mg), B12 (0.5 mg) and B6 (20 mg) the brain shrank by 0.76% per year, with placebo by 1.08% (P=0.001). The difference was largest with homocysteine above 13 µmol/L (53%). An effect of B12 alone or protection against dementia cannot be derived. One author is an inventor on two folic acid patents.
+  - ref: pmid-24965307
+    targets: [kognition]
+    finding:
+      de: >-
+        Metaanalyse (11 Studien, rund 22.000 Personen): B-Vitamine senkten Homocystein um etwa ein Viertel, veränderten die geistige Leistung aber nicht (Unterschied im z-Wert 0,00; 95-%-KI -0,05 bis 0,06).
+      en: >-
+        Meta-analysis (11 trials, about 22,000 people): B vitamins lowered homocysteine by about a quarter but did not change cognitive performance (z score difference 0.00; 95% CI -0.05 to 0.06).
+  - ref: pmid-20937919
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Metaanalyse von 8 Folsäurestudien (37.485 Personen; nur Abstract geprüft): Trotz 25 % niedrigerer Homocysteinwerte gab es nicht weniger Gefäßereignisse (Rate Ratio 1,01; 95-%-KI 0,97 bis 1,05). Geprüft wurde Folsäure, nicht B12 allein.
+      en: >-
+        Meta-analysis of 8 folic acid trials (37,485 people; abstract only): despite 25% lower homocysteine, there were no fewer vascular events (rate ratio 1.01; 95% CI 0.97 to 1.05). The trials tested folic acid, not B12 alone.
 
 locales:
   de:
     summary: >-
-      Vitamin B12 ist essenziell für Nervenfunktion, DNA-Synthese und Homocystein-Stoffwechsel. Mangel ist bei Veganern, Älteren und Metformin-Nutzern häufig und führt zu irreversiblen Nervenschäden.
+      Vitamin B12 ist essenziell für Nerven, DNA-Bildung und Homocystein-Stoffwechsel. Ein lange unbehandelter Mangel kann bleibende Nervenschäden verursachen.
     evidenceSummary: >-
-      Klare Evidenz: B12-Mangel verursacht schwere neurologische Schäden und megaloblastäre Anämie; betrifft bis zu 20% der über 60-Jährigen. Orale Supplementierung mit 1.000 µg/Tag so effektiv wie Injektionen. Für ausreichend Versorgte kein Zusatznutzen belegt. EFSA Health Claims zugelassen.
+      Starke Evidenz gilt für die Rolle als essenzieller Nährstoff und die Behandlung eines Mangels, nicht für einen Zusatznutzen bei guter Versorgung. Orales B12 hebt den Blutspiegel ähnlich gut wie Injektionen. Bei Autoimmungastritis oder nach Magenentfernung sind Injektionen empfohlen. Homocysteinsenkende B-Vitamine besserten in Metaanalysen weder Gefäßereignisse noch geistige Leistung.
     body: |
       ## Was ist Vitamin B12?
-      
-      Vitamin B12 (Cobalamin) ist ein wasserlösliches Vitamin, das ausschließlich von Mikroorganismen synthetisiert wird und in der menschlichen Ernährung **nur in tierischen Produkten** vorkommt (Fleisch, Fisch, Eier, Milchprodukte). Es ist essenzieller Cofaktor für zwei Schlüsselenzyme:
-      
-      1. **Methioninsynthase:** wandelt Homocystein zu Methionin um – kritisch für Methylierungsreaktionen, DNA-Synthese und Nervenmyelinisierung
-      2. **Methylmalonyl-CoA-Mutase:** wichtig für den Fettsäurestoffwechsel und Myelinsynthese (Schutzschicht der Nerven)
-      
-      Besonderheit: Der Körper hat **B12-Depots für 3–5 Jahre** (hauptsächlich in der Leber). Mangel entwickelt sich daher schleichend – wenn neurologische Symptome auftreten, können die Schäden bereits fortgeschritten sein.
-      
-      ## Wer hat Risiko für Mangel?
-      
-      B12-Mangel ist eine der häufigsten, aber auch am häufigsten übersehenen Mangelernährungen in Deutschland:
-      
-      | Risikogruppe | Ursache | Kommentar |
+
+      Vitamin B12 (Cobalamin) wird von Mikroorganismen gebildet. In der Nahrung kommt es in nennenswerter Menge fast nur in **tierischen Lebensmitteln** vor (Fleisch, Fisch, Eier, Milchprodukte). Der Körper braucht es für zwei Enzyme:
+
+      1. **Methioninsynthase:** wandelt Homocystein in Methionin um, wichtig für Methylierung und DNA-Bildung
+      2. **Methylmalonyl-CoA-Mutase:** wichtig für den Stoffwechsel bestimmter Fettsäuren
+
+      Der Körper speichert etwa 2 bis 5 mg B12, vor allem in der Leber. Ein Mangel zeigt sich deshalb oft erst nach Jahren zu geringer Zufuhr ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/)).
+
+      ## Wer hat ein höheres Risiko für Mangel?
+
+      | Gruppe | Grund | Was dazu bekannt ist |
       |---|---|---|
-      | Veganer / Veganerinnen | Kein B12 in pflanzlicher Kost | Supplementierung essenziell |
-      | Vegetarier | Nur wenig über Milch/Eier | Risiko je nach Verzehrsmenge |
-      | Personen ab 60 Jahren | Atrophische Gastritis → weniger Intrinsic Factor | Bis zu 20% betroffen (Green 2017) |
-      | Metformin-Nutzer | Metformin hemmt B12-Resorption im Darm | 4,3-fach erhöhtes Mangelrisiko bei &gt;3 J. |
-      | Protonenpumpenhemmer (PPI) | Hemmt Magensäure → schlechtere B12-Spaltung aus Nahrung | Langzeitrisiko |
-      | Magenbypass-Patienten | Kein Intrinsic Factor mehr | Lebenslange Supplementierung nötig |
-      
+      | Vegan lebende Menschen | Kaum B12 in pflanzlicher Kost | Das BfR rät zu einem B12-Präparat und regelmäßiger ärztlicher Kontrolle |
+      | Vegetarisch lebende Menschen | B12 nur aus Milchprodukten und Eiern | Risiko je nach Verzehrsmenge |
+      | Menschen ab 60 | B12 aus der Nahrung wird schlechter aufgenommen | USA und Großbritannien: rund 6 % mit Mangel, im höheren Alter etwa 20 % im Grenzbereich (Allen 2009) |
+      | Metformin-Einnahme | Metformin senkt den B12-Spiegel | Rund doppelt so hohes Mangelrisiko (RR 2,09; 95-%-KI 1,49 bis 2,93; [Yang et al. 2019](https://doi.org/10.1111/1753-0407.12900)) |
+      | Säureblocker über 2 Jahre und länger | Weniger Magensäure löst weniger B12 aus der Nahrung | Mangel häufiger (OR 1,65 für Protonenpumpenhemmer; Beobachtungsdaten, [Lam et al. 2013](https://doi.org/10.1001/jama.2013.280490)) |
+      | Autoimmungastritis, Magenentfernung, Entfernung des letzten Dünndarmabschnitts | B12 wird kaum noch aufgenommen | Gehört dauerhaft in ärztliche Behandlung, siehe unten |
+
       ## Symptome und Diagnostik
-      
-      **Frühe Symptome** sind unspezifisch: Müdigkeit, Konzentrationsprobleme, Kribbeln in Händen und Füßen (Parästhesien), Zungenbrennen. Diese Symptome werden oft monatelang ignoriert.
-      
-      **Schwere Mängel** führen zu:
-      - **Polyneuropathie** (Nervenschaden, teils irreversibel wenn nicht früh behandelt)
-      - **Megaloblastäre Anämie** (große, unreife rote Blutkörperchen)
-      - Kognitive Störungen, Demenz-ähnliche Symptome
-      
-      **Diagnostik:** Serum-B12 allein ist unzuverlässig (falsch-normale Werte möglich). Sensitivere Marker: **Holotranscobalamin (aktives B12)** und **Methylmalonsäure (MMA)** – erhöhtes MMA ist der zuverlässigste Mangel-Marker laut Herrmann & Obeid (2008).
-      
+
+      **Frühe Beschwerden** sind unspezifisch: Müdigkeit, Konzentrationsprobleme, Kribbeln in Händen und Füßen, Zungenbrennen.
+
+      **Ein ausgeprägter Mangel** kann zu Nervenschäden, Blutarmut mit vergrößerten roten Blutkörperchen (megaloblastäre Anämie) und Gedächtnisproblemen führen. Nervenschäden können bleiben, wenn der Mangel lange unbehandelt ist.
+
+      **Welche Tests?** Die britische Leitlinie [NICE NG239](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) empfiehlt bei Verdacht zunächst das Gesamt-B12 oder das aktive B12 (Holotranscobalamin). Methylmalonsäure (MMA) kommt infrage, wenn das Ergebnis unklar ist und Beschwerden bestehen. Herrmann & Obeid (2008) beschreiben Holotranscobalamin als frühesten Laborwert.
+
       ## Was sagen die Studien?
-      
+
       ### Klar belegt
-      
-      - B12-Mangel verursacht schwere, bei früher Behandlung reversible Erkrankungen (klare kausale Evidenz)
-      - Supplementierung hebt Blutspiegel zuverlässig an
-      - **Orale Hochdosis-B12 (1.000–2.000 µg/Tag) ist ebenso effektiv wie Injektionen** bei den meisten Patienten – auch ohne Intrinsic Factor ist passive Diffusion bei 1% der Dosis als Absorption ausreichend
-      - EFSA-zugelassene Claims für Energie, Nervensystem, rote Blutkörperchen und Verringerung von Müdigkeit
-      
-      ### Interessant, aber eingeschränkt
-      
-      **Kognition und Hirnatrophie:** Die VITACOG-Studie (Smith 2010, n=168) zeigte, dass B-Vitamine (inkl. B12) die Rate der Hirnatrophie bei milder kognitiver Beeinträchtigung mit erhöhtem Homocystein um **53%** verlangsamten. Wichtig: Dieser Effekt trat nur bei hohem Homocystein-Ausgangswert auf – nicht bei Personen mit normalen Werten.
-      
-      ### Umstritten
-      
-      **Homocystein und Herzerkrankungen:** B-Vitamine senken Homocystein signifikant, aber eine Metaanalyse (Clarke 2010) zeigt, dass die Homocysteinreduktion nicht konsistent zu weniger Herzinfarkten führt. Der angenommene Mechanismus (Homocystein → Herzrisiko) ist schwächer als lange vermutet.
-      
+
+      - Ein B12-Mangel schadet Blut und Nerven und lässt sich behandeln
+      - B12-Präparate heben den Blutspiegel zuverlässig an
+
+      ### Eingeschränkt belegt
+
+      - **Tabletten oder Spritze:** Hochdosiertes orales B12 (1.000 bis 2.000 µg pro Tag) hob den Blutspiegel in kleinen Studien ähnlich gut wie Injektionen. Laut Cochrane-Review berichtete keine der Studien über Beschwerden (Wang 2018). Zwei kleine Studien beschreiben ähnliche Besserungen der Nervenbefunde mit Tabletten und Spritzen ([Kuzminski et al. 1998](https://pubmed.ncbi.nlm.nih.gov/9694707/), [Bolaman et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14749150/), beide nur Abstract geprüft). Sie sind zu klein, um eine gleich gute Wirkung zu zeigen
+      - **Nervenschäden bei Typ-2-Diabetes:** In einer placebokontrollierten Studie mit 90 Personen unter Metformin besserten sich mit 1.000 µg Methylcobalamin pro Tag über ein Jahr mehrere Nerven- und Schmerzwerte ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)). Alle hatten bereits Nervenschäden und B12-Werte unter 400 pmol/L. Auf Personen mit höheren Werten lässt sich das nicht übertragen. Eine Metaanalyse fand für Methylcobalamin allein keinen Vorteil bei Schmerzen, die meisten Studien hatten ein hohes Verzerrungsrisiko ([Sawangjit et al. 2020](https://doi.org/10.1089/acm.2020.0068), nur Abstract geprüft)
+      - **Hirnatrophie:** In der VITACOG-Studie (Smith 2010) schrumpfte das Gehirn bei leichter kognitiver Beeinträchtigung mit einer Kombination aus Folsäure, B12 und B6 langsamer: 0,76 % statt 1,08 % pro Jahr. Der Unterschied war bei hohem Homocystein am größten. Das ist ein MRT-Messwert, kein Nachweis für einen Schutz vor Demenz
+
       ### Nicht belegt
-      
-      - Energie-Boost bei Personen mit normalen B12-Spiegeln (trotz weit verbreitetem Glauben)
-      - Longevity-Effekte bei ausreichend versorgten Personen
-      - Kognitionsverbesserung ohne tatsächlichen Mangel oder erhöhtes Homocystein
-      
+
+      - **Geistige Leistung:** Eine Metaanalyse von 11 Studien fand durch homocysteinsenkende B-Vitamine keinen Effekt (Clarke 2014)
+      - **Herzinfarkt und Schlaganfall:** Eine Metaanalyse von 8 Folsäurestudien fand trotz niedrigerer Homocysteinwerte keine Senkung von Gefäßereignissen (Clarke 2010)
+      - Mehr Energie bei normalen B12-Werten
+      - Längeres Leben bei ausreichend versorgten Personen
+
       ## Welche Form?
-      
-      | Form | Besonderheit | Empfehlung |
-      |---|---|---|
-      | **Cyanocobalamin** | Günstigste Standardform; muss im Körper umgewandelt werden | Für die meisten Menschen ausreichend |
-      | **Methylcobalamin** | Aktive Form, direkt nutzbar; bevorzugt bei Nervenproblemen | Sinnvoll bei neurologischen Beschwerden |
-      | **Adenosylcobalamin** | Mitochondriale aktive Form | Ergänzend zu Methylcobalamin |
-      | **Hydroxocobalamin** | Depot-Form für Injektionen | Nur für klinische Anwendung |
-      
-      Für die meisten Menschen ist **Cyanocobalamin** in Standarddosierungen ausreichend – günstig, stabil, gut untersucht. Personen mit MTHFR-Polymorphismus (Methylierungsstörung) profitieren möglicherweise von Methylcobalamin, obwohl die klinische Evidenz dafür begrenzt ist.
-      
+
+      Im Körper liegen als Coenzyme zwei Formen vor: **Methylcobalamin** und **Adenosylcobalamin**. **Cyanocobalamin** wird im Körper in diese Formen umgewandelt. Wir haben keine direkte Vergleichsstudie gefunden, die einen klinischen Vorteil einer Form gegenüber der anderen zeigt, auch nicht bei Nervenbeschwerden oder MTHFR-Genvarianten.
+
       ## Dosierung
-      
-      - **Veganer / Veganerinnen:** Mind. 250 µg/Tag oral oder 2.000 µg zweimal wöchentlich (passiv diffundierend)
-      - **Mangelkorrektur:** 1.000–2.000 µg/Tag oral über mehrere Wochen bis Normalisierung
-      - **Prävention bei Risikogruppen:** 500–1.000 µg/Tag
-      - **Erhaltsdosis nach Mangel:** 100–500 µg/Tag
-      
-      Vitamin B12 ist **sicher** – keine bekannte Toxizität bei hohen oralen Dosen. Überschuss wird renal ausgeschieden. Keine relevanten Wechselwirkungen.
-      
+
+      - **Bedarf:** Die DGE schätzt 4 µg pro Tag für Jugendliche ab 13 Jahren und Erwachsene als ausreichend ein
+      - **Nahrungsergänzung:** Das BfR empfiehlt für Jugendliche ab 15 Jahren und Erwachsene höchstens 25 µg pro Tagesdosis eines Präparats ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/))
+      - **Nachgewiesener Mangel:** Dosis und Form richten sich nach der Ursache und gehören in ärztliche Hand. Die 1.000 bis 2.000 µg pro Tag aus den Studien sind Behandlungsdosen, keine allgemeine Empfehlung
+
+      > **Wichtig:** Bei Autoimmungastritis, nach vollständiger Magenentfernung oder nach vollständiger Entfernung des letzten Dünndarmabschnitts empfiehlt [NICE](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) lebenslange B12-Injektionen in den Muskel. Tabletten sind dann kein gleichwertiger Ersatz. Bei Kribbeln, Taubheit, Gangunsicherheit oder Gedächtnisproblemen bitte zeitnah ärztlich abklären lassen und nicht erst selbst ein Präparat ausprobieren.
+
+      ## Sicherheit und Wechselwirkungen
+
+      Orales B12 gilt in üblichen Mengen als gut verträglich. Laut BfR wurden bei 100 µg pro Tag aus Präparaten keine unerwünschten Wirkungen beobachtet. Neuere Beobachtungsstudien bringen langfristig hohe Zufuhr oder hohe Blutwerte mit möglichen Gesundheitsrisiken in Verbindung. Ob B12 die Ursache ist, ist offen.
+
+      **Metformin** und **Säureblocker** können den B12-Status verschlechtern. Das ist kein Grund, B12 zu meiden oder ein Medikament abzusetzen, sondern ein Grund, den Wert ärztlich kontrollieren zu lassen.
+
       ## Limitierungen
-      
-      - Diagnostisch wird B12-Mangel häufig übersehen, weil Serum-B12 ein schlechter Marker ist und Symptome unspezifisch sind
-      - Kognitive Studien (VITACOG) sind klein und auf Subgruppen mit erhöhtem Homocystein begrenzt – keine Übertragbarkeit auf die gesunde Allgemeinbevölkerung
-      - Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht
-      
-      ## EFSA-Status
-      
-      EFSA hat für Vitamin B12 mehrere Health Claims nach VO (EG) 1924/2006 zugelassen, einsehbar im [EFSA-Register für Nährwert- und gesundheitsbezogene Angaben](https://www.efsa.europa.eu/en/topics/topic/nutrition):
-      
-      - Beitrag zur normalen Funktion des Nervensystems
-      - Beitrag zur Bildung roter Blutkörperchen (zusammen mit Folsäure)
-      - Normaler Energiestoffwechsel
-      - Verringerung von Müdigkeit und Ermüdung
-      - Normale psychische Funktion
-      
-      ## Empfehlung: Wer sollte testen und supplementieren?
-      
-      **Jährlicher B12-Check** (Holotranscobalamin + MMA) sinnvoll für:
-      - Veganer/innen und strenge Vegetarier/innen
-      - Personen ab 65 Jahren
-      - Langzeit-Metformin- oder PPI-Nutzer
-      - Personen mit unklarer Müdigkeit oder Kribbeln in Extremitäten
-      
-      Bei nachgewiesenem Mangel: **1.000 µg/Tag oral** – das reicht auch ohne Intrinsic Factor durch passive Diffusion (ca. 1% der Dosis wird passiv absorbiert, d. h. 10 µg von 1.000 µg).
+
+      - Die Studien zu Tabletten gegen Spritzen sind klein und kurz. Sie zeigen nicht, dass beide Beschwerden gleich gut bessern
+      - VITACOG prüfte drei Vitamine zusammen, und nur ein Teil der Teilnehmenden wurde per MRT ausgewertet
+      - Die Studien zu Herz und geistiger Leistung prüften vor allem Personen ohne nachgewiesenen B12-Mangel
+
+      ## EU-Status
+
+      Die EFSA bewertet gesundheitsbezogene Angaben, zugelassen werden sie von der EU-Kommission. Für Vitamin B12 sind acht Angaben zugelassen ([Verordnung (EU) Nr. 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng/pdf)). B12 trägt bei zu:
+
+      - einem normalen Energiestoffwechsel
+      - einer normalen Funktion des Nervensystems
+      - einem normalen Homocystein-Stoffwechsel
+      - einer normalen psychischen Funktion
+      - einer normalen Bildung roter Blutkörperchen
+      - einer normalen Funktion des Immunsystems
+      - der Verringerung von Müdigkeit und Ermüdung
+
+      Außerdem hat B12 eine Funktion bei der Zellteilung. Das Lebensmittel muss mindestens eine Vitamin-B12-Quelle im Sinne der EU-Regeln sein. Die Angaben beschreiben normale Funktionen, keinen Zusatznutzen bei guter Versorgung.
+
+      ## Wer sollte testen lassen?
+
+      - **Bei Beschwerden**, die zu einem Mangel passen, zeitnah, vor allem mit einem der Risikofaktoren oben
+      - **Bei Metformin-Einnahme:** Die Autoren einer Metaanalyse empfehlen eine jährliche Kontrolle ([Yang et al. 2019](https://doi.org/10.1111/1753-0407.12900))
+      - **Andere Risikogruppen:** Herrmann & Obeid (2008) schlagen eine Kontrolle alle 2 bis 3 Jahre vor. Das ist eine Empfehlung der Autoren, randomisierte Studien dazu lagen nicht vor
 
   en:
     summary: >-
-      Vitamin B12 is essential for nerve function, DNA synthesis, and homocysteine metabolism. Deficiency is common in vegans, older adults, and metformin users and causes irreversible nerve damage.
+      Vitamin B12 is essential for nerves, DNA formation and homocysteine metabolism. Deficiency left untreated for long can cause permanent nerve damage.
     evidenceSummary: >-
-      Clear evidence: B12 deficiency causes severe neurological damage and megaloblastic anaemia; affects up to 20% of adults over 60. Oral supplementation with 1,000 µg/day is as effective as injections. No additional benefit in adequately nourished individuals. EFSA health claims approved.
+      Strong evidence applies to its role as an essential nutrient and to treating deficiency, not to an added benefit when supply is adequate. Oral B12 raises blood levels about as well as injections. Injections are recommended for autoimmune gastritis or after removal of the stomach. In meta-analyses, homocysteine-lowering B vitamins improved neither vascular events nor cognitive performance.
     body: |
       ## What Is Vitamin B12?
-      
-      Vitamin B12 (cobalamin) is a water-soluble vitamin synthesised exclusively by micro-organisms. In the human diet it is found **only in animal products** (meat, fish, eggs, dairy). It is an essential cofactor for two key enzymes:
-      
-      1. **Methionine synthase:** converts homocysteine to methionine — critical for methylation reactions, DNA synthesis, and nerve myelination
-      2. **Methylmalonyl-CoA mutase:** important for fatty acid metabolism and myelin synthesis (the nerve's protective sheath)
-      
-      Notably: the body maintains **B12 stores for 3–5 years** (mainly in the liver). Deficiency therefore develops gradually — by the time neurological symptoms appear, damage may already be advanced.
-      
-      ## Who Is at Risk?
-      
-      B12 deficiency is one of the most common yet most frequently overlooked nutritional deficiencies:
-      
-      | At-risk group | Cause | Comment |
+
+      Vitamin B12 (cobalamin) is made by micro-organisms. In food, meaningful amounts occur almost only in **animal products** (meat, fish, eggs, dairy). The body needs it for two enzymes:
+
+      1. **Methionine synthase:** converts homocysteine to methionine, important for methylation and DNA formation
+      2. **Methylmalonyl-CoA mutase:** important for the metabolism of certain fatty acids
+
+      The body stores about 2 to 5 mg of B12, mainly in the liver. Deficiency therefore often shows only after years of low intake ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/), in German).
+
+      ## Who Has a Higher Risk of Deficiency?
+
+      | Group | Reason | What is known |
       |---|---|---|
-      | Vegans | No B12 in plant foods | Supplementation essential |
-      | Vegetarians | Limited amounts via dairy/eggs | Risk depends on intake |
-      | Adults aged 60+ | Atrophic gastritis → less intrinsic factor | Up to 20% affected (Green 2017) |
-      | Metformin users | Metformin impairs intestinal B12 absorption | 4.3× higher deficiency risk after &gt;3 years |
-      | PPI users | Reduces gastric acid → worse B12 release from food | Long-term risk |
-      | Gastric bypass patients | No intrinsic factor | Lifelong supplementation required |
-      
+      | People on a vegan diet | Hardly any B12 in plant foods | BfR advises a B12 supplement and regular medical checks |
+      | People on a vegetarian diet | B12 only from dairy and eggs | Risk depends on the amounts eaten |
+      | People aged 60 and over | B12 from food is absorbed less well | US and UK: about 6% deficient, about 20% with marginal values later in life (Allen 2009) |
+      | Metformin use | Metformin lowers B12 levels | About twice the risk of deficiency (RR 2.09; 95% CI 1.49 to 2.93; [Yang et al. 2019](https://doi.org/10.1111/1753-0407.12900)) |
+      | Acid blockers for 2 years or more | Less stomach acid releases less B12 from food | Deficiency more common (OR 1.65 for proton pump inhibitors; observational data, [Lam et al. 2013](https://doi.org/10.1001/jama.2013.280490)) |
+      | Autoimmune gastritis, removal of the stomach, removal of the last part of the small intestine | B12 is hardly absorbed any more | Needs long-term medical care, see below |
+
       ## Symptoms and Diagnosis
-      
-      **Early symptoms** are non-specific: fatigue, difficulty concentrating, tingling in hands and feet (paraesthesia), burning tongue. These are often ignored for months.
-      
-      **Severe deficiency** leads to:
-      - **Polyneuropathy** (nerve damage, potentially irreversible if not treated early)
-      - **Megaloblastic anaemia** (large, immature red blood cells)
-      - Cognitive impairment, dementia-like symptoms
-      
-      **Diagnosis:** Serum B12 alone is unreliable (false-normal results possible). More sensitive markers: **holotranscobalamin (active B12)** and **methylmalonic acid (MMA)** — elevated MMA is the most reliable deficiency marker per Herrmann & Obeid (2008).
-      
+
+      **Early symptoms** are non-specific: fatigue, difficulty concentrating, tingling in hands and feet, burning tongue.
+
+      **Severe deficiency** can lead to nerve damage, anaemia with enlarged red blood cells (megaloblastic anaemia) and memory problems. Nerve damage can be permanent if deficiency goes untreated for a long time.
+
+      **Which tests?** The UK guideline [NICE NG239](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) recommends total B12 or active B12 (holotranscobalamin) as the first test when deficiency is suspected. Methylmalonic acid (MMA) is an option when the result is unclear and there are symptoms. Herrmann & Obeid (2008) describe holotranscobalamin as the earliest laboratory marker.
+
       ## What Do the Studies Show?
-      
+
       ### Clearly established
-      
-      - B12 deficiency causes severe, potentially reversible conditions if treated early (clear causal evidence)
-      - Supplementation reliably raises blood levels
-      - **High-dose oral B12 (1,000–2,000 µg/day) is as effective as injections** in most patients — even without intrinsic factor, passive diffusion absorbs ~1% of the dose, meaning 10 µg from 1,000 µg
-      - EFSA-approved claims for energy, nervous system, red blood cells, and fatigue reduction
-      
-      ### Interesting but limited
-      
-      **Cognition and brain atrophy:** The VITACOG study (Smith 2010, n=168) showed that B vitamins (including B12) slowed brain atrophy in mild cognitive impairment with elevated homocysteine by **53%**. Important: this effect occurred only in those with high baseline homocysteine — not in people with normal values.
-      
-      ### Contested
-      
-      **Homocysteine and heart disease:** B vitamins significantly lower homocysteine, but a meta-analysis (Clarke 2010) shows that homocysteine reduction does not consistently translate into fewer heart attacks. The assumed mechanism (homocysteine → cardiac risk) is weaker than long believed.
-      
+
+      - B12 deficiency harms blood and nerves and can be treated
+      - B12 supplements reliably raise blood levels
+
+      ### Limited evidence
+
+      - **Tablets or injections:** in small trials, high-dose oral B12 (1,000 to 2,000 µg per day) raised blood levels about as well as injections. According to the Cochrane review, none of the trials reported on symptoms (Wang 2018). Two small trials describe similar improvement in nerve findings with tablets and injections ([Kuzminski et al. 1998](https://pubmed.ncbi.nlm.nih.gov/9694707/), [Bolaman et al. 2003](https://pubmed.ncbi.nlm.nih.gov/14749150/), both abstract only). They are too small to show that both work equally well
+      - **Nerve damage in type 2 diabetes:** in a placebo-controlled trial of 90 people taking metformin, several nerve and pain measures improved with 1,000 µg of methylcobalamin per day over one year ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)). All of them already had nerve damage and B12 levels below 400 pmol/L. The result cannot be applied to people with higher levels. A meta-analysis found no advantage of methylcobalamin alone for pain, and most trials had a high risk of bias ([Sawangjit et al. 2020](https://doi.org/10.1089/acm.2020.0068), abstract only)
+      - **Brain atrophy:** in the VITACOG trial (Smith 2010), the brain shrank more slowly in people with mild cognitive impairment on a combination of folic acid, B12 and B6: 0.76% instead of 1.08% per year. The difference was largest with high homocysteine. This is an MRI measure, not proof of protection against dementia
+
       ### Not established
-      
-      - Energy boost in people with normal B12 levels (despite widespread belief)
-      - Longevity effects in adequately nourished individuals
-      - Cognitive improvement without actual deficiency or elevated homocysteine
-      
+
+      - **Cognitive performance:** a meta-analysis of 11 trials found no effect of homocysteine-lowering B vitamins (Clarke 2014)
+      - **Heart attack and stroke:** a meta-analysis of 8 folic acid trials found no reduction in vascular events despite lower homocysteine (Clarke 2010)
+      - More energy with normal B12 levels
+      - Longer life in people with adequate supply
+
       ## Which Form?
-      
-      | Form | Properties | Recommendation |
-      |---|---|---|
-      | **Cyanocobalamin** | Cheapest standard form; must be converted in the body | Sufficient for most people |
-      | **Methylcobalamin** | Active form, directly usable; preferred for nerve issues | Useful for neurological complaints |
-      | **Adenosylcobalamin** | Mitochondrial active form | Complementary to methylcobalamin |
-      | **Hydroxocobalamin** | Depot form for injections | Clinical use only |
-      
-      For most people, **cyanocobalamin** at standard doses is sufficient — inexpensive, stable, well studied. People with MTHFR polymorphism (methylation impairment) may benefit from methylcobalamin, though clinical evidence for this is limited.
-      
+
+      The body uses two coenzyme forms: **methylcobalamin** and **adenosylcobalamin**. **Cyanocobalamin** is converted into these forms. We found no head-to-head trial that shows a clinical advantage of one form over the other, including for nerve symptoms or MTHFR gene variants.
+
       ## Dosage
-      
-      - **Vegans:** At least 250 µg/day orally, or 2,000 µg twice weekly (passive diffusion)
-      - **Deficiency correction:** 1,000–2,000 µg/day orally over several weeks until normalisation
-      - **Prevention in at-risk groups:** 500–1,000 µg/day
-      - **Maintenance dose after deficiency:** 100–500 µg/day
-      
-      Vitamin B12 is **safe** — no known toxicity at high oral doses. Excess is renally excreted. No relevant drug interactions.
-      
+
+      - **Requirement:** the German Nutrition Society (DGE) estimates that 4 µg per day is adequate from the age of 13
+      - **Food supplements:** BfR, the German risk assessment institute, recommends no more than 25 µg per daily dose of a product for adolescents aged 15 and over and adults ([BfR](https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-b12-bei-pflanzenbasierter-ernaehrung-besonders-auf-eine-angemessene-versorgung-achten/), in German)
+      - **Confirmed deficiency:** dose and route depend on the cause and are a medical decision. The 1,000 to 2,000 µg per day used in trials are treatment doses, not a general recommendation
+
+      > **Important:** for autoimmune gastritis, after total removal of the stomach or after complete removal of the last part of the small intestine, [NICE](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) recommends lifelong B12 injections into the muscle. Tablets are not an equal replacement in these cases. Tingling, numbness, unsteady walking or memory problems should be assessed by a doctor promptly, before trying a supplement.
+
+      ## Safety and Interactions
+
+      Oral B12 is considered well tolerated in usual amounts. According to BfR, no adverse effects were seen at 100 µg per day from supplements. Newer observational studies link long-term high intake or high blood levels to possible health risks. Whether B12 is the cause is open.
+
+      **Metformin** and **acid blockers** can worsen B12 status. This is not a reason to avoid B12 or to stop a medicine. It is a reason to have the level checked by a doctor.
+
       ## Limitations
-      
-      - B12 deficiency is frequently missed because serum B12 is a poor marker and symptoms are non-specific
-      - Cognitive studies (VITACOG) are small and limited to subgroups with elevated homocysteine — not generalisable to the healthy general population
-      - The metformin association is well established, but whether B12 supplementation in these patients improves clinical outcomes (beyond just levels) is less well studied
-      
-      ## EFSA Status
-      
-      EFSA has approved multiple health claims for vitamin B12, including:
-      
-      - Contributes to normal nervous system function
-      - Contributes to formation of red blood cells (together with folate)
-      - Normal energy metabolism
-      - Reduction of tiredness and fatigue
-      - Normal psychological function
-      
-      ## Recommendation: Who Should Test and Supplement?
-      
-      **Annual B12 check** (holotranscobalamin + MMA) is sensible for:
-      - Vegans and strict vegetarians
-      - Adults aged 65+
-      - Long-term metformin or PPI users
-      - People with unexplained fatigue or tingling in the extremities
-      
-      In confirmed deficiency: **1,000 µg/day orally** — sufficient even without intrinsic factor via passive diffusion (~1% absorbed, i.e. 10 µg from 1,000 µg).
+
+      - The trials comparing tablets with injections are small and short. They do not show that both relieve symptoms equally well
+      - VITACOG tested three vitamins together, and only some participants were analysed by MRI
+      - The trials on heart and cognition mostly included people without confirmed B12 deficiency
+
+      ## EU Status
+
+      EFSA assesses health claims; the European Commission authorises them. Eight claims are authorised for vitamin B12 ([Regulation (EU) No 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng/pdf)). B12 contributes to:
+
+      - normal energy-yielding metabolism
+      - normal functioning of the nervous system
+      - normal homocysteine metabolism
+      - normal psychological function
+      - normal red blood cell formation
+      - the normal function of the immune system
+      - the reduction of tiredness and fatigue
+
+      B12 also has a role in the process of cell division. The food must be at least a source of vitamin B12 as defined in EU rules. The claims describe normal function, not an added benefit when supply is adequate.
+
+      ## Who Should Be Tested?
+
+      - **People with symptoms** that fit a deficiency, promptly, above all with one of the risk factors above
+      - **People taking metformin:** the authors of a meta-analysis recommend a yearly check ([Yang et al. 2019](https://doi.org/10.1111/1753-0407.12900))
+      - **Other risk groups:** Herrmann & Obeid (2008) suggest a check every 2 to 3 years. This is the authors' recommendation; no randomised trials were available
 
 relations:
   - relation: wird_eingesetzt_fuer
     target: energie
     direction: outgoing
     confidence: 0.7
+    source: "efsa-register"
+    note: "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
   - relation: wird_eingesetzt_fuer
     target: kognition
     direction: outgoing
     confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: herz-kreislauf
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: verdauung
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: alterung
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: leber
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: neuroprotektiv
-    direction: outgoing
-    confidence: 0.7
-  - relation: wirkt_ueber
-    target: atp-synthese
-    direction: outgoing
-    confidence: 0.7
+    source: "efsa-register"
+    note: "Zugelassene EU-Angabe zur normalen psychischen Funktion; eine Metaanalyse fand keinen Effekt auf die geistige Leistung (PMID 24965307)"
   - relation: wirkt_ueber
     target: methylierung
     direction: outgoing
     confidence: 0.7
+    source: "pmid:28660890"
   - relation: benoetigt_biomarker_check
     target: homocystein
     direction: outgoing
     confidence: 0.6
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
+    source: "pmid:19623286"
   - relation: hat_interaktion_mit
-    target: nac
-    direction: outgoing
-    confidence: 0.7
-  - relation: hat_interaktion_mit
-    target: vitamin-b1
-    direction: outgoing
-    confidence: 0.7
-  - relation: kontraindiziert_bei
     target: kontra-diabetes-medikamente
     direction: outgoing
-    confidence: 0.7
+    confidence: 0.9
+    source: "pmid:20488910"
+    note: "Metformin senkt den B12-Spiegel: Wert kontrollieren, keine Gegenanzeige"
   - relation: hat_regulatorischen_status
     target: efsa-zugelassen
     direction: outgoing
@@ -333,12 +318,37 @@ relations:
     confidence: 0.9
     source: "pmid:28660890"
   - relation: basiert_auf_studie
+    target: studie-19116323
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:19116323"
+  - relation: basiert_auf_studie
     target: studie-19623286
     direction: outgoing
     confidence: 0.9
     source: "pmid:19623286"
   - relation: basiert_auf_studie
+    target: studie-29543316
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:29543316"
+  - relation: basiert_auf_studie
+    target: studie-20488910
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20488910"
+  - relation: basiert_auf_studie
     target: studie-20838622
     direction: outgoing
     confidence: 0.9
     source: "pmid:20838622"
+  - relation: basiert_auf_studie
+    target: studie-24965307
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:24965307"
+  - relation: basiert_auf_studie
+    target: studie-20937919
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20937919"

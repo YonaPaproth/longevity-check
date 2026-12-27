@@ -1,0 +1,21 @@
+{
+  "entity": "studie-18547426",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "silicium",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:18547426",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "knochen",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:18547426",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

@@ -10,35 +10,7 @@
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "blutdruck",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "leber",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "neuroprotektiv",
       "direction": "outgoing",
       "confidence": 0.7,
       "source": "expert-review"
@@ -46,41 +18,6 @@
     {
       "relation": "wirkt_ueber",
       "target": "methylierung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "blut-hirn-schranke",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "homocystein",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
-      "target": "kontra-schwangerschaft",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
-      "target": "kontra-lebererkrankung",
       "direction": "outgoing",
       "confidence": 0.7,
       "source": "expert-review"
@@ -101,47 +38,75 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-41305668",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:41305668",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-40306555",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:40306555",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "basiert_auf_studie",
       "target": "studie-22071706",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:22071706"
+      "source": "pmid:22071706",
+      "evidence_level": "human_observational"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-33631772",
+      "target": "studie-17490963",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:33631772"
+      "source": "pmid:17490963",
+      "evidence_level": "human_observational"
     },
     {
-      "relation": "hat_interaktion_mit",
-      "target": "curcumin",
-      "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "relation": "basiert_auf_studie",
+      "target": "studie-36041182",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:36041182",
+      "evidence_level": "meta_analysis"
     },
     {
-      "relation": "hat_interaktion_mit",
-      "target": "phosphatidylserin",
-      "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "relation": "basiert_auf_studie",
+      "target": "studie-40077755",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:40077755",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-26423357",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:26423357",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-36432547",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:36432547",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-16002808",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:16002808",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-34287673",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:34287673",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-34817582",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:34817582",
+      "evidence_level": "human_observational"
     }
   ]
 }

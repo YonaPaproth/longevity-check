@@ -27,18 +27,11 @@
       "target": "vitamin-b12",
       "direction": "incoming",
       "confidence": 0.6,
-      "source": "expert-review"
+      "source": "pmid:19623286"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "betain",
-      "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "cholin",
       "direction": "incoming",
       "confidence": 0.6,
       "source": "expert-review"
