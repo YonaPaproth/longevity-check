@@ -48,13 +48,49 @@
       "approvedAt": "2026-12-27"
     },
     {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "drug-comparison",
+      "match": "ersetzt",
+      "sentence": "Cholin ersetzt die empfohlene Folsäure nicht.",
+      "reason": "States that choline is no substitute for recommended folic acid (warning, two occurrences).",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "verbessert",
+      "sentence": "Beim Menschen ist nicht gesichert, dass zusätzliches Cholin in der Schwangerschaft die Entwicklung des Kindes verbessert.",
+      "reason": "States that a benefit is not established.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "wirkt",
+      "sentence": "Ob eine Cholinform für das Gehirn besser wirkt als eine andere, ist nicht gesichert.",
+      "reason": "States that no form is known to be better.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "wirkt",
+      "sentence": "Dass eine bestimmte Form besser für das Gehirn wirkt oder Präparate das Gedächtnis gesunder Erwachsener verbessern, ist nicht belegt.",
+      "reason": "States that neither effect is proven.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
       "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
       "rule": "disease-treatment",
       "match": "diabetes",
       "sentence": "Mouse study (abstract only): in males with type 1 diabetes, L. reuteri prevented bone loss, and the signal Wnt10b was not suppressed.",
       "reason": "Describes the animal model of a mouse study, not an effect in people.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
@@ -62,8 +98,8 @@
       "match": "diabetes",
       "sentence": "**Males with type 1 diabetes:** less bone loss (Zhang 2015)",
       "reason": "Describes the animal model of a mouse study, not an effect in people.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/ingredients/l-reuteri-6475.mdx",
@@ -71,8 +107,8 @@
       "match": "Diabetes",
       "sentence": "Mausstudie (nur Abstract geprüft): Bei Männchen mit Typ-1-Diabetes verhinderte L. reuteri den Knochenverlust.",
       "reason": "Describes the animal model of a mouse study, not an effect in people.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/ingredients/l-reuteri-6475.mdx",
@@ -80,8 +116,8 @@
       "match": "Diabetes",
       "sentence": "**Männchen mit Typ-1-Diabetes:** weniger Knochenverlust (Zhang 2015)",
       "reason": "Describes the animal model of a mouse study, not an effect in people.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/ingredients/l-reuteri-6475.mdx",
@@ -89,8 +125,8 @@
       "match": "Behandlung",
       "sentence": "Wer Osteoporose oder eine niedrige Knochendichte hat, sollte eine verordnete Behandlung nicht durch ein Probiotikum ersetzen.",
       "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/ingredients/l-reuteri-6475.mdx",
@@ -98,8 +134,8 @@
       "match": "Osteoporose",
       "sentence": "Wer Osteoporose oder eine niedrige Knochendichte hat, sollte eine verordnete Behandlung nicht durch ein Probiotikum ersetzen.",
       "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/products/biogaia-osfortis.mdx",
@@ -107,8 +143,8 @@
       "match": "schützt",
       "sentence": "Ob er Knochen schützt, ist offen: Eine kleine RCT war positiv, eine größere fand keinen Effekt.",
       "reason": "States that protection of bone is an open question.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/products/biogaia-osfortis.mdx",
@@ -116,8 +152,8 @@
       "match": "Behandlung",
       "sentence": "Kein Ersatz für eine verordnete Osteoporose-Behandlung.",
       "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/products/biogaia-osfortis.mdx",
@@ -125,8 +161,8 @@
       "match": "Krankheit",
       "sentence": "Bei schwerer Krankheit oder geschwächtem Immunsystem vorher ärztlich besprechen.",
       "reason": "Safety note that refers people with severe illness to a doctor.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/products/biogaia-osfortis.mdx",
@@ -134,8 +170,8 @@
       "match": "Osteoporose",
       "sentence": "Kein Ersatz für eine verordnete Osteoporose-Behandlung.",
       "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     }
   ]
 }

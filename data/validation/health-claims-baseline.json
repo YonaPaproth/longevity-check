@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1454,
-    "high": 625,
-    "medium": 829
+    "total": 1439,
+    "high": 611,
+    "medium": 828
   },
   "entries": [
     {
@@ -1697,14 +1697,6 @@
       "excerpt": "- **Wahrscheinlich nicht ideal für DE-Einkauf** bzw. nicht so unkompliziert lokal verfügbar"
     },
     {
-      "fingerprint": "1fd0a6ec54a9b3ba",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri 6475 wirkt diesem Prozess entgegen durch:"
-    },
-    {
       "fingerprint": "1fd73698f2452a5c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3345,14 +3337,6 @@
       "excerpt": "Entscheidend: In Modellorganismen (C. elegans, Drosophila, Mäuse) ist der Autophagie-Induktionsmechanismus gut belegt. **Autophagie-Hemmung hebt den Lebensspannen-Effekt vollständ…"
     },
     {
-      "fingerprint": "459751835b4eae39",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "finding: \"RCT (n=8.179): Hochdosiertes EPA 4 g/Tag reduzierte schwere kardiovaskuläre Ereignisse um 25% vs. Placebo bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie.\""
-    },
-    {
       "fingerprint": "4632fbffdda2290f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3479,14 +3463,6 @@
       "file": "src/content/ingredients/glycin.mdx",
       "match": "Schlaf",
       "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
-      "fingerprint": "4807e05e9fe838e0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "wirksam",
-      "excerpt": "Nicht alle Cholin-Supplements sind gleich wirksam:"
     },
     {
       "fingerprint": "4821beb628dd0750",
@@ -4033,14 +4009,6 @@
       "excerpt": "Die stärksten Human-Daten liegen bei **depressiven Symptomen** und teils bei **Stress, Angst oder PMS**. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen Vorteile geg…"
     },
     {
-      "fingerprint": "5524b68b576d4aae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "gut belegt",
-      "excerpt": "**Lebergesundheit:** Cholinmangel induziert Leberzellschäden und Fettleber beim Menschen — das ist mechanistisch gut belegt und klinisch reproduzierbar. Supplementierung reversibl…"
-    },
-    {
       "fingerprint": "554c5ef701afd837",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4367,14 +4335,6 @@
       "file": "src/content/en/ingredients/pterostilben.mdx",
       "match": "stress",
       "excerpt": "- **SIRT1 activation**: NAD+-dependent deacetylase that promotes stress resistance, mitochondrial biogenesis, and DNA repair"
-    },
-    {
-      "fingerprint": "5c4057ccb206a6cf",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "wirkt",
-      "excerpt": "L. reuteri ATCC PTA 6475 ist ein spezifischer Probiotika-Stamm, der über die **Darm-Knochen-Achse** wirkt. Der Mechanismus: Das Darmmikrobiom beeinflusst die Knochengesundheit übe…"
     },
     {
       "fingerprint": "5cfe3d5bbeda5deb",
@@ -5089,14 +5049,6 @@
       "excerpt": "Eine Metaanalyse von 31 randomisierten Studien (n=1.168) relativiert die kleinen Crossover-Studien weiter oben: Eine Einzeldosis von 200 mg, 30 bis 60 Minuten vor dem Test, verbes…"
     },
     {
-      "fingerprint": "6c4a5bb4149ca3ce",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "Drei Tierstudien stützen den Mechanismus konsistent: Postmenopausales Modell (Britton 2014), intakte Weibchen (McCabe 2013) und Diabetes-Modell (Zhang 2015). Die translationale Ke…"
-    },
-    {
       "fingerprint": "6c79658afb5db0b7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5561,14 +5513,6 @@
       "excerpt": "**Direkte Longevity-Wirkung:** Keine RCT-Evidenz, dass Magnesiumsupplementierung bei ausreichend Versorgten die Lebensdauer verlängert."
     },
     {
-      "fingerprint": "77331f797d432b40",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "diabetes",
-      "excerpt": "Three animal studies consistently support the mechanism: a postmenopausal model (Britton 2014), intact females (McCabe 2013) and a diabetes model (Zhang 2015). The translational c…"
-    },
-    {
       "fingerprint": "77458524d412fa4a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5969,22 +5913,6 @@
       "excerpt": "Alpha-GPC is a legitimate nootropic with reasonable mechanistic support and modest clinical evidence in aging populations. It is not a cognitive enhancement shortcut for healthy, …"
     },
     {
-      "fingerprint": "815b76f0a6664103",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
-    },
-    {
-      "fingerprint": "816438bc2f405eb3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / lifespan extension in healthy people:** Not directly established. Anti-inflammatory effects are well documented, but whether they translate into reduced mortality is…"
-    },
-    {
       "fingerprint": "81827c018832956c",
       "severity": "high",
       "rule": "disease-treatment",
@@ -6311,14 +6239,6 @@
       "file": "src/content/products/thorne-red-yeast-rice-cholesterol.mdx",
       "match": "Therapie",
       "excerpt": "- Nicht ohne ärztliche Begleitung einnehmen, besonders bei bestehender Statin-Therapie"
-    },
-    {
-      "fingerprint": "8a132ad9399faf9f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "erhöht",
-      "excerpt": "Ein aktuelles RCT (Loukil 2026, n=72) zeigt, dass Krilöl EPA- und DHA-Plasmaspiegel ca. **1,5-fach stärker erhöht** als Fischöl bei gleicher Omega-3-Dosis – bedingt durch die bess…"
     },
     {
       "fingerprint": "8a200442e30cda3c",
@@ -6663,14 +6583,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "Stress",
       "excerpt": "**Zu früh.** L-Theanin ist wissenschaftlich interessant, aber keine klar abgesicherte Lösung gegen Stress. Zulässig und sauber ist nur eine vorsichtige Einordnung der begrenzten S…"
-    },
-    {
-      "fingerprint": "9106b2c89bb1aa37",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "**Kardiovaskulärer Nutzen bei Hochrisikopatienten:** Die REDUCE-IT-Studie (Bhatt 2019, n=8.179) zeigte bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie: Hochdosiertes …"
     },
     {
       "fingerprint": "91388dfc05a1f8df",
@@ -7465,14 +7377,6 @@
       "excerpt": "- Softgel schützt das oxidationsempfindliche Ubiquinol"
     },
     {
-      "fingerprint": "a21f1da74aba0032",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / Lebensverlängerung beim gesunden Menschen:** Nicht direkt belegt. Entzündungshemmende Effekte sind gut dokumentiert, aber ob sie sich in reduzierter Mortalität niede…"
-    },
-    {
       "fingerprint": "a22ea9f9f668550d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -7777,14 +7681,6 @@
       "excerpt": "- **Anti-aging in normal-weight individuals without metabolic disease**: No RCT evidence"
     },
     {
-      "fingerprint": "a7f2f0c42aa6c5be",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "wirkt",
-      "excerpt": "finding: \"Netzwerk-Meta-Analyse: Vergleich von Nutraceuticals auf Endothelfunktion (FMD) bei CVD/Hypertonie. Omega-3 verbesserte FMD signifikant (MD: 1,83), lag aber deutlich hint…"
-    },
-    {
       "fingerprint": "a80b8f0eed6e3260",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7871,14 +7767,6 @@
       "file": "src/content/en/products/pure-encapsulations-zinc-30.mdx",
       "match": "ideal",
       "excerpt": "- Hypoallergenic formula, ideal for allergy-prone individuals"
-    },
-    {
-      "fingerprint": "ab7155676abb5f53",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sports-research-omega-3-fish-oil-1250.mdx",
-      "match": "Konzentration",
-      "excerpt": "explanation: \"Omega-3 hat exzellente Evidenz für Herz-Kreislauf, Entzündung und Kognition. Hohe EPA/DHA-Konzentration.\""
     },
     {
       "fingerprint": "aba4dddcd456306d",
@@ -8799,14 +8687,6 @@
       "file": "src/content/research-review/2026-06-20.mdx",
       "match": "Diabetes",
       "excerpt": "summary: \"Taurin an der Schnittstelle von Stoffwechsel & Aging; Phosphatidylserin verbessert Gefäßfunktion bei Typ-2-Diabetes (RCT); Astaxanthin senkt TNF-α und MCP-1 bei Herzinsu…"
-    },
-    {
-      "fingerprint": "be85f073b12595fa",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-reuteri-6475.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Animal model: L. reuteri 6475 blocked diabetic bone loss in type 1 diabetes mice via the Wnt10b signalling pathway.\""
     },
     {
       "fingerprint": "beec4c206707edfc",
