@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 134,
+  "count": 133,
   "relations": [
     {
       "subject": "5-htp",
@@ -386,12 +386,6 @@
     },
     {
       "subject": "kreatin",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "kupfer",
       "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"
