@@ -48,13 +48,49 @@
       "approvedAt": "2026-12-27"
     },
     {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "drug-comparison",
+      "match": "ersetzt",
+      "sentence": "Cholin ersetzt die empfohlene Folsäure nicht.",
+      "reason": "States that choline is no substitute for recommended folic acid (warning, two occurrences).",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "verbessert",
+      "sentence": "Beim Menschen ist nicht gesichert, dass zusätzliches Cholin in der Schwangerschaft die Entwicklung des Kindes verbessert.",
+      "reason": "States that a benefit is not established.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "wirkt",
+      "sentence": "Ob eine Cholinform für das Gehirn besser wirkt als eine andere, ist nicht gesichert.",
+      "reason": "States that no form is known to be better.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "wirkt",
+      "sentence": "Dass eine bestimmte Form besser für das Gehirn wirkt oder Präparate das Gedächtnis gesunder Erwachsener verbessern, ist nicht belegt.",
+      "reason": "States that neither effect is proven.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
       "file": "src/content/ingredients/silicium.mdx",
       "rule": "disease-treatment",
       "match": "Krankheiten",
       "sentence": "Für längere Einnahme, höhere Mengen, Schwangerschaft und chronische Krankheiten haben wir keine ausreichenden Daten gefunden.",
       "reason": "States that data are missing for people with chronic illness. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/ingredients/silicium.mdx",
@@ -62,8 +98,8 @@
       "match": "Behandlung",
       "sentence": "Wer Osteoporose oder eine niedrige Knochendichte hat, sollte eine verordnete Behandlung nicht durch Silicium ersetzen.",
       "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/ingredients/silicium.mdx",
@@ -71,8 +107,8 @@
       "match": "Osteoporose",
       "sentence": "Wer Osteoporose oder eine niedrige Knochendichte hat, sollte eine verordnete Behandlung nicht durch Silicium ersetzen.",
       "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     }
   ]
 }

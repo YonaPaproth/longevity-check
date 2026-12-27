@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1454,
-    "high": 625,
-    "medium": 829
+    "total": 1442,
+    "high": 615,
+    "medium": 827
   },
   "entries": [
     {
@@ -1785,14 +1785,6 @@
       "excerpt": "**Realistic Expectations**: Hydroxytyrosol is not a substitute for lifestyle. It works synergistically with aerobic exercise, stress management, adequate sleep, and a diet rich in…"
     },
     {
-      "fingerprint": "22548487f2d82245",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "anti-aging",
-      "excerpt": "Silicon is heavily marketed for anti-aging and joint health, particularly in beauty and wellness supplements. Marketing often emphasizes its structural role in collagen and bone, …"
-    },
-    {
       "fingerprint": "22c1183f3fccf5b9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3345,14 +3337,6 @@
       "excerpt": "Entscheidend: In Modellorganismen (C. elegans, Drosophila, Mäuse) ist der Autophagie-Induktionsmechanismus gut belegt. **Autophagie-Hemmung hebt den Lebensspannen-Effekt vollständ…"
     },
     {
-      "fingerprint": "459751835b4eae39",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "finding: \"RCT (n=8.179): Hochdosiertes EPA 4 g/Tag reduzierte schwere kardiovaskuläre Ereignisse um 25% vs. Placebo bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie.\""
-    },
-    {
       "fingerprint": "4632fbffdda2290f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3479,14 +3463,6 @@
       "file": "src/content/ingredients/glycin.mdx",
       "match": "Schlaf",
       "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
-      "fingerprint": "4807e05e9fe838e0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "wirksam",
-      "excerpt": "Nicht alle Cholin-Supplements sind gleich wirksam:"
     },
     {
       "fingerprint": "4821beb628dd0750",
@@ -3647,14 +3623,6 @@
       "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
       "match": "stress",
       "excerpt": "explanation: \"L-theanine reduces stress and improves attention according to multiple human studies.\""
-    },
-    {
-      "fingerprint": "4b6ea928e279f9f1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "longevity",
-      "excerpt": "Silicon is biologically plausible but clinically underwhelming. It is not a top-tier longevity or performance supplement. The evidence base is narrow, the EFSA has not approved cl…"
     },
     {
       "fingerprint": "4b927290529faab5",
@@ -4031,14 +3999,6 @@
       "file": "src/content/claims/safran-preis-gesundheit.mdx",
       "match": "Stress",
       "excerpt": "Die stärksten Human-Daten liegen bei **depressiven Symptomen** und teils bei **Stress, Angst oder PMS**. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen Vorteile geg…"
-    },
-    {
-      "fingerprint": "5524b68b576d4aae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "gut belegt",
-      "excerpt": "**Lebergesundheit:** Cholinmangel induziert Leberzellschäden und Fettleber beim Menschen — das ist mechanistisch gut belegt und klinisch reproduzierbar. Supplementierung reversibl…"
     },
     {
       "fingerprint": "554c5ef701afd837",
@@ -5769,14 +5729,6 @@
       "excerpt": "Ideal Bowel Support delivers 10 billion CFU of Lactobacillus plantarum 299v per capsule. The strain comes from Swedish biotech company Probi and is encapsulated in acid-resistant …"
     },
     {
-      "fingerprint": "7d2ffaee929e53e3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "stress",
-      "excerpt": "If you have weak hair, brittle nails, or poor skin quality, and you are curious about silicon, the risk profile is low. A 3–6 month trial at a typical dose (10–15 mg daily of bioa…"
-    },
-    {
       "fingerprint": "7d3303c85a193d0c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5975,14 +5927,6 @@
       "file": "src/content/ingredients/l-reuteri-6475.mdx",
       "match": "Diabetes",
       "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
-    },
-    {
-      "fingerprint": "816438bc2f405eb3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / lifespan extension in healthy people:** Not directly established. Anti-inflammatory effects are well documented, but whether they translate into reduced mortality is…"
     },
     {
       "fingerprint": "81827c018832956c",
@@ -6311,14 +6255,6 @@
       "file": "src/content/products/thorne-red-yeast-rice-cholesterol.mdx",
       "match": "Therapie",
       "excerpt": "- Nicht ohne ärztliche Begleitung einnehmen, besonders bei bestehender Statin-Therapie"
-    },
-    {
-      "fingerprint": "8a132ad9399faf9f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "erhöht",
-      "excerpt": "Ein aktuelles RCT (Loukil 2026, n=72) zeigt, dass Krilöl EPA- und DHA-Plasmaspiegel ca. **1,5-fach stärker erhöht** als Fischöl bei gleicher Omega-3-Dosis – bedingt durch die bess…"
     },
     {
       "fingerprint": "8a200442e30cda3c",
@@ -6663,14 +6599,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "Stress",
       "excerpt": "**Zu früh.** L-Theanin ist wissenschaftlich interessant, aber keine klar abgesicherte Lösung gegen Stress. Zulässig und sauber ist nur eine vorsichtige Einordnung der begrenzten S…"
-    },
-    {
-      "fingerprint": "9106b2c89bb1aa37",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "**Kardiovaskulärer Nutzen bei Hochrisikopatienten:** Die REDUCE-IT-Studie (Bhatt 2019, n=8.179) zeigte bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie: Hochdosiertes …"
     },
     {
       "fingerprint": "91388dfc05a1f8df",
@@ -7465,14 +7393,6 @@
       "excerpt": "- Softgel schützt das oxidationsempfindliche Ubiquinol"
     },
     {
-      "fingerprint": "a21f1da74aba0032",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / Lebensverlängerung beim gesunden Menschen:** Nicht direkt belegt. Entzündungshemmende Effekte sind gut dokumentiert, aber ob sie sich in reduzierter Mortalität niede…"
-    },
-    {
       "fingerprint": "a22ea9f9f668550d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -7777,14 +7697,6 @@
       "excerpt": "- **Anti-aging in normal-weight individuals without metabolic disease**: No RCT evidence"
     },
     {
-      "fingerprint": "a7f2f0c42aa6c5be",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "wirkt",
-      "excerpt": "finding: \"Netzwerk-Meta-Analyse: Vergleich von Nutraceuticals auf Endothelfunktion (FMD) bei CVD/Hypertonie. Omega-3 verbesserte FMD signifikant (MD: 1,83), lag aber deutlich hint…"
-    },
-    {
       "fingerprint": "a80b8f0eed6e3260",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7871,14 +7783,6 @@
       "file": "src/content/en/products/pure-encapsulations-zinc-30.mdx",
       "match": "ideal",
       "excerpt": "- Hypoallergenic formula, ideal for allergy-prone individuals"
-    },
-    {
-      "fingerprint": "ab7155676abb5f53",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sports-research-omega-3-fish-oil-1250.mdx",
-      "match": "Konzentration",
-      "excerpt": "explanation: \"Omega-3 hat exzellente Evidenz für Herz-Kreislauf, Entzündung und Kognition. Hohe EPA/DHA-Konzentration.\""
     },
     {
       "fingerprint": "aba4dddcd456306d",
