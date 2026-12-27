@@ -1,0 +1,21 @@
+{
+  "entity": "studie-10655977",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "kupfer",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:10655977",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "knochen",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:10655977",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

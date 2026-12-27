@@ -5,7 +5,7 @@ type: ingredient
 meta:
   title:
     de: "Kupfer"
-    en: "Kupfer"
+    en: "Copper"
   aliases:
     - "Copper"
     - "Kupfergluconat"
@@ -14,200 +14,262 @@ meta:
   evidenceLevel: "1"
   safety_rating: caution
   efsa_health_claims_allowed: true
-  typical_dose_mg: 1
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-27"
 
 efsa_notes:
   de: >-
-    Für Kupfer sind in der EU Claims zu Bindegewebe, Energiestoffwechsel, Pigmentierung, Nervensystem, Immunsystem und Schutz vor oxidativem Stress zugelassen. Hohe Langzeitdosen sind dennoch nicht unproblematisch.
+    Zugelassen (Verordnung (EU) Nr. 432/2012), wenn das Lebensmittel mindestens eine Kupferquelle ist: Erhaltung von normalem Bindegewebe, normaler Energiestoffwechsel, Nervensystem, normale Haarpigmentierung, normaler Eisentransport im Körper, normale Hautpigmentierung, Immunsystem, Schutz der Zellen vor oxidativem Stress.
   en: >-
-    In the EU, health claims for copper are approved for connective tissue, energy metabolism, pigmentation, nervous system, immune system, and protection against oxidative stress. However, high long-term doses are not without risk.
+    Authorised (Regulation (EU) No 432/2012) if the food is at least a source of copper: maintenance of normal connective tissues, normal energy-yielding metabolism, nervous system, normal hair pigmentation, normal iron transport in the body, normal skin pigmentation, immune system, protection of cells from oxidative stress.
 
 key_studies:
   - ref: study-kupfer-ods-nih-2022
     finding:
       de: >-
-        Übersicht zu Bedarf, Mangel, Sicherheit und Interaktionen. Kupfer ist essenziell, aber Supplemente sollten eher gezielt als pauschal eingesetzt werden.
+        Faktenblatt der US-Gesundheitsbehörde NIH, keine Studie: Übersicht zu Bedarf (US-Referenzwert 900 µg pro Tag für Erwachsene), Mangel, Sicherheit und Wechselwirkungen von Kupfer.
       en: >-
-        Overview of copper requirements, deficiency, safety, and interactions. While copper is essential, supplementation should be targeted rather than broad-based.
-  - ref: pmid-42467838
-    targets: [immunsystem, oxidativer-stress]
+        Fact sheet from the US National Institutes of Health, not a study: overview of copper requirements (US reference value 900 µg per day for adults), deficiency, safety and interactions.
+  - ref: pmid-18284630
     finding:
       de: >-
-        Zink und Kupfer beeinflussen sich gegenseitig. Chronisch hohe Zinkzufuhr kann Kupfermangel begünstigen.
+        Rückblickende Auswertung (40 Personen mit Kupfermangel und Blutbildveränderungen; nur Abstract geprüft): Am häufigsten waren Blutarmut und zu wenige neutrophile Granulozyten. Die meisten hatten auch neurologische Befunde. 60 % hatten zuvor eine Adipositas- oder andere Magen-Darm-Operation, bei 12 Personen blieb die Ursache offen.
       en: >-
-        Zinc and copper interact with each other. Chronic high zinc intake can promote copper deficiency.
+        Retrospective review (40 people with copper deficiency and blood abnormalities; abstract only): anaemia and low neutrophil counts were most common, and most people also had neurological findings. 60% had previously had bariatric or other gastrointestinal surgery; in 12 people no cause was found.
+  - ref: pmid-37070154
+    finding:
+      de: >-
+        Rückblickende Auswertung schottischer Labordaten (nur Abstract geprüft): Von 23 Fällen mit hohem Zink- und niedrigem Kupferwert bestätigte sich bei 14 Personen ein durch Zink ausgelöster Kupfermangel. Bei 7 davon war er vorher nicht erkannt worden. Wie häufig das insgesamt ist, zeigt die Auswertung nicht.
+      en: >-
+        Retrospective review of Scottish laboratory data (abstract only): of 23 cases with high zinc and low copper, zinc-induced copper deficiency was confirmed in 14 people. In 7 of them it had not been recognised before. The review does not show how common this is overall.
+  - ref: pmid-22444781
+    finding:
+      de: >-
+        RCT (Erwachsene mittleren Alters mit mäßig erhöhtem Cholesterin, 2 mg Kupfer pro Tag, 8 Wochen; nur Abstract geprüft): Zwei Kupferenzyme im Blut stiegen. CRP, Homocystein und Cholesterin änderten sich nicht. Oxidiertes LDL sank im Mittel, das Ergebnis war laut Autoren aber uneinheitlich.
+      en: >-
+        RCT (middle-aged adults with moderately high cholesterol, 2 mg of copper per day, 8 weeks; abstract only): two copper enzymes in the blood rose. CRP, homocysteine and cholesterol did not change. Oxidised LDL fell on average, but the authors call this result inconsistent.
+  - ref: pmid-10655977
+    targets: [knochen]
+    finding:
+      de: >-
+        Placebokontrollierte Crossover-Studie (24 gesunde Erwachsene, 3 oder 6 mg Kupfer pro Tag, je 6 Wochen; nur Abstract geprüft): kein Effekt auf Laborwerte des Knochenstoffwechsels oder auf Kupfermarker im Blut.
+      en: >-
+        Placebo-controlled crossover trial (24 healthy adults, 3 or 6 mg of copper per day, 6 weeks each; abstract only): no effect on laboratory markers of bone metabolism or on copper markers in the blood.
 
 locales:
   de:
     summary: >-
-      Kupfer ist essenziell für Enzyme, Eisenstoffwechsel und Bindegewebe. Sinnvoll bei Mangel – isoliert hochdosiert aber keine gute Idee.
+      Kupfer ist ein essenzielles Spurenelement. Ein Präparat ist vor allem bei nachgewiesenem Mangel sinnvoll. Bei Morbus Wilson nur nach fachärztlicher Rücksprache.
     evidenceSummary: >-
-      Kupfer ist ein essenzielles Spurenelement mit klar belegter Rolle in Eisenstoffwechsel, antioxidativen Enzymen, Nervenfunktion und Bindegewebe. Supplemente sind primär bei Mangel oder speziellen Konstellationen relevant. Zusätzlicher Nutzen bei normaler Versorgung ist kaum belegt.
+      Starke Evidenz gilt für die Rolle als essenzieller Nährstoff, nicht für einen Zusatznutzen bei guter Versorgung. Zwei kleine Studien mit Erwachsenen fanden keine durchgängige Verbesserung von Herz-Kreislauf- oder Knochenwerten. Langfristig hohe Zinkzufuhr kann einen Kupfermangel auslösen.
     body: |
       ## Was ist Kupfer?
-      
-      Kupfer ist ein **essenzielles Spurenelement**. Es wird für viele Enzyme gebraucht, etwa im Energiestoffwechsel, bei der Bildung von Bindegewebe und im antioxidativen Schutzsystem.
-      
-      Außerdem ist Kupfer eng mit dem **Eisenstoffwechsel** verknüpft.
-      
-      ## Was ist vergleichsweise gut untersucht?
-      
-      - Essenziell für normale Enzymfunktion
-      - Relevant für Blutbildung und Eisenverwertung
-      - Wichtig für Bindegewebe, Nervensystem und antioxidative Enzyme
-      
-      ## Was ist nicht vergleichsweise gut untersucht?
-      
-      - Allgemeine Leistungs- oder gesundes-Alten-Effekte durch Extra-Supplemente
-      - Pauschaler Nutzen für gesunde Erwachsene mit normaler Versorgung
-      
+
+      Kupfer ist ein **essenzielles Spurenelement**. Viele Enzyme brauchen es, etwa im Energiestoffwechsel, im Bindegewebe und beim Schutz der Zellen vor oxidativem Stress. Außerdem ist Kupfer am Transport von **Eisen** im Körper beteiligt ([NIH](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/)).
+
+      ## Was sagen die Studien?
+
+      ### Klar belegt
+
+      - Kupfer ist lebensnotwendig, und ein Mangel kann Blut und Nerven schädigen
+      - In einer Auswertung von 40 Personen mit Kupfermangel und Blutbildveränderungen waren Blutarmut und zu wenige neutrophile Granulozyten am häufigsten. Die meisten hatten auch neurologische Befunde (Halfdanarson 2008)
+
+      ### Nicht belegt
+
+      - **Herz-Kreislauf-Werte:** 2 mg pro Tag über 8 Wochen änderten CRP, Homocystein und Cholesterin nicht (DiSilvestro 2012)
+      - **Knochenstoffwechsel:** 3 oder 6 mg pro Tag über 6 Wochen hatten keinen Effekt auf Laborwerte (Baker 1999)
+      - Mehr Leistung, bessere geistige Leistung oder längeres Leben bei ausreichender Versorgung
+
       ## Wann kann Kupfer relevant werden?
-      
-      - Nachgewiesener Mangel
-      - Chronisch hohe Zink-Supplementierung
-      - Malabsorption oder bestimmte Magen-Darm-Erkrankungen
-      
-      ## Sicherheitsprofil
-      
-      Zu viel Kupfer ist ebenfalls kein Vorteil:
-      - Übelkeit und Magen-Darm-Beschwerden
-      - bei chronischer Überversorgung potenziell problematisch
-      
-      Kupfer sollte deshalb nicht blind hochdosiert werden.
-      
+
+      - **Nachgewiesener Mangel:** Dosis und Dauer gehören in ärztliche Hand
+      - **Nach Magen-Darm-Operationen:** In der Auswertung von Halfdanarson hatten 60 % der Betroffenen eine Adipositas- oder andere Magen-Darm-Operation hinter sich
+      - **Langfristig hohe Zinkzufuhr:** siehe unten
+
+      ## Zink und Kupfer
+
+      Langfristig hohe Zinkzufuhr kann einen Kupfermangel auslösen. Eine Auswertung schottischer Labordaten bestätigte das bei 14 Personen, die Hälfte der Fälle war vorher nicht erkannt worden ([Duncan et al. 2023](https://doi.org/10.1111/bcp.15749)). Eine Fallserie beschreibt 12 Personen mit Leberzirrhose, die im Mittel 21,5 Monate Zinksulfat einnahmen und einen Kupfermangel hatten ([Makepeace et al. 2026](https://doi.org/10.1002/ncp.70209), nur Abstract geprüft).
+
+      Laut [NIH](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/) senkten etwa 60 mg Zink pro Tag über bis zu 10 Wochen die Aktivität eines kupferabhängigen Enzyms. Eine sichere Grenze lässt sich daraus nicht ableiten. Auch ein festes Verhältnis von Zink zu Kupfer, das zuverlässig schützt, haben wir nicht gefunden.
+
+      ## Dosierung
+
+      - **US-Referenzwert:** 900 µg pro Tag für Erwachsene, aus der gesamten Ernährung ([NIH](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/))
+      - **Nahrungsergänzung:** Das BfR empfiehlt höchstens 1 mg pro Tag für Erwachsene und keine kupferhaltigen Präparate für Kinder und Jugendliche ([BfR 2024](https://doi.org/10.17590/20240222-140829-0))
+      - **Aufnahme aus allen Quellen:** Die EFSA nennt eine akzeptable tägliche Aufnahme von 0,07 mg pro kg Körpergewicht. Bei 5 mg pro Tag erwartet sie keine Anreicherung im Körper ([EFSA 2023](https://doi.org/10.2903/j.efsa.2023.7728))
+
+      Diese Werte sind keine Einnahmeempfehlung.
+
+      ## Sicherheit
+
+      > **Wichtig bei Morbus Wilson:** Bei dieser erblichen Krankheit kann der Körper Kupfer nicht richtig ausscheiden. Es sammelt sich vor allem in Leber und Gehirn an ([AASLD-Leitlinie, Zusammenfassung](https://doi.org/10.1097/HC9.0000000000000150)). Betroffene sollten Kupferpräparate nur nach Rücksprache mit ihrer Fachärztin oder ihrem Facharzt nehmen.
+
+      - Zu viel Kupfer kann Übelkeit und Magen-Darm-Beschwerden auslösen
+      - Dauerhaft hohe Zufuhr kann der Leber schaden
+      - Bei Blutarmut, Kribbeln, Taubheit oder Gangunsicherheit bitte ärztlich abklären lassen und nicht erst selbst ein Präparat ausprobieren
+
+      ## Limitierungen
+
+      - Die Auswertungen zum Mangel sind Fallsammlungen ohne Kontrollgruppe. Sie zeigen, dass etwas vorkommt, nicht wie oft
+      - Die Studien zum Zusatznutzen sind klein, dauern 6 bis 8 Wochen und messen nur Laborwerte
+      - Außer dem Faktenblatt der NIH und den Behördentexten wurden hier nur Abstracts geprüft
+
+      ## EU-Status
+
+      Die EFSA bewertet gesundheitsbezogene Angaben, zugelassen werden sie von der EU-Kommission. Für Kupfer sind acht Angaben zugelassen ([Verordnung (EU) Nr. 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng/pdf)). Kupfer trägt bei zu:
+
+      - der Erhaltung von normalem Bindegewebe
+      - einem normalen Energiestoffwechsel
+      - einer normalen Funktion des Nervensystems
+      - einer normalen Haarpigmentierung
+      - einem normalen Eisentransport im Körper
+      - einer normalen Hautpigmentierung
+      - einer normalen Funktion des Immunsystems
+      - dem Schutz der Zellen vor oxidativem Stress
+
+      Das Lebensmittel muss mindestens eine Kupferquelle im Sinne der EU-Regeln sein. Die Angaben beschreiben normale Funktionen, keinen Zusatznutzen bei guter Versorgung.
+
       ## Fazit
-      
-      Kupfer ist wichtig – aber eher ein **Balance-Thema** als ein Hype-Supplement. Besonders relevant wird es oft dann, wenn andere Dinge wie Zink aus dem Gleichgewicht geraten.
+
+      Kupfer ist lebensnotwendig, aber für gut versorgte Erwachsene ist kein Zusatznutzen gezeigt. Wer länger hoch dosiertes Zink nimmt oder eine Magen-Darm-Operation hatte, sollte den Kupferstatus ärztlich prüfen lassen.
 
   en:
     summary: >-
-      Copper is essential for enzymes, iron metabolism, and connective tissue. Justified for deficiency—but high-dose supplementation isn't advisable for otherwise healthy individuals.
+      Copper is an essential trace element. A supplement mainly makes sense for confirmed deficiency. With Wilson disease, take it only on specialist advice.
     evidenceSummary: >-
-      Copper is an essential trace element with a clearly established role in iron metabolism, antioxidant enzymes, nerve function, and connective tissue formation. Supplementation is primarily relevant for deficiency or specific clinical situations. Additional benefits for those with adequate intake are poorly substantiated.
+      Strong evidence applies to its role as an essential nutrient, not to an added benefit when supply is adequate. Two small trials in adults found no consistent improvement in cardiovascular or bone markers. Long-term high zinc intake can cause copper deficiency.
     body: |
-      ## What is Copper?
+      ## What Is Copper?
 
-      Copper is an **essential trace element** required for numerous enzyme systems, including those involved in energy metabolism, connective tissue formation, and antioxidative defense mechanisms. Copper also plays a critical role in iron metabolism and cellular respiration.
+      Copper is an **essential trace element**. Many enzymes need it, for example in energy metabolism, in connective tissue and in protecting cells from oxidative stress. Copper is also involved in the transport of **iron** in the body ([NIH](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/)).
 
-      ## What is Comparatively Well-Researched?
+      ## What Do the Studies Show?
 
-      The scientific literature strongly supports copper's essential functions:
-      - Required for normal enzyme function and cellular energy production
-      - Critical for blood formation and iron utilization
-      - Important for connective tissue synthesis, nervous system function, and antioxidant enzyme activity
-      - Essential component of cytochrome c oxidase in the electron transport chain
-      - Role in melanin synthesis and pigmentation
+      ### Clearly established
 
-      ## What is Not Comparatively Well-Researched?
+      - Copper is essential, and deficiency can harm blood and nerves
+      - In a review of 40 people with copper deficiency and blood abnormalities, anaemia and low neutrophil counts were most common. Most people also had neurological findings (Halfdanarson 2008)
 
-      Despite copper's essential nature, certain claims lack robust evidence:
-      - General performance enhancement or healthy aging effects from supplementation
-      - Broad health benefits for supplementation in those with adequate dietary intake
-      - Specific longevity or cognitive enhancement claims beyond deficiency correction
-      - Disease prevention in non-deficient populations
+      ### Not established
 
-      ## When Can Copper Supplementation Become Relevant?
+      - **Cardiovascular markers:** 2 mg per day for 8 weeks did not change CRP, homocysteine or cholesterol (DiSilvestro 2012)
+      - **Bone metabolism:** 3 or 6 mg per day for 6 weeks had no effect on laboratory markers (Baker 1999)
+      - Better physical or cognitive performance, or longer life, when supply is adequate
 
-      Copper supplementation may be warranted in specific clinical scenarios:
+      ## When Can Copper Become Relevant?
 
-      **Documented deficiency:** Clinical copper deficiency is rare in developed countries but can occur following malabsorption, certain gastrointestinal surgeries, or chronic diarrhea.
+      - **Confirmed deficiency:** dose and duration are a medical decision
+      - **After gastrointestinal surgery:** in the Halfdanarson review, 60% of those affected had previously had bariatric or other gastrointestinal surgery
+      - **Long-term high zinc intake:** see below
 
-      **High chronic zinc supplementation:** One of the most common reasons for induced copper deficiency. High-dose zinc supplements (&gt;50 mg/day chronically) interfere with copper absorption and can lead to copper depletion over time.
+      ## Zinc and Copper
 
-      **Malabsorption disorders:** Conditions like celiac disease, Crohn's disease, or post-bariatric surgery may reduce copper absorption.
+      Long-term high zinc intake can cause copper deficiency. A review of Scottish laboratory data confirmed this in 14 people, and half of the cases had not been recognised before ([Duncan et al. 2023](https://doi.org/10.1111/bcp.15749)). A case series describes 12 people with liver cirrhosis who had taken zinc sulfate for a mean of 21.5 months and had copper deficiency ([Makepeace et al. 2026](https://doi.org/10.1002/ncp.70209), abstract only).
 
-      **Parenteral nutrition:** Individuals receiving long-term intravenous nutrition require adequate copper supplementation.
+      According to the [NIH](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/), about 60 mg of zinc per day for up to 10 weeks lowered the activity of a copper-dependent enzyme. A safe limit cannot be derived from this. We also found no fixed zinc-to-copper ratio that reliably protects.
 
-      ## Safety Profile
+      ## Dosage
 
-      Copper has a narrow therapeutic window. Both deficiency and excess can cause problems:
+      - **US reference value:** 900 µg per day for adults, from the whole diet ([NIH](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/))
+      - **Food supplements:** BfR, the German risk assessment institute, recommends no more than 1 mg per day for adults and no copper supplements for children and adolescents ([BfR 2024](https://doi.org/10.17590/20240222-140829-0), in German)
+      - **Intake from all sources:** EFSA gives an acceptable daily intake of 0.07 mg per kg of body weight. At 5 mg per day it expects no copper retention in the body ([EFSA 2023](https://doi.org/10.2903/j.efsa.2023.7728))
 
-      **Toxicity from excessive intake:**
-      - Gastrointestinal symptoms: nausea, vomiting, abdominal pain, diarrhea
-      - Neurological effects: tremor, paresthesias, ataxia
-      - Liver and kidney complications with chronic overload
-      - Wilson's disease risk is theoretical but requires vigilance in supplementation
+      These values are not a recommendation to take copper.
 
-      **Deficiency symptoms:**
-      - Anemia (microcytic, hypochromic)
-      - Neutropenia and immune dysfunction
-      - Neuropathy and myelopathy
-      - Connective tissue disorders
-      - Bone demineralization
+      ## Safety
 
-      The RDA for copper is 900 μg/day for adults—a small amount. Supplemental doses typically range from 1–3 mg/day, which should be approached cautiously and ideally under medical guidance.
+      > **Important with Wilson disease:** in this inherited disease, the body cannot excrete copper properly. It builds up, mainly in the liver and brain ([summary of the AASLD guidance](https://doi.org/10.1097/HC9.0000000000000150)). People with Wilson disease should take copper supplements only after talking to their specialist.
 
-      ## Key Research Context
+      - Too much copper can cause nausea and digestive complaints
+      - Long-term high intake can harm the liver
+      - Anaemia, tingling, numbness or unsteady walking should be assessed by a doctor before trying a supplement
 
-      The major concern with isolated copper supplementation is the risk of disrupting the delicate copper-zinc balance. Both minerals compete for absorption in the intestine, and supplementing one often affects the other. This makes isolated copper supplementation relatively uncommon in modern practice, as it's more often part of a balanced mineral formula or corrected through dietary changes.
+      ## Limitations
 
-      Research from the NIH Office of Dietary Supplements emphasizes that while copper is essential, supplements should be targeted rather than universal. The 2008 study by Halfdanarson et al. in *Blood* highlighted how copper deficiency can manifest as a triad of anemia, leucopenia, and myeloneuropathy—conditions often initially misdiagnosed because copper deficiency is not routinely screened.
+      - The reviews on deficiency are collections of cases without a control group. They show that something happens, not how often
+      - The trials on added benefit are small, last 6 to 8 weeks and measure laboratory values only
+      - Apart from the NIH fact sheet and the texts from authorities, only abstracts were checked here
 
-      The Fischer Walker 2005 study in the *Journal of Nutrition* remains a landmark demonstrating the complex interactions between copper and zinc, particularly emphasizing that long-term high-dose zinc supplementation is a common cause of acquired copper deficiency.
+      ## EU Status
 
-      ## EU Health Claims Status
+      EFSA assesses health claims; the European Commission authorises them. Eight claims are authorised for copper ([Regulation (EU) No 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng/pdf)). Copper contributes to:
 
-      The European Food Safety Authority (EFSA) has approved specific health claims for copper:
-      - Contribution to normal energy-yielding metabolism
-      - Contribution to normal nervous system function
-      - Contribution to normal connective tissue formation
-      - Contribution to normal iron transport and metabolism
-      - Contribution to normal pigmentation
-      - Contribution to normal immune system function
-      - Contribution to the protection of cells from oxidative stress
+      - maintenance of normal connective tissues
+      - normal energy-yielding metabolism
+      - normal functioning of the nervous system
+      - normal hair pigmentation
+      - normal iron transport in the body
+      - normal skin pigmentation
+      - the normal function of the immune system
+      - the protection of cells from oxidative stress
 
-      These claims are evidence-based but reflect essential functions rather than therapeutic benefits beyond adequate intake.
+      The food must be at least a source of copper as defined in EU rules. The claims describe normal function, not an added benefit when supply is adequate.
 
-      ## Practical Bottom Line
+      ## Conclusion
 
-      Copper is a **balance nutrient** rather than a longevity or performance supplement. Its value lies in maintaining adequate intake for essential functions, not in high-dose supplementation.
-
-      Most people obtain sufficient copper from food sources—shellfish, nuts, seeds, legumes, and whole grains are excellent sources. Isolated supplementation is most appropriate when deficiency is documented or when high-dose zinc supplementation is being used.
-
-      If considering copper supplementation, it should be:
-      - Part of a balanced mineral complex rather than isolated
-      - Dosed conservatively (1–2 mg/day maximum)
-      - Coordinated with zinc intake and ratios
-      - Ideally guided by serum copper testing if deficiency is suspected
-
-      Copper supplementation for otherwise healthy individuals with adequate dietary intake offers no evidence-based longevity benefit and carries unnecessary risk of disrupting mineral balance.
+      Copper is essential, but no added benefit has been shown for adults with adequate supply. Anyone who takes high-dose zinc for a long time or has had gastrointestinal surgery should have their copper status checked by a doctor.
 
 relations:
   - relation: wird_eingesetzt_fuer
     target: energie
     direction: outgoing
     confidence: 0.7
+    source: "efsa-register"
+    note: "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
   - relation: wird_eingesetzt_fuer
-    target: verdauung
+    target: immunsystem
     direction: outgoing
     confidence: 0.7
+    source: "efsa-register"
+    note: "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
   - relation: wird_eingesetzt_fuer
     target: oxidativer-stress
     direction: outgoing
     confidence: 0.7
+    source: "efsa-register"
+    note: "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
   - relation: wirkt_ueber
     target: atp-synthese
     direction: outgoing
     confidence: 0.7
+    source: "efsa-register"
   - relation: wirkt_ueber
     target: antioxidative-abwehr
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
+    source: "efsa-register"
+  - relation: hat_interaktion_mit
+    target: zink
     direction: outgoing
-    confidence: 0.6
+    confidence: 0.9
+    source: "pmid:37070154"
+    note: "Langfristig hohe Zinkzufuhr kann einen Kupfermangel auslösen"
   - relation: hat_nebenwirkung
     target: nw-magen-darm-beschwerden
     direction: outgoing
     confidence: 0.7
+    source: "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
   - relation: hat_regulatorischen_status
     target: efsa-zugelassen
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-42467838
+    target: studie-18284630
     direction: outgoing
     confidence: 0.9
+    source: "pmid:18284630"
+  - relation: basiert_auf_studie
+    target: studie-37070154
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:37070154"
+  - relation: basiert_auf_studie
+    target: studie-22444781
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22444781"
+  - relation: basiert_auf_studie
+    target: studie-10655977
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:10655977"

@@ -6,49 +6,53 @@
       "target": "energie",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
+      "target": "immunsystem",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "oxidativer-stress",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "relation": "wirkt_ueber",
       "target": "atp-synthese",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register"
     },
     {
       "relation": "wirkt_ueber",
       "target": "antioxidative-abwehr",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register"
     },
     {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
+      "relation": "hat_interaktion_mit",
+      "target": "zink",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.9,
+      "source": "pmid:37070154",
+      "note": "Langfristig hohe Zinkzufuhr kann einen Kupfermangel auslösen"
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-magen-darm-beschwerden",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -59,11 +63,35 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-42467838",
+      "target": "studie-18284630",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42467838",
-      "evidence_level": "expert_review"
+      "source": "pmid:18284630",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-37070154",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:37070154",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-22444781",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:22444781",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-10655977",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:10655977",
+      "evidence_level": "human_rct"
     }
   ]
 }
