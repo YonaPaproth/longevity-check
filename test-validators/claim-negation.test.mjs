@@ -32,6 +32,8 @@ const NOT_FLAGGED = {
   'verb with closing negation': 'Urolithin A verlängert die Gehstrecke nicht.',
   'not effective': 'Das Präparat war nicht wirksam.',
   'prevention not shown': 'Eine Vorbeugung von Krankheiten ist nicht belegt.',
+  'negated use closing the sentence': 'efsa_notes: "Zugelassen: normaler Blutdruck (3 g/Tag). Die Angaben beschreiben den Erhalt normaler Funktionen, keine Vorbeugung von Krankheiten."',
+  'denied statement': 'Sie sagen nicht, dass Omega-3 Krankheiten verhindert oder die Denkleistung steigert.',
   'bullet under a not-proven heading': '### Nicht belegt\n- Ein längeres Leben\n- Vorbeugung von Krankheiten, Stürzen oder Gebrechlichkeit\n',
 };
 
@@ -40,6 +42,14 @@ const STILL_FLAGGED = {
   'not only': ['Das Mittel ist nicht nur wirksam, es ist auch günstig.', 'wirksam'],
   'partial negation': ['Warum Granatapfel nicht bei allen wirkt', 'wirkt'],
   'denied negation': ['Es ist falsch, dass die Stimmung unverändert blieb.', 'stimmung'],
+  'no treatment works better': ['Laut Studien ist keine Behandlung von Arthrose so gut.', 'arthrose'],
+  'no prevention without the product': ['Merke, keine Vorbeugung von Krankheiten ohne Omega-3.', 'vorbeugung'],
+  'claim before a negated use': ['Es lindert Arthrose, keine Behandlung von Diabetes.', 'lindert'],
+  'denied statement with a second negation': ['Das heißt nicht, dass es nicht wirkt.', 'wirkt'],
+  'denied statement with a restriction': ['Das bedeutet nicht, dass es Krankheiten nur lindert.', 'krankheiten'],
+  'contrast after a denied statement': ['Das bedeutet nicht, dass es Diabetes heilt, aber es senkt den Blutzucker.', 'senkt'],
+  'claim before a denied statement': ['Es lindert Arthrose und das heißt nicht, dass andere Mittel schaden.', 'lindert'],
+  'affirmed statement': ['Studien zeigen, dass es Krankheiten verhindert.', 'krankheiten'],
   'no doubt': ['Kein Zweifel: Das Mittel war nicht wirksam.', 'wirksam'],
   'claim next to a null result in one sentence': ['Der Blutdruck blieb unverändert, aber das Mittel senkt Stress.', 'senkt'],
   'claim coordinated with a null result': ['Das Mittel verbessert den Schlaf und der Blutdruck änderte sich nicht.', 'verbessert'],

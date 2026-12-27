@@ -31,6 +31,17 @@ const NO_EFFECT = word(
   'kein(?:e|en|er|em)? (?:statistisch )?(?:signifikante[nrsm]?|messbare[nrsm]?|klare[nrsm]?|eindeutige[nrsm]?) (?:unterschiede?|effekte?|verbesserung(?:en)?|wirkung(?:en)?|einfluss|ver[äa]nderung(?:en)?|[äa]nderung(?:en)?)',
 );
 const NOT_SHOWN = word(`nicht (?:${ADVERB} )?(?:belegt|nachgewiesen|bewiesen|gezeigt)`);
+// "Sie sagen nicht, dass Omega-3 Krankheiten verhindert": the main clause denies the whole dass-clause.
+const DENIED_STATEMENT = new RegExp(
+  `(?<![${LETTER}])(?:sag(?:t|en)|besag(?:t|en)|bedeute(?:t|n)|hei[ßs]+(?:t|en)|beleg(?:t|en)|zeig(?:t|en)|beweis(?:t|en)) (?:aber |jedoch |also )?nicht, dass `,
+  'i',
+);
+// "..., keine Vorbeugung von Krankheiten.": a negated noun phrase that ends the sentence. Only nouns may follow, so
+// "Keine Behandlung von Arthrose wirkt besser" and "keine Vorbeugung ohne Omega-3" do not match. Case-sensitive on purpose.
+const NOUN = '[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]*';
+const NEGATED_USE = new RegExp(
+  `(?:, |(?<![${LETTER}])(?:ist|sind) )(?:und |aber )?keine (?:Vorbeugung|Behandlung|Therapie|Heilung)(?: (?:von|der|des|gegen) ${NOUN}(?:(?:, | und | oder )${NOUN})*)?(?=[.!"“”*)]*\\s*$)`,
+);
 const PREPOSITION = word('bei|gegen|f[üu]r|zur|zum|durch|dank|trotz|ohne|mit');
 const NOT_PROVEN_HEADING = /^#{2,6}\s+(?:Nicht belegt|Nicht nachgewiesen|Not Proven)\s*$/i;
 
@@ -82,6 +93,22 @@ function isTopicOfNullResult(clause, index, match) {
   return Boolean(notShown) && index < notShown.index && !word('und').test(clause.slice(index, notShown.index)) && !hasPositiveEffect(clause, [notShown[0], matched]);
 }
 
+/** The flagged word sits in a dass-clause whose main clause denies the statement. Null when there is no such clause. */
+function isInDeniedStatement(sentence, index) {
+  const denied = sentence.match(DENIED_STATEMENT);
+  if (!denied || index < denied.index + denied[0].length) return null;
+  // A second negation or restriction, or a contrast, could turn the denied statement back into a claim.
+  const statement = sentence.slice(denied.index + denied[0].length);
+  if (word('nicht|kein\\w*|nie|niemals|nur|allein|bloß|lediglich|ohne|un(?:wirksam|sicher)').test(statement)) return false;
+  return ![...statement.matchAll(CLAUSE_BREAK)].length;
+}
+
+/** The flagged word belongs to a negated use that closes the sentence: "..., keine Vorbeugung von Krankheiten." */
+function isNegatedUse(sentence, index) {
+  const use = sentence.match(NEGATED_USE);
+  return Boolean(use) && index >= use.index && index < use.index + use[0].length;
+}
+
 /** One-sentence list item directly under a "Nicht belegt" / "Not Proven" heading. */
 function isUnderNotProvenHeading(lines, lineNumber, line) {
   if (!/^\s*[-*]\s/.test(line)) return false;
@@ -102,6 +129,9 @@ export function isNegatedOrNullResult({ lines, lineNumber, column, match, rule }
   const line = lines[lineNumber - 1] ?? '';
   const sentence = segment(line, column, SENTENCE_BREAK);
   if (PARTIAL_NEGATION.test(sentence.text) || DENIED_NEGATION.test(sentence.text)) return false;
+  const denied = isInDeniedStatement(sentence.text, sentence.index);
+  if (denied !== null) return denied;
+  if (isNegatedUse(sentence.text, sentence.index)) return true;
   const clause = segment(sentence.text, sentence.index, CLAUSE_BREAK);
   if (VERB_LIKE.test(match)) return isDirectlyNegated(clause.text, clause.index, match);
   return isTopicOfNullResult(clause.text, clause.index, match) || isUnderNotProvenHeading(lines, lineNumber, line);
