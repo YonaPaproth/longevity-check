@@ -1,4 +1,5 @@
 ---
+import { evidenceLabel } from '../../../lib/evidence-levels';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EvidenceBadge from '../../../components/EvidenceBadge.astro';
 import EvidenceResearchIllustration from '../../../components/illustrations/EvidenceResearchIllustration.astro';
@@ -13,14 +14,6 @@ const categoryLabels: Record<string, string> = {
   'adaptogens':     'Adaptogene',
   'metabolic':      'Stoffwechsel',
   'other':          'Weitere',
-};
-
-const evidenceLabels: Record<string, string> = {
-  '1': 'Starke Evidenz',
-  '2': 'Moderate Evidenz',
-  '3': 'Schwache Evidenz',
-  '4': 'Nur Tierstudien',
-  '5': 'Keine Studien',
 };
 
 const categories = [...new Set(ingredients.map(i => i.data.category))].sort();
@@ -107,7 +100,7 @@ const evidenceLevels = [...new Set(ingredients.map(i => i.data.evidenceLevel))].
             class="filter-chip text-xs rounded-full px-3 py-1 border font-medium transition-colors
                    border-slate-300 bg-white text-slate-600 hover:border-teal-400 hover:text-teal-700"
           >
-            {evidenceLabels[lvl] ?? lvl}
+            {evidenceLabel(lvl, 'de')}
           </button>
         ))}
       </div>
@@ -159,7 +152,7 @@ const evidenceLevels = [...new Set(ingredients.map(i => i.data.evidenceLevel))].
               {ing.data.safety_rating === 'safe' ? 'Gut untersucht' :
                ing.data.safety_rating === 'likely-safe' ? 'Eher gut verträglich' :
                ing.data.safety_rating === 'caution' ? 'Vorsicht' :
-               'Datenlage offen'}
+               'Datenlage offen'}{ing.data.safety_scope && ` (${ing.data.safety_scope})`}
             </span>
           </div>
         </a>

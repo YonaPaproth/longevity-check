@@ -3,8 +3,8 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 217,
-    "new": 102
+    "modified": 212,
+    "new": 100
   },
   "entries": [
     {
@@ -14,10 +14,10 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|c1923a3a21ae58d4",
+      "fingerprint": "modified|data/index.json|3fdda8a3a6691047",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 79
+      "changedLines": 78
     },
     {
       "fingerprint": "modified|data/relations/by-entity/acetyl-l-carnitin.json|9172307ce9124f60",
@@ -276,12 +276,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/l-tryptophan.json",
       "changedLines": 6
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/l-tyrosin.json|5a0476c111c8804e",
-      "kind": "modified",
-      "file": "data/relations/by-entity/l-tyrosin.json",
-      "changedLines": 14
     },
     {
       "fingerprint": "modified|data/relations/by-entity/lion-s-mane.json|6afb03071e8bae68",
@@ -746,18 +740,6 @@
       "changedLines": 18
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-6528626.json|0d4b56dff453975c",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-6528626.json",
-      "changedLines": 18
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-7794222.json|0c4c8039a22094be",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-7794222.json",
-      "changedLines": 18
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-8644688.json|a97ef774098f33c3",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-8644688.json",
@@ -866,28 +848,28 @@
       "changedLines": 3
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|b9ccdd42094cc216",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|2bc58a346f40401a",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 382
+      "changedLines": 370
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|139af59938ae8d63",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|e47268d164d22c87",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 836
+      "changedLines": 784
     },
     {
-      "fingerprint": "modified|data/study-index.csv|72fda20f1c39facd",
+      "fingerprint": "modified|data/study-index.csv|7a5868299c33cf91",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 66
+      "changedLines": 64
     },
     {
-      "fingerprint": "modified|data/study-index.json|d64a597a6d459858",
+      "fingerprint": "modified|data/study-index.json|8968ab7f0bf7fef8",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 135
+      "changedLines": 131
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -954,12 +936,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/kuerbiskernoel.mdx",
       "changedLines": 17
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/l-tyrosin.mdx|77d9dde4f91d14f8",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/l-tyrosin.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/luteolin.mdx|1a91898eb23e51b8",
@@ -1164,12 +1140,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/kuerbiskernoel.mdx",
       "changedLines": 17
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/l-tyrosin.mdx|80c9ae35d232f948",
-      "kind": "modified",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/ingredients/luteolin.mdx|c03026f289178c7e",
@@ -1742,12 +1712,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-6528626.json|24cc365cc3910899",
-      "kind": "new",
-      "file": "data/entities/studies/studie-6528626.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-8644688.json|71cfed5e5798adb5",
       "kind": "new",
       "file": "data/entities/studies/studie-8644688.json",
@@ -1805,12 +1769,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-17004914.json|34a62b34665dc2fc",
       "kind": "new",
       "file": "data/relations/by-entity/studie-17004914.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-17290373.json|aea060c26f2ab9b1",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-17290373.json",
       "changedLines": 0
     },
     {

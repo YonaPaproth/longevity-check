@@ -1,0 +1,21 @@
+{
+  "entity": "studie-17290373",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "kognition",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:17290373",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "l-tyrosin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:17290373",
+      "evidence_level": "human_rct"
+    }
+  ]
+}
