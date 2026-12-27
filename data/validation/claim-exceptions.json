@@ -46,6 +46,33 @@
       "reason": "Refers people with raised values to a doctor.",
       "approvedBy": "Yona Paproth",
       "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/silicium.mdx",
+      "rule": "disease-treatment",
+      "match": "Krankheiten",
+      "sentence": "Für längere Einnahme, höhere Mengen, Schwangerschaft und chronische Krankheiten haben wir keine ausreichenden Daten gefunden.",
+      "reason": "States that data are missing for people with chronic illness. No effect is claimed.",
+      "approvedBy": null,
+      "approvedAt": null
+    },
+    {
+      "file": "src/content/ingredients/silicium.mdx",
+      "rule": "disease-treatment",
+      "match": "Behandlung",
+      "sentence": "Wer Osteoporose oder eine niedrige Knochendichte hat, sollte eine verordnete Behandlung nicht durch Silicium ersetzen.",
+      "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
+      "approvedBy": null,
+      "approvedAt": null
+    },
+    {
+      "file": "src/content/ingredients/silicium.mdx",
+      "rule": "disease-treatment",
+      "match": "Osteoporose",
+      "sentence": "Wer Osteoporose oder eine niedrige Knochendichte hat, sollte eine verordnete Behandlung nicht durch Silicium ersetzen.",
+      "reason": "Tells readers not to replace a prescribed treatment. No effect is claimed.",
+      "approvedBy": null,
+      "approvedAt": null
     }
   ]
 }
