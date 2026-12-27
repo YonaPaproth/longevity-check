@@ -1,4 +1,6 @@
 ---
+import { evidenceLabel } from '../lib/evidence-levels';
+
 interface Props {
   level: '1' | '2' | '3' | '4' | '5';
   showLabel?: boolean;
@@ -6,11 +8,6 @@ interface Props {
 }
 
 const { level, showLabel = true, locale = 'de' } = Astro.props;
-
-const labels = {
-  de: { '1': 'Starke Evidenz', '2': 'Moderate Evidenz', '3': 'Schwache Evidenz', '4': 'Nur Tierstudien', '5': 'Keine Studien' },
-  en: { '1': 'Strong Evidence', '2': 'Moderate Evidence', '3': 'Weak Evidence', '4': 'Animal Studies Only', '5': 'No Studies' },
-} as const;
 
 const config = {
   '1': { dots: 5, color: 'bg-emerald-500', text: 'text-emerald-800 bg-emerald-100' },
@@ -20,7 +17,7 @@ const config = {
   '5': { dots: 1, color: 'bg-red-500', text: 'text-red-800 bg-red-100' },
 } as const;
 
-const label = labels[locale][level];
+const label = evidenceLabel(level, locale);
 const { dots, color, text } = config[level];
 ---
 

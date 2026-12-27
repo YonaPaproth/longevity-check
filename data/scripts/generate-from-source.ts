@@ -116,6 +116,7 @@ interface IngredientSource {
     category: string;
     evidenceLevel: string;
     safety_rating: string;
+    safety_scope?: LocalisedString;
     efsa_health_claims_allowed: boolean;
     typical_dose_mg?: number;
     publishedAt: string;
@@ -283,6 +284,7 @@ function buildMdxFrontmatter(source: IngredientSource, locale: 'de' | 'en'): str
     `efsa_health_claims_allowed: ${meta.efsa_health_claims_allowed}`,
     yamlScalar('efsa_notes', escapeMdx(efsa)),
     `safety_rating: ${meta.safety_rating}`,
+    ...(meta.safety_scope ? [yamlScalar('safety_scope', meta.safety_scope[locale])] : []),
   ];
 
   if (meta.typical_dose_mg !== undefined) {
@@ -346,6 +348,7 @@ function generateEntity(source: IngredientSource): object {
     category: meta.category,
     evidenceLevel: parseInt(meta.evidenceLevel, 10),
     safety: meta.safety_rating,
+    ...(meta.safety_scope && { safety_scope: meta.safety_scope }),
     efsa_approved: meta.efsa_health_claims_allowed,
     updatedAt: new Date().toISOString().split('T')[0],
     ...(meta.typical_dose_mg !== undefined ? { typical_dose_mg: meta.typical_dose_mg } : {}),

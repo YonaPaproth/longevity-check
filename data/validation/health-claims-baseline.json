@@ -6577,6 +6577,14 @@
       "excerpt": "Beta-Alanin gilt in üblichen Studienmengen als **wahrscheinlich sicher**. Die bekannteste Begleiterscheinung sind **Parästhesien** – ein kribbelndes, manchmal warmes Gefühl auf Ha…"
     },
     {
+      "fingerprint": "8d06643f26ae1de1",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/l-tyrosin.mdx",
+      "match": "sicher",
+      "excerpt": "Die Einstufung **wahrscheinlich sicher** gilt nur für einzelne Gaben in den untersuchten Mengen bei gesunden Erwachsenen. In einer Studie erhielten 17 junge Erwachsene einmal 150 …"
+    },
+    {
       "fingerprint": "8d276ce917cd1390",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9113,6 +9121,14 @@
       "excerpt": "If you are considering SAMe for depression, consult a psychiatrist or physician. It is not appropriate for bipolar disorder. For other indications, the risk-benefit calculation is…"
     },
     {
+      "fingerprint": "c421c61147085e6f",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/pages/methodik.astro",
+      "match": "Longevity",
+      "excerpt": "'5': '„Quantum Longevity\"-Produkte',"
+    },
+    {
       "fingerprint": "c43a69ad1d996673",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9665,14 +9681,6 @@
       "excerpt": "L-Theanin gilt bei üblichen Dosen als **wahrscheinlich sicher**. In Japan ist es seit Jahrzehnten als Lebensmittelzusatz (\"FOSHU\") zugelassen. In Humanstudien wurden bis 400 mg/Ta…"
     },
     {
-      "fingerprint": "cfe6327c2a8f2821",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/pages/methodik.astro",
-      "match": "Longevity",
-      "excerpt": "<tr><td>●○○○○</td><td>Keine Studien / nur Testimonials</td><td>„Quantum Longevity\"-Produkte</td></tr>"
-    },
-    {
       "fingerprint": "cff2805fb4b0da3d",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10151,14 +10159,6 @@
       "file": "src/content/products/igennus-vitamin-d3-k2.mdx",
       "match": "Fokus",
       "excerpt": "summary: \"4000 IE Vitamin D3 plus 100 mcg MK-7 in Triglyceridöl, entwickelt von britischen Kliniker:innen mit Fokus auf Stabilität.\""
-    },
-    {
-      "fingerprint": "dbbd8434521d11f1",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "sicher",
-      "excerpt": "MikroScore stuft L-Tyrosin für gesunde Erwachsene als **wahrscheinlich sicher** ein. Als Aminosäure ist es Teil der normalen Ernährung. In der Studie mit 17 jungen und 17 älteren …"
     },
     {
       "fingerprint": "dbc558a6bdeffe56",

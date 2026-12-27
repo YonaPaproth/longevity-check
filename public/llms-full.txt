@@ -25,6 +25,7 @@ Fields per ingredient:
 - efsaClaimsAllowed (boolean): whether EU EFSA has approved ≥1 health claim for this ingredient
 - efsaNotes (string|null): editorial notes on EFSA status
 - safetyRating (string): safe | likely-safe | caution | insufficient-data
+- safetyScope (string|null): limit of the safety rating, e.g. single doses only
 - typicalDoseMg (number|null): typical study dose in milligrams
 - aliases (array of strings): alternative names and synonyms
 - keyStudies (array): up to 5 key studies with title, authors, year, pmid, url, finding
@@ -75,11 +76,11 @@ Fields per claim:
 
 | Level | Meaning |
 |-------|---------|
-| 1 | Multiple RCTs in humans, consistent results, ideally meta-analyses or Cochrane reviews |
-| 2 | At least one RCT in humans, possibly limited by sample size or duration |
-| 3 | Observational human studies (cohorts, case-control) — no experimental confirmation |
-| 4 | Animal or in-vitro studies only — no human data |
-| 5 | No controlled studies, only anecdotal evidence or testimonials |
+| 1 | Multiple consistent RCTs in humans. Meta-analyses available. Effect is well-replicated. |
+| 2 | At least one solid RCT in humans. Effect is plausible but needs more replication. |
+| 3 | Observational studies or small RCTs only. Human evidence is preliminary. |
+| 4 | Animal or in vitro data only. No convincing human evidence. |
+| 5 | No relevant studies, or evidence is limited to testimonials and case reports. |
 
 Lower number = stronger evidence. An evidenceLevel of 1 is the strongest.
 
