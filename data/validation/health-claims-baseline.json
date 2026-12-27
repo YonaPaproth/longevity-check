@@ -3,15 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-<<<<<<< HEAD
-    "total": 1439,
-    "high": 611,
-    "medium": 828
-=======
-    "total": 1438,
-    "high": 613,
+    "total": 1432,
+    "high": 607,
     "medium": 825
->>>>>>> origin/main
   },
   "entries": [
     {
@@ -5895,17 +5889,6 @@
       "excerpt": "Alpha-GPC is a legitimate nootropic with reasonable mechanistic support and modest clinical evidence in aging populations. It is not a cognitive enhancement shortcut for healthy, …"
     },
     {
-<<<<<<< HEAD
-=======
-      "fingerprint": "815b76f0a6664103",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/l-reuteri-6475.mdx",
-      "match": "Diabetes",
-      "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
-    },
-    {
->>>>>>> origin/main
       "fingerprint": "81827c018832956c",
       "severity": "high",
       "rule": "disease-treatment",
