@@ -528,13 +528,6 @@
     },
     {
       "relation": "benoetigt_biomarker_check",
-      "target": "cholin",
-      "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
       "target": "akg",
       "direction": "incoming",
       "confidence": 0.6,
