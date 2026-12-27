@@ -1,4 +1,5 @@
 ---
+import { EVIDENCE_LEVELS, type EvidenceLevel } from '../../lib/evidence-levels';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 
@@ -33,19 +34,19 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </p>
       <div class="space-y-3">
         {[
-          { level: '1', label: 'Strong evidence', desc: 'Multiple consistent RCTs in humans. Meta-analyses available. Effect is well-replicated.', color: 'bg-emerald-100 text-emerald-800 border-emerald-200' },
-          { level: '2', label: 'Moderate evidence', desc: 'At least one solid RCT in humans. Effect is plausible but needs more replication.', color: 'bg-lime-100 text-lime-800 border-lime-200' },
-          { level: '3', label: 'Limited evidence', desc: 'Observational studies or small RCTs only. Human evidence is preliminary.', color: 'bg-yellow-100 text-yellow-800 border-yellow-200' },
-          { level: '4', label: 'Weak evidence', desc: 'Animal or in vitro data only. No convincing human evidence.', color: 'bg-orange-100 text-orange-800 border-orange-200' },
-          { level: '5', label: 'No evidence', desc: 'No relevant studies, or evidence is limited to testimonials and case reports.', color: 'bg-red-100 text-red-800 border-red-200' },
-        ].map(({ level, label, desc, color }) => (
+          { level: '1', color: 'bg-emerald-100 text-emerald-800 border-emerald-200' },
+          { level: '2', color: 'bg-lime-100 text-lime-800 border-lime-200' },
+          { level: '3', color: 'bg-yellow-100 text-yellow-800 border-yellow-200' },
+          { level: '4', color: 'bg-orange-100 text-orange-800 border-orange-200' },
+          { level: '5', color: 'bg-red-100 text-red-800 border-red-200' },
+        ].map(({ level, color }) => (
           <div class="flex gap-4 bg-white border border-slate-200 rounded-xl p-4">
             <span class:list={['rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold shrink-0 border', color]}>
               {level}
             </span>
             <div>
-              <p class="font-semibold text-slate-800 text-sm">{label}</p>
-              <p class="text-sm text-slate-500">{desc}</p>
+              <p class="font-semibold text-slate-800 text-sm">{EVIDENCE_LEVELS[level as EvidenceLevel].en.label}</p>
+              <p class="text-sm text-slate-500">{EVIDENCE_LEVELS[level as EvidenceLevel].en.definition}</p>
             </div>
           </div>
         ))}

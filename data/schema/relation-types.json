@@ -53,9 +53,9 @@
     },
     {
       "type": "hat_interaktion_mit",
-      "description": "Ingredient interacts with another ingredient or compound",
+      "description": "Ingredient interacts with another ingredient, compound or medication. Use this, not kontraindiziert_bei, for a precautionary warning without a documented formal contraindication",
       "usedIn": ["ingredient"],
-      "targetTypes": ["ingredient"]
+      "targetTypes": ["ingredient", "symptom"]
     },
     {
       "type": "hat_nebenwirkung",

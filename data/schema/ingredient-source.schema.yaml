@@ -67,16 +67,24 @@ meta:
     enum: ["1", "2", "3", "4", "5"]
     required: true
     description: |
-      1 = Multiple RCTs, consistent
-      2 = Single RCT or limited RCTs
-      3 = Observational human studies
-      4 = Animal / in-vitro only
-      5 = No studies / testimonials only
+      1 = Multiple consistent RCTs in humans. Meta-analyses available. Effect is well-replicated.
+      2 = At least one solid RCT in humans. Effect is plausible but needs more replication.
+      3 = Observational studies or small RCTs only. Human evidence is preliminary.
+      4 = Animal or in vitro data only. No convincing human evidence.
+      5 = No relevant studies, or evidence is limited to testimonials and case reports.
+      Labels and definitions: src/lib/evidence-levels.ts
 
   safety_rating:
     type: string
     enum: [safe, likely-safe, caution, insufficient-data]
     required: true
+
+  safety_scope:
+    type: object
+    description: "Optional limit of the rating (exposure studied, what stays unknown). Shown next to the rating wherever it appears."
+    properties:
+      de: { type: string, required: true }
+      en: { type: string, required: true }
 
   efsa_health_claims_allowed:
     type: boolean
@@ -84,7 +92,7 @@ meta:
 
   typical_dose_mg:
     type: number
-    description: "Typical single dose in mg as used in key studies"
+    description: "Typical single dose in mg as used in key studies. Omit it when the key studies do not support one fixed single dose (e.g. weight-based doses)."
 
   publishedAt:
     type: string

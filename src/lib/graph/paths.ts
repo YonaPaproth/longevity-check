@@ -27,7 +27,7 @@ export function getEntityPath(entity: GraphEntity, locale: GraphLocale = 'de'): 
   if (locale === 'de') {
     switch (type) {
       case 'ingredient': return `/wirkstoffe/${id}`;
-      case 'symptom':    return `/wirkstoffe/nach-wirkung/${id}`;
+      case 'symptom':    return id.startsWith('kontra-') ? `/wirkstoffe/kategorie/${id}` : `/wirkstoffe/nach-wirkung/${id}`;
       case 'claim':      return `/claims/${id}`;
       // No public DE pages yet:
       case 'mechanism':
@@ -41,7 +41,7 @@ export function getEntityPath(entity: GraphEntity, locale: GraphLocale = 'de'): 
   if (locale === 'en') {
     switch (type) {
       case 'ingredient': return `/en/ingredients/${id}`;
-      case 'symptom':    return `/en/ingredients/by-effect/${id}`;
+      case 'symptom':    return id.startsWith('kontra-') ? `/en/ingredients/category/${id}` : `/en/ingredients/by-effect/${id}`;
       case 'claim':      return `/en/claims/${id}`;
       // No public EN pages yet for these types:
       case 'mechanism':
