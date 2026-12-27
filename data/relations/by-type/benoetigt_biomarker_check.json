@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 135,
+  "count": 134,
   "relations": [
     {
       "subject": "5-htp",
@@ -735,13 +735,7 @@
       "subject": "vitamin-b12",
       "target": "homocystein",
       "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "source": "pmid:19623286"
     },
     {
       "subject": "vitamin-b2",

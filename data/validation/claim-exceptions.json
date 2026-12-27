@@ -84,6 +84,69 @@
       "approvedAt": "2026-12-27"
     },
     {
+      "file": "src/content/en/ingredients/vitamin-b12.mdx",
+      "rule": "disease-treatment",
+      "match": "diabetes",
+      "sentence": "RCT (390 adults with type 2 diabetes on insulin, 4.3 years): at the end, B12 deficiency was 7.2 percentage points more common with metformin than with placebo (95% CI 2.3 to 12.1).",
+      "reason": "Names the enrolled population of a trial that measured B12 deficiency (PMID 20488910), not an effect of B12.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/en/ingredients/vitamin-b12.mdx",
+      "rule": "disease-treatment",
+      "match": "diabetes",
+      "sentence": "**Nerve damage in type 2 diabetes:** in a placebo-controlled trial of 90 people taking metformin, several nerve and pain measures improved with 1,000 µg of methylcobalamin per day over one year ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)).",
+      "reason": "Reports the population and result of one trial; the next sentence states the limits.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/vitamin-b12.mdx",
+      "rule": "disease-treatment",
+      "match": "Behandlung",
+      "sentence": "evidenceSummary: \"Starke Evidenz gilt für die Rolle als essenzieller Nährstoff und die Behandlung eines Mangels, nicht für einen Zusatznutzen bei guter Versorgung.",
+      "reason": "Limits the evidence level to correcting a deficiency and rules out an added benefit.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/vitamin-b12.mdx",
+      "rule": "disease-treatment",
+      "match": "Diabetes",
+      "sentence": "RCT (390 Erwachsene mit Typ-2-Diabetes unter Insulin, 4,3 Jahre): Mit Metformin hatten am Ende 7,2 Prozentpunkte mehr Personen einen B12-Mangel als mit Placebo (95-%-KI 2,3 bis 12,1).",
+      "reason": "Names the enrolled population of a trial that measured B12 deficiency (PMID 20488910), not an effect of B12.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/vitamin-b12.mdx",
+      "rule": "unapproved-effect",
+      "match": "senkt",
+      "sentence": "| Metformin-Einnahme | Metformin senkt den B12-Spiegel | Rund doppelt so hohes Mangelrisiko (RR 2,09; 95-%-KI 1,49 bis 2,93; [Yang et al. 2019](https://doi.org/10.1111/1753-0407.12900)) |",
+      "reason": "States that a medicine lowers B12 levels, not an effect of B12.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/vitamin-b12.mdx",
+      "rule": "disease-treatment",
+      "match": "Behandlung",
+      "sentence": "| Autoimmungastritis, Magenentfernung, Entfernung des letzten Dünndarmabschnitts | B12 wird kaum noch aufgenommen | Gehört dauerhaft in ärztliche Behandlung, siehe unten |",
+      "reason": "Refers readers to a doctor.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/vitamin-b12.mdx",
+      "rule": "disease-treatment",
+      "match": "Diabetes",
+      "sentence": "**Nervenschäden bei Typ-2-Diabetes:** In einer placebokontrollierten Studie mit 90 Personen unter Metformin besserten sich mit 1.000 µg Methylcobalamin pro Tag über ein Jahr mehrere Nerven- und Schmerzwerte ([Didangelos et al. 2021](https://doi.org/10.3390/nu13020395)).",
+      "reason": "Reports the population and result of one trial; the next sentence states the limits.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
       "file": "src/content/ingredients/kupfer.mdx",
       "rule": "unapproved-effect",
       "match": "schützt",

@@ -6,98 +6,38 @@
       "target": "energie",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen Funktion, kein Beleg für einen Zusatznutzen bei guter Versorgung"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "alterung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "leber",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "neuroprotektiv",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wirkt_ueber",
-      "target": "atp-synthese",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zur normalen psychischen Funktion; eine Metaanalyse fand keinen Effekt auf die geistige Leistung (PMID 24965307)"
     },
     {
       "relation": "wirkt_ueber",
       "target": "methylierung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "pmid:28660890"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "homocystein",
       "direction": "outgoing",
       "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "source": "pmid:19623286"
     },
     {
       "relation": "hat_interaktion_mit",
-      "target": "nac",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "hat_interaktion_mit",
-      "target": "vitamin-b1",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
       "target": "kontra-diabetes-medikamente",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.9,
+      "source": "pmid:20488910",
+      "note": "Metformin senkt den B12-Spiegel: Wert kontrollieren, keine Gegenanzeige"
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -116,6 +56,14 @@
     },
     {
       "relation": "basiert_auf_studie",
+      "target": "studie-19116323",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19116323",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
       "target": "studie-19623286",
       "direction": "outgoing",
       "confidence": 0.9,
@@ -124,11 +72,43 @@
     },
     {
       "relation": "basiert_auf_studie",
+      "target": "studie-29543316",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:29543316",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-20488910",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:20488910",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
       "target": "studie-20838622",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:20838622",
       "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-24965307",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24965307",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-20937919",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:20937919",
+      "evidence_level": "meta_analysis"
     }
   ]
 }
