@@ -1,6 +1,6 @@
 {
   "type": "wirkt_ueber",
-  "count": 140,
+  "count": 138,
   "relations": [
     {
       "subject": "5-htp",
@@ -421,21 +421,10 @@
     },
     {
       "subject": "l-reuteri-6475",
-      "target": "nfkb-hemmung",
-      "confidence": 0.8,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
-      "target": "darmbarriere-staerkung",
-      "confidence": 0.8,
-      "source": "expert-review"
-    },
-    {
-      "subject": "l-reuteri-6475",
       "target": "wnt-signalweg",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.4,
+      "source": "pmid:26135835",
+      "note": "Hypothese aus Mausversuchen, beim Menschen nicht gezeigt"
     },
     {
       "subject": "l-theanin",
