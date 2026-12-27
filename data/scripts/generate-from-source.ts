@@ -370,6 +370,8 @@ const STUDY_TYPE_TO_EVIDENCE: Record<string, string> = {
   'Observational Study': 'human_observational',
   'Comparative Study': 'human_observational',
   'Evaluation Study': 'human_observational',
+  // Human trial without a comparator: never human_rct
+  'Uncontrolled Trial': 'human_observational',
   'Validation Study': 'human_observational',
   'Twin Study': 'human_observational',
   'Case Report': 'human_observational',
