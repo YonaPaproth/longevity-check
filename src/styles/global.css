@@ -29,6 +29,10 @@
   .prose table {
     @apply w-full text-sm border-collapse mb-4;
   }
+  /* Wide tables scroll on their own on phones instead of widening the page. */
+  @media (width < 40rem) {
+    .prose table { @apply block overflow-x-auto; }
+  }
   .prose th {
     @apply bg-slate-100 text-left px-3 py-2 font-medium border border-slate-200;
   }
