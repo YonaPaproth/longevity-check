@@ -23,20 +23,6 @@
       "source": "expert-review"
     },
     {
-      "relation": "benoetigt_biomarker_check",
-      "target": "homocystein",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
       "relation": "hat_nebenwirkung",
       "target": "nw-blutdruckabfall",
       "direction": "outgoing",

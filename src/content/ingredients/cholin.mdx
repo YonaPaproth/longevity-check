@@ -78,7 +78,7 @@ key_studies:
     url: "https://pubmed.ncbi.nlm.nih.gov/34287673/"
     n: 6
     coi: "industry"
-    finding: "Randomisierte Crossover-Studie (6 gesunde Männer, Einzeldosis mit 550 mg Cholin): Cholinchlorid, Cholinbitartrat, Alpha-GPC und Phosphatidylcholin aus Ei erhöhten den Cholinspiegel im Blut gleich stark. Die drei wasserlöslichen Formen erhöhten auch TMAO, Phosphatidylcholin nicht. Das Gehirn wurde nicht untersucht."
+    finding: "Randomisierte Crossover-Studie (6 gesunde Männer, Einzeldosis mit 550 mg Cholin): Die Cholinmenge im Blut war über 6 Stunden nach Cholinchlorid, Cholinbitartrat, Alpha-GPC und Phosphatidylcholin aus Ei ähnlich. Bei Phosphatidylcholin kam der Höchstwert später (nach etwa 3 Stunden). Die drei wasserlöslichen Formen erhöhten auch TMAO, Phosphatidylcholin aus Ei nicht. Das Gehirn wurde nicht untersucht."
   - title: "Association of L-α Glycerylphosphorylcholine With Subsequent Stroke Risk After 10 Years"
     authors: "Lee et al."
     year: 2021
@@ -86,8 +86,8 @@ key_studies:
     url: "https://pubmed.ncbi.nlm.nih.gov/34817582/"
     n: 12008977
     coi: "none"
-    effect_size: "Total stroke aHR 1.43 (95% CI: 1.41 to 1.46)"
-    finding: "Kohortenstudie (Südkorea, rund 12 Millionen Menschen ab 50 Jahren): Menschen, denen Alpha-GPC verordnet wurde, hatten in den folgenden 10 Jahren häufiger Schlaganfälle (bereinigte HR 1,43; 95-%-KI 1,41 bis 1,46). Ob Alpha-GPC die Ursache war, ist offen."
+    effect_size: "Total stroke, matched cohort (n = 1,190,376): aHR 1.43 (95% CI: 1.41 to 1.46)"
+    finding: "Kohortenstudie (Südkorea, rund 12 Millionen Menschen ab 50 Jahren): Menschen, denen Alpha-GPC verordnet wurde, hatten in den folgenden 10 Jahren häufiger Schlaganfälle (gematchte Analyse mit 1.190.376 Personen: bereinigte HR 1,43; 95-%-KI 1,41 bis 1,46). Ob Alpha-GPC die Ursache war, ist offen."
 ---
 
 {/* Generated from data/sources/ingredients/cholin.yaml — do not edit directly */}
@@ -106,7 +106,7 @@ Cholin erfüllt mehrere biologisch bedeutsame Funktionen:
 
 **Neurotransmitter-Synthese:** Im zentralen und peripheren Nervensystem wird Cholin zu **Acetylcholin** synthetisiert – dem wichtigsten Neurotransmitter für Gedächtnis, Lernen, Motorik und das parasympathische Nervensystem. Das cholinerge System verliert mit dem Alter an Effizienz.
 
-**Leberstoffwechsel und Lipidexport:** Ohne ausreichend Cholin kann die Leber Fett nicht über VLDL-Partikel in den Kreislauf abgeben. Ein Cholinmangel ist eine etablierte experimentelle Methode, um bei Menschen nicht-alkoholische Fettlebererkrankung (NAFLD) zu induzieren – messbar innerhalb weniger Wochen bei cholinarmer Diät.
+**Leberstoffwechsel und Lipidexport:** Ein Cholinmangel kann den Fetttransport aus der Leber über VLDL-Partikel beeinträchtigen. Ein Cholinmangel ist eine etablierte experimentelle Methode, um bei Menschen nicht-alkoholische Fettlebererkrankung (NAFLD) zu induzieren – messbar innerhalb weniger Wochen bei cholinarmer Diät.
 
 **Methylierung:** Über die Abbaukette Cholin → Betain → Methionin trägt Cholin zur Methylierung von Homocystein bei.
 
@@ -122,7 +122,7 @@ Die EFSA hat 2016 in einem umfassenden [Dietary Reference Values-Gutachten](http
 | Schwangere | 480 mg |
 | Stillende | 520 mg |
 
-**Natürliche Quellen:** Cholin ist vor allem in tierischen Lebensmitteln konzentriert: 1 großes Ei ≈ 147 mg, Rinderleber (100 g, gebraten) ≈ 420 mg, mageres Rinderhack (100 g, gegart) ≈ 85 mg (umgerechnet aus Portionsangaben der [NIH](https://ods.od.nih.gov/factsheets/choline-healthprofessional/)). Pflanzliche Quellen wie Soja, Kichererbsen und Brokkoli enthalten Cholin, aber deutlich weniger pro Kalorie.
+**Natürliche Quellen:** Cholin ist vor allem in tierischen Lebensmitteln konzentriert: 1 großes Ei ≈ 147 mg, Rinderleber (100 g, gebraten) ≈ 420 mg, mageres Rinderhack (100 g, gegart) ≈ 85 mg (umgerechnet aus Portionsangaben der [NIH](https://ods.od.nih.gov/factsheets/choline-healthprofessional/)). Auch pflanzliche Lebensmittel liefern Cholin, zum Beispiel geröstete Sojabohnen mit 107 mg pro halber Tasse.
 
 **Zufuhr in der Praxis:** In europäischen Erhebungen liegt die mittlere Cholinzufuhr Erwachsener je nach Land bei etwa 290 bis 470 mg pro Tag, also teils unter dem Schätzwert von 400 mg ([Vennemann et al. 2015](https://doi.org/10.1017/S0007114515003700)). Ein Mangel lässt sich daraus nicht ableiten. In einer deutschen Online-Befragung von 283 Schwangeren erreichten 7 % die 480 mg pro Tag; vegetarisch oder vegan lebende Frauen nahmen weniger auf (205 statt 270 mg; [Roeren et al. 2022](https://doi.org/10.3390/nu14224862)).
 
@@ -130,11 +130,13 @@ Die EFSA hat 2016 in einem umfassenden [Dietary Reference Values-Gutachten](http
 
 ### Klar belegt
 
-**Leber bei Cholinmangel:** Wird Menschen Cholin in kontrollierten Ernährungsstudien entzogen, entwickeln viele innerhalb von Wochen eine Fettleber oder Muskelschäden. Wird ein solcher experimentell erzeugter Mangel ausgeglichen, bilden sich die Veränderungen zurück ([Fischer et al. 2007](https://doi.org/10.1093/ajcn/85.5.1275)). Dass Cholinpräparate eine bestehende Fettleber ohne Mangel bessern, ist nicht belegt.
+**Leber bei Cholinmangel:** Wird Menschen Cholin in kontrollierten Ernährungsstudien entzogen, entwickeln viele innerhalb von Wochen eine Fettleber oder Muskelschäden. Wird ein solcher experimentell erzeugter Mangel ausgeglichen, bilden sich die Veränderungen zurück ([Fischer et al. 2007](https://doi.org/10.1093/ajcn/85.5.1275)).
 
 **Homocystein:** Cholin trägt zu einem normalen Homocystein-Stoffwechsel bei. In einer kleinen Studie senkten rund 2,6 g Cholin pro Tag den Homocysteinspiegel um 18 % ([Olthof et al. 2005](https://doi.org/10.1093/ajcn.82.1.111)). Ein Nutzen für Herz und Gefäße ist dadurch nicht belegt.
 
 ### Gut untersucht, aber mit Einschränkungen
+
+**Bestehende Fettleber:** In einer kleinen, einfach verblindeten Studie ohne Placebo erhielten 39 Menschen mit nicht-alkoholischer Fettleber 12 Wochen lang 2.400 mg Phosphatidylcholin pro Tag zusätzlich zur üblichen Betreuung, 40 nur die übliche Betreuung. Der Messwert für Leberfett (CAP) lag danach bei 304 statt 332 dB/m ([Sedhom et al. 2025](https://doi.org/10.1177/20406223251358659)). Die 2.400 mg sind die Menge der Verbindung, nicht die Cholinmenge. Die Ernährung wurde nicht umfassend erfasst, daher ist offen, ob die Teilnehmenden vorher ausreichend versorgt waren. Ein Nutzen für den Krankheitsverlauf ist nicht belegt.
 
 **Neuralrohrdefekte:** In einer Metaanalyse von 5 Fall-Kontroll-Studien waren eine niedrige Cholinzufuhr oder niedrige Cholinwerte der Mutter mit einem höheren Risiko verbunden (OR 1,36; 95-%-KI 1,11 bis 1,67; [Obeid et al. 2022](https://doi.org/10.1093/advances/nmac082)). Die Einzelstudien sind uneinheitlich, ein ursächlicher Zusammenhang ist nicht belegt. Cholin ersetzt die empfohlene Folsäure nicht.
 
@@ -152,13 +154,13 @@ Die EFSA hat 2016 in einem umfassenden [Dietary Reference Values-Gutachten](http
 
 ## Supplement-Formen im Vergleich
 
-Ob eine Cholinform für das Gehirn besser wirkt als eine andere, ist nicht gesichert. In einer kleinen Studie mit 6 Männern erhöhten Cholinbitartrat, Alpha-GPC und Phosphatidylcholin den Cholinspiegel im Blut gleich stark ([Böckmann et al. 2022](https://doi.org/10.1007/s00394-021-02637-6)). Studien mit Lecithin bei Demenz zeigten keinen klaren Nutzen ([Cochrane-Review 2003](https://doi.org/10.1002/14651858.CD001015)).
+Ob eine Cholinform für das Gehirn besser wirkt als eine andere, ist nicht gesichert. In einer kleinen Studie mit 6 Männern war die Cholinmenge im Blut über 6 Stunden nach Cholinbitartrat, Alpha-GPC und Phosphatidylcholin aus Ei ähnlich, bei Phosphatidylcholin kam der Höchstwert später ([Böckmann et al. 2022](https://doi.org/10.1007/s00394-021-02637-6)). Studien mit Lecithin bei Demenz zeigten keinen klaren Nutzen ([Cochrane-Review 2003](https://doi.org/10.1002/14651858.CD001015)).
 
 | Form | Was die geprüften Studien zeigen |
 |---|---|
-| Cholinbitartrat | Cholin im Blut stieg wie bei den anderen Formen, TMAO stieg ebenfalls |
-| Phosphatidylcholin (aus Ei) | Cholin im Blut stieg wie bei den anderen Formen, TMAO stieg nicht |
-| Alpha-GPC | Cholin im Blut stieg wie bei den anderen Formen, TMAO stieg ebenfalls; Hinweis zu Schlaganfällen unter „Sicherheit“ |
+| Cholinbitartrat | Cholin im Blut stieg ähnlich wie bei den anderen Formen, TMAO stieg ebenfalls |
+| Phosphatidylcholin (aus Ei) | Cholin im Blut stieg ähnlich wie bei den anderen Formen, aber mit späterem Höchstwert; TMAO stieg nicht |
+| Alpha-GPC | Cholin im Blut stieg ähnlich wie bei den anderen Formen, TMAO stieg ebenfalls; Hinweis zu Schlaganfällen unter „Sicherheit“ |
 | CDP-Cholin (Citicolin) | In dieser Vergleichsstudie nicht geprüft |
 
 Mehr dazu in den Dossiers zu [Alpha-GPC](/wirkstoffe/alpha-gpc) und [CDP-Cholin](/wirkstoffe/cdp-cholin).
@@ -173,9 +175,9 @@ Mehr dazu in den Dossiers zu [Alpha-GPC](/wirkstoffe/alpha-gpc) und [CDP-Cholin]
 
 Das US-amerikanische Institute of Medicine nennt als Obergrenze **3.500 mg Cholin pro Tag** für Erwachsene. Nebenwirkungen wie Blutdruckabfall, Magen-Darm-Beschwerden und fischiger Körpergeruch wurden ab etwa 7.500 mg pro Tag beschrieben ([Obeid & Karlsson 2023](https://doi.org/10.29219/fnr.v67.10359)). Das BfR hat für Cholin in seinen [Höchstmengenvorschlägen](https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln-2024.pdf) keinen Wert festgelegt.
 
-**Alpha-GPC und Schlaganfall:** In einer großen südkoreanischen Kohorte hatten Menschen, denen Alpha-GPC verordnet wurde, häufiger Schlaganfälle (bereinigte HR 1,43; [Lee et al. 2021](https://doi.org/10.1001/jamanetworkopen.2021.36008)). Ob Alpha-GPC die Ursache war, ist offen. Wer ein erhöhtes Schlaganfallrisiko hat, sollte Alpha-GPC nur nach ärztlicher Rücksprache einnehmen.
+**Alpha-GPC und Schlaganfall:** In einer großen südkoreanischen Kohorte hatten Menschen, denen Alpha-GPC verordnet wurde, häufiger Schlaganfälle (gematchte Analyse mit 1.190.376 Personen: bereinigte HR 1,43; [Lee et al. 2021](https://doi.org/10.1001/jamanetworkopen.2021.36008)). In einer späteren Kohorte mit 508.107 Menschen mit leichter kognitiver Störung waren Schlaganfälle unter Alpha-GPC dagegen insgesamt seltener. Bei denen, die später eine Demenz entwickelten, gab es keinen Unterschied. In einer gematchten Auswertung dieser Studie war der Unterschied nicht signifikant ([Kim et al. 2025](https://doi.org/10.1016/j.tjpad.2025.100059)). Beide Studien können eine Ursache nicht belegen. Wer ein erhöhtes Schlaganfallrisiko hat, sollte Alpha-GPC nur nach ärztlicher Rücksprache einnehmen.
 
-**TMAO:** Wasserlösliche Cholinformen erhöhen den Blutwert von TMAO, dessen Bedeutung für Herz und Gefäße umstritten ist. Für Cholin aus Lebensmitteln fand eine Metaanalyse keinen Zusammenhang mit neuen Herz-Kreislauf-Erkrankungen ([Meyer & Shea 2017](https://doi.org/10.3390/nu9070711)).
+**TMAO:** In der kleinen Vergleichsstudie erhöhten Cholinchlorid, Cholinbitartrat und Alpha-GPC den Blutwert von TMAO, dessen Bedeutung für Herz und Gefäße umstritten ist. Für Cholin aus Lebensmitteln fand eine Metaanalyse keinen Zusammenhang mit neuen Herz-Kreislauf-Erkrankungen ([Meyer & Shea 2017](https://doi.org/10.3390/nu9070711)).
 
 ## EFSA- und regulatorischer Status
 
