@@ -1,0 +1,20 @@
+{
+  "entity": "studie-29541713",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "entzuendung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:29541713",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "fisetin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:29541713"
+    }
+  ]
+}

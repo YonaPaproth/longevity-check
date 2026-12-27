@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1456,
-    "high": 627,
+    "total": 1454,
+    "high": 625,
     "medium": 829
   },
   "entries": [
@@ -1303,14 +1303,6 @@
       "file": "src/content/products/jarrow-suntheanine-l-theanine.mdx",
       "match": "Konzentration",
       "excerpt": "summary: \"Suntheanine-Markenrohstoff mit 100 mg pro Kapsel für ruhige Konzentration.\""
-    },
-    {
-      "fingerprint": "182fc99ddb79ae13",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/fisetin.mdx",
-      "match": "longevity",
-      "excerpt": "Here the picture changes substantially. As of this review, there are **no published, adequately powered RCTs in healthy adults** demonstrating clinical longevity or anti-aging end…"
     },
     {
       "fingerprint": "185a467dce00fb12",
@@ -7415,14 +7407,6 @@
       "file": "src/content/en/ingredients/rapamycin.mdx",
       "match": "longevity",
       "excerpt": "This is unique in longevity research. No other compound has such a consistent evidence base across animal models."
-    },
-    {
-      "fingerprint": "a140f4ac19bd9b8c",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/fisetin.mdx",
-      "match": "anti-aging",
-      "excerpt": "Here the picture changes substantially. As of this review, there are **no published, adequately powered RCTs in healthy adults** demonstrating clinical longevity or anti-aging end…"
     },
     {
       "fingerprint": "a194bbf5f0d238b3",

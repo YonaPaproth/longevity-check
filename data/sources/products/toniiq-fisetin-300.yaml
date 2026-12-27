@@ -22,14 +22,14 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: ["labdoor-verified"]
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
-    score: 6
+    score: 5
     explanation:
-      de: "Gleiche wissenschaftliche Basis wie andere Fisetin-Produkte, Vorteil liegt in Reinheit."
-      en: "Same scientific basis as other fisetin products; the advantage lies in purity."
+      de: "Gleiche Datenlage wie andere Fisetin-Produkte: kleine Humanstudien mit gemischten Ergebnissen, ein Nutzen für gesundes Altern ist nicht belegt."
+      en: "Same evidence base as other fisetin products: small human studies with mixed results; a benefit for healthy ageing has not been shown."
   valueForMoney:
     score: 7
     explanation:
@@ -56,7 +56,7 @@ locales:
     summary: "98 % reines Fisetin mit 300 mg pro Kapsel, Toniiq liefert Laborzertifikate zu jeder Charge."
     verdictNote: "Hohe Reinheit, hoher Wirkstoffgehalt und öffentlich verlinkte Analysenzertifikate überzeugen."
     body:
-      description: "Toniiq konzentriert Fisetin auf 98 % Reinheit und füllt 300 mg in jede Kapsel. Damit lässt sich eine typische 1,2 g Tagesdosis mit nur vier Kapseln erreichen."
+      description: "Toniiq konzentriert Fisetin auf 98 % Reinheit und füllt 300 mg in jede Kapsel. Vier Kapseln ergeben 1,2 g. Für diese Menge ist kein Nutzen belegt."
       pros:
         - "Extrem hohe Reinheit, dokumentiert per COA"
         - "Hervorragendes Preis-pro-mg-Verhältnis für High-Dose-Tage"
@@ -64,12 +64,12 @@ locales:
       cons:
         - "Keine Bioenhancer wie Piperin enthalten"
         - "Hohe Einzeldosis kann bei empfindlichem Magen zu Übelkeit führen"
-      usage: "1 Kapsel täglich präventiv, 3–4 Kapseln verteilt auf senolytische Wochenenden; immer mit Fett und reichlich Wasser einnehmen."
+      usage: "Eine vorbeugende Wirkung ist nicht belegt, weder bei täglicher Einnahme noch bei hohen Dosen an einzelnen Tagen. Bei Medikamenten, besonders Gerinnungshemmern, vorher ärztlich abklären."
   en:
     summary: "98% pure fisetin at 300 mg per capsule — Toniiq provides lab certificates for every batch."
     verdictNote: "High purity, high active content, and publicly linked batch certificates are convincing."
     body:
-      description: "Toniiq concentrates fisetin to 98% purity and packs 300 mg into each capsule. A typical 1.2 g daily dose is achievable with just four capsules."
+      description: "Toniiq concentrates fisetin to 98% purity and packs 300 mg into each capsule. Four capsules add up to 1.2 g. No benefit has been shown for this amount."
       pros:
         - "Extremely high purity, documented by COA"
         - "Excellent price-per-mg ratio for high-dose days"
@@ -77,5 +77,5 @@ locales:
       cons:
         - "No bioenhancer such as piperine included"
         - "High single dose may cause nausea in sensitive individuals"
-      usage: "1 capsule daily preventively; 3–4 capsules distributed over senolytic weekends. Always take with fat and plenty of water."
+      usage: "A preventive effect has not been shown, neither for daily use nor for high doses on single days. If you take medication, especially blood thinners, talk to a doctor first."
 ---

@@ -2,53 +2,11 @@
   "entity": "fisetin",
   "relations": [
     {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "kognition",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "alterung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "oxidativer-stress",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "neuroprotektiv",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
       "relation": "wirkt_ueber",
       "target": "senolytisch",
       "direction": "outgoing",
       "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "kontraindiziert_bei",
-      "target": "kontra-blutgerinnungsstoerung",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "relation": "hat_regulatorischen_status",
-      "target": "efsa-nicht-zugelassen",
-      "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "source": "pmid:30279143"
     },
     {
       "relation": "basiert_auf_studie",
@@ -86,8 +44,48 @@
       "relation": "basiert_auf_studie",
       "target": "studie-42218768",
       "direction": "outgoing",
-      "confidence": 0.9,
+      "confidence": 0.3,
       "source": "pmid:42218768",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-33802381",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:33802381",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-39269340",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:39269340",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-29541713",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:29541713",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-31434498",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31434498",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-36304817",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:36304817",
       "evidence_level": "human_rct"
     }
   ]

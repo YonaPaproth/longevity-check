@@ -1,0 +1,20 @@
+{
+  "entity": "studie-33802381",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "entzuendung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:33802381",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "fisetin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:33802381"
+    }
+  ]
+}
