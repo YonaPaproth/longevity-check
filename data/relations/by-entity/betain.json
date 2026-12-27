@@ -119,14 +119,16 @@
       "target": "studie-39514262",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:23374455"
+      "source": "pmid:23374455",
+      "evidence_level": "meta_analysis"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-21414230",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:21969991"
+      "source": "pmid:21969991",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
@@ -134,7 +136,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:15655131",
-      "evidence_level": "expert_review"
+      "evidence_level": "human_rct"
     }
   ]
 }

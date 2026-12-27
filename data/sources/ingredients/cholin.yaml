@@ -5,69 +5,96 @@ type: ingredient
 meta:
   title:
     de: "Cholin"
-    en: "Cholin"
+    en: "Choline"
   aliases:
     - "Choline"
     - "Cholinbitartrat"
     - "Phosphatidylcholin"
-    - "Alpha-GPC"
-    - "CDP-Cholin"
   category: other
   evidenceLevel: "1"
   safety_rating: likely-safe
   efsa_health_claims_allowed: true
   typical_dose_mg: 400
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-27"
 
 efsa_notes:
   de: >-
-    Für Cholin sind in der EU Claims zum normalen Homocystein-Stoffwechsel, Fettstoffwechsel und zur Leberfunktion zugelassen (Anhang der VO (EU) Nr. 432/2012). Kognitive oder Nootropics-Claims sind damit nicht automatisch abgedeckt.
+    In der EU sind für Cholin drei Angaben zugelassen, wenn mindestens 82,5 mg Cholin je 100 g, 100 ml oder Portion enthalten sind: normaler Homocystein-Stoffwechsel, normaler Fettstoffwechsel und Erhaltung einer normalen Leberfunktion (VO (EU) Nr. 432/2012, Stand 20.08.2025). Angaben zu Gedächtnis oder Konzentration sind für Cholin nicht zugelassen.
   en: >-
-    In the EU, health claims for choline are approved for normal homocysteine metabolism, fat metabolism, and liver function (Annex of Regulation (EU) No. 432/2012). Cognitive or nootropic claims are not automatically covered by these.
+    Three claims are authorised for choline in the EU if a product contains at least 82.5 mg of choline per 100 g, 100 ml or portion: normal homocysteine metabolism, normal lipid metabolism and maintenance of normal liver function (Regulation (EU) No 432/2012, as of 20 August 2025). No claim on memory or concentration is authorised for choline.
 
 key_studies:
-  - ref: pmid-41305668
-    targets: [leber, muskel, verdauung]
+  - ref: pmid-17490963
+    targets: [leber, muskel]
     finding:
       de: >-
-        Cholin ist essenziell für Leber, Methylierung und neurologische Entwicklung. Mangel induziert nachweisbar Fettleber und Muskelschäden beim Menschen.
+        Kontrollierte Ernährungsstudie (57 Erwachsene, bis zu 42 Tage unter 50 mg Cholin pro 70 kg Körpergewicht und Tag; nur Abstract geprüft): 77 % der Männer, 80 % der Frauen nach und 44 % der Frauen vor der Menopause entwickelten eine Fettleber oder Muskelschäden. Nach erneuter Cholinzufuhr normalisierte sich die Organfunktion.
       en: >-
-        Choline is essential for liver, methylation, and neurological development. Deficiency demonstrably induces fatty liver and muscle damage in humans.
+        Controlled feeding study (57 adults, up to 42 days on less than 50 mg choline per 70 kg body weight per day; abstract only): 77% of men, 80% of postmenopausal and 44% of premenopausal women developed fatty liver or muscle damage. Organ function returned to normal once choline was added back.
   - ref: study-cholin-efsa-ai-2016
     finding:
       de: >-
         EFSA legte Adequate Intake (AI) für Cholin fest: 400 mg/Tag für Erwachsene, 480 mg/Tag in der Schwangerschaft, 520 mg/Tag in der Stillzeit.
       en: >-
         The EFSA established Adequate Intake (AI) values for choline: 400 mg/day for adults, 480 mg/day during pregnancy, and 520 mg/day during lactation.
-  - ref: pmid-40306555
-    targets: [leber]
-    finding:
-      de: >-
-        Review: Ein erheblicher Anteil der Bevölkerung erreicht die empfohlene Cholinzufuhr nicht. Besonders gefährdet: Schwangere, Veganer und Personen mit Lebererkrankungen.
-      en: >-
-        Review: A significant proportion of the population does not meet recommended choline intake. Particularly at risk: pregnant women, vegans, and people with liver disease.
   - ref: pmid-22071706
-    targets: [kognition, schlaf]
+    targets: [kognition]
     finding:
       de: >-
-        Beobachtungsstudie (n=1391): Höhere Cholinzufuhr war mit besserem verbalem Gedächtnis und geringerer Prävalenz weißer Substanzläsionen assoziiert.
+        Beobachtungsstudie (n=1.391; nur Abstract geprüft): Eine höhere aktuelle Cholinzufuhr ging mit besserem verbalem und visuellem Gedächtnis einher, eine höhere frühere Zufuhr mit selteneren ausgeprägten Veränderungen der weißen Substanz (OR 0,56). Das stützt als Hypothese, dass ausreichend Cholin aus Lebensmitteln zu einer gehirngesunden Ernährung passt. Es belegt nicht, dass Präparate oder hohe Dosen geistigem Abbau vorbeugen.
       en: >-
-        Observational study (n=1,391): Higher choline intake was associated with better verbal memory and lower prevalence of white matter lesions.
-  - ref: pmid-33631772
-    targets: [kognition, fertilitat]
+        Observational study (n=1,391; abstract only): higher current choline intake went with better verbal and visual memory, and higher earlier intake with fewer large white-matter changes (OR 0.56). This supports adequate choline from food as part of a brain-healthy diet as a hypothesis. It does not show that supplements or high doses prevent cognitive decline.
+  - ref: pmid-36041182
     finding:
       de: >-
-        Niedrige Cholinzufuhr war auch in einer folsäureverstärkten Population mit erhöhtem Risiko für Neuralrohrdefekte assoziiert (OR ~1,7 im untersten Quintil).
+        Metaanalyse von 5 Fall-Kontroll-Studien: Eine niedrige Cholinzufuhr oder niedrige Cholinwerte der Mutter waren mit einem höheren Risiko für Neuralrohrdefekte verbunden (OR 1,36; 95-%-KI 1,11 bis 1,67). Die Einzelstudien sind uneinheitlich, ein ursächlicher Zusammenhang ist nicht belegt. Cholin ersetzt die empfohlene Folsäure nicht.
       en: >-
-        Low choline intake was associated with increased risk of neural tube defects even in a folate-fortified population (OR ~1.7 in the lowest quintile).
+        Meta-analysis of 5 case-control studies: low maternal choline intake or blood levels were associated with a higher risk of neural tube defects (OR 1.36; 95% CI 1.11 to 1.67). Individual studies disagree, and cause and effect is not proven. Choline does not replace the recommended folic acid.
+  - ref: pmid-40077755
+    finding:
+      de: >-
+        Systematische Übersicht (4 randomisierte und 5 Beobachtungsstudien in der Schwangerschaft): Die meisten Tests zur Entwicklung des Kindes fielen ohne Unterschied aus. Laut den Autoren reicht die Evidenz nicht, um einen Nutzen von zusätzlichem Cholin zu bestätigen oder zu widerlegen.
+      en: >-
+        Systematic review (4 randomised trials and 5 observational studies in pregnancy): most tests of child development showed no difference. According to the authors, the evidence is insufficient to support or refute a benefit of extra choline.
+  - ref: pmid-26423357
+    finding:
+      de: >-
+        Auswertung europäischer Verzehrserhebungen (nur Abstract geprüft): Die mittlere Cholinzufuhr Erwachsener lag je nach Land bei 291 bis 468 mg pro Tag. Ob die Versorgung ausreicht, lässt sich daraus laut den Autoren für die meisten Gruppen nicht ableiten.
+      en: >-
+        Analysis of European consumption surveys (abstract only): average adult choline intake was 291 to 468 mg per day depending on the country. According to the authors, no conclusion on adequacy can be drawn from this for most groups.
+  - ref: pmid-36432547
+    finding:
+      de: >-
+        Online-Befragung von 283 Schwangeren in Deutschland: 7 % erreichten 480 mg Cholin pro Tag. Vegetarisch oder vegan lebende Frauen nahmen im Median weniger auf (205 statt 270 mg).
+      en: >-
+        Online survey of 283 pregnant women in Germany: 7% reached 480 mg of choline per day. Vegetarians and vegans had lower median intakes (205 vs 270 mg).
+  - ref: pmid-16002808
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Randomisierte Crossover-Studie (26 gesunde Männer mit leicht erhöhtem Homocystein, 2 Wochen; nur Abstract geprüft): Rund 2,6 g Cholin pro Tag als Phosphatidylcholin senkten das Nüchtern-Homocystein gegenüber Placebo um 18 %. Ein Nutzen für Herz und Gefäße ist dadurch nicht belegt.
+      en: >-
+        Randomised crossover trial (26 healthy men with mildly raised homocysteine, 2 weeks; abstract only): about 2.6 g of choline per day as phosphatidylcholine lowered fasting homocysteine by 18% versus placebo. This does not show a benefit for the heart or blood vessels.
+  - ref: pmid-34287673
+    finding:
+      de: >-
+        Randomisierte Crossover-Studie (6 gesunde Männer, Einzeldosis mit 550 mg Cholin): Cholinchlorid, Cholinbitartrat, Alpha-GPC und Phosphatidylcholin aus Ei erhöhten den Cholinspiegel im Blut gleich stark. Die drei wasserlöslichen Formen erhöhten auch TMAO, Phosphatidylcholin nicht. Das Gehirn wurde nicht untersucht.
+      en: >-
+        Randomised crossover trial (6 healthy men, single dose with 550 mg choline): choline chloride, choline bitartrate, alpha-GPC and egg phosphatidylcholine raised blood choline equally. The three water-soluble forms also raised TMAO, phosphatidylcholine did not. The brain was not studied.
+  - ref: pmid-34817582
+    finding:
+      de: >-
+        Kohortenstudie (Südkorea, rund 12 Millionen Menschen ab 50 Jahren): Menschen, denen Alpha-GPC verordnet wurde, hatten in den folgenden 10 Jahren häufiger Schlaganfälle (bereinigte HR 1,43; 95-%-KI 1,41 bis 1,46). Ob Alpha-GPC die Ursache war, ist offen.
+      en: >-
+        Cohort study (South Korea, about 12 million people aged 50 and over): people prescribed alpha-GPC had more strokes over the following 10 years (adjusted HR 1.43; 95% CI 1.41 to 1.46). Whether alpha-GPC was the cause is unknown.
 
 locales:
   de:
     summary: >-
-      Cholin ist essenziell für Zellmembranen, Leber und Acetylcholin. Wichtig bei Unterversorgung – aber nicht jede Cholin-Form hat denselben Nutzen fürs Gehirn.
+      Cholin ist essenziell für Zellmembranen, Leber und Acetylcholin. Ein Nutzen von Präparaten für das Gedächtnis gesunder Erwachsener ist nicht belegt.
     evidenceSummary: >-
-      Cholin ist ein essenzieller Nährstoff mit klar definierter Rolle in Membranaufbau, Leberstoffwechsel, Methylierung und Neurotransmitter-Synthese. Die EFSA hat 2016 Referenzwerte festgelegt; eine unzureichende Aufnahme kommt in der Praxis vor. Supplement-Nutzen hängt stark von Form, Dosis und Ausgangsstatus ab.
+      Cholin ist ein essenzieller Nährstoff mit klar definierter Rolle in Membranaufbau, Leberstoffwechsel, Methylierung und Neurotransmitter-Synthese. Die EFSA hat 2016 Schätzwerte für eine angemessene Zufuhr festgelegt. Die mittlere Zufuhr liegt in Europa teils darunter, ein Mangel lässt sich daraus nicht ableiten. Ein Nutzen von Präparaten für das Gedächtnis gesunder Erwachsener ist nicht belegt.
     body: |
       ## Was ist Cholin?
       
@@ -79,15 +106,15 @@ locales:
       
       Cholin erfüllt mehrere biologisch bedeutsame Funktionen:
       
-      **Zellmembran-Aufbau:** Phosphatidylcholin (PC) ist der wichtigste Phospholipid-Bestandteil aller Zellmembranen und macht ~40–50 % der Phospholipide in menschlichen Zellen aus. Ohne ausreichend Cholin leidet die Membranintegrität.
+      **Zellmembran-Aufbau:** Phosphatidylcholin (PC) ist der wichtigste Phospholipid-Bestandteil aller Zellmembranen. Ohne ausreichend Cholin leidet die Membranintegrität.
       
       **Neurotransmitter-Synthese:** Im zentralen und peripheren Nervensystem wird Cholin zu **Acetylcholin** synthetisiert – dem wichtigsten Neurotransmitter für Gedächtnis, Lernen, Motorik und das parasympathische Nervensystem. Das cholinerge System verliert mit dem Alter an Effizienz.
       
       **Leberstoffwechsel und Lipidexport:** Ohne ausreichend Cholin kann die Leber Fett nicht über VLDL-Partikel in den Kreislauf abgeben. Ein Cholinmangel ist eine etablierte experimentelle Methode, um bei Menschen nicht-alkoholische Fettlebererkrankung (NAFLD) zu induzieren – messbar innerhalb weniger Wochen bei cholinarmer Diät.
       
-      **Methylierung:** Über die Abbaukette Cholin → Betain → Methionin trägt Cholin zur Methylierung von Homocystein bei. Cholinmangel kann den Homocysteinhaushalt stören, was als Risikofaktor für kardiovaskuläre Erkrankungen gilt.
+      **Methylierung:** Über die Abbaukette Cholin → Betain → Methionin trägt Cholin zur Methylierung von Homocystein bei.
       
-      **Fetalentwicklung:** Cholin ist für die neuronale Entwicklung des Fötus essenziell. Die Hippokampus-Entwicklung, Synaptogenese und Myelinisierung hängen von ausreichend Cholin ab.
+      **Fetalentwicklung:** Tierstudien sprechen für eine wichtige Rolle von Cholin bei der Gehirnentwicklung. Beim Menschen ist nicht gesichert, dass zusätzliches Cholin in der Schwangerschaft die Entwicklung des Kindes verbessert.
       
       ## Bedarf und Versorgungslage
       
@@ -99,89 +126,86 @@ locales:
       | Schwangere | 480 mg |
       | Stillende | 520 mg |
       
-      **Natürliche Quellen:** Cholin ist vor allem in tierischen Lebensmitteln konzentriert: Hühnerei (1 Ei ≈ 125 mg), Rinderleber (100 g ≈ 350 mg), Rinderhack (100 g ≈ 70 mg), Lachs (100 g ≈ 90 mg). Pflanzliche Quellen wie Soja (100 g ≈ 115 mg), Kichererbsen und Brokkoli enthalten Cholin, aber deutlich weniger pro Kalorie.
+      **Natürliche Quellen:** Cholin ist vor allem in tierischen Lebensmitteln konzentriert: 1 großes Ei ≈ 147 mg, Rinderleber (100 g, gebraten) ≈ 420 mg, mageres Rinderhack (100 g, gegart) ≈ 85 mg (umgerechnet aus Portionsangaben der [NIH](https://ods.od.nih.gov/factsheets/choline-healthprofessional/)). Pflanzliche Quellen wie Soja, Kichererbsen und Brokkoli enthalten Cholin, aber deutlich weniger pro Kalorie.
       
-      **Versorgungslücke in der Praxis:** Auswertungen aus DACH und anderen EU-Ländern zeigen, dass ein relevanter Teil der Bevölkerung – besonders Frauen in gebärfähigem Alter, Veganer und Personen über 60 – den AI von 400 mg/Tag nicht erreicht. Vollständig pflanzliche Ernährung ohne gezielte Supplementierung ist diesbezüglich besonders risikobehaftet.
+      **Zufuhr in der Praxis:** In europäischen Erhebungen liegt die mittlere Cholinzufuhr Erwachsener je nach Land bei etwa 290 bis 470 mg pro Tag, also teils unter dem Schätzwert von 400 mg ([Vennemann et al. 2015](https://doi.org/10.1017/S0007114515003700)). Ein Mangel lässt sich daraus nicht ableiten. In einer deutschen Online-Befragung von 283 Schwangeren erreichten 7 % die 480 mg pro Tag; vegetarisch oder vegan lebende Frauen nahmen weniger auf (205 statt 270 mg; [Roeren et al. 2022](https://doi.org/10.3390/nu14224862)).
       
       ## Was sagen die Studien wirklich?
       
       ### Klar belegt
       
-      **Lebergesundheit:** Cholinmangel induziert Leberzellschäden und Fettleber beim Menschen — das ist mechanistisch gut belegt und klinisch reproduzierbar. Supplementierung reversibler Cholinspiegel normalisiert diesen Effekt.
+      **Leber bei Cholinmangel:** Wird Menschen Cholin in kontrollierten Ernährungsstudien entzogen, entwickeln viele innerhalb von Wochen eine Fettleber oder Muskelschäden. Wird ein solcher experimentell erzeugter Mangel ausgeglichen, bilden sich die Veränderungen zurück ([Fischer et al. 2007](https://doi.org/10.1093/ajcn/85.5.1275)). Dass Cholinpräparate eine bestehende Fettleber ohne Mangel bessern, ist nicht belegt.
       
-      **Fetalentwicklung:** Studien zeigen Zusammenhänge zwischen niedriger mütterlicher Cholinzufuhr und erhöhtem Risiko für Neuralrohrdefekte, auch unabhängig von Folsäure (OR ~1,7 im untersten vs. höchstem Aufnahmequintil). Empfehlung: Schwangere sollten aktiv auf 480 mg/Tag Cholin achten.
-      
-      **Methylierung und Homocystein:** Die biochemische Verbindung zwischen Cholinzufuhr und Homocysteinmetabolismus ist gut etabliert.
+      **Homocystein:** Cholin trägt zu einem normalen Homocystein-Stoffwechsel bei. In einer kleinen Studie senkten rund 2,6 g Cholin pro Tag den Homocysteinspiegel um 18 % ([Olthof et al. 2005](https://doi.org/10.1093/ajcn.82.1.111)). Ein Nutzen für Herz und Gefäße ist dadurch nicht belegt.
       
       ### Gut untersucht, aber mit Einschränkungen
       
-      **Kognition im Alter:** Beobachtungsstudien wie die Framingham-Kohorte (n=1.391) zeigen Assoziationen zwischen höherer Cholinzufuhr und besserem verbalem Gedächtnis sowie weniger weißen Substanzläsionen. Aber: Diese Studien sind observational und von Confoundern (Fleischverzehr, Bildung, Gesamternährungsqualität) schwer trennbar.
+      **Neuralrohrdefekte:** In einer Metaanalyse von 5 Fall-Kontroll-Studien waren eine niedrige Cholinzufuhr oder niedrige Cholinwerte der Mutter mit einem höheren Risiko verbunden (OR 1,36; 95-%-KI 1,11 bis 1,67; [Obeid et al. 2022](https://doi.org/10.1093/advances/nmac082)). Die Einzelstudien sind uneinheitlich, ein ursächlicher Zusammenhang ist nicht belegt. Cholin ersetzt die empfohlene Folsäure nicht.
+
+      **Entwicklung des Kindes:** In vier kleinen randomisierten Studien mit zusätzlichem Cholin in der Schwangerschaft fielen die meisten Tests ohne Unterschied aus ([Gould et al. 2025](https://doi.org/10.3390/nu17050886)).
+
+      **Kognition im Alter:** In der Framingham-Kohorte (n=1.391) ging eine höhere aktuelle Cholinzufuhr mit besserem verbalem und visuellem Gedächtnis einher, eine höhere frühere Zufuhr mit selteneren ausgeprägten Veränderungen der weißen Substanz (OR 0,56; [Poly et al. 2011](https://doi.org/10.3945/ajcn.110.008938)). Das ist eine Beobachtungsstudie. Sie passt dazu, dass ausreichend Cholin aus Lebensmitteln zu einer gehirngesunden Ernährung gehört, belegt aber nicht, dass Präparate oder hohe Dosen geistigem Abbau vorbeugen.
       
-      **Alpha-GPC und CDP-Cholin für Kognition:** RCTs mit hochbioverfügbaren Cholin-Formen (Alpha-GPC, CDP-Cholin) an Personen mit leichter kognitiver Beeinträchtigung zeigen positive Effekte. Ob diese auf gesunde, gut versorgte Erwachsene übertragbar sind, ist unklar.
+      **Alpha-GPC und CDP-Cholin (Citicolin) für Kognition:** Studien mit Alpha-GPC (1.200 mg pro Tag) fanden Vorteile bei Menschen mit Demenz oder Gefäßerkrankungen des Gehirns, oft zusätzlich zu einem Demenzmedikament ([Sagaro et al. 2023](https://doi.org/10.3233/JAD-221189)). Zu Citicolin gibt es positive, aber überwiegend methodisch schwache Studien ([Bonvicini et al. 2023](https://doi.org/10.3390/nu15020386)). In einer herstellerfinanzierten RCT mit 100 älteren Erwachsenen mit altersbedingter Gedächtnisschwäche besserten sich zwei Nebenzielgrößen, nicht aber die Hauptzielgröße gegenüber Placebo ([Nakazaki et al. 2021](https://doi.org/10.1093/jn/nxab119)). Für gesunde Erwachsene ist ein Nutzen nicht gesichert.
       
       ### Was nicht belegt ist
       
       - "Mehr Cholin = mehr Fokus" als generelle Aussage ohne Kontextbezug
-      - Kognitive Verbesserungen durch Cholinbitartrat allein (schlechte ZNS-Verfügbarkeit)
+      - Kognitive Verbesserungen durch Cholinbitartrat allein
       - Alzheimer-Prävention oder -Therapie durch Cholin-Supplementierung
       
       ## Supplement-Formen im Vergleich
       
-      Nicht alle Cholin-Supplements sind gleich wirksam:
+      Ob eine Cholinform für das Gehirn besser wirkt als eine andere, ist nicht gesichert. In einer kleinen Studie mit 6 Männern erhöhten Cholinbitartrat, Alpha-GPC und Phosphatidylcholin den Cholinspiegel im Blut gleich stark ([Böckmann et al. 2022](https://doi.org/10.1007/s00394-021-02637-6)). Studien mit Lecithin bei Demenz zeigten keinen klaren Nutzen ([Cochrane-Review 2003](https://doi.org/10.1002/14651858.CD001015)).
       
-      | Form | Cholingehalt | Besonderheit |
-      |---|---|---|
-      | Cholinbitartrat | ~40 % Cholin | Günstig, schlechte Blut-Hirn-Schranken-Penetration |
-      | Phosphatidylcholin | ~15 % Cholin | Aus Sojalecithin; gut für Leber, kaum ZNS |
-      | Alpha-GPC | ~40 % Cholin | Überquert Blut-Hirn-Schranke effektiv; in klinischen Studien zu Kognition bevorzugt |
-      | CDP-Cholin (Citicolin) | ~18 % Cholin | Liefert zusätzlich Cytidin (Uridinvorläufer); gut ZNS-verfügbar |
+      | Form | Was die geprüften Studien zeigen |
+      |---|---|
+      | Cholinbitartrat | Cholin im Blut stieg wie bei den anderen Formen, TMAO stieg ebenfalls |
+      | Phosphatidylcholin (aus Ei) | Cholin im Blut stieg wie bei den anderen Formen, TMAO stieg nicht |
+      | Alpha-GPC | Cholin im Blut stieg wie bei den anderen Formen, TMAO stieg ebenfalls; Hinweis zu Schlaganfällen unter „Sicherheit“ |
+      | CDP-Cholin (Citicolin) | In dieser Vergleichsstudie nicht geprüft |
       
-      Für rein kognitive Zwecke sind **Alpha-GPC** und **CDP-Cholin** den günstigeren Formen vorzuziehen, wenn ZNS-Effekte das Ziel sind.
+      Mehr dazu in den Dossiers zu [Alpha-GPC](/wirkstoffe/alpha-gpc) und [CDP-Cholin](/wirkstoffe/cdp-cholin).
       
       ## Dosierung
       
       - **Basisversorgung:** 400 mg/Tag Cholin aus allen Quellen (Nahrung + Supplement)
-      - **Supplement bei Leberstoffwechsel-Unterstützung:** 250–500 mg Phosphatidylcholin oder Cholinbitartrat/Tag
-      - **Kognitive Studien (Alpha-GPC):** 400–1200 mg/Tag wurden in klinischen Studien verwendet
-      - **Schwangerschaft:** Mindestens 480 mg/Tag aus allen Quellen; Rücksprache mit Arzt empfohlen
+      - **Studien mit Alpha-GPC:** 1.200 mg/Tag, meist bei Demenz oder Gefäßerkrankungen des Gehirns
+      - **Schwangerschaft:** 480 mg/Tag aus allen Quellen (EFSA-Schätzwert); Präparate vorher ärztlich besprechen
       
       ## Sicherheit und obere Grenzen
       
-      Die EFSA und das IOM haben obere Toleranzgrenzen (UL) für Cholin bei **3.500 mg/Tag** für Erwachsene festgelegt. Typische Supplementierungsdosen von 250–1.000 mg/Tag liegen weit darunter.
+      Das US-amerikanische Institute of Medicine nennt als Obergrenze **3.500 mg Cholin pro Tag** für Erwachsene. Nebenwirkungen wie Blutdruckabfall, Magen-Darm-Beschwerden und fischiger Körpergeruch wurden ab etwa 7.500 mg pro Tag beschrieben ([Obeid & Karlsson 2023](https://doi.org/10.29219/fnr.v67.10359)). Das BfR hat für Cholin in seinen [Höchstmengenvorschlägen](https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln-2024.pdf) keinen Wert festgelegt.
       
-      Mögliche Nebenwirkungen bei deutlicher Überdosierung:
-      - Fischiger Körpergeruch (durch Trimethylamin-Bildung im Darm bei hohen Dosen)
-      - Hypotonie (Blutdruckabfall)
-      - Magen-Darm-Beschwerden
+      **Alpha-GPC und Schlaganfall:** In einer großen südkoreanischen Kohorte hatten Menschen, denen Alpha-GPC verordnet wurde, häufiger Schlaganfälle (bereinigte HR 1,43; [Lee et al. 2021](https://doi.org/10.1001/jamanetworkopen.2021.36008)). Ob Alpha-GPC die Ursache war, ist offen. Wer ein erhöhtes Schlaganfallrisiko hat, sollte Alpha-GPC nur nach ärztlicher Rücksprache einnehmen.
       
-      Bei normaler Dosierung sind diese Effekte nicht zu erwarten.
+      **TMAO:** Wasserlösliche Cholinformen erhöhen den Blutwert von TMAO, dessen Bedeutung für Herz und Gefäße umstritten ist. Für Cholin aus Lebensmitteln fand eine Metaanalyse keinen Zusammenhang mit neuen Herz-Kreislauf-Erkrankungen ([Meyer & Shea 2017](https://doi.org/10.3390/nu9070711)).
       
       ## EFSA- und regulatorischer Status
       
-      In der EU sind für Cholin **Health Claims zugelassen** (Anhang der Verordnung (EU) Nr. 432/2012):
-      - Cholin trägt zum normalen Fettstoffwechsel bei.
-      - Cholin trägt zur normalen Leberfunktion bei.
-      - Cholin trägt zum normalen Homocystein-Stoffwechsel bei.
+      In der EU sind drei Angaben zugelassen, wenn mindestens 82,5 mg Cholin je 100 g, 100 ml oder Portion enthalten sind ([VO (EU) Nr. 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/deu), Stand 20.08.2025):
+      - Cholin trägt zu einem normalen Homocystein-Stoffwechsel bei.
+      - Cholin trägt zu einem normalen Fettstoffwechsel bei.
+      - Cholin trägt zur Erhaltung einer normalen Leberfunktion bei.
       
-      Diese Claims beziehen sich auf die Erhaltung normaler Körperfunktionen bei ausreichender Zufuhr – nicht auf therapeutische oder kognitive Effekte.
+      Angaben zu Gedächtnis oder Konzentration sind für Cholin nicht zugelassen.
       
       ## Ehrliche Limitierungen
       
       - Die meisten kognitiven Studien zu Cholin sind observational; gut kontrollierte RCTs mit Cholinbitartrat bei gesunden Erwachsenen sind rar.
-      - Studien zu Alpha-GPC und CDP-Cholin sind oft klein (n &lt; 60) und an klinischen Populationen durchgeführt.
+      - Studien zu Alpha-GPC und CDP-Cholin wurden meist mit erkrankten oder kognitiv beeinträchtigten Menschen durchgeführt; die Citicolin-Studien sind überwiegend methodisch schwach.
       - Die Generalisierbarkeit auf gesunde, ausreichend versorgte Erwachsene ist unklar.
       - Cholingehalte in Lebensmitteln sind in vielen Datenbanken unvollständig erfasst, was eine genaue Zufuhrschätzung erschwert.
-      - Individuelle Variation im PEMT-Pathway (genetischer Polymorphismus) beeinflusst den Cholin-Bedarf erheblich — ein Faktor, der in Populationsstudien selten kontrolliert wird.
       
       ## Fazit
       
-      Cholin ist ein **echter Basisnährstoff** — ohne Hype, aber mit solider biologischer Substanz. Wer tierische Produkte meidet, schwanger ist oder Leberprobleme hat, sollte die eigene Zufuhr prüfen. Als kognitives Supplement ist die Form entscheidend: Cholinbitartrat überquert die Blut-Hirn-Schranke kaum; Alpha-GPC und CDP-Cholin sind hier überlegen. Wer den Grundbedarf gut aus der Ernährung deckt, profitiert wahrscheinlich wenig von zusätzlicher Supplementierung — es sei denn, eine Unterversorgung ist nachgewiesen.
+      Cholin ist ein **echter Basisnährstoff** — ohne Hype, aber mit solider biologischer Substanz. Wer tierische Produkte meidet, schwanger ist oder Leberprobleme hat, sollte die eigene Zufuhr prüfen. Dass eine bestimmte Form besser für das Gehirn wirkt oder Präparate das Gedächtnis gesunder Erwachsener verbessern, ist nicht belegt. Wer den Grundbedarf gut aus der Ernährung deckt, profitiert wahrscheinlich wenig von zusätzlicher Supplementierung — es sei denn, eine Unterversorgung ist nachgewiesen.
 
   en:
     summary: >-
-      Choline is essential for cell membranes, liver, and acetylcholine production. Important if underprovisioned—but not all choline forms deliver the same brain benefits.
+      Choline is essential for cell membranes, the liver and acetylcholine. A memory benefit of supplements in healthy adults is not established.
     evidenceSummary: >-
-      Choline is an essential nutrient with clearly defined roles in cell membrane structure, liver metabolism, methylation, and neurotransmitter synthesis. The EFSA established reference values in 2016; inadequate intake occurs in practice. The benefits of supplementation depend strongly on form, dose, and baseline status.
+      Choline is an essential nutrient with clearly defined roles in cell membrane structure, liver metabolism, methylation, and neurotransmitter synthesis. The EFSA set adequate intake values in 2016. Average intake in Europe is partly below them, which does not demonstrate a deficiency. A memory benefit of supplements in healthy adults is not established.
     body: |
       ## What Is Choline?
 
@@ -193,19 +217,19 @@ locales:
 
       Choline fulfills several biologically significant roles:
 
-      **Cell Membrane Structure:** Phosphatidylcholine (PC) is the predominant phospholipid component of all cell membranes, accounting for ~40–50% of phospholipids in human cells. Without adequate choline, membrane integrity is compromised.
+      **Cell Membrane Structure:** Phosphatidylcholine (PC) is the predominant phospholipid component of all cell membranes. Without adequate choline, membrane integrity is compromised.
 
       **Neurotransmitter Synthesis:** In the central and peripheral nervous systems, choline is converted to **acetylcholine**—the primary neurotransmitter for memory, learning, motor control, and parasympathetic function. Cholinergic system efficiency declines with age.
 
       **Liver Metabolism and Lipid Export:** Without sufficient choline, the liver cannot export fat via VLDL particles into circulation. Choline deficiency is an established experimental method to induce non-alcoholic fatty liver disease (NAFLD) in humans—measurable within weeks on a low-choline diet.
 
-      **Methylation:** Through the metabolic pathway choline → betaine → methionine, choline contributes to homocysteine methylation. Choline deficiency can disrupt homocysteine metabolism, considered a cardiovascular risk factor.
+      **Methylation:** Through the metabolic pathway choline → betaine → methionine, choline contributes to homocysteine methylation.
 
-      **Fetal Development:** Choline is essential for fetal neurological development. Hippocampal formation, synaptogenesis, and myelination depend on adequate choline availability.
+      **Fetal Development:** Animal studies point to an important role for choline in brain development. In humans it is not established that extra choline in pregnancy improves child development.
 
       ## Requirements and Dietary Status
 
-      The EFSA established Adequate Intake (AI) values for choline in a comprehensive 2016 Dietary Reference Values assessment:
+      The EFSA established Adequate Intake (AI) values for choline in a comprehensive 2016 [Dietary Reference Values assessment](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2016.4484):
 
       | Population | AI/Day |
       |---|---|
@@ -213,83 +237,80 @@ locales:
       | Pregnant women | 480 mg |
       | Lactating women | 520 mg |
 
-      **Natural Sources:** Choline is concentrated in animal-derived foods: one chicken egg (~125 mg), 100 g beef liver (~350 mg), 100 g ground beef (~70 mg), 100 g salmon (~90 mg). Plant sources such as soy (~115 mg per 100 g), chickpeas, and broccoli contain choline but in lower amounts per calorie.
+      **Natural Sources:** Choline is concentrated in animal-derived foods: 1 large egg (~147 mg), 100 g fried beef liver (~420 mg), 100 g cooked lean ground beef (~85 mg) (converted from portion values of the [NIH](https://ods.od.nih.gov/factsheets/choline-healthprofessional/)). Plant sources such as soy, chickpeas, and broccoli contain choline but in lower amounts per calorie.
 
-      **Dietary Deficiency Gap:** Data from DACH and other EU regions show that a meaningful proportion of the population—especially women of childbearing age, vegans, and people over 60—do not reach the 400 mg/day AI. Plant-based diets without targeted supplementation are particularly high-risk.
+      **Intake in Practice:** In European surveys, average adult choline intake is about 290 to 470 mg per day depending on the country, so partly below the adequate intake of 400 mg ([Vennemann et al. 2015](https://doi.org/10.1017/S0007114515003700)). This does not demonstrate a deficiency. In a German online survey of 283 pregnant women, 7% reached 480 mg per day; vegetarians and vegans had lower intakes (205 vs 270 mg; [Roeren et al. 2022](https://doi.org/10.3390/nu14224862)).
 
       ## What the Research Actually Shows
 
       ### Clearly Established
 
-      **Liver Health:** Choline deficiency induces hepatocyte damage and fatty liver in humans—this is mechanistically well-characterized and clinically reproducible. Supplementation that restores choline status normalizes these effects.
+      **Liver in Choline Deficiency:** When choline is withheld from people in controlled feeding studies, many develop fatty liver or muscle damage within weeks. When such an experimentally induced deficiency is corrected, the changes reverse ([Fischer et al. 2007](https://doi.org/10.1093/ajcn/85.5.1275)). It is not established that choline supplements improve existing fatty liver without a deficiency.
 
-      **Fetal Development:** Studies demonstrate associations between low maternal choline intake and increased neural tube defect risk, independent of folate supplementation (OR ~1.7, lowest vs. highest intake quintile). Recommendation: pregnant women should actively target 480 mg/day choline.
-
-      **Methylation and Homocysteine:** The biochemical relationship between choline intake and homocysteine metabolism is well-established.
+      **Homocysteine:** Choline contributes to normal homocysteine metabolism. In a small trial, about 2.6 g of choline per day lowered homocysteine by 18% ([Olthof et al. 2005](https://doi.org/10.1093/ajcn.82.1.111)). This does not show a benefit for the heart or blood vessels.
 
       ### Well-Studied, But With Limitations
 
-      **Cognition in Aging:** Observational studies such as the Framingham cohort (n=1,391) show associations between higher choline intake and better verbal memory, plus fewer white matter lesions. However: these are observational studies, and confounders (meat consumption, education, overall diet quality) are difficult to disentangle.
+      **Neural Tube Defects:** In a meta-analysis of 5 case-control studies, low maternal choline intake or blood levels were associated with a higher risk (OR 1.36; 95% CI 1.11 to 1.67; [Obeid et al. 2022](https://doi.org/10.1093/advances/nmac082)). Individual studies disagree, and cause and effect is not proven. Choline does not replace the recommended folic acid.
 
-      **Alpha-GPC and CDP-Choline for Cognition:** Randomized controlled trials using highly bioavailable choline forms (alpha-GPC, CDP-choline) in people with mild cognitive impairment show positive effects. Whether these translate to healthy, adequately supplied adults is unclear.
+      **Child Development:** In four small randomised trials of extra choline in pregnancy, most tests showed no difference ([Gould et al. 2025](https://doi.org/10.3390/nu17050886)).
+
+      **Cognition in Aging:** In the Framingham cohort (n=1,391), higher current choline intake went with better verbal and visual memory, and higher earlier intake with fewer large white-matter changes (OR 0.56; [Poly et al. 2011](https://doi.org/10.3945/ajcn.110.008938)). This is an observational study. It fits the idea that adequate choline from food is part of a brain-healthy diet, but it does not show that supplements or high doses prevent cognitive decline.
+
+      **Alpha-GPC and CDP-Choline (Citicoline) for Cognition:** Trials of alpha-GPC (1,200 mg per day) found benefits in people with dementia or cerebrovascular disease, often on top of a dementia drug ([Sagaro et al. 2023](https://doi.org/10.3233/JAD-221189)). Citicoline studies are positive but mostly of poor quality ([Bonvicini et al. 2023](https://doi.org/10.3390/nu15020386)). In a manufacturer-funded RCT in 100 older adults with age-associated memory impairment, two secondary outcomes improved versus placebo but the primary outcome did not ([Nakazaki et al. 2021](https://doi.org/10.1093/jn/nxab119)). A benefit in healthy adults is not established.
 
       ### Not Established
 
       - "More choline = more focus" as a blanket statement without context
-      - Cognitive improvement from choline bitartrate alone (poor blood-brain barrier penetration)
+      - Cognitive improvement from choline bitartrate alone
       - Alzheimer's prevention or treatment through choline supplementation
 
       ## Supplement Forms Compared
 
-      Not all choline supplements are equally effective:
+      It is not established that one form of choline works better for the brain than another. In a small study of 6 men, choline bitartrate, alpha-GPC and phosphatidylcholine raised blood choline equally ([Böckmann et al. 2022](https://doi.org/10.1007/s00394-021-02637-6)). Trials of lecithin in dementia showed no clear benefit ([Cochrane review 2003](https://doi.org/10.1002/14651858.CD001015)).
 
-      | Form | Choline Content | Notes |
-      |---|---|---|
-      | Choline bitartrate | ~40% choline | Inexpensive; poor blood-brain barrier penetration |
-      | Phosphatidylcholine | ~15% choline | From soy lecithin; good for liver, minimal CNS activity |
-      | Alpha-GPC | ~40% choline | Crosses blood-brain barrier effectively; preferred in cognitive studies |
-      | CDP-Choline (Citicolin) | ~18% choline | Also supplies cytidine (uridine precursor); good CNS availability |
+      | Form | What the checked studies show |
+      |---|---|
+      | Choline bitartrate | Blood choline rose as with the other forms, TMAO rose as well |
+      | Phosphatidylcholine (from egg) | Blood choline rose as with the other forms, TMAO did not rise |
+      | Alpha-GPC | Blood choline rose as with the other forms, TMAO rose as well; see the note on strokes under "Safety" |
+      | CDP-choline (citicoline) | Not tested in this comparison |
 
-      For primarily cognitive goals, **alpha-GPC** and **CDP-choline** are preferable to cheaper forms when CNS effects are the objective.
+      More in the dossiers on [alpha-GPC](/en/ingredients/alpha-gpc) and [CDP-choline](/en/ingredients/cdp-cholin).
 
       ## Dosing
 
       - **Baseline supply:** 400 mg/day choline from all sources (food + supplement)
-      - **Supplement for liver metabolism support:** 250–500 mg phosphatidylcholine or choline bitartrate daily
-      - **Cognitive trials (alpha-GPC):** 400–1,200 mg/day have been used in clinical studies
-      - **Pregnancy:** At least 480 mg/day from all sources; physician consultation recommended
+      - **Trials of alpha-GPC:** 1,200 mg/day, mostly in dementia or cerebrovascular disease
+      - **Pregnancy:** 480 mg/day from all sources (EFSA adequate intake); discuss supplements with a doctor first
 
       ## Safety and Upper Limits
 
-      The EFSA and IOM have set a tolerable upper limit (UL) of **3,500 mg/day** for adults. Typical supplementation doses of 250–1,000 mg/day are well below this.
+      The US Institute of Medicine sets an upper limit of **3,500 mg of choline per day** for adults. Side effects such as low blood pressure, gut symptoms and fishy body odour have been described from about 7,500 mg per day ([Obeid & Karlsson 2023](https://doi.org/10.29219/fnr.v67.10359)). The [maximum level proposals](https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln-2024.pdf) of the German risk assessment institute BfR do not include a value for choline.
 
-      Possible adverse effects from significant overdose:
-      - Fishy body odor (via trimethylamine production at high doses)
-      - Hypotension (blood pressure drop)
-      - Gastrointestinal distress
+      **Alpha-GPC and stroke:** In a large South Korean cohort, people prescribed alpha-GPC had more strokes (adjusted HR 1.43; [Lee et al. 2021](https://doi.org/10.1001/jamanetworkopen.2021.36008)). Whether alpha-GPC was the cause is unknown. People at increased risk of stroke should take alpha-GPC only after medical advice.
 
-      At standard dosing, these effects are not expected.
+      **TMAO:** Water-soluble forms of choline raise blood TMAO, whose role in cardiovascular disease is disputed. For choline from food, a meta-analysis found no link with new cardiovascular disease ([Meyer & Shea 2017](https://doi.org/10.3390/nu9070711)).
 
       ## EFSA and Regulatory Status
 
-      In the EU, **health claims for choline are approved** (Annex to Regulation (EU) No. 432/2012):
-      - Choline contributes to normal fat metabolism.
-      - Choline contributes to normal liver function.
+      Three claims are authorised in the EU if a product contains at least 82.5 mg of choline per 100 g, 100 ml or portion ([Regulation (EU) No 432/2012](https://eur-lex.europa.eu/eli/reg/2012/432/2025-08-20/eng), as of 20 August 2025):
       - Choline contributes to normal homocysteine metabolism.
+      - Choline contributes to normal lipid metabolism.
+      - Choline contributes to the maintenance of normal liver function.
 
-      These claims relate to maintenance of normal body functions at adequate intake—not therapeutic or cognitive claims.
+      No claim on memory or concentration is authorised for choline.
 
       ## Honest Limitations
 
       - Most cognitive studies on choline are observational; well-controlled RCTs with choline bitartrate in healthy adults are rare.
-      - Studies on alpha-GPC and CDP-choline are often small (n &lt; 60) and conducted in clinical populations.
+      - Studies on alpha-GPC and CDP-choline were mostly done in people with an illness or cognitive impairment; the citicoline studies are mostly of poor quality.
       - Generalizability to healthy, adequately supplied adults is uncertain.
       - Choline content in foods is incompletely recorded in many databases, complicating precise intake estimation.
-      - Individual variation in the PEMT pathway (genetic polymorphism) significantly influences choline requirements—a factor rarely controlled in population studies.
 
       ## Conclusion
 
-      Choline is a **genuine foundational nutrient**—not hype, but with solid biological substance. Those who avoid animal products, are pregnant, or have liver issues should assess their intake. As a cognitive supplement, form matters critically: choline bitartrate barely crosses the blood-brain barrier; alpha-GPC and CDP-choline are superior. Those meeting baseline needs well through diet likely benefit little from additional supplementation—unless deficiency is documented.
+      Choline is a **genuine foundational nutrient**—not hype, but with solid biological substance. Those who avoid animal products, are pregnant, or have liver issues should assess their intake. It is not established that one form works better for the brain, or that supplements improve memory in healthy adults. Those meeting baseline needs well through diet likely benefit little from additional supplementation—unless deficiency is documented.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -297,31 +318,11 @@ relations:
     direction: outgoing
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
-    target: blutdruck
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: herz-kreislauf
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: verdauung
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
     target: leber
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: neuroprotektiv
     direction: outgoing
     confidence: 0.7
   - relation: wirkt_ueber
     target: methylierung
-    direction: outgoing
-    confidence: 0.7
-  - relation: wirkt_ueber
-    target: blut-hirn-schranke
     direction: outgoing
     confidence: 0.7
   - relation: benoetigt_biomarker_check
@@ -332,14 +333,6 @@ relations:
     target: leberwerte
     direction: outgoing
     confidence: 0.6
-  - relation: kontraindiziert_bei
-    target: kontra-schwangerschaft
-    direction: outgoing
-    confidence: 0.7
-  - relation: kontraindiziert_bei
-    target: kontra-lebererkrankung
-    direction: outgoing
-    confidence: 0.7
   - relation: hat_nebenwirkung
     target: nw-blutdruckabfall
     direction: outgoing
@@ -349,30 +342,47 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-41305668
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:41305668"
-  - relation: basiert_auf_studie
-    target: studie-40306555
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:40306555"
-  - relation: basiert_auf_studie
     target: studie-22071706
     direction: outgoing
     confidence: 0.9
     source: "pmid:22071706"
   - relation: basiert_auf_studie
-    target: studie-33631772
+    target: studie-17490963
     direction: outgoing
     confidence: 0.9
-    source: "pmid:33631772"
-  - relation: hat_interaktion_mit
-    target: curcumin
-    direction: incoming
-    confidence: 0.7
-  - relation: hat_interaktion_mit
-    target: phosphatidylserin
-    direction: incoming
-    confidence: 0.7
+    source: "pmid:17490963"
+  - relation: basiert_auf_studie
+    target: studie-36041182
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:36041182"
+  - relation: basiert_auf_studie
+    target: studie-40077755
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:40077755"
+  - relation: basiert_auf_studie
+    target: studie-26423357
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:26423357"
+  - relation: basiert_auf_studie
+    target: studie-36432547
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:36432547"
+  - relation: basiert_auf_studie
+    target: studie-16002808
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:16002808"
+  - relation: basiert_auf_studie
+    target: studie-34287673
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:34287673"
+  - relation: basiert_auf_studie
+    target: studie-34817582
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:34817582"

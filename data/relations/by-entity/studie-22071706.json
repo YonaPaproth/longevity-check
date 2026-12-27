@@ -7,15 +7,14 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:22071706",
-      "evidence_level": "expert_review"
+      "evidence_level": "human_observational"
     },
     {
-      "relation": "untersucht",
-      "target": "schlaf",
-      "direction": "outgoing",
+      "relation": "basiert_auf_studie",
+      "target": "cholin",
+      "direction": "incoming",
       "confidence": 0.9,
-      "source": "pmid:22071706",
-      "evidence_level": "expert_review"
+      "source": "pmid:22071706"
     }
   ]
 }
