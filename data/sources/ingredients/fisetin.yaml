@@ -14,7 +14,7 @@ meta:
   safety_rating: insufficient-data
   efsa_health_claims_allowed: false
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-26"
+  updatedAt: "2026-12-27"
 
 efsa_notes:
   de: >-
@@ -24,33 +24,67 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-30279143
-    targets: [alterung, oxidativer-stress]
+    targets: [alterung]
     finding:
       de: >-
-        Zell- und Tierstudie: Fisetin war das wirksamste von 10 geprüften Flavonoiden gegen seneszente Zellen. In einer kleinen Gruppe alter Mäuse (8 bis 9 pro Gruppe) verlängerte es die mittlere Lebensspanne. Eine deutlich größere Studie bestätigte das nicht.
+        Zell- und Tierstudie: Fisetin war das wirksamste von 10 geprüften Flavonoiden gegen seneszente Zellen. In einer kleinen Gruppe alter Mäuse (8 bis 9 pro Gruppe) verlängerte es die mittlere Lebensspanne. Eine deutlich größere Studie bestätigte das nicht. Mehrere Autoren haben finanzielle Interessen, die Mayo Clinic hält Patente auf Senolytika.
       en: >-
-        Cell and animal study: fisetin was the most effective of 10 flavonoids tested against senescent cells. In a small group of old mice (8 to 9 per group) it extended median lifespan. A much larger study did not confirm this.
+        Cell and animal study: fisetin was the most effective of 10 flavonoids tested against senescent cells. In a small group of old mice (8 to 9 per group) it extended median lifespan. A much larger study did not confirm this. Several authors have a financial interest, and the Mayo Clinic holds patents on senolytic drugs.
   - ref: pmid-38041783
     targets: [alterung]
     finding:
       de: >-
-        Mehrzentrische Tierstudie des US-Programms ITP: Fisetin ab dem 20. Lebensmonat, durchgehend oder in Intervallen, veränderte die Lebensspanne weder bei Männchen noch bei Weibchen. Seneszente Zellen nahmen nicht messbar ab.
+        Mehrzentrische Tierstudie des US-Programms ITP (570 Mäuse mit Fisetin, 578 Kontrollen): Fisetin ab dem 20. Lebensmonat, durchgehend oder in Intervallen, veränderte die Lebensspanne weder bei Männchen noch bei Weibchen signifikant. Marker seneszenter Zellen nahmen nicht signifikant ab.
       en: >-
-        Multi-centre animal study by the US ITP programme: fisetin from 20 months of age, continuous or intermittent, did not change lifespan in males or females. Senescent cells were not measurably reduced.
+        Multi-centre animal study by the US ITP programme (570 mice on fisetin, 578 controls): fisetin from 20 months of age, continuous or intermittent, did not significantly change lifespan in males or females. Markers of senescent cells were not significantly reduced.
   - ref: pmid-42218768
     targets: [entzuendung, blutzucker]
     finding:
       de: >-
-        RCT (60 Männer mit Adipositas, 44 ausgewertet, vier Gruppen, 12 Wochen): Mit 200 mg Fisetin pro Tag waren Entzündungs- und Insulinwerte niedriger als zu Beginn. Nur etwa 11 Personen pro Gruppe und 27 % Abbrüche; Alterung und seneszente Zellen wurden nicht untersucht.
+        RCT (60 Männer mit Adipositas, 44 ausgewertet, vier Gruppen, 12 Wochen, 200 mg pro Tag). Fisetin ohne Training gegen Placebo: IL-6, TNF-α, Insulin und HOMA-IR waren am Ende niedriger (IL-6: 2,06 auf 1,59 pg/ml, Placebo 1,97 auf 2,16). Der Nüchternblutzucker sank gegenüber dem Ausgangswert, ein signifikanter Unterschied zu Placebo ist nicht angegeben. Nur Laborwerte, 11 Personen pro Gruppe, 27 % Abbrüche nicht ausgewertet, kein primärer Endpunkt benannt, keine Korrektur für die Zahl der Endpunkte. Eine zweite Veröffentlichung (PMID 41683255) stammt aus derselben Studie und zählt nicht extra.
       en: >-
-        RCT (60 men with obesity, 44 analysed, four groups, 12 weeks): with 200 mg of fisetin per day, inflammatory and insulin values were lower than at the start. Only about 11 people per group and 27% dropout; ageing and senescent cells were not studied.
+        RCT (60 men with obesity, 44 analysed, four groups, 12 weeks, 200 mg per day). Fisetin without training versus placebo: IL-6, TNF-α, insulin and HOMA-IR were lower at the end (IL-6: 2.06 to 1.59 pg/ml, placebo 1.97 to 2.16). Fasting glucose fell from its own baseline, but no significant difference from placebo is reported. Laboratory values only, 11 people per group, 27% dropouts not analysed, no primary endpoint named, no correction for the number of endpoints. A second paper (PMID 41683255) comes from the same trial and does not count separately.
+  - ref: pmid-33802381
+    targets: [entzuendung]
+    finding:
+      de: >-
+        Placebokontrollierte Studie mit festgelegter Reihenfolge (10 Männer mit Golfkriegssyndrom für Fisetin ausgewertet, je ein Monat 200 und 800 mg pro Tag). Primärer Endpunkt: Die Beschwerden besserten sich nicht (Skala 0 bis 100: 41,0 unter Placebo, 40,3 und 39,5 unter Fisetin). Zu klein, um einen Nutzen auszuschließen. Öffentlich finanziert.
+      en: >-
+        Placebo-controlled study with a fixed order (10 men with Gulf War illness analysed for fisetin, one month each of 200 and 800 mg per day). Primary endpoint: symptoms did not improve (scale 0 to 100: 41.0 on placebo, 40.3 and 39.5 on fisetin). Too small to rule out a benefit. Publicly funded.
+  - ref: pmid-39269340
+    targets: [alterung]
+    finding:
+      de: >-
+        Pilotstudie ohne Kontrollgruppe (10 gesunde Erwachsene über 50, 500 mg pro Tag, eine Woche pro Monat, 6 Monate; nur Abstract geprüft). Das per Test geschätzte biologische Alter sank bei 4, stieg bei 5 und blieb bei 1 Person gleich. Die Telomerlänge änderte sich nicht signifikant. Die Autoren raten bis zu größeren Studien von Fisetin als Anti-Aging-Mittel ab.
+      en: >-
+        Pilot study without a control group (10 healthy adults over 50, 500 mg per day for one week per month, 6 months; abstract only). Biological age as estimated by a test fell in 4, rose in 5 and was unchanged in 1 person. Telomere length did not change significantly. The authors do not recommend fisetin as an anti-ageing agent until larger studies are done.
+  - ref: pmid-29541713
+    targets: [entzuendung]
+    finding:
+      de: >-
+        RCT (37 Personen mit Darmkrebs unter Chemotherapie, 100 mg pro Tag, 7 Wochen; nur Abstract geprüft). Von fünf Laborwerten unterschied sich nur IL-8 signifikant von Placebo. hs-CRP und MMP-7 sanken nur innerhalb der Fisetin-Gruppe. Klinische Endpunkte nennt der Abstract nicht.
+      en: >-
+        RCT (37 people with colorectal cancer on chemotherapy, 100 mg per day, 7 weeks; abstract only). Of five laboratory values, only IL-8 differed significantly from placebo. hs-CRP and MMP-7 fell only within the fisetin group. The abstract reports no clinical endpoints.
+  - ref: pmid-31434498
+    targets: [entzuendung]
+    finding:
+      de: >-
+        RCT im Krankenhaus (192 Personen mit akutem Schlaganfall, 100 mg pro Tag über 7 Tage zusätzlich zur Lysetherapie). Bei später Behandlung (3 bis 5 Stunden, 62 Personen) war der Schlaganfall-Score mit Fisetin besser als mit Placebo. Einzelne Klinik, keine Wiederholung bekannt; auf Nahrungsergänzung bei Gesunden nicht übertragbar.
+      en: >-
+        Hospital RCT (192 people with acute stroke, 100 mg per day for 7 days in addition to clot-dissolving therapy). With late treatment (3 to 5 hours, 62 people) the stroke score was better on fisetin than on placebo. Single hospital, no replication known; not transferable to supplement use in healthy people.
+  - ref: pmid-36304817
+    finding:
+      de: >-
+        Crossover-Studie zur Aufnahme (15 Gesunde, Einzeldosis). Aus 1.000 mg reinem Fisetin gelangte sehr wenig unverändert ins Blut (Spitzenwert 9,97 ng/ml). Eine Hydrogel-Form mit 192 mg Fisetin erreichte eine rund 27-fach höhere Gesamtmenge im Blut. Ob das einen Nutzen bringt, wurde nicht geprüft. Vom Rohstoffhersteller Akay finanziert, zwei Autoren arbeiten bei Life Extension.
+      en: >-
+        Crossover absorption study (15 healthy people, single dose). Very little unchanged fisetin reached the blood from 1,000 mg of plain fisetin (peak 9.97 ng/ml). A hydrogel form with 192 mg of fisetin gave about 27 times the total exposure. Whether this brings a benefit was not tested. Funded by the ingredient maker Akay; two authors work for Life Extension.
   - ref: pmid-39004102
     targets: [neuroprotektiv, oxidativer-stress, alterung]
     finding:
       de: >-
-        Übersichtsarbeit: In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen vor oxidativem Stress und Entzündung. Eine neuere Mausstudie fand kaum Effekte. Belege beim Menschen fehlen.
+        Übersichtsarbeit: In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen vor oxidativem Stress und Entzündung. Eine neuere Mausstudie fand kaum Effekte. Belege für einen Schutz vor Demenz beim Menschen fehlen.
       en: >-
-        Review: in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effects. Human evidence is missing.
+        Review: in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effects. Evidence for protection against dementia in people is missing.
   - ref: pmid-28416161
     targets: [alterung]
     finding:
@@ -64,47 +98,57 @@ locales:
     summary: >-
       Fisetin ist ein Flavonoid, das in Zell- und einigen Mausstudien gegen seneszente ('Zombie'-)Zellen wirkte. Ergebnisse zur Lebensspanne sind widersprüchlich, ein Nutzen beim Menschen ist nicht belegt.
     evidenceSummary: >-
-      Bei Mäusen sind die Ergebnisse zur Lebensspanne widersprüchlich. Beim Menschen gibt es nur wenige kleine Studien: Eine RCT bei Männern mit Adipositas (44 ausgewertet, 200 mg pro Tag) fand niedrigere Entzündungs- und Insulinwerte. Ein Nutzen für gesundes Altern ist nicht belegt.
+      Bei Mäusen sind die Ergebnisse zur Lebensspanne widersprüchlich. Beim Menschen gibt es nur kleine Studien mit gemischten Ergebnissen: Bei Männern mit Adipositas (44 ausgewertet) waren Entzündungs- und Insulinwerte niedriger als unter Placebo, beim Golfkriegssyndrom besserten sich die Beschwerden nicht. Ein Nutzen für gesundes Altern ist nicht belegt.
     body: |
       ## Was ist Fisetin?
-      
+
       Fisetin ist ein **Flavonoid** (Polyphenol), das natürlich in Erdbeeren, Äpfeln, Zwiebeln und Gurken vorkommt. Erdbeeren enthalten etwa 160 µg Fisetin pro Gramm, also rund 16 mg pro 100 g. Eine Kapsel mit 100 mg entspricht damit etwa 600 g Erdbeeren.
-      
+
       Das Besondere an Fisetin: Es gehört zur aufkommenden Klasse der **Senolytics** – Substanzen, die darauf abzielen, **seneszente Zellen** selektiv zu eliminieren. Seneszente Zellen sind Zellen, die aufgehört haben sich zu teilen, aber nicht absterben. Sie schütten entzündliche Signalmoleküle aus (SASP – Senescence-Associated Secretory Phenotype) und gelten als einer der zentralen Treiber des Alterns.
-      
+
       ## Was sind seneszente Zellen?
-      
+
       Im Laufe des Lebens akkumulieren seneszente Zellen im Körper. Sie entstehen durch DNA-Schäden, Telomerverkürzung oder oxidativen Stress. Normalerweise räumt das Immunsystem sie weg – mit zunehmendem Alter gelingt das immer schlechter.
-      
+
       Senolytics sollen diese Zellen selektiv beseitigen. Bei gentechnisch veränderten Mäusen verlängerte das gezielte Abtöten p16-positiver Zellen die mittlere Lebensspanne um 24 bis 27 % ([Baker et al. 2016](https://doi.org/10.1038/nature16932)). Fisetin wurde dabei nicht eingesetzt.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Zell- und Tierversuche (widersprüchlich)
       - Fisetin war das wirksamste von 10 geprüften Flavonoiden gegen seneszente Zellen. In einer kleinen Gruppe alter Mäuse (8 bis 9 pro Gruppe) verlängerte es die mittlere Lebensspanne (Yousefzadeh et al. 2018, PMID: 30279143)
-      - Mehrzentrische Tierstudie des US-Programms ITP: Fisetin ab dem 20. Lebensmonat, durchgehend oder in Intervallen, veränderte die Lebensspanne weder bei Männchen noch bei Weibchen. Seneszente Zellen nahmen nicht messbar ab (Harrison et al. 2024, PMID: 38041783)
-      - In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen (Maher 2024, PMID: 39004102). Eine neuere Mausstudie fand kaum Effekte ([Fang et al. 2025](https://doi.org/10.1007/s11357-024-01308-8), nur Abstract geprüft)
-      
-      ### Humanstudien (sehr früh)
+      - Mehrzentrische Tierstudie des US-Programms ITP: Fisetin ab dem 20. Lebensmonat, durchgehend oder in Intervallen, veränderte die Lebensspanne weder bei Männchen noch bei Weibchen signifikant. Marker seneszenter Zellen nahmen nicht signifikant ab (Harrison et al. 2024, PMID: 38041783)
+      - In Nagermodellen, darunter Alzheimer-Mäuse, schützte Fisetin Nervenzellen (Maher 2024, PMID: 39004102). Eine neuere Mausstudie fand kaum Effekte ([Fang et al. 2025](https://doi.org/10.1007/s11357-024-01308-8))
+      - Zur körperlichen Leistung alter Mäuse gibt es gegensätzliche Ergebnisse: weniger Gebrechlichkeit und mehr Griffkraft ([Murray et al. 2025](https://doi.org/10.1111/acel.70114)), dagegen keine Verbesserung bei 99 weiblichen Mäusen ([Mazonson et al. 2026](https://doi.org/10.1515/teb-2026-0016), nur Abstract geprüft)
+
+      ### Humanstudien (klein, gemischte Ergebnisse)
+      - **Adipositas:** In einer RCT mit Männern (44 ausgewertet, 200 mg pro Tag) waren IL-6, TNF-α, Insulin und HOMA-IR niedriger als unter Placebo (PMID: 42218768). Das sind Laborwerte, kein spürbarer Nutzen. Alterung wurde nicht untersucht
+      - **Golfkriegssyndrom:** 200 und 800 mg pro Tag besserten die Beschwerden nicht (10 ausgewertet, PMID: 33802381)
+      - **Biologisches Alter:** In einer Pilotstudie ohne Kontrollgruppe sank der Testwert bei 4 von 10 Personen und stieg bei 5 (PMID: 39269340)
+      - **Kniearthrose und Knochen:** Eine Übersicht registrierter Studien fand für Kniearthrose keinen durchgängigen Nutzen und für die Knochengesundheit kein eindeutiges Ergebnis ([Sandoval-Caballero et al. 2026](https://doi.org/10.3390/nu18182999))
+      - **Blutgefäße:** In einer placebokontrollierten Pilotstudie mit 41 älteren Erwachsenen verbesserte sich die Gefäßfunktion ([Darvish et al. 2026](https://doi.org/10.1152/physiol.2026.41.s1.2277288)). Bisher gibt es nur eine Kurzfassung für eine Tagung, Life Extension stellte die Präparate
+      - **Seneszenz-Marker im Blut:** In einem Preprint mit 81 Personen über 55 sanken einige Marker gegenüber dem Ausgangswert ([Gao et al. 2026](https://doi.org/10.20944/preprints202607.1685.v1)). Verglichen wurden zwei Dosierungen, eine Placebogruppe nennt die Kurzfassung nicht
       - Die Mayo Clinic untersucht Fisetin in zwei placebokontrollierten Studien mit je 40 geplanten Teilnehmenden (NCT03675724, NCT03430037). Ergebnisse sind nicht veröffentlicht
-      - Keine publizierten, belastbaren RCTs bei gesunden Menschen zum Zeitpunkt dieser Bewertung
-      - Eine RCT bei Männern mit Adipositas (44 ausgewertet, 200 mg pro Tag) fand niedrigere Entzündungs- und Insulinwerte (PMID: 42218768). Alterung wurde nicht untersucht
-      
+      - Keine publizierten, belastbaren RCTs zu gesundem Altern oder Lebensspanne beim Menschen zum Zeitpunkt dieser Bewertung
+
       > **Fazit:** Fisetin wirkt in Zellversuchen und einigen Mausstudien gegen seneszente Zellen. Eine deutlich größere Lebensspannenstudie an Mäusen fand keinen Effekt. Für Menschen ist ein Nutzen nicht belegt.
-      
+
       ## Ist Fisetin sicher?
-      
-      Langzeitdaten beim Menschen fehlen – daher **unzureichende Datenlage** zur Sicherheit einzustufen. In Tierstudien keine Toxizität bei hohen Dosen. Gelegentliche Einnahme (gepulst, nicht täglich) ist das Protokoll in laufenden Studien. Wechselwirkungen mit Antikoagulantien möglich.
-      
+
+      Langzeitdaten beim Menschen fehlen – daher **unzureichende Datenlage** zur Sicherheit. In den kleinen Studien waren die gemeldeten Nebenwirkungen mild bis moderat, etwa Magen-Darm-Beschwerden. Seltene Nebenwirkungen lassen sich so nicht erkennen.
+
+      Im Reagenzglas hemmt Fisetin die Leberenzyme CYP2C9 ([Si et al. 2009](https://doi.org/10.1124/dmd.108.023416)) und CYP2C8 ([Shrestha et al. 2018](https://doi.org/10.1016/j.dmpk.2017.12.006), beide nur Abstract geprüft). CYP2C9 baut unter anderem Warfarin ab. Ob das beim Menschen eine Rolle spielt, ist nicht untersucht. Wer Gerinnungshemmer nimmt, sollte Fisetin nur nach ärztlicher Rücksprache einnehmen.
+
       ## Einnahmeprotokoll in Studien
-      
-      Aktuelle Forschungsprotokolle nutzen **gepulste Gaben** (z.B. 20 mg/kg an 2 aufeinanderfolgenden Tagen) statt täglicher Einnahme – passend zur Senolytik-Idee, bei der man Zellen beseitigt und dann pausiert. Tägliche Einnahme hat keine belegte zusätzliche Wirkung.
+
+      Studien nutzen sehr unterschiedliche Schemata: **gepulste Gaben** (z.B. 20 mg/kg an 2 aufeinanderfolgenden Tagen) oder 100 bis 800 mg täglich. Kein Schema hat einen belegten Nutzen für gesundes Altern.
+
+      Reines Fisetin wird schlecht aufgenommen. Eine Hydrogel-Form erhöhte die Menge im Blut etwa 27-fach (PMID: 36304817). Ob sie besser wirkt, wurde nicht geprüft.
 
   en:
     summary: >-
       Fisetin is a flavonoid that acted against senescent ('zombie') cells in cell and some mouse studies. Lifespan results conflict, and a benefit in people has not been shown.
     evidenceSummary: >-
-      Lifespan results in mice conflict. Human data are limited to a few small studies: one RCT in men with obesity (44 analysed, 200 mg per day) found lower inflammatory and insulin values. A benefit for healthy ageing has not been shown.
+      Lifespan results in mice conflict. Human studies are small and results are mixed: in men with obesity (44 analysed) inflammatory and insulin values were lower than on placebo, while symptoms of Gulf War illness did not improve. A benefit for healthy ageing has not been shown.
     body: |
       ## What Is Fisetin?
 
@@ -127,36 +171,38 @@ locales:
       - Extended median lifespan in a small group (8 to 9 mice per group)
       - Reduced SASP markers in several tissues
 
-      A much larger study did not confirm the lifespan result. In this multi-centre animal study by the US ITP programme, fisetin from 20 months of age, continuous or intermittent, did not change lifespan in males or females, and senescent cells were not measurably reduced (Harrison et al. 2024, PMID 38041783).
+      A much larger study did not confirm the lifespan result. In this multi-centre animal study by the US ITP programme, fisetin from 20 months of age, continuous or intermittent, did not significantly change lifespan in males or females, and markers of senescent cells were not significantly reduced (Harrison et al. 2024, PMID 38041783).
 
       In a 2017 review (PMID 28416161), Kirkland and Tchkonia call fisetin a promising candidate because of its favourable side-effect profile. This is an opinion, not a trial comparison.
 
-      A review by Maher (2024, PMID 39004102) reports that in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effects ([Fang et al. 2025](https://doi.org/10.1007/s11357-024-01308-8), abstract only). Human evidence is missing.
+      A review by Maher (2024, PMID 39004102) reports that in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recent mouse study found negligible effects ([Fang et al. 2025](https://doi.org/10.1007/s11357-024-01308-8)). Evidence for protection against dementia in people is missing.
 
-      ### Human Studies (Very Early Stage)
+      Results on physical function in old mice conflict: less frailty and better grip strength in one study ([Murray et al. 2025](https://doi.org/10.1111/acel.70114)), no improvement in 99 female mice in another ([Mazonson et al. 2026](https://doi.org/10.1515/teb-2026-0016), abstract only).
 
-      Here the picture changes substantially. As of this review, there are **no published, adequately powered RCTs in healthy adults** demonstrating clinical longevity or anti-aging endpoints for fisetin.
+      ### Human Studies (Small, Mixed Results)
 
-      The Mayo Clinic is testing fisetin in two placebo-controlled trials with 40 planned participants each (NCT03675724, NCT03430037). No results have been published.
+      - **Obesity:** in an RCT in men (44 analysed, 200 mg per day), IL-6, TNF-α, insulin and HOMA-IR were lower than on placebo (PMID 42218768). These are laboratory values, not a noticeable benefit. Ageing was not studied.
+      - **Gulf War illness:** 200 and 800 mg per day did not improve symptoms (10 analysed, PMID 33802381).
+      - **Biological age:** in a pilot study without a control group, the test value fell in 4 of 10 people and rose in 5 (PMID 39269340).
+      - **Knee osteoarthritis and bone:** a review of registered trials found no consistent benefit for knee osteoarthritis and an inconclusive result for bone health ([Sandoval-Caballero et al. 2026](https://doi.org/10.3390/nu18182999)).
+      - **Blood vessels:** in a placebo-controlled pilot trial in 41 older adults, vascular function improved ([Darvish et al. 2026](https://doi.org/10.1152/physiol.2026.41.s1.2277288)). So far there is only a conference abstract; Life Extension provided the products.
+      - **Senescence markers in blood:** in a preprint with 81 people over 55, some markers fell from baseline ([Gao et al. 2026](https://doi.org/10.20944/preprints202607.1685.v1)). It compared two dosing schemes; the abstract mentions no placebo group.
+      - The Mayo Clinic is testing fisetin in two placebo-controlled trials with 40 planned participants each (NCT03675724, NCT03430037). No results have been published.
+      - As of this review, there are **no published, adequately powered RCTs** on healthy ageing or lifespan in people.
 
-      One RCT in men with obesity (PMID 42218768; 44 analysed, 200 mg per day for 12 weeks) found lower inflammatory and insulin values. It did not study ageing or senescent cells.
-
-      The gap between preclinical and human evidence is worth being explicit about: mice used in fisetin studies receive doses of ~100 mg/kg — far higher than typical human supplement doses — and have a fundamentally different lifespan trajectory and senescence kinetics compared to long-lived humans.
+      Mice in the fisetin studies received about 60 to 100 mg/kg per day. Results from short-lived mice cannot simply be transferred to people.
 
       ## Safety Profile
 
-      Fisetin has a long history as a dietary constituent and appears tolerated in short-term human use. Key considerations:
-
       - **Long-term human safety data are absent.** The safety rating here is *insufficient data*, not "unsafe."
-      - Fisetin inhibits certain cytochrome P450 enzymes (CYP3A4, CYP2C9) and may potentiate anticoagulant medications including warfarin and direct oral anticoagulants. Caution is warranted in patients on blood thinners.
-      - Animal studies at very high doses showed no overt toxicity.
-      - Ongoing clinical trials use **pulsed dosing protocols** rather than daily supplementation — consistent with the biology of senolytic action, where the goal is to periodically eliminate an accumulated cohort of senescent cells, then pause.
+      - In the small human studies, reported side effects were mild to moderate, for example digestive complaints. Studies this small cannot detect rare side effects.
+      - In the test tube, fisetin inhibits the liver enzymes CYP2C9 ([Si et al. 2009](https://doi.org/10.1124/dmd.108.023416)) and CYP2C8 ([Shrestha et al. 2018](https://doi.org/10.1016/j.dmpk.2017.12.006), both abstract only). CYP2C9 breaks down warfarin, among other drugs. Whether this matters in people has not been studied. Anyone taking blood thinners should use fisetin only after talking to a doctor.
 
       ## Dosing and Bioavailability
 
-      Typical supplement capsules contain 100–500 mg, often marketed for daily use — a protocol without clinical evidence for healthy ageing. Ongoing research uses pulsed, weight-based dosing (approximately 20 mg/kg on 2 consecutive days, translating to roughly 1,400 mg/day for a 70 kg adult). Daily fisetin supplementation has no demonstrated advantage over pulsed protocols.
+      Studies use very different schemes: **pulsed dosing** (for example 20 mg/kg on 2 consecutive days, about 1,400 mg per day for a 70 kg adult) or 100 to 800 mg daily. No scheme has a proven benefit for healthy ageing.
 
-      Bioavailability is modest. Fisetin is lipophilic and absorption improves when taken with dietary fat. Some commercial formulations use phospholipid complexes (e.g., phytosomal fisetin) to improve absorption, though clinical evidence for enhanced efficacy of these formulations is limited.
+      Plain fisetin is poorly absorbed. A hydrogel form raised the amount in the blood about 27-fold (PMID 36304817). Whether it works better was not tested.
 
       ## EFSA and Regulatory Status
 
@@ -166,29 +212,14 @@ locales:
 
       Fisetin acts against senescent cells in cell experiments and some mouse studies. A much larger mouse lifespan study found no effect. A benefit in people has not been shown.
 
-      Taking fisetin today — particularly using pulsed protocols that mirror clinical trial designs — is an **informed experiment** in the truest sense. The downside risk appears low given the dietary safety history; the potential upside, if the senolytic mechanism translates to humans, could be meaningful. But the uncertainty is real, and anyone supplementing fisetin should understand the substantial gap between mouse lifespan data and human clinical outcomes.
+      Anyone supplementing fisetin should know that neither a benefit for healthy ageing nor long-term safety has been established.
 
 relations:
-  - relation: wird_eingesetzt_fuer
-    target: kognition
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: alterung
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: oxidativer-stress
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: neuroprotektiv
-    direction: outgoing
-    confidence: 0.7
   - relation: wirkt_ueber
     target: senolytisch
     direction: outgoing
     confidence: 0.7
+    source: "pmid:30279143"
   - relation: kontraindiziert_bei
     target: kontra-blutgerinnungsstoerung
     direction: outgoing
@@ -222,3 +253,28 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:42218768"
+  - relation: basiert_auf_studie
+    target: studie-33802381
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:33802381"
+  - relation: basiert_auf_studie
+    target: studie-39269340
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:39269340"
+  - relation: basiert_auf_studie
+    target: studie-29541713
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:29541713"
+  - relation: basiert_auf_studie
+    target: studie-31434498
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31434498"
+  - relation: basiert_auf_studie
+    target: studie-36304817
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:36304817"
