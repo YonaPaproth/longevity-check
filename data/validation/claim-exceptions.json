@@ -145,6 +145,24 @@
       "reason": "Reports the population and result of one trial; the next sentence states the limits.",
       "approvedBy": "Yona Paproth",
       "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/kupfer.mdx",
+      "rule": "unapproved-effect",
+      "match": "schützt",
+      "sentence": "Auch ein festes Verhältnis von Zink zu Kupfer, das zuverlässig schützt, haben wir nicht gefunden.",
+      "reason": "States that no protective zinc to copper ratio was found. A negated statement the rule does not recognise.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/products/jarrow-zinc-balance.mdx",
+      "rule": "unapproved-effect",
+      "match": "schützt",
+      "sentence": "Kein Beleg, dass 1 mg Kupfer bei hoher Zinkzufuhr vor einem Mangel schützt",
+      "reason": "States that there is no evidence of protection. A negated statement the rule does not recognise.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     }
   ]
 }

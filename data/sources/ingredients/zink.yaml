@@ -170,6 +170,12 @@ relations:
     target: calcium
     direction: incoming
     confidence: 0.7
+  - relation: hat_interaktion_mit
+    target: kupfer
+    direction: incoming
+    confidence: 0.9
+    source: "pmid:37070154"
+    note: "Langfristig hohe Zinkzufuhr kann einen Kupfermangel auslösen"
   - relation: wird_eingesetzt_fuer
     target: immunsystem
     direction: outgoing
