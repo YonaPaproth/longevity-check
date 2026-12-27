@@ -17,9 +17,18 @@
     },
     {
       "relation": "kontraindiziert_bei",
+      "target": "kontra-phenelzin",
+      "direction": "outgoing",
+      "confidence": 0.7,
+      "source": "https://labeling.pfizer.com/showlabeling.aspx?id=638",
+      "note": "Formelle Gegenanzeige laut US-Fachinformation von Phenelzin (Nardil), Abschnitt Contraindications; für andere MAO-Hemmer hier nicht belegt"
+    },
+    {
+      "relation": "hat_interaktion_mit",
       "target": "kontra-mao-hemmer",
       "direction": "outgoing",
       "confidence": 0.7,
+      "note": "Vorsorgliche Warnung: nicht mit MAO-Hemmern kombinieren. Eine formelle Gegenanzeige ist hier nur für Phenelzin belegt",
       "source": "expert-review"
     },
     {

@@ -149,7 +149,7 @@ locales:
       
       ## Wechselwirkungen
       
-      - **MAO-Hemmer (MAOIs):** L-Tyrosin sollte nicht zusammen mit MAO-Inhibitoren eingenommen werden. Die US-Fachinformation des MAO-Hemmers Phenelzin (Nardil) nennt L-Tyrosin ausdrücklich unter den Gegenanzeigen, weil die Kombination hypertensive Krisen auslösen kann.
+      - **MAO-Hemmer (MAOIs):** L-Tyrosin sollte nicht zusammen mit MAO-Inhibitoren eingenommen werden. Die US-Fachinformation des MAO-Hemmers Phenelzin (Nardil) nennt L-Tyrosin ausdrücklich unter den Gegenanzeigen, weil die Kombination hypertensive Krisen auslösen kann. Diese formelle Gegenanzeige gilt für Phenelzin. Für die übrigen MAO-Hemmer ist unsere Warnung eine Vorsichtsmaßnahme; eine Gegenanzeige für die ganze Wirkstoffklasse haben wir nicht belegt.
       - **L-DOPA-Medikamente (Parkinson-Therapie):** Mögliche Wechselwirkung auf Transportebene; Rücksprache mit Arzt erforderlich.
       - **Schilddrüsenhormone:** Da Tyrosin auch Schilddrüsenhormone beeinflusst, sollten Personen mit Schilddrüsenerkrankungen oder -medikation (Thyroxin) vor der Einnahme Rücksprache halten.
       - **Andere Aminosäuren:** L-Tyrosin und L-Phenylalanin konkurrieren um denselben Transporter.
@@ -166,7 +166,7 @@ locales:
       
       Nicht empfohlen oder Arzt-Rücksprache erforderlich bei:
       - Phenylketonurie (PKU): Phenylalanin-Stoffwechselstörung (hier ist Tyrosin-Zufuhr essentiell, aber medizinisch begleitet)
-      - Einnahme von MAO-Hemmern (Kontraindikation)
+      - Einnahme von MAO-Hemmern: nicht kombinieren (bei Phenelzin ausdrückliche Gegenanzeige, bei anderen MAO-Hemmern vorsorglich)
       - Schilddrüsenerkrankungen
       - Psychiatrischen Erkrankungen wie bipolare Störung (dopaminerg)
       
@@ -239,7 +239,7 @@ locales:
 
       ## Drug Interactions
 
-      - **MAO Inhibitors (MAOIs):** L-Tyrosin should not be combined with MAOIs. The US label of the MAO inhibitor phenelzine (Nardil) explicitly lists L-Tyrosin among its contraindications because the combination may cause hypertensive crises.
+      - **MAO Inhibitors (MAOIs):** L-Tyrosin should not be combined with MAOIs. The US label of the MAO inhibitor phenelzine (Nardil) explicitly lists L-Tyrosin among its contraindications because the combination may cause hypertensive crises. This formal contraindication applies to phenelzine. For other MAO inhibitors our warning is a precaution; we have not documented a contraindication for the whole drug class.
       - **L-DOPA medications (Parkinson's therapy):** Potential transporter-level interaction; medical consultation required
       - **Thyroid hormones:** Since Tyrosin influences thyroid hormone synthesis, individuals with thyroid disease or taking levothyroxine should consult their doctor before supplementing
       - **Other amino acids:** L-Tyrosin and L-Phenylalanine compete for the same transporter.
@@ -256,7 +256,7 @@ locales:
 
       Medical consultation or avoidance recommended for:
       - **Phenylketonuria (PKU):** Although Tyrosin is essential in PKU, supplementation requires medical supervision
-      - **MAO inhibitor use:** Contraindicated due to hypertension risk
+      - **MAO inhibitor use:** Do not combine (explicit contraindication for phenelzine, precaution for other MAO inhibitors)
       - **Thyroid disorders:** Risk of altering thyroid function
       - **Psychiatric conditions** like bipolar disorder (dopamine-sensitive)
 
@@ -280,9 +280,16 @@ relations:
     direction: outgoing
     confidence: 0.7
   - relation: kontraindiziert_bei
+    target: kontra-phenelzin
+    direction: outgoing
+    confidence: 0.7
+    source: "https://labeling.pfizer.com/showlabeling.aspx?id=638"
+    note: "Formelle Gegenanzeige laut US-Fachinformation von Phenelzin (Nardil), Abschnitt Contraindications; für andere MAO-Hemmer hier nicht belegt"
+  - relation: hat_interaktion_mit
     target: kontra-mao-hemmer
     direction: outgoing
     confidence: 0.7
+    note: "Vorsorgliche Warnung: nicht mit MAO-Hemmern kombinieren. Eine formelle Gegenanzeige ist hier nur für Phenelzin belegt"
   - relation: kontraindiziert_bei
     target: kontra-schilddruesenerkrankung
     direction: outgoing
