@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1467,
-    "high": 634,
-    "medium": 833
+    "total": 1456,
+    "high": 627,
+    "medium": 829
   },
   "entries": [
     {
@@ -729,14 +729,6 @@
       "excerpt": "finding: \"Kohortenstudie (n=236 CHF-Patienten): Niedriger CoQ10-Spiegel war ein unabhängiger Prädiktor für erhöhte Mortalität bei chronischer Herzinsuffizienz. Verstärkt klinische…"
     },
     {
-      "fingerprint": "0c1e05e3043dbb0c",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "anti-aging",
-      "excerpt": "This is not a mysterious \"anti-aging signal.\" It's a real, specific biochemical pathway—one that declines with aging precisely because PINK1 and Parkin signaling weakens. If uroli…"
-    },
-    {
       "fingerprint": "0c7e7c84f1575053",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -1377,14 +1369,6 @@
       "excerpt": "- **Oxidativer Stress**: Freies (nicht transferrin-gebundenes) Eisen katalysiert die Bildung reaktiver Sauerstoffspezies (Fenton-Reaktion) — oxidative Schäden an DNA, Lipiden und …"
     },
     {
-      "fingerprint": "1903055646b3fd96",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/spermidine.mdx",
-      "match": "wirkt",
-      "excerpt": "**Weizenkeimextrakt vs. synthetisches Spermidin:** Alle bisherigen Humanstudien verwendeten Weizenkeimextrakt (enthält Spermidin plus weitere Polyamine und Nährstoffe). Ob synthet…"
-    },
-    {
       "fingerprint": "192e691b80811a6c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1905,14 +1889,6 @@
       "excerpt": "## Ist Ergothionein sicher?"
     },
     {
-      "fingerprint": "2574bc40d42074ba",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity-Effekte bei ausreichend versorgten Personen"
-    },
-    {
       "fingerprint": "2580684464636411",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2263,14 +2239,6 @@
       "file": "src/content/ingredients/l-theanin.mdx",
       "match": "Schlaf",
       "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung und synergistische Effekte mit K…"
-    },
-    {
-      "fingerprint": "2c18388ed3122475",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tyrosin.mdx",
-      "match": "Stimmung",
-      "excerpt": "finding: \"RCT mit 21 Kadetten in einem militärischen Gefechtslehrgang: Zehn erhielten fünf Tage lang ein proteinreiches Getränk mit 2 g L-Tyrosin täglich, elf ein kalorisch gleich…"
     },
     {
       "fingerprint": "2c2d41f01b363bd1",
@@ -3905,14 +3873,6 @@
       "excerpt": "Chromium is **mechanistically reasonable but clinically underwhelming**. In the supplement industry, it is consistently overhyped as a glucose control or weight loss solution. The…"
     },
     {
-      "fingerprint": "4f92919d2a8253c3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/research-review/2026-12-19.mdx",
-      "match": "Stress",
-      "excerpt": "- Gesamtcholesterin (SMD −0,34; −0,61 bis −0,06) und LDL-Cholesterin (SMD −0,33; −0,61 bis −0,04) niedriger. Keine signifikanten Effekte auf Körpergewicht, BMI, HDL, Triglyceride,…"
-    },
-    {
       "fingerprint": "5043a61a8c10faa8",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4041,14 +4001,6 @@
       "excerpt": "finding: \"Review: Gut-brain axis is bidirectional. Gut bacteria produce serotonin precursors (approximately 90% of body serotonin is produced in the gut), modulate the stress axis…"
     },
     {
-      "fingerprint": "53cbba17ff154785",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "longevity",
-      "excerpt": "**Best suited for**: Older adults (55+) interested in experimental mitochondrial health strategies and willing to wait for clearer evidence. Those already training hard and eating…"
-    },
-    {
       "fingerprint": "53d4a1d6d9b1d251",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4119,14 +4071,6 @@
       "file": "src/content/en/products/jarrow-phosphatidylserine-100.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Phosphatidylserine can support memory, stress response, and attention.\""
-    },
-    {
-      "fingerprint": "55d9a024293271b4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "anti-aging",
-      "excerpt": "- **Mitophagy induction in humans**: First demonstrated in 2019 via muscle biopsy (Andreux et al.). This is significant—most \"anti-aging\" compounds show effects only in cell cultu…"
     },
     {
       "fingerprint": "55ec95c57bfd0c57",
@@ -5681,14 +5625,6 @@
       "excerpt": "- Anti-aging effects from GSH supplements in humans."
     },
     {
-      "fingerprint": "792c6a7418544b19",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/pages/produkte/[slug].astro",
-      "match": "sicher",
-      "excerpt": "Nicht sicher in DE verfügbar"
-    },
-    {
       "fingerprint": "79542a43c0015436",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5697,28 +5633,12 @@
       "excerpt": "explanation: \"Eisen ist bei diagnostiziertem Mangel oder erhöhtem Bedarf gut belegt. Ohne Mangel ist es aber kein Daily-Supplement, sondern eine gezielte Intervention.\""
     },
     {
-      "fingerprint": "795db62c06ffab12",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/rhodiola.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity-Endpunkte beim Menschen"
-    },
-    {
       "fingerprint": "79b0279c05307191",
       "severity": "high",
       "rule": "unapproved-effect",
       "file": "src/content/en/ingredients/vitamin-e.mdx",
       "match": "Longevity",
       "excerpt": "evidenceSummary: \"Essential antioxidant function and EFSA-approved claims are well-documented. High-dose supplementation (400+ IU) showed increased prostate cancer risk in SELECT …"
-    },
-    {
-      "fingerprint": "79ca96e32273a119",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/urolithin-a.mdx",
-      "match": "longevity",
-      "excerpt": "Declining mitophagy is linked to muscle wasting, neurological degeneration, metabolic dysfunction, and accelerated aging across tissues. Urolithin A is being investigated as a pot…"
     },
     {
       "fingerprint": "7a2b67158c48ccba",
@@ -5839,14 +5759,6 @@
       "file": "src/content/ingredients/folsaeure.mdx",
       "match": "sicher",
       "excerpt": "Bei 200–400 µg/Tag: **wahrscheinlich sicher** für alle. Obere tolerierbare Zufuhrmenge (EFSA): 1.000 µg/Tag synthetische Folsäure (keine Obergrenze für natürliches Folat). Hauptri…"
-    },
-    {
-      "fingerprint": "7cdb404d01ee1d46",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/urolithin-a.mdx",
-      "match": "sicher",
-      "excerpt": "Beide RCTs berichten keine ernsthaften Nebenwirkungen. Als **wahrscheinlich sicher** einzustufen bei 500–1.000 mg/Tag. Synthethisches Urolithin A (Marke Mitopure) hat in der EU No…"
     },
     {
       "fingerprint": "7d070b64f1584ae9",
@@ -9697,14 +9609,6 @@
       "excerpt": "Journal: *Diabetes Res Clin Pract*"
     },
     {
-      "fingerprint": "d014ec570843825d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/5-htp.mdx",
-      "match": "sicher",
-      "excerpt": "finding: \"Systematische Übersichtsarbeit mit Meta-Analyse (13 Studien im Review, 7 in der Meta-Analyse): Bei depressiven Patienten lag die gepoolte Remissionsrate bei 0,65 (95%-KI…"
-    },
-    {
       "fingerprint": "d01be91254044667",
       "severity": "high",
       "rule": "disease-treatment",
@@ -11415,6 +11319,14 @@
       "file": "src/pages/en/ingredients/index.astro",
       "match": "Stress",
       "excerpt": "'oxidativer-stress': 'Oxidative Stress',"
+    },
+    {
+      "fingerprint": "f7f41974df6bee32",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/urolithin-a.mdx",
+      "match": "sicher",
+      "excerpt": "Wir stufen Urolithin A bei 500 bis 1.000 mg pro Tag über bis zu 4 Monate als **wahrscheinlich sicher** ein. In der Studie mit älteren Erwachsenen gab es keine schwerwiegenden uner…"
     },
     {
       "fingerprint": "f80eda7c9be1d635",

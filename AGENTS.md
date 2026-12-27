@@ -143,6 +143,25 @@ There is no bilingual claim detection; English rules and fixtures are
 reserved for a separate issue. The audit states this in every output,
 and a test documents the gap.
 
+**Negative and null results in the claims audit.** Never reword an accurate
+negative or null result just to pass the audit. `scripts/lib/claim-negation.mjs`
+exempts clearly negated German wording within the same clause ("Die Stimmung
+änderte sich nicht", "nicht signifikant verbessert") and one-sentence list items
+under a "Nicht belegt" / "Not Proven" heading. Partial negation ("nicht nur",
+"nicht bei allen") and mixed clauses stay findings. Exempted lines are counted in
+the output and listed with `--json`. If a true negative is still flagged, extend
+that file and add a positive and an adversarial case to
+`test-validators/claim-negation.test.mjs`.
+
+**Reviewed exceptions in the claims audit.** Accurate sentences that are neither
+claims nor negations (a trial population, a referral to a doctor) go into
+`data/validation/claim-exceptions.json`, not into a new pattern or the baseline.
+An entry covers one exact sentence for one rule, word and file; editing the
+sentence voids it. Copy `file`, `rule`, `match` and `sentence` from the audit's
+`--json` output and add a `reason`. Agents propose entries with `approvedBy` and
+`approvedAt` set to `null`; these change nothing. Only a named person approves,
+and an agent records that approval only on that person's explicit instruction.
+
 **Drift check runs in isolation.** `pnpm validate:drift` copies Git-known
 files (including uncommitted and untracked, excluding ignored files) into
 a temporary directory and runs generators only there. The working tree
