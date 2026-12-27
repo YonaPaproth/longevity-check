@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 142,
+  "count": 141,
   "relations": [
     {
       "subject": "5-htp",
@@ -751,12 +751,6 @@
     },
     {
       "subject": "tmg",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "urolithin-a",
       "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"

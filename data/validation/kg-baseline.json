@@ -3,7 +3,7 @@
   "tool": "validate-kg",
   "note": "Known KG findings accepted as a regression baseline. Do not edit by hand: regenerate with `pnpm validate:kg:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "errors": 144,
+    "errors": 141,
     "warnings": 67
   },
   "entries": [
@@ -246,14 +246,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-19628196.json\" references source entity \"studie-19628196\" which has no entity file",
       "file": "data/relations/by-entity/studie-19628196.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-19640941.json|Relation file \"data/relations/by-entity/studie-19640941.json\" references source entity \"studie-19640941\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-19640941.json\" references source entity \"studie-19640941\" which has no entity file",
-      "file": "data/relations/by-entity/studie-19640941.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-19861941.json|Relation file \"data/relations/by-entity/studie-19861941.json\" references source entity \"studie-19861941\" which has no entity file",
@@ -872,14 +864,6 @@
       "file": "data/relations/by-entity/studie-32245095.json"
     },
     {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-32694659.json|Relation file \"data/relations/by-entity/studie-32694659.json\" references source entity \"studie-32694659\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-32694659.json\" references source entity \"studie-32694659\" which has no entity file",
-      "file": "data/relations/by-entity/studie-32694659.json"
-    },
-    {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-32731006.json|Relation file \"data/relations/by-entity/studie-32731006.json\" references source entity \"studie-32731006\" which has no entity file",
       "severity": "error",
       "code": "MISSING_RELATION_SOURCE",
@@ -902,14 +886,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-35150542.json\" references source entity \"studie-35150542\" which has no entity file",
       "file": "data/relations/by-entity/studie-35150542.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-35468083.json|Relation file \"data/relations/by-entity/studie-35468083.json\" references source entity \"studie-35468083\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-35468083.json\" references source entity \"studie-35468083\" which has no entity file",
-      "file": "data/relations/by-entity/studie-35468083.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-35975308.json|Relation file \"data/relations/by-entity/studie-35975308.json\" references source entity \"studie-35975308\" which has no entity file",

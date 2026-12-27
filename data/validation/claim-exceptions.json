@@ -1,0 +1,24 @@
+{
+  "tool": "audit-health-claims",
+  "note": "Exact sentences a human has approved as accurate and not a health claim. Each entry: file, rule, match, sentence, reason, approvedBy, approvedAt (YYYY-MM-DD). Agents may propose entries with approvedBy and approvedAt null; only a named person may approve. See AGENTS.md.",
+  "exceptions": [
+    {
+      "file": "src/content/ingredients/fisetin.mdx",
+      "rule": "drug-comparison",
+      "match": "ersetzt",
+      "sentence": "Eine zweite Veröffentlichung derselben Studie (PMID 41683255) wertet alle 60 aus und ersetzt fehlende Werte durch Mittelwerte.",
+      "reason": "Describes how a paper filled in missing values, not a medicine being replaced.",
+      "approvedBy": null,
+      "approvedAt": null
+    },
+    {
+      "file": "src/content/ingredients/fisetin.mdx",
+      "rule": "disease-treatment",
+      "match": "Behandlung",
+      "sentence": "Bei später Behandlung (3 bis 5 Stunden, 62 Personen) war der Schlaganfall-Score mit Fisetin besser als mit Placebo.",
+      "reason": "Reports the result of one stratum in a hospital trial (PMID 31434498); the next sentence limits it.",
+      "approvedBy": null,
+      "approvedAt": null
+    }
+  ]
+}
