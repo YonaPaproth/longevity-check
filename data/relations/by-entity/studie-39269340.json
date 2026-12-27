@@ -1,0 +1,20 @@
+{
+  "entity": "studie-39269340",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "alterung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:39269340",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "fisetin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:39269340"
+    }
+  ]
+}
