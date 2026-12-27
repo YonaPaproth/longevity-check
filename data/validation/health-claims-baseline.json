@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1452,
-    "high": 623,
-    "medium": 829
+    "total": 1438,
+    "high": 613,
+    "medium": 825
   },
   "entries": [
     {
@@ -487,14 +487,6 @@
       "file": "src/content/ingredients/vitamin-b6.mdx",
       "match": "Fokus",
       "excerpt": "- Mehr Fokus, Stimmung oder Energie bei ausreichend versorgten Erwachsenen"
-    },
-    {
-      "fingerprint": "089a3e398f0a8c7d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/pure-therapeutics-methyl-multi.mdx",
-      "match": "ideal",
-      "excerpt": "verdictNote: \"Well-designed multi with methylated B vitamins — ideal for MTHFR variants and anyone who prefers active forms.\""
     },
     {
       "fingerprint": "08ae0bac5825c071",
@@ -2537,14 +2529,6 @@
       "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
     },
     {
-      "fingerprint": "32e7440770f3a1a4",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "Behandlung",
-      "excerpt": "- B12-Mangel verursacht schwere, bei früher Behandlung reversible Erkrankungen (klare kausale Evidenz)"
-    },
-    {
       "fingerprint": "32f856341e195a55",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3343,14 +3327,6 @@
       "file": "src/content/ingredients/spermidine.mdx",
       "match": "gut belegt",
       "excerpt": "Entscheidend: In Modellorganismen (C. elegans, Drosophila, Mäuse) ist der Autophagie-Induktionsmechanismus gut belegt. **Autophagie-Hemmung hebt den Lebensspannen-Effekt vollständ…"
-    },
-    {
-      "fingerprint": "459751835b4eae39",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "finding: \"RCT (n=8.179): Hochdosiertes EPA 4 g/Tag reduzierte schwere kardiovaskuläre Ereignisse um 25% vs. Placebo bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie.\""
     },
     {
       "fingerprint": "4632fbffdda2290f",
@@ -4721,14 +4697,6 @@
       "excerpt": "<BaseLayout title=\"Produktvergleich\" description=\"Longevity-Supplements im Vergleich: NMN, Ashwagandha, Omega-3, Magnesium & mehr – redaktionell bewertet nach Preis, Qualität und …"
     },
     {
-      "fingerprint": "64c8370d38125596",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/vitamin-b12.mdx",
-      "match": "Longevity",
-      "excerpt": "- Longevity effects in adequately nourished individuals"
-    },
-    {
       "fingerprint": "64edf7cb9234c01e",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5961,14 +5929,6 @@
       "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
     },
     {
-      "fingerprint": "816438bc2f405eb3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / lifespan extension in healthy people:** Not directly established. Anti-inflammatory effects are well documented, but whether they translate into reduced mortality is…"
-    },
-    {
       "fingerprint": "81827c018832956c",
       "severity": "high",
       "rule": "disease-treatment",
@@ -6295,14 +6255,6 @@
       "file": "src/content/products/thorne-red-yeast-rice-cholesterol.mdx",
       "match": "Therapie",
       "excerpt": "- Nicht ohne ärztliche Begleitung einnehmen, besonders bei bestehender Statin-Therapie"
-    },
-    {
-      "fingerprint": "8a132ad9399faf9f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "erhöht",
-      "excerpt": "Ein aktuelles RCT (Loukil 2026, n=72) zeigt, dass Krilöl EPA- und DHA-Plasmaspiegel ca. **1,5-fach stärker erhöht** als Fischöl bei gleicher Omega-3-Dosis – bedingt durch die bess…"
     },
     {
       "fingerprint": "8a200442e30cda3c",
@@ -6647,14 +6599,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "Stress",
       "excerpt": "**Zu früh.** L-Theanin ist wissenschaftlich interessant, aber keine klar abgesicherte Lösung gegen Stress. Zulässig und sauber ist nur eine vorsichtige Einordnung der begrenzten S…"
-    },
-    {
-      "fingerprint": "9106b2c89bb1aa37",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "**Kardiovaskulärer Nutzen bei Hochrisikopatienten:** Die REDUCE-IT-Studie (Bhatt 2019, n=8.179) zeigte bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie: Hochdosiertes …"
     },
     {
       "fingerprint": "91388dfc05a1f8df",
@@ -7241,14 +7185,6 @@
       "excerpt": "Das stärkste Evidenzgebiet. Die RCT von Chandrasekhar et al. (n=64, 60 Tage): Serum-Cortisol –27,9%, PSS-Score signifikant verbessert. Andere KSM-66-Studien zeigen konsistent –14–…"
     },
     {
-      "fingerprint": "9e616aea1267d1d3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "verbessert",
-      "excerpt": "- Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht"
-    },
-    {
       "fingerprint": "9e82e719e80dd805",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7447,14 +7383,6 @@
       "file": "src/content/products/biogena-ubiquinol-50.mdx",
       "match": "schützt",
       "excerpt": "- Softgel schützt das oxidationsempfindliche Ubiquinol"
-    },
-    {
-      "fingerprint": "a21f1da74aba0032",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / Lebensverlängerung beim gesunden Menschen:** Nicht direkt belegt. Entzündungshemmende Effekte sind gut dokumentiert, aber ob sie sich in reduzierter Mortalität niede…"
     },
     {
       "fingerprint": "a22ea9f9f668550d",
@@ -7761,14 +7689,6 @@
       "excerpt": "- **Anti-aging in normal-weight individuals without metabolic disease**: No RCT evidence"
     },
     {
-      "fingerprint": "a7f2f0c42aa6c5be",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "wirkt",
-      "excerpt": "finding: \"Netzwerk-Meta-Analyse: Vergleich von Nutraceuticals auf Endothelfunktion (FMD) bei CVD/Hypertonie. Omega-3 verbesserte FMD signifikant (MD: 1,83), lag aber deutlich hint…"
-    },
-    {
       "fingerprint": "a80b8f0eed6e3260",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7855,14 +7775,6 @@
       "file": "src/content/en/products/pure-encapsulations-zinc-30.mdx",
       "match": "ideal",
       "excerpt": "- Hypoallergenic formula, ideal for allergy-prone individuals"
-    },
-    {
-      "fingerprint": "ab7155676abb5f53",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sports-research-omega-3-fish-oil-1250.mdx",
-      "match": "Konzentration",
-      "excerpt": "explanation: \"Omega-3 hat exzellente Evidenz für Herz-Kreislauf, Entzündung und Kognition. Hohe EPA/DHA-Konzentration.\""
     },
     {
       "fingerprint": "aba4dddcd456306d",
@@ -8383,14 +8295,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "stress",
       "excerpt": "- label: \"Human study on L-theanine, stress and cognitive function\""
-    },
-    {
-      "fingerprint": "b74d9acdeba18002",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/pure-therapeutics-methyl-multi.mdx",
-      "match": "ideal",
-      "excerpt": "verdictNote: \"Durchdachtes Multi mit methylierten B-Vitaminen — ideal für MTHFR-Betroffene und alle, die aktive Formen bevorzugen.\""
     },
     {
       "fingerprint": "b772d4abcf61932e",
@@ -9295,14 +9199,6 @@
       "file": "src/content/en/products/do-not-age-nmn-500.mdx",
       "match": "longevity",
       "excerpt": "summary: \"British NMN brand with high visibility in the longevity community. Lab tests available, but no independent certification.\""
-    },
-    {
-      "fingerprint": "c9a2da12e0fb627e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "gut belegt",
-      "excerpt": "- Die Metformin-Assoziation ist gut belegt, aber ob B12-Supplementierung bei diesen Patienten klinisch relevante Outcomes verbessert (nicht nur Spiegel), ist weniger gut untersucht"
     },
     {
       "fingerprint": "c9d1d1a439494ad1",
@@ -11559,14 +11455,6 @@
       "file": "src/content/ingredients/ginseng.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Ginseng ist einer der alten Klassiker für Energie und Stress. Die Evidenz ist nicht leer, aber heterogen und stark abhängig vom Extrakt.\""
-    },
-    {
-      "fingerprint": "fce8ff4da1840e9a",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/vitamin-b12.mdx",
-      "match": "sicher",
-      "excerpt": "Vitamin B12 ist **sicher** – keine bekannte Toxizität bei hohen oralen Dosen. Überschuss wird renal ausgeschieden. Keine relevanten Wechselwirkungen."
     },
     {
       "fingerprint": "fde928c84c742b2e",
