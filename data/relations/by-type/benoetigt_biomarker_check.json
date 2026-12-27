@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 137,
+  "count": 135,
   "relations": [
     {
       "subject": "5-htp",
@@ -158,18 +158,6 @@
     },
     {
       "subject": "calcium",
-      "target": "leberwerte",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
-      "target": "homocystein",
-      "confidence": 0.6,
-      "source": "expert-review"
-    },
-    {
-      "subject": "cholin",
       "target": "leberwerte",
       "confidence": 0.6,
       "source": "expert-review"

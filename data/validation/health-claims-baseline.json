@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1454,
-    "high": 625,
-    "medium": 829
+    "total": 1440,
+    "high": 614,
+    "medium": 826
   },
   "entries": [
     {
@@ -2617,14 +2617,6 @@
       "excerpt": "evidenceSummary: \"RCTs zeigen moderate Reduktion von CRP, IL-6 und TNF-α sowie Effekte auf Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Long…"
     },
     {
-      "fingerprint": "34eebb68f28388f0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "- Specific longevity or cognitive enhancement claims beyond deficiency correction"
-    },
-    {
       "fingerprint": "34ffa9ff06f24ece",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3345,14 +3337,6 @@
       "excerpt": "Entscheidend: In Modellorganismen (C. elegans, Drosophila, Mäuse) ist der Autophagie-Induktionsmechanismus gut belegt. **Autophagie-Hemmung hebt den Lebensspannen-Effekt vollständ…"
     },
     {
-      "fingerprint": "459751835b4eae39",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "finding: \"RCT (n=8.179): Hochdosiertes EPA 4 g/Tag reduzierte schwere kardiovaskuläre Ereignisse um 25% vs. Placebo bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie.\""
-    },
-    {
       "fingerprint": "4632fbffdda2290f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3479,14 +3463,6 @@
       "file": "src/content/ingredients/glycin.mdx",
       "match": "Schlaf",
       "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
-      "fingerprint": "4807e05e9fe838e0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "wirksam",
-      "excerpt": "Nicht alle Cholin-Supplements sind gleich wirksam:"
     },
     {
       "fingerprint": "4821beb628dd0750",
@@ -3695,14 +3671,6 @@
       "file": "src/content/ingredients/resveratrol.mdx",
       "match": "Anti-Aging",
       "excerpt": "- **Anti-Aging bei Normgewichtigen ohne metabolisches Syndrom**: Kein RCT-Beleg"
-    },
-    {
-      "fingerprint": "4bfdbb9531086cf0",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "Copper supplementation for otherwise healthy individuals with adequate dietary intake offers no evidence-based longevity benefit and carries unnecessary risk of disrupting mineral…"
     },
     {
       "fingerprint": "4c053b6bbe7e1ac4",
@@ -4031,14 +3999,6 @@
       "file": "src/content/claims/safran-preis-gesundheit.mdx",
       "match": "Stress",
       "excerpt": "Die stärksten Human-Daten liegen bei **depressiven Symptomen** und teils bei **Stress, Angst oder PMS**. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen Vorteile geg…"
-    },
-    {
-      "fingerprint": "5524b68b576d4aae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/cholin.mdx",
-      "match": "gut belegt",
-      "excerpt": "**Lebergesundheit:** Cholinmangel induziert Leberzellschäden und Fettleber beim Menschen — das ist mechanistisch gut belegt und klinisch reproduzierbar. Supplementierung reversibl…"
     },
     {
       "fingerprint": "554c5ef701afd837",
@@ -5913,14 +5873,6 @@
       "excerpt": "efsa_notes: \"Für Mangan sind in der EU Claims zu Energiestoffwechsel, Bindegewebe, Knochen und Schutz vor oxidativem Stress zugelassen. Diese Claims rechtfertigen keine beliebig h…"
     },
     {
-      "fingerprint": "7fbfe3199c40532d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "stress",
-      "excerpt": "- Contribution to the protection of cells from oxidative stress"
-    },
-    {
       "fingerprint": "7fd9bd03c75a9650",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5975,14 +5927,6 @@
       "file": "src/content/ingredients/l-reuteri-6475.mdx",
       "match": "Diabetes",
       "excerpt": "finding: \"Tiermodell: L. reuteri 6475 verhinderte diabetischen Knochenverlust bei Typ-1-Diabetes-Mäusen über Wnt10b-Signalweg.\""
-    },
-    {
-      "fingerprint": "816438bc2f405eb3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / lifespan extension in healthy people:** Not directly established. Anti-inflammatory effects are well documented, but whether they translate into reduced mortality is…"
     },
     {
       "fingerprint": "81827c018832956c",
@@ -6311,14 +6255,6 @@
       "file": "src/content/products/thorne-red-yeast-rice-cholesterol.mdx",
       "match": "Therapie",
       "excerpt": "- Nicht ohne ärztliche Begleitung einnehmen, besonders bei bestehender Statin-Therapie"
-    },
-    {
-      "fingerprint": "8a132ad9399faf9f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "erhöht",
-      "excerpt": "Ein aktuelles RCT (Loukil 2026, n=72) zeigt, dass Krilöl EPA- und DHA-Plasmaspiegel ca. **1,5-fach stärker erhöht** als Fischöl bei gleicher Omega-3-Dosis – bedingt durch die bess…"
     },
     {
       "fingerprint": "8a200442e30cda3c",
@@ -6663,14 +6599,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "Stress",
       "excerpt": "**Zu früh.** L-Theanin ist wissenschaftlich interessant, aber keine klar abgesicherte Lösung gegen Stress. Zulässig und sauber ist nur eine vorsichtige Einordnung der begrenzten S…"
-    },
-    {
-      "fingerprint": "9106b2c89bb1aa37",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Therapie",
-      "excerpt": "**Kardiovaskulärer Nutzen bei Hochrisikopatienten:** Die REDUCE-IT-Studie (Bhatt 2019, n=8.179) zeigte bei Patienten mit erhöhten Triglyzeriden und Statin-Therapie: Hochdosiertes …"
     },
     {
       "fingerprint": "91388dfc05a1f8df",
@@ -7465,14 +7393,6 @@
       "excerpt": "- Softgel schützt das oxidationsempfindliche Ubiquinol"
     },
     {
-      "fingerprint": "a21f1da74aba0032",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "Longevity",
-      "excerpt": "**Longevity / Lebensverlängerung beim gesunden Menschen:** Nicht direkt belegt. Entzündungshemmende Effekte sind gut dokumentiert, aber ob sie sich in reduzierter Mortalität niede…"
-    },
-    {
       "fingerprint": "a22ea9f9f668550d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -7777,14 +7697,6 @@
       "excerpt": "- **Anti-aging in normal-weight individuals without metabolic disease**: No RCT evidence"
     },
     {
-      "fingerprint": "a7f2f0c42aa6c5be",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/omega-3.mdx",
-      "match": "wirkt",
-      "excerpt": "finding: \"Netzwerk-Meta-Analyse: Vergleich von Nutraceuticals auf Endothelfunktion (FMD) bei CVD/Hypertonie. Omega-3 verbesserte FMD signifikant (MD: 1,83), lag aber deutlich hint…"
-    },
-    {
       "fingerprint": "a80b8f0eed6e3260",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7871,14 +7783,6 @@
       "file": "src/content/en/products/pure-encapsulations-zinc-30.mdx",
       "match": "ideal",
       "excerpt": "- Hypoallergenic formula, ideal for allergy-prone individuals"
-    },
-    {
-      "fingerprint": "ab7155676abb5f53",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sports-research-omega-3-fish-oil-1250.mdx",
-      "match": "Konzentration",
-      "excerpt": "explanation: \"Omega-3 hat exzellente Evidenz für Herz-Kreislauf, Entzündung und Kognition. Hohe EPA/DHA-Konzentration.\""
     },
     {
       "fingerprint": "aba4dddcd456306d",
@@ -10273,14 +10177,6 @@
       "excerpt": "'depression': 'Stimmung',"
     },
     {
-      "fingerprint": "e14d6a4bb99f3ca4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/kupfer.mdx",
-      "match": "Stress",
-      "excerpt": "efsa_notes: \"Für Kupfer sind in der EU Claims zu Bindegewebe, Energiestoffwechsel, Pigmentierung, Nervensystem, Immunsystem und Schutz vor oxidativem Stress zugelassen. Hohe Langz…"
-    },
-    {
       "fingerprint": "e169ceea459f14f1",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10967,14 +10863,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Safran wird vor allem für Stimmung, Stress und PMS untersucht. Die Humanstudien sind interessant, aber klein und nicht stark genug für große Gesundheitsversprechen.\""
-    },
-    {
-      "fingerprint": "f01d4badc1d07eae",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kupfer.mdx",
-      "match": "longevity",
-      "excerpt": "Copper is a **balance nutrient** rather than a longevity or performance supplement. Its value lies in maintaining adequate intake for essential functions, not in high-dose supplem…"
     },
     {
       "fingerprint": "f039c3af8721d2a7",

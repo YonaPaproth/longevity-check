@@ -48,13 +48,49 @@
       "approvedAt": "2026-12-27"
     },
     {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "drug-comparison",
+      "match": "ersetzt",
+      "sentence": "Cholin ersetzt die empfohlene Folsäure nicht.",
+      "reason": "States that choline is no substitute for recommended folic acid (warning, two occurrences).",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "verbessert",
+      "sentence": "Beim Menschen ist nicht gesichert, dass zusätzliches Cholin in der Schwangerschaft die Entwicklung des Kindes verbessert.",
+      "reason": "States that a benefit is not established.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "wirkt",
+      "sentence": "Ob eine Cholinform für das Gehirn besser wirkt als eine andere, ist nicht gesichert.",
+      "reason": "States that no form is known to be better.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
+      "file": "src/content/ingredients/cholin.mdx",
+      "rule": "unapproved-effect",
+      "match": "wirkt",
+      "sentence": "Dass eine bestimmte Form besser für das Gehirn wirkt oder Präparate das Gedächtnis gesunder Erwachsener verbessern, ist nicht belegt.",
+      "reason": "States that neither effect is proven.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
+    },
+    {
       "file": "src/content/ingredients/kupfer.mdx",
       "rule": "unapproved-effect",
       "match": "schützt",
       "sentence": "Auch ein festes Verhältnis von Zink zu Kupfer, das zuverlässig schützt, haben wir nicht gefunden.",
       "reason": "States that no protective zinc to copper ratio was found. A negated statement the rule does not recognise.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     },
     {
       "file": "src/content/products/jarrow-zinc-balance.mdx",
@@ -62,8 +98,8 @@
       "match": "schützt",
       "sentence": "Kein Beleg, dass 1 mg Kupfer bei hoher Zinkzufuhr vor einem Mangel schützt",
       "reason": "States that there is no evidence of protection. A negated statement the rule does not recognise.",
-      "approvedBy": null,
-      "approvedAt": null
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-27"
     }
   ]
 }
