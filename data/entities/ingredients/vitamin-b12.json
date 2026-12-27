@@ -2,7 +2,7 @@
   "id": "vitamin-b12",
   "type": "ingredient",
   "name": "Vitamin B12 (Cobalamin)",
-  "summary": "Vitamin B12 ist essenziell für Nervenfunktion, DNA-Synthese und Homocystein-Stoffwechsel. Mangel ist bei Veganern, Älteren und Metformin-Nutzern häufig und führt zu irreversiblen Nervenschäden.",
+  "summary": "Vitamin B12 ist essenziell für Nerven, DNA-Bildung und Homocystein-Stoffwechsel. Ein lange unbehandelter Mangel kann bleibende Nervenschäden verursachen.",
   "aliases": [
     "Cobalamin",
     "Cyanocobalamin",
@@ -13,7 +13,10 @@
   "category": "metabolic",
   "evidenceLevel": 1,
   "safety": "safe",
+  "safety_scope": {
+    "de": "orale Einnahme in üblichen Mengen",
+    "en": "oral use in usual amounts"
+  },
   "efsa_approved": true,
-  "updatedAt": "2026-12-24",
-  "typical_dose_mg": 1
+  "updatedAt": "2026-12-27"
 }
