@@ -2,28 +2,20 @@
   "entity": "studie-16205932",
   "relations": [
     {
+      "relation": "basiert_auf_studie",
+      "target": "silicium",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:16205932",
+      "evidence_level": "human_rct"
+    },
+    {
       "relation": "untersucht",
       "target": "haut",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:16205932",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "untersucht",
-      "target": "muskel",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:16205932",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "untersucht",
-      "target": "verdauung",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:16205932",
-      "evidence_level": "human_observational"
+      "evidence_level": "human_rct"
     }
   ]
 }

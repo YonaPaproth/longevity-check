@@ -1,6 +1,6 @@
 {
   "type": "wird_eingesetzt_fuer",
-  "count": 512,
+  "count": 511,
   "relations": [
     {
       "subject": "5-htp",
@@ -2434,21 +2434,17 @@
     },
     {
       "subject": "silicium",
-      "target": "gelenke",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "silicium",
       "target": "haut",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.6,
+      "source": "pmid:16205932",
+      "note": "Kleine RCT: zwei Rauigkeitswerte besser als mit Placebo; keine zugelassene EU-Angabe"
     },
     {
       "subject": "silicium",
       "target": "knochen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.5,
+      "source": "pmid:18547426",
+      "note": "RCT ohne signifikante Änderung der Knochendichte; keine zugelassene EU-Angabe"
     },
     {
       "subject": "silymarin",

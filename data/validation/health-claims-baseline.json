@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1427,
-    "high": 604,
-    "medium": 823
+    "total": 1424,
+    "high": 602,
+    "medium": 822
   },
   "entries": [
     {
@@ -1767,14 +1767,6 @@
       "file": "src/content/en/ingredients/hydroxytyrosol.mdx",
       "match": "stress",
       "excerpt": "**Realistic Expectations**: Hydroxytyrosol is not a substitute for lifestyle. It works synergistically with aerobic exercise, stress management, adequate sleep, and a diet rich in…"
-    },
-    {
-      "fingerprint": "22548487f2d82245",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "anti-aging",
-      "excerpt": "Silicon is heavily marketed for anti-aging and joint health, particularly in beauty and wellness supplements. Marketing often emphasizes its structural role in collagen and bone, …"
     },
     {
       "fingerprint": "22c1183f3fccf5b9",
@@ -3599,14 +3591,6 @@
       "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
       "match": "stress",
       "excerpt": "explanation: \"L-theanine reduces stress and improves attention according to multiple human studies.\""
-    },
-    {
-      "fingerprint": "4b6ea928e279f9f1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "longevity",
-      "excerpt": "Silicon is biologically plausible but clinically underwhelming. It is not a top-tier longevity or performance supplement. The evidence base is narrow, the EFSA has not approved cl…"
     },
     {
       "fingerprint": "4b927290529faab5",
@@ -5671,14 +5655,6 @@
       "file": "src/content/en/products/jarrow-ideal-bowel-support.mdx",
       "match": "Ideal",
       "excerpt": "Ideal Bowel Support delivers 10 billion CFU of Lactobacillus plantarum 299v per capsule. The strain comes from Swedish biotech company Probi and is encapsulated in acid-resistant …"
-    },
-    {
-      "fingerprint": "7d2ffaee929e53e3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/silicium.mdx",
-      "match": "stress",
-      "excerpt": "If you have weak hair, brittle nails, or poor skin quality, and you are curious about silicon, the risk profile is low. A 3–6 month trial at a typical dose (10–15 mg daily of bioa…"
     },
     {
       "fingerprint": "7d3303c85a193d0c",
