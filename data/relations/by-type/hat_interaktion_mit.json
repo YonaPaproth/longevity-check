@@ -1,6 +1,10 @@
 {
   "type": "hat_interaktion_mit",
+<<<<<<< HEAD
   "count": 68,
+=======
+  "count": 65,
+>>>>>>> origin/main
   "relations": [
     {
       "subject": "5-htp",
@@ -299,12 +303,6 @@
     },
     {
       "subject": "nac",
-      "target": "vitamin-b12",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "nac",
       "target": "vitamin-d3-k2",
       "confidence": 0.7,
       "source": "expert-review"
@@ -384,15 +382,10 @@
     },
     {
       "subject": "vitamin-b12",
-      "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-b12",
-      "target": "vitamin-b1",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "target": "kontra-diabetes-medikamente",
+      "confidence": 0.9,
+      "source": "pmid:20488910",
+      "note": "Metformin senkt den B12-Spiegel: Wert kontrollieren, keine Gegenanzeige"
     },
     {
       "subject": "vitamin-c",
