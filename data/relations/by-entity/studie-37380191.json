@@ -1,20 +1,21 @@
 {
-  "entity": "studie-31537771",
+  "entity": "studie-37380191",
   "relations": [
     {
       "relation": "basiert_auf_studie",
       "target": "vitamin-d3-k2",
       "direction": "incoming",
       "confidence": 0.9,
-      "source": "pmid:31537771"
+      "source": "pmid:37380191",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "untersucht",
       "target": "herz-kreislauf",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:31537771",
-      "evidence_level": "expert_review"
+      "source": "pmid:37380191",
+      "evidence_level": "human_rct"
     }
   ]
 }

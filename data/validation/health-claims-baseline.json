@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1424,
-    "high": 602,
+    "total": 1421,
+    "high": 599,
     "medium": 822
   },
   "entries": [
@@ -2761,14 +2761,6 @@
       "excerpt": "NAC hat eine solide Grundlage als Glutathion-Vorläufer mit etablierter klinischer Nutzung. Die GlyNAC-Forschung ist der spannendste Ansatz im Longevity-Kontext, aber noch früh und…"
     },
     {
-      "fingerprint": "39c2df4fc5a09967",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3-k2.mdx",
-      "match": "wirkt",
-      "excerpt": "- **Kombinationspräparate:** Ob D3+K2 kombiniert besser wirkt als D3 allein, ist nicht in großen RCTs direkt verglichen worden."
-    },
-    {
       "fingerprint": "3a396379810c467c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4103,14 +4095,6 @@
       "file": "src/content/en/products/bloom-naturals-magtein-magnesium-l-threonat.mdx",
       "match": "ideal",
       "excerpt": "- **Not ideal as a basic pick** if the goal is simply correcting deficiency or getting value for money"
-    },
-    {
-      "fingerprint": "57b17f55dd33f446",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3-k2.mdx",
-      "match": "gut belegt",
-      "excerpt": "Die Kombination ist biologisch plausibel und in der Supplementbranche weit verbreitet. Wichtig zu wissen: Die Evidenzlage für D3 ist erheblich stärker und breiter als für K2. Wer …"
     },
     {
       "fingerprint": "57b4448f56c7df2b",
@@ -10815,14 +10799,6 @@
       "file": "src/content/en/ingredients/same.mdx",
       "match": "depression",
       "excerpt": "The strongest clinical evidence for SAMe comes from depression research. Multiple randomized controlled trials, predominantly from Italy and Germany, have demonstrated efficacy fo…"
-    },
-    {
-      "fingerprint": "f239fa392aa39cca",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3-k2.mdx",
-      "match": "verbessert",
-      "excerpt": "- Einnahme mit einer fetthaltigen Mahlzeit verbessert Resorption um ~30–50%"
     },
     {
       "fingerprint": "f24801be35f30246",

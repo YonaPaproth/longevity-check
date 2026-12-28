@@ -3,7 +3,7 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 207,
+    "modified": 205,
     "new": 100
   },
   "entries": [
@@ -14,7 +14,7 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|937c3bcc3d5f0a56",
+      "fingerprint": "modified|data/index.json|f757536e8dbe1b3a",
       "kind": "modified",
       "file": "data/index.json",
       "changedLines": 78
@@ -452,12 +452,6 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-15514282.json|19be8aca91989715",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-15514282.json",
-      "changedLines": 16
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-17138823.json|c73430de07554e3f",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-17138823.json",
@@ -788,12 +782,6 @@
       "changedLines": 15
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/vitamin-d3.json|9581051d5c170a49",
-      "kind": "modified",
-      "file": "data/relations/by-entity/vitamin-d3.json",
-      "changedLines": 3
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/vitamin-e.json|62d082e48513011c",
       "kind": "modified",
       "file": "data/relations/by-entity/vitamin-e.json",
@@ -806,10 +794,10 @@
       "changedLines": 15
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/vitamin-k2.json|173e2e440b25041b",
+      "fingerprint": "modified|data/relations/by-entity/vitamin-k2.json|05fc0f73dc057e00",
       "kind": "modified",
       "file": "data/relations/by-entity/vitamin-k2.json",
-      "changedLines": 10
+      "changedLines": 7
     },
     {
       "fingerprint": "modified|data/relations/by-entity/zink.json|3252e1e0acdf5538",
@@ -818,16 +806,16 @@
       "changedLines": 3
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|9645f014078b7e73",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|a48e97dbfe964ae8",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
       "changedLines": 370
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|565731085f3342f6",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|f73927d7c82e9134",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 784
+      "changedLines": 764
     },
     {
       "fingerprint": "modified|data/study-index.csv|7a5868299c33cf91",
@@ -836,7 +824,7 @@
       "changedLines": 64
     },
     {
-      "fingerprint": "modified|data/study-index.json|dc50660e77d37b8c",
+      "fingerprint": "modified|data/study-index.json|d9b4470cbd086e47",
       "kind": "modified",
       "file": "data/study-index.json",
       "changedLines": 131

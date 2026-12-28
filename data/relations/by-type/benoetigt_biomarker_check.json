@@ -1,6 +1,6 @@
 {
   "type": "benoetigt_biomarker_check",
-  "count": 133,
+  "count": 132,
   "relations": [
     {
       "subject": "5-htp",
@@ -646,12 +646,8 @@
     {
       "subject": "vitamin-d3-k2",
       "target": "vitamin-d-spiegel",
-      "confidence": 0.6
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "leberwerte",
-      "confidence": 0.6
+      "confidence": 0.6,
+      "source": "pmid:26162848"
     },
     {
       "subject": "vitamin-d3",

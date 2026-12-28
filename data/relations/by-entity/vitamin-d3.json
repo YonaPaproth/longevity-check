@@ -2,12 +2,6 @@
   "entity": "vitamin-d3",
   "relations": [
     {
-      "relation": "hat_interaktion_mit",
-      "target": "vitamin-d3-k2",
-      "direction": "incoming",
-      "confidence": 0.7
-    },
-    {
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",
@@ -105,7 +99,8 @@
       "target": "studie-36287374",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:30611908"
+      "source": "pmid:30611908",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",

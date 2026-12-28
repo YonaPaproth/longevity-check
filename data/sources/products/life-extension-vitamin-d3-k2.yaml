@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 9
     explanation:
-      de: "D3+K2 Kombi hat vergleichsweise gute Datenlage für Knochendichte und Gefäßverkalkungsprävention."
-      en: "The D3+K2 combination has solid evidence for bone density support and vascular calcification prevention."
+      de: "Für Vitamin D und Vitamin K sind EU-Angaben zu normalen Knochen zugelassen. Ein Zusatznutzen der Kombination gegenüber D3 allein ist bei Gesunden nicht gezeigt."
+      en: "EU claims on normal bones are authorised for vitamin D and vitamin K. An added benefit of the combination over D3 alone has not been shown in healthy people."
   valueForMoney:
     score: 7
     explanation:
@@ -53,30 +53,30 @@ ratings:
 
 locales:
   de:
-    summary: "125 µg D3 plus 100 µg MK-7 pro Tageskapsel, praktisch dosiertes Duo für Knochen und Gefäße."
+    summary: "125 µg D3 plus 100 µg MK-7 pro Tageskapsel, hoch dosierte Kombination."
     verdictNote: "Für Anwender, die höhere D3-Mengen mit MK-7 kombinieren wollen, ein sauberes Komplettpaket."
     body:
       description: "Eine Kapsel liefert 125 µg Vitamin D3 (5000 IU) plus 100 µg Vitamin K2 als Menaquinon-7 sowie 10 mg Phosphatidylcholin als Träger. Die Formulierung ist frei von Calcium und unnötigen Füllstoffen."
       pros:
-        - "Hohe D3-Dosis deckt Winterbedarf"
         - "Fermentiertes MK-7 mit 24-Stunden-Halbwertszeit"
         - "Kleine Cellulosekapseln, leicht zu schlucken"
         - "Gute Dokumentation und Studienreferenzen"
       cons:
+        - "Über den BfR-Empfehlungen für Nahrungsergänzungsmittel (5000 IE D3, 100 µg K2; auch über der EFSA-Obergrenze von 4000 IE; empfohlen sind bis etwa 800 IE D3 und höchstens 25 µg K2 pro Tag)"
         - "Nicht vegan (Lanolin-basiert)"
         - "Keine kindgerechte Dosierung"
       usage: "1 Kapsel täglich zu einer fetthaltigen Mahlzeit, vorzugsweise mittags. Bei hohen Blutwerten auf 1 Kapsel alle zwei Tage reduzieren und 25-OH-D regelmäßig messen."
   en:
-    summary: "125 µg D3 plus 100 µg MK-7 per daily capsule — a well-dosed duo for bone and cardiovascular health."
+    summary: "125 µg D3 plus 100 µg MK-7 per daily capsule, a high-dose combination."
     verdictNote: "A clean, complete package for those wanting higher D3 doses combined with MK-7."
     body:
       description: "One capsule delivers 125 µg vitamin D3 (5000 IU) plus 100 µg vitamin K2 as menaquinone-7, with 10 mg phosphatidylcholine as a carrier. The formula is free from calcium and unnecessary fillers."
       pros:
-        - "High D3 dose covers winter deficiency needs"
         - "Fermented MK-7 with 24-hour half-life"
         - "Small cellulose capsules, easy to swallow"
         - "Well-documented with study references"
       cons:
+        - "Above the BfR recommendations for food supplements (5000 IU D3, 100 µg K2; also above the EFSA upper level of 4000 IU; recommended are up to about 800 IU D3 and at most 25 µg K2 per day)"
         - "Not vegan (lanolin-sourced D3)"
         - "No child-appropriate dosage option"
       usage: "1 capsule daily with a fat-containing meal, preferably at lunch. If blood levels are high, reduce to 1 capsule every other day and monitor 25-OH-D regularly."

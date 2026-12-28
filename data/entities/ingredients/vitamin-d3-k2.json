@@ -2,17 +2,18 @@
   "id": "vitamin-d3-k2",
   "type": "ingredient",
   "name": "Vitamin D3 + K2",
-  "summary": "Niedrige Vitamin-D-Spiegel sind in Deutschland verbreitet. Die Supplementierung ist vor allem in Mangelkontexten vergleichsweise gut untersucht; K2 wird oft kombiniert, ist aber als eigenständiges…",
+  "summary": "D3 und K2 werden oft kombiniert. Ein Zusatznutzen gegenüber D3 allein ist bei Gesunden nicht gezeigt. Mit Vitamin-K-Antagonisten nicht ohne ärztlichen Rat.",
   "aliases": [
-    "Cholecalciferol",
-    "Vitamin D",
-    "Menaquinon",
-    "MK-7",
-    "Vitamin K2"
+    "Cholecalciferol + Menaquinon",
+    "D3 + MK-7"
   ],
   "category": "other",
   "evidenceLevel": 1,
   "safety": "safe",
+  "safety_scope": {
+    "de": "Vitamin D bis 100 µg (4.000 IE) pro Tag; nicht bei Vitamin-K-Antagonisten",
+    "en": "vitamin D up to 100 µg (4,000 IU) per day; not with vitamin K antagonists"
+  },
   "efsa_approved": true,
   "updatedAt": "2026-12-28",
   "typical_dose_mg": 0.025

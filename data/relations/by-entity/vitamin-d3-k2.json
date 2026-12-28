@@ -3,93 +3,50 @@
   "relations": [
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "immunsystem",
+      "target": "knochen",
       "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "blutdruck",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "blutzucker",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "gelenke",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "haut",
-      "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu normalen Knochen; in VITAL nicht weniger Knochenbrüche (PMID 35939577)"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "muskel",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu Vitamin D und normaler Muskelfunktion"
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
+      "target": "immunsystem",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu Vitamin D und normaler Funktion des Immunsystems"
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "knochen",
+      "target": "herz-kreislauf",
       "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "leber",
-      "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "pmid:42661461",
+      "note": "Uneinheitlich: Kalkwert der Herzkranzgefäße stieg langsamer, Aortenklappe ohne Effekt (PMID 35465686), Ereignisse mit D3 allein nicht seltener (PMID 30415629)"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "vitamin-d-spiegel",
       "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
-      "relation": "hat_interaktion_mit",
-      "target": "nac",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "hat_interaktion_mit",
-      "target": "vitamin-d3",
-      "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.6,
+      "source": "pmid:26162848"
     },
     {
       "relation": "kontraindiziert_bei",
       "target": "kontra-blutgerinnungsstoerung",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "pmid:23530987",
+      "note": "Betrifft Vitamin-K-Antagonisten: schon 10 µg MK-7 pro Tag können den INR senken"
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -100,18 +57,51 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-31537771",
+      "target": "studie-30415629",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:31537771"
+      "source": "pmid:30415629",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-17634462",
+      "target": "studie-37380191",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:17634462",
-      "evidence_level": "expert_review"
+      "source": "pmid:37380191",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-35939577",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:35939577",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-32060566",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:32060566",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-35465686",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:35465686",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-42661461",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:42661461",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
@@ -119,14 +109,30 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:15514282",
-      "evidence_level": "expert_review"
+      "evidence_level": "human_observational"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-22516723",
+      "target": "studie-26162848",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:22516723",
+      "source": "pmid:26162848",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-23530987",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23530987",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-37560437",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:37560437",
       "evidence_level": "expert_review"
     }
   ]

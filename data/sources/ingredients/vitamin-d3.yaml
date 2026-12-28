@@ -229,10 +229,6 @@ locales:
       Vitamin D3 is not a magic bullet, but in confirmed deficiency — which is widespread in winter in northern and central Europe — it is relevant and well studied. For bone health, muscle strength, and infection prevention in at-risk groups, the evidence is strong. As a general longevity supplement for adequately nourished individuals, the established additional benefit is considerably weaker.
 
 relations:
-  - relation: hat_interaktion_mit
-    target: vitamin-d3-k2
-    direction: incoming
-    confidence: 0.7
   - relation: wird_eingesetzt_fuer
     target: kognition
     direction: outgoing
