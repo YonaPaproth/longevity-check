@@ -21,6 +21,7 @@ export const response = z.strictObject({
     key: text(60),
     status: z.enum(['found', 'not_reported']),
     number: z.number().nullable(),
+    unit: z.string().max(40).nullable(),
     source: text(120).nullable(),
     passage: text(20).nullable(),
     source_quote: text(400).nullable(),
@@ -46,7 +47,7 @@ export function checkReference({ source, passage, source_quote: quote }, sources
 
 /** Identifiers in free text that were never supplied: the model cites from memory or makes them up. */
 export function foreignIdentifiers(value, item) {
-  const known = JSON.stringify([item.statement, item.sources]).toLowerCase();
+  const known = JSON.stringify([item.statement, item.sources, item.shown ?? null]).toLowerCase();
   const cited = value.match(/\b10\.\d{4,9}\/[^\s"',;)]+|\bPMID:?\s*\d{5,9}|\bPMC\d{5,9}|\bNCT\d{8}/gi) ?? [];
   return [...new Set(cited.map((c) => c.toLowerCase().replace(/^pmid:?\s*/, '').replace(/\.$/, '')))].filter((c) => !known.includes(c));
 }
@@ -56,7 +57,7 @@ function parseJson(raw) {
   return JSON.parse(body);
 }
 
-/** @returns {{ status: 'valid'|'malformed', errors: string[], review?, references?, foreign?, sidecar? }} */
+/** @returns {{ status: 'valid'|'malformed', errors: string[], review?, references?, located?, foreign?, sidecar? }} */
 export function checkResponse(raw, item, { model, modelVersion }) {
   let data;
   try { data = parseJson(raw ?? ''); } catch { return { status: 'malformed', errors: ['not valid JSON'] }; }
@@ -91,5 +92,7 @@ export function checkResponse(raw, item, { model, modelVersion }) {
     })),
   });
   if (!sidecar.success) return { status: 'malformed', errors: ['does not fit the v1 sidecar'] };
-  return { status: 'valid', errors: [], review: r, references, foreign, sidecar: sidecar.data };
+  // One verdict per extracted key, because a number counts only with a quote that is really there.
+  const located = Object.fromEntries(r.extraction.map((e) => [e.key, e.status === 'found' && checkReference({ source: e.source ?? '', passage: e.passage ?? '', source_quote: e.source_quote ?? '' }, item.sources) === 'ok']));
+  return { status: 'valid', errors: [], review: r, references, located, foreign, sidecar: sidecar.data };
 }

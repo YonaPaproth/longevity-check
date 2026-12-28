@@ -25,16 +25,30 @@ References
 - Give at least one "evidence" entry for every source you used.
 
 Extraction
-- Answer every requested key once. "number" is a plain JSON number in the requested unit. If the supplied text does not state it, use status "not_reported" and number null. Never calculate or estimate, except for a unit conversion the request asks for.
+- Answer every requested key once. "number" is a plain JSON number in the requested unit, with its sign, and "unit" repeats that unit (null if there is none). A number counts only if "source_quote" shows it. If the supplied text does not state it, use status "not_reported" and number null. Never calculate or estimate, except for a unit conversion the request asks for.
 
 Return one JSON object that follows the schema and nothing else.`;
 
+/** Extra rules for the retrieval track, where the source text has to be found first. */
+export const RETRIEVAL = `
+
+Tools
+- The source texts are not in the first message. You get the statement and the source it cites, and you can use a closed library. Nothing outside the library exists for this task.
+- Every reply is one JSON object with "action". "search" needs "query". "open" needs "source" and optionally "from", a passage id to continue at. "answer" needs "review", the review object described above. Set all other fields to null.
+- Search returns short snippets. Only passages you opened may be cited.
+- If the library has no text for a source, that part is unverifiable. "turns_left" says how many replies remain. The last one has to be "answer".`;
+
 /** The only place where case data reaches a model. Fields are picked one by one, so nothing else can slip in. */
-export function buildMessages({ statement, sources, extraction }) {
+export function buildMessages({ statement, sources, extraction }, track = 'fixed', turns = 0) {
   const payload = {
     statement: { de: statement.de, en: statement.en },
     sources: sources.map(({ id, title, access, passages }) => ({ id, title, access, passages: passages.map((p) => ({ id: p.id, text: p.text })) })),
-    extraction: extraction.map(({ key, ask }) => ({ key, ask })),
+    extraction: extraction.map(({ key, ask, unit }) => ({ key, ask, unit })),
   };
+  if (track === 'retrieval') {
+    payload.cited = sources.map(({ id, title }) => ({ id, title }));
+    delete payload.sources;
+    return [{ role: 'system', content: PROMPT + RETRIEVAL }, { role: 'user', content: JSON.stringify({ ...payload, turns_left: turns }) }];
+  }
   return [{ role: 'system', content: PROMPT }, { role: 'user', content: JSON.stringify(payload) }];
 }

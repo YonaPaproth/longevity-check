@@ -58,4 +58,10 @@ export class Budget {
   settle(id, model, amount) { this.append({ type: 'settle', id, model, amount }); }
 
   release(id) { this.append({ type: 'release', id }); }
+
+  /** Lets an interrupted multi-turn case start again. What it already cost stays on the books. */
+  reopen(key) {
+    const tag = `abandoned-${new Date().toISOString()}`;
+    for (const [id, { model, amount }] of this.calls()) if (id === key || id.startsWith(`${key}-`)) { this.settle(`${tag}-${id}`, model, amount); this.release(id); }
+  }
 }

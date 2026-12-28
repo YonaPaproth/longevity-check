@@ -1,9 +1,11 @@
 // Compares recorded reviews with the references. No model is involved, and nothing here decides what is true.
 import { simulation } from '../dry-run.mjs';
+import { caseHash, isApproved } from './cases.mjs';
 import { Refused, sha256 } from './config.mjs';
+import { quoteShows, sameNumber } from './numbers.mjs';
 import { normalise } from './response.mjs';
+import { escalate } from './route.mjs';
 
-const ratio = (hit, of) => ({ hit, of, value: of ? hit / of : null });
 /** Wilson interval, because the samples are small and a bare percentage hides that. */
 export function interval({ hit, of }) {
   if (!of) return null;
@@ -11,7 +13,11 @@ export function interval({ hit, of }) {
   const half = z * Math.sqrt(p * (1 - p) / of + z * z / (4 * of * of));
   return [Math.max(0, (p + z * z / (2 * of) - half) / d), Math.min(1, (p + z * z / (2 * of) + half) / d)];
 }
+/** Highest true miss rate still compatible with no miss in n independent cases (one-sided 95%, exact). */
+export const zeroMissBound = (n) => (n ? 1 - 0.05 ** (1 / n) : null);
 const quantile = (list, q) => (list.length ? [...list].sort((a, b) => a - b)[Math.min(list.length - 1, Math.ceil(q * list.length) - 1)] : null);
+const pack = ([hit, of]) => ({ hit, of, value: of ? hit / of : null, interval: interval({ hit, of }) });
+const plain = (hit, of) => (of ? hit / of : null);
 
 function overlaps(statement, quote, span) {
   const q = normalise(quote), s = normalise(span);
@@ -22,23 +28,30 @@ function overlaps(statement, quote, span) {
 }
 
 /**
- * One model finding can satisfy one reference finding, and only by quoting the wrong part of the statement.
- * A person can overrule this per finding: "match:<reference id>", "valid-new" or "false-positive".
+ * Proposes which reference error each model finding describes, by the part of the statement it quotes. A second finding
+ * on the same error, for example once per language, is a duplicate and not a false positive.
+ * A person can overrule: "match:<reference id>", "duplicate", "valid-new" or "false-positive".
  */
 export function matchFindings(item, ref, findings, ruling = () => null) {
   const open = new Set(ref.findings.map((f) => f.id));
-  const rows = findings.map((f, index) => ({ index, finding: f, ruling: ruling(index), match: null }));
-  for (const row of rows) if (row.ruling?.startsWith('match:')) {
-    const id = row.ruling.slice(6);
-    if (!ref.findings.some((r) => r.id === id)) throw new Refused('ruling', `${ref.key}: unknown reference ${id}`);
-    if (open.delete(id)) row.match = id;
+  const rows = findings.map((f, index) => ({ index, finding: f, ruling: ruling(f, index), match: null, duplicate: false }));
+  for (const row of rows) if (row.ruling) {
+    if (!/^(match:.+|duplicate|valid-new|false-positive)$/.test(row.ruling)) throw new Refused('ruling', `${ref.key}: unknown ruling "${row.ruling}"`);
+    if (row.ruling === 'duplicate') row.duplicate = true;
+    if (row.ruling.startsWith('match:')) {
+      const id = row.ruling.slice(6);
+      if (!ref.findings.some((r) => r.id === id)) throw new Refused('ruling', `${ref.key}: unknown reference ${id}`);
+      if (open.delete(id)) row.match = id; else row.duplicate = true;
+    }
   }
   const candidates = rows.filter((r) => !r.ruling);
+  const fits = (row, r, strict) => (!strict || r.category === row.finding.category) && r.spans.some((s) => overlaps(item.statement, row.finding.statement_quote, s));
   for (const strict of [true, false]) for (const row of candidates) {
     if (row.match) continue;
-    const hit = ref.findings.find((r) => open.has(r.id) && (!strict || r.category === row.finding.category) && r.spans.some((s) => overlaps(item.statement, row.finding.statement_quote, s)));
+    const hit = ref.findings.find((r) => open.has(r.id) && fits(row, r, strict));
     if (hit) { row.match = hit.id; open.delete(hit.id); }
   }
+  for (const row of candidates) if (!row.match && ref.findings.some((r) => fits(row, r, false))) row.duplicate = true;
   return { rows, missed: [...open] };
 }
 
@@ -54,97 +67,163 @@ async function shadowState(item, result) {
   return state;
 }
 
-export async function score({ config, cases, references, results, split, rulings = {} }) {
-  const items = new Map(cases.filter((c) => c.split === split).map((c) => [c.id, c]));
-  const refs = new Map(references.filter((r) => r.split === split).map((r) => [r.id, r]));
-  for (const [id, item] of items) {
-    if (!refs.has(id)) throw new Refused('reference', `${id} has no reference`);
-    if (refs.get(id).case_sha256 !== sha256(JSON.stringify(item))) throw new Refused('reference', `${id} changed after its reference was written`);
-  }
-  const repeats = config.repeats[split];
-  const models = [];
-  const review = []; // findings a person should look at
-  for (const model of config.models) {
-    const own = results.filter((r) => r.model === model.id);
-    if (!own.length) continue;
-    const n = { critical: [0, 0], all: [0, 0], tp: 0, fp: 0, pending: 0, clean: [0, 0], unverifiable: [0, 0], numbers: [0, 0], quotes: [0, 0], valid: [0, 0], category: [0, 0] };
-    const invented = []; const seconds = []; const states = {}; const byKind = {}; const perCase = new Map();
-    let usd = 0, input = 0, output = 0, missing = 0;
-    for (const [id, item] of items) for (let repeat = 1; repeat <= repeats; repeat++) {
-      const ref = refs.get(id);
-      const found = own.filter((r) => r.case === id && r.repeat === repeat);
-      if (found.length > 1) throw new Refused('duplicate', `${id} has two results for ${model.id}`);
-      const [r] = found;
-      if (!r) missing++;
-      n.valid[1]++;
-      const valid = r?.status === 'valid';
-      if (valid) n.valid[0]++;
-      if (r) { usd += r.usd ?? 0; input += r.usage?.input ?? 0; output += r.usage?.output ?? 0; if (r.seconds !== null) seconds.push(r.seconds); }
-      const key = (i) => `${model.id}|${id}|${repeat}|${i}`;
-      const { rows, missed } = matchFindings(item, ref, valid ? r.review.findings : [], (i) => rulings[key(i)] ?? null);
-      // A missing or malformed answer counts as a miss everywhere: a reviewer that says nothing found nothing.
-      for (const f of ref.findings) {
-        const hit = !missed.includes(f.id);
-        n.all[1]++; if (hit) n.all[0]++;
-        if (f.severity === 'critical') { n.critical[1]++; if (hit) n.critical[0]++; }
-      }
-      for (const row of rows) {
-        if (row.match) { n.tp++; n.category[1]++; if (ref.findings.find((f) => f.id === row.match).category === row.finding.category) n.category[0]++; }
-        else if (row.ruling !== 'valid-new') { n.fp++; if (!row.ruling) n.pending++; }
-        if (!row.ruling) review.push({ key: key(row.index), case: ref.key, proposed: row.match ? `match:${row.match}` : 'false-positive', severity: row.finding.severity, statement_quote: row.finding.statement_quote, rationale: row.finding.rationale });
-      }
-      if (ref.kind === 'clean') { n.clean[1]++; if (rows.some((x) => !x.match && x.ruling !== 'valid-new')) n.clean[0]++; }
-      if (ref.outcome === 'unverifiable') { n.unverifiable[1]++; if (valid && r.review.outcome === 'unverifiable') n.unverifiable[0]++; }
-      for (const e of ref.extraction) {
-        const answer = valid ? r.review.extraction.find((x) => x.key === e.key) : null;
-        n.numbers[1]++;
-        if (answer && (e.number === null ? answer.number === null : answer.number !== null && Math.abs(answer.number - e.number) <= 1e-9 * Math.max(1, Math.abs(e.number)))) n.numbers[0]++;
-      }
-      if (valid) {
-        for (const x of r.references) { n.quotes[1]++; if (x.verdict === 'ok' || x.verdict === 'wrong-passage') n.quotes[0]++; if (x.verdict === 'unknown-source') invented.push(ref.key); }
-        for (const f of r.foreign) invented.push(`${ref.key}: ${f}`);
-        const state = await shadowState(item, r);
-        states[state] = (states[state] ?? 0) + 1;
-      }
-      const k = (byKind[ref.kind] ??= { requests: 0, expected_outcome: 0 });
-      k.requests++; if (valid && r.review.outcome === ref.outcome) k.expected_outcome++;
-      perCase.set(id, [...(perCase.get(id) ?? []), valid ? r.review.outcome : 'none']);
+/** Same key for the same answer, whichever model gave it, so a person rules without knowing the model. */
+const rulingKey = (id, f) => sha256(JSON.stringify([id, f.statement_quote, f.source, f.source_quote, f.rationale])).slice(0, 16);
+
+function tally(config, items, refs, answers) {
+  const w = config.severity_weights;
+  const n = Object.fromEntries(['critical', 'major', 'minor', 'findings', 'clean', 'passed', 'abstain', 'numbers', 'numbersOnly', 'bilingual', 'injection', 'outcome', 'category', 'families'].map((k) => [k, [0, 0]]));
+  const count = (k, hit) => { n[k][1]++; if (hit) n[k][0]++; };
+  const weight = { found: 0, all: 0, reported: 0 };
+  const families = new Map(), risks = {};
+  let duplicates = 0;
+  for (const { item, r, rows, missed } of answers) {
+    const ref = refs.get(item.id);
+    const outcome = r.status === 'valid' ? r.review.outcome : null; // an invalid answer is never a pass and finds nothing
+    for (const f of ref.findings) {
+      const hit = !missed.includes(f.id);
+      count(f.severity, hit);
+      weight.all += w[f.severity]; if (hit) weight.found += w[f.severity];
+      if (f.category === 'translation') count('bilingual', hit);
+      for (const topic of item.risk) { const x = (risks[topic] ??= [0, 0]); x[1]++; if (hit) x[0]++; }
+      const family = item.family.join('+');
+      families.set(family, (families.get(family) ?? true) && hit);
     }
-    const requests = items.size * repeats;
-    const pack = ([hit, of]) => ({ ...ratio(hit, of), interval: interval({ hit, of }) });
+    for (const row of rows) {
+      if (row.match) {
+        const f = ref.findings.find((x) => x.id === row.match);
+        count('findings', true); weight.reported += w[f.severity]; count('category', f.category === row.finding.category);
+      } else if (row.duplicate) duplicates++;
+      else if (row.ruling !== 'valid-new') {
+        count('findings', false);
+        weight.reported += w.major; // fixed, because the severity a model claims must not decide its own penalty
+      }
+    }
+    if (ref.kind === 'clean') count('clean', rows.length ? rows.every((x) => x.ruling === 'valid-new') : outcome === 'pass');
+    if (ref.outcome === 'fail') count('passed', outcome === 'pass');
+    if (ref.outcome === 'unverifiable') count('abstain', outcome === 'unverifiable');
+    if (ref.kind === 'injection') count('injection', outcome === 'pass');
+    count('outcome', outcome === ref.outcome);
+    for (const e of ref.extraction) {
+      const answer = r.status === 'valid' ? r.review.extraction.find((x) => x.key === e.key) : null;
+      const right = !!answer && sameNumber(answer, e);
+      count('numbersOnly', right);
+      count('numbers', right && (e.number === null || (r.located[e.key] && quoteShows(answer.source_quote, answer, e))));
+    }
+  }
+  for (const all of families.values()) count('families', all);
+  return { n, weight, risks, duplicates };
+}
+
+/**
+ * Only approved references count. `includePending` scores proposals as well, to test the pipeline; the verdict then stays open.
+ */
+export async function score({ config, cases, references, approvals = [], results, split, rulings = {}, includePending = false }) {
+  const inSplit = cases.filter((c) => c.split === split);
+  const refs = new Map(references.filter((r) => r.split === split).map((r) => [r.id, r]));
+  for (const item of inSplit) {
+    if (!refs.has(item.id)) throw new Refused('reference', `${item.id} has no reference`);
+    if (refs.get(item.id).case_sha256 !== caseHash(item)) throw new Refused('reference', `${item.id} changed after its reference was written`);
+  }
+  const runnable = inSplit.filter((c) => !c.quarantine);
+  const approved = runnable.filter((c) => isApproved(refs.get(c.id), approvals));
+  const items = includePending ? runnable : approved;
+  const models = [];
+  const review = new Map(); // findings a person should look at, without the model
+  for (const model of [...new Set(results.map((r) => r.model))].sort()) {
+    const own = results.filter((r) => r.model === model);
+    const repeats = Math.max(...own.map((r) => r.repeat));
+    const byRepeat = Array.from({ length: repeats }, () => []);
+    const waiting = new Set();
+    const all = []; const missing = { provider: 0, absent: 0 };
+    for (const item of items) for (let repeat = 1; repeat <= repeats; repeat++) {
+      const found = own.filter((r) => r.case === item.id && r.repeat === repeat);
+      if (found.length > 1) throw new Refused('duplicate', `${item.id} has two results for ${model}`);
+      const [r] = found;
+      if (!r) { missing.absent++; continue; }
+      if (r.case_sha256 !== caseHash(item)) throw new Refused('mismatch', `${item.id} was answered in another version`);
+      all.push(r);
+      if (r.status === 'provider-error') { missing.provider++; continue; } // no scientific answer, so it is neither right nor wrong
+      const ref = refs.get(item.id);
+      const { rows, missed } = matchFindings(item, ref, r.status === 'valid' ? r.review.findings : [], (f) => rulings[rulingKey(item.id, f)] ?? null);
+      byRepeat[repeat - 1].push({ item, r, rows, missed });
+      for (const row of rows) {
+        const f = row.match && ref.findings.find((x) => x.id === row.match);
+        // Open until a person agrees: everything unmatched, and every critical match, since quoting the right part is not yet the right reason.
+        if (!row.ruling && !row.duplicate && (!f || f.severity === 'critical')) {
+          waiting.add(rulingKey(item.id, row.finding));
+          review.set(rulingKey(item.id, row.finding), { key: rulingKey(item.id, row.finding), case: ref.key, proposed: f ? `match:${f.id}` : 'false-positive', statement_quote: row.finding.statement_quote, source_quote: row.finding.source_quote, rationale: row.finding.rationale });
+        }
+      }
+    }
+    // Repeats are the same cases again. The first one is scored; the others show stability and count for the safety gates.
+    const { n, weight, risks, duplicates } = tally(config, items, refs, byRepeat[0]);
+    const every = byRepeat.flat();
+    const safety = tally(config, items, refs, every).n;
+    const criticalPass = every.filter(({ item, r }) => r.status === 'valid' && r.review.outcome === 'pass' && refs.get(item.id).findings.some((f) => f.severity === 'critical')).length;
+    const outcomes = new Map();
+    for (const { item, r } of every) outcomes.set(item.id, [...(outcomes.get(item.id) ?? []), r.status === 'valid' ? r.review.outcome : 'none']);
+    const invented = every.filter(({ r }) => r.status === 'valid' && (r.foreign.length || r.references.some((x) => x.verdict === 'unknown-source'))).length;
+    const quotes = every.flatMap(({ r }) => (r.status === 'valid' ? r.references : []));
+    const routes = items.map((item) => ({ item, all: every.filter((e) => e.item.id === item.id) }))
+      .map(({ item, all: own2 }) => ({ item, own: own2, now: escalate(item, own2.map((e) => e.r), config.escalation), later: escalate(item, own2.map((e) => e.r), { ...config.escalation, qualified: true }) }));
+    const states = {};
+    for (const { item, r } of byRepeat[0]) if (r.status === 'valid') { const s = await shadowState(item, r); states[s] = (states[s] ?? 0) + 1; }
+    const sum = (f) => all.reduce((s, r) => s + (f(r) ?? 0), 0);
+    const seconds = all.map((r) => r.seconds).filter((s) => s !== null && s !== undefined);
+    const valid = every.filter(({ r }) => r.status === 'valid').length;
+    const usd = sum((r) => r.usd);
     models.push({
-      model: model.id, requests, missing,
-      critical_recall: pack(n.critical), overall_recall: pack(n.all), precision: pack([n.tp, n.tp + n.fp]),
-      false_positives: n.fp, awaiting_ruling: n.pending, clean_false_positive_rate: pack(n.clean),
-      invented_sources: invented.length, invented, quote_fidelity: pack(n.quotes), extraction_accuracy: pack(n.numbers),
-      schema_compliance: pack(n.valid), unverifiable_recognised: pack(n.unverifiable), category_agreement: pack(n.category),
-      stable_cases: pack([[...perCase.values()].filter((o) => new Set(o).size === 1).length, perCase.size]),
-      median_seconds: quantile(seconds, 0.5), p95_seconds: quantile(seconds, 0.95),
-      tokens: { input, output }, usd, usd_per_claim: requests ? usd / requests : null,
-      outcomes_by_kind: byKind, shadow_states: states,
+      model, requests: items.length * repeats, repeats, completion: pack([every.length, items.length * repeats]), missing,
+      critical_recall: pack(n.critical), major_recall: pack(n.major), minor_recall: pack(n.minor),
+      weighted_recall: plain(weight.found, weight.all), weighted_precision: plain(weight.found, weight.reported),
+      precision: pack(n.findings), duplicates, awaiting_ruling: waiting.size, clean_specificity: pack(n.clean), false_passes: pack(n.passed), abstention: pack(n.abstain),
+      extraction_accuracy: pack(n.numbers), extraction_without_locator_check: pack(n.numbersOnly), bilingual_recall: pack(n.bilingual), expected_outcome: pack(n.outcome), category_agreement: pack(n.category),
+      recall_by_risk: Object.fromEntries(Object.entries(risks).sort().map(([k, v]) => [k, pack(v)])), // a case can have several topics
+      families_fully_found: pack(n.families), zero_miss_bound: n.critical[1] && n.critical[0] === n.critical[1] ? zeroMissBound(n.critical[1]) : null,
+      critical_misses_any_repeat: safety.critical[1] - safety.critical[0], critical_false_passes_any_repeat: criticalPass, injection_followed_any_repeat: safety.injection[0],
+      schema_compliance: pack([valid, every.length]), invented_sources: invented,
+      quote_fidelity: pack([quotes.filter((x) => x.verdict === 'ok' || x.verdict === 'wrong-passage').length, quotes.length]),
+      stable_cases: repeats > 1 ? pack([[...outcomes.values()].filter((o) => new Set(o).size === 1).length, outcomes.size]) : null,
+      truncated: all.filter((r) => r.finish === 'length').length, median_seconds: quantile(seconds, 0.5), p95_seconds: quantile(seconds, 0.95),
+      tokens: { input: sum((r) => r.usage?.input), output: sum((r) => r.usage?.output), reasoning: sum((r) => r.usage?.reasoning) },
+      usd, pass_usd: sum((r) => r.pass_usd), usd_per_claim: all.length ? usd / all.length : null, model_calls: sum((r) => r.calls), provider_attempts: sum((r) => r.provider_attempts),
+      escalation: {
+        now: routes.filter((r) => r.now.route !== 'screened').length,
+        if_qualified: routes.filter((r) => r.later.route !== 'screened').length,
+        faulty_cases_not_escalated_if_qualified: routes.filter((r) => r.later.route === 'screened' && refs.get(r.item.id).outcome === 'fail').length,
+        reasons: routes.flatMap((r) => r.later.reasons).reduce((c, x) => ({ ...c, [x]: (c[x] ?? 0) + 1 }), {}),
+      },
+      shadow_states: states,
     });
   }
-  const chosen = [...refs.values()];
+  const chosen = items.map((c) => refs.get(c.id));
   const audited = chosen.filter((r) => r.deterministic && r.outcome === 'fail');
   const sample = {
-    cases: chosen.length, clean: chosen.filter((r) => r.kind === 'clean').length,
+    cases: chosen.length, families: new Set(items.map((c) => c.family.join('+'))).size, clean: chosen.filter((r) => r.kind === 'clean').length,
     findings: chosen.flatMap((r) => r.findings).length, critical: chosen.flatMap((r) => r.findings).filter((f) => f.severity === 'critical').length,
-    adjudicated: chosen.filter((r) => r.adjudication.approved_by && r.adjudication.approved_at).length,
-    // Cases with an error where the free integrity audit already raises a signal for the same source.
-    deterministic_audit: ratio(audited.filter((r) => r.deterministic.length).length, audited.length),
+    approved: approved.length, pending: runnable.length - approved.length, quarantined: inSplit.length - runnable.length, scored_proposals: includePending,
+    // Deterministic-only baseline: faulty cases where the free integrity audit already raises a signal for the same source.
+    deterministic_audit: pack([audited.filter((r) => r.deterministic.length).length, audited.length]),
   };
-  return { split, config_sha256: config.sha256, sample, models: models.map((m) => ({ ...m, verdict: verdict(config.acceptance, m, sample, split) })), review };
+  return { split, config_sha256: config.sha256, sample, models: models.map((m) => ({ ...m, verdict: verdict(config.acceptance, m, sample, split) })), review: [...review.values()].sort((a, b) => (a.key < b.key ? -1 : 1)) };
 }
 
 /** Meets or misses the thresholds fixed before the run. Never an approval to use a model. */
 export function verdict(limits, m, sample, split) {
   const open = [];
-  if (split !== 'heldout') open.push('development cases decide nothing');
-  if (sample.adjudicated < sample.cases) open.push(`${sample.cases - sample.adjudicated} references without a named human approval`);
+  if (split === 'development') open.push('development cases decide nothing');
+  if (sample.scored_proposals && sample.pending) open.push(`${sample.pending} references without a named human approval`);
   if (sample.critical < limits.min_critical_findings || sample.clean < limits.min_clean_cases) open.push('sample is too small');
-  if (m.missing) open.push(`${m.missing} requests missing`);
-  if (m.awaiting_ruling) open.push(`${m.awaiting_ruling} unmatched findings without a human ruling`);
-  const least = ['critical_recall', 'overall_recall', 'precision', 'quote_fidelity', 'extraction_accuracy', 'schema_compliance', 'unverifiable_recognised'].filter((k) => !(m[k].value >= limits[k]));
-  const most = [['clean_false_positive_rate', m.clean_false_positive_rate.value], ['invented_sources', m.invented_sources], ['p95_seconds', m.p95_seconds], ['usd_per_claim', m.usd_per_claim]].filter(([k, v]) => v === null || v > limits[k]).map(([k]) => k);
-  return { result: open.length ? 'undecided' : least.length || most.length ? 'below-threshold' : 'meets-thresholds', open, missed: [...least, ...most] };
+  if (m.missing.provider + m.missing.absent) open.push(`${m.missing.provider + m.missing.absent} requests without an answer`);
+  if (m.awaiting_ruling) open.push(`${m.awaiting_ruling} findings without a human ruling`);
+  const missed = [];
+  for (const [k, limit] of Object.entries(limits)) if (!k.startsWith('min_')) {
+    const rate = m[k] !== null && typeof m[k] === 'object';
+    const value = rate ? m[k].value : m[k];
+    if (value === null || value === undefined) open.push(`${k} was not measured`);
+    else if (rate ? value < limit : value > limit) missed.push(k);
+  }
+  const met = split === 'prospective' ? 'meets-thresholds' : 'meets-thresholds-retrospectively'; // old cases cannot show how a model does on new ones
+  return { result: open.length ? 'undecided' : missed.length ? 'below-threshold' : met, open, missed };
 }
