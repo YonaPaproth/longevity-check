@@ -29,9 +29,9 @@ test('a missing, zero or negative dose prints nothing, with or without a substan
 // The amount each record states in its own text or title, as mg and as shown on the page.
 const CORRECTED = [
   // product, main ingredient, doseMg, IU of vitamin D3 (or null), German text, English text
-  ['biogena-vitamin-d3-k2-2000', 'vitamin-d3-k2', 0.05, 2000, '50 µg Vitamin D3', '50 µg vitamin D3'],
+  ['biogena-vitamin-d3-k2-2000', 'vitamin-d3-k2', 0.025, 1000, '25 µg Vitamin D3', '25 µg vitamin D3'],
   ['sunday-natural-d3-k2-2000', 'vitamin-d3-k2', 0.05, 2000, '50 µg Vitamin D3', '50 µg vitamin D3'],
-  ['fairvital-vitamin-d3-k2', 'vitamin-d3-k2', 0.025, 1000, '25 µg Vitamin D3', '25 µg vitamin D3'],
+  ['fairvital-vitamin-d3-k2', 'vitamin-d3-k2', 0.25, 10000, '250 µg Vitamin D3', '250 µg vitamin D3'],
   ['sports-research-d3-k2-5000', 'vitamin-d3-k2', 0.125, 5000, '125 µg Vitamin D3', '125 µg vitamin D3'],
   ['igennus-vitamin-d3-k2', 'vitamin-d3-k2', 0.1, 4000, '100 µg Vitamin D3', '100 µg vitamin D3'],
   ['now-foods-kelp-325', 'jod', 0.325, null, '325 µg Jod', '325 µg iodine'],
