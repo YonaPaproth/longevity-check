@@ -7,6 +7,7 @@ import EvidenceResearchIllustration from '../../../components/illustrations/Evid
 import { getCollection, render } from 'astro:content';
 import { compositeScore } from '../../../utils/scoring';
 import { formatLabelledDose } from '../../../utils/dose';
+import { formatIntervalPack } from '../../../utils/pack';
 
 export async function getStaticPaths() {
   const ingredients = await getCollection('enIngredients');
@@ -289,7 +290,7 @@ const efsaStatus = d.efsa_health_claims_allowed
                         <span class="mx-1 text-slate-300">·</span>
                         €{p.data.pricePerDayEur.toFixed(2)}/day
                         <span class="mx-1 text-slate-300">·</span>
-                        {p.data.servingsPerPack} servings/pack
+                        {formatIntervalPack(p.data.servingsPerPack, p.data.servingIntervalDays, 'en') ?? `${p.data.servingsPerPack} servings/pack`}
                       </p>
                     </div>
                   </div>

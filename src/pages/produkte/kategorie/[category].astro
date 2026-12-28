@@ -5,6 +5,7 @@ import VerdictBadge from '../../../components/VerdictBadge.astro';
 import { getCollection } from 'astro:content';
 import { compositeScore } from '../../../utils/scoring';
 import { formatLabelledDose } from '../../../utils/dose';
+import { formatIntervalPack } from '../../../utils/pack';
 
 export async function getStaticPaths() {
   const categories = [
@@ -193,7 +194,7 @@ const formLabel: Record<string, string> = {
 
                 <div class="flex flex-wrap items-center gap-4 text-sm text-slate-600 mb-4">
                   <span class="font-semibold text-slate-900">{d.pricePerDayEur.toFixed(2)} €</span>
-                  <span>pro Tag · {d.servingsPerPack} Tage pro Packung</span>
+                  <span>pro Tag · {formatIntervalPack(d.servingsPerPack, d.servingIntervalDays, 'de') ?? `${d.servingsPerPack} Tage pro Packung`}</span>
                 </div>
 
                 <div class="flex flex-wrap items-center gap-3">
