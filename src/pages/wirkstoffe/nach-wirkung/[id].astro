@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EvidenceBadge from '../../../components/EvidenceBadge.astro';
+import { studyTier, tierInfo, tierRank } from '../../../lib/study-types';
 import { getCollection } from 'astro:content';
 import { readFileSync } from 'fs';
 
@@ -26,8 +27,6 @@ const ingredientMap = new Map(allIngredients.map(i => [i.data.slug, i.data]));
 const confidenceMap = new Map<string, number>();
 const evidenceTierMap = new Map<string, string>();
 const studyCountMap = new Map<string, number>();
-const EV_TIER_RANK: Record<string, number> = { meta_analysis: 5, human_rct: 4, human_trial: 3, human_observational: 2, expert_review: 1 };
-
 // Load study registry for study_type lookups
 const studyTypeMap = new Map<string, string>();
 try {
@@ -36,17 +35,6 @@ try {
     if (s.study_type) studyTypeMap.set(s.id, s.study_type);
   }
 } catch {}
-
-const STUDY_TYPE_TO_TIER: Record<string, string> = {
-  'Meta-Analysis': 'meta_analysis', 'Systematic Review': 'meta_analysis',
-  'RCT': 'human_rct',
-  // Not confirmed as randomized: never human_rct
-  'Controlled Clinical Trial': 'human_trial', 'Uncontrolled Trial': 'human_trial',
-  'Clinical Trial': 'human_trial', 'Multicenter Study': 'human_trial',
-  'Observational Study': 'human_observational', 'Comparative Study': 'human_observational',
-  'Case Report': 'human_observational', 'Journal Article': 'expert_review',
-  'Review': 'expert_review', 'Preprint': 'expert_review',
-};
 
 // Build symptom-specific evidence from study relations (untersucht)
 import { readdirSync } from 'fs';
@@ -57,9 +45,9 @@ try {
   for (const fname of studyFiles) {
     const studyData = JSON.parse(readFileSync(`data/relations/by-entity/${fname}`, 'utf-8'));
     const studyId = studyData.entity;
-    const studyType = studyTypeMap.get(studyId.replace('studie-', 'pmid-')) || '';
-    const tier = STUDY_TYPE_TO_TIER[studyType] || 'expert_review';
-    const rank = EV_TIER_RANK[tier] ?? 0;
+    const tier = studyTier(studyTypeMap.get(studyId.replace('studie-', 'pmid-')));
+    if (!tier) continue; // unknown design: no evidence label
+    const rank = tierRank(tier);
 
     for (const rel of (studyData.relations || [])) {
       if (rel.relation !== 'untersucht') continue;
@@ -109,14 +97,12 @@ for (const slug of ingredientIds) {
   } catch {}
 }
 
-const EV_TIER_RANK_SORT: Record<string, number> = { meta_analysis: 5, human_rct: 4, human_trial: 3, human_observational: 2, expert_review: 1 };
-
 const matched = ingredientIds
   .map((slug: string) => ingredientMap.get(slug))
   .filter(Boolean)
   .sort((a: any, b: any) => {
-    const tierA = EV_TIER_RANK_SORT[evidenceTierMap.get(a.slug) ?? ''] ?? 0;
-    const tierB = EV_TIER_RANK_SORT[evidenceTierMap.get(b.slug) ?? ''] ?? 0;
+    const tierA = tierRank(evidenceTierMap.get(a.slug));
+    const tierB = tierRank(evidenceTierMap.get(b.slug));
     if (tierB !== tierA) return tierB - tierA;
     return (confidenceMap.get(b.slug) ?? 0) - (confidenceMap.get(a.slug) ?? 0);
   });
@@ -143,17 +129,6 @@ const safetyStyle: Record<string, string> = {
   'caution': 'bg-orange-100 text-orange-800', 'insufficient-data': 'bg-slate-100 text-slate-700',
 };
 
-const tierLabel: Record<string, string> = {
-  meta_analysis: 'Meta-Analyse', human_rct: 'RCT', human_trial: 'Klinische Studie',
-  human_observational: 'Beobachtung', expert_review: 'Übersichtsarbeit',
-};
-const tierStyle: Record<string, string> = {
-  meta_analysis: 'bg-teal-100 text-teal-800',
-  human_rct: 'bg-blue-100 text-blue-800',
-  human_trial: 'bg-indigo-100 text-indigo-800',
-  human_observational: 'bg-amber-100 text-amber-800',
-  expert_review: 'bg-slate-100 text-slate-600',
-};
 ---
 
 <BaseLayout title={`Forschungsgebiet ${label} — untersuchte Wirkstoffe`} description={`${matched.length} Wirkstoffe, die in Studien auf eine Wirkung im Bereich ${label} untersucht wurden — sortiert nach Forschungsrelevanz.`}>
@@ -179,8 +154,8 @@ const tierStyle: Record<string, string> = {
             <div class="flex flex-col items-center gap-1">
               <EvidenceBadge level={ing.evidenceLevel} />
               {evidenceTierMap.get(ing.slug) && (
-                <span class={`text-[10px] font-medium px-1.5 py-0.5 rounded-full whitespace-nowrap ${tierStyle[evidenceTierMap.get(ing.slug)!]}`}>
-                  {tierLabel[evidenceTierMap.get(ing.slug)!]}
+                <span class={`text-[10px] font-medium px-1.5 py-0.5 rounded-full whitespace-nowrap ${tierInfo(evidenceTierMap.get(ing.slug)!)?.badge}`}>
+                  {tierInfo(evidenceTierMap.get(ing.slug)!)?.de}
                   {studyCountMap.get(ing.slug) ? ` (${studyCountMap.get(ing.slug)})` : ''}
                 </span>
               )}

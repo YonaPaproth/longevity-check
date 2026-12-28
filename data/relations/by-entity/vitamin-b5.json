@@ -35,15 +35,15 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-22004061",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:17119255"
+      "source": "pmid:22004061",
+      "evidence_level": "human_observational"
     }
   ]
 }

@@ -65,8 +65,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -87,21 +86,24 @@
       "target": "studie-22332098",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:22332098"
+      "source": "pmid:22332098",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-42410840",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:35042259"
+      "source": "pmid:42410840",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-42478874",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42478874"
+      "source": "pmid:42478874",
+      "evidence_level": "expert_review"
     }
   ]
 }

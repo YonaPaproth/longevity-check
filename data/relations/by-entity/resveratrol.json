@@ -166,8 +166,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -183,8 +182,9 @@
       "target": "studie-42471257",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:26975060",
-      "note": "Meta-Analyse 11 RCTs: TG -6,5 mg/dL, Glucose -4,4 mg/dL; kein Effekt auf LDL, HDL, CRP, Blutdruck"
+      "source": "pmid:42471257",
+      "note": "Meta-Analyse 11 RCTs: TG -6,5 mg/dL, Glucose -4,4 mg/dL; kein Effekt auf LDL, HDL, CRP, Blutdruck",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
@@ -192,7 +192,8 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:38433010",
-      "note": "Systematischer Review 6 RCTs: inkonsistente kognitive Effekte, unzureichende Fallzahlen"
+      "note": "Systematischer Review 6 RCTs: inkonsistente kognitive Effekte, unzureichende Fallzahlen",
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "basiert_auf_studie",
@@ -201,15 +202,16 @@
       "confidence": 0.9,
       "source": "pmid:42268476",
       "note": "Umbrella-Review 10 Meta-Analysen: kein Gesamteffekt auf Blutzucker/Lipide bei T2DM (2026)",
-      "evidence_level": "expert_review"
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-40553215",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:28359099",
-      "note": "Mechanistischer Review Sinclair: SIRT1/AMPK/PGC-1α Targets real; Human-Transfer unbelegt"
+      "source": "pmid:40553215",
+      "note": "Mechanistischer Review Sinclair: SIRT1/AMPK/PGC-1α Targets real; Human-Transfer unbelegt",
+      "evidence_level": "expert_review"
     }
   ]
 }

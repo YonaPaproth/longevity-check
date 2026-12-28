@@ -89,8 +89,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -99,7 +98,7 @@
       "confidence": 0.9,
       "source": "pmid:31504850",
       "note": "Meta-Analyse mit erheblicher Heterogenität (I2 = 76 %), schwacher Studienqualität (OHAT) und wenigen Placebogruppen; nur Abstract geprüft",
-      "evidence_level": "expert_review"
+      "evidence_level": "meta_analysis"
     }
   ]
 }

@@ -77,8 +77,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -91,7 +90,8 @@
       "target": "studie-11386498",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:7730405"
+      "source": "pmid:11386498",
+      "evidence_level": "human_rct"
     }
   ]
 }

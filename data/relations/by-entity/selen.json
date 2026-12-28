@@ -65,8 +65,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -96,7 +95,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:23746916",
-      "evidence_level": "human_observational"
+      "evidence_level": "expert_review"
     },
     {
       "relation": "wird_eingesetzt_fuer",
