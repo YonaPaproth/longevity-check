@@ -108,6 +108,8 @@ answers are unchanged; alternatives live in a private audit file and are applied
 - No clean text was failed by more than one model.
 - The alternatives were chosen after the answers were known, and most of them favour the models. They approve nothing.
 
+The owner then proposed decisions on the disputed cases. They are in a separate, versioned revision: [scoring design](qa-scoring.md).
+
 ## Limits
 
 - **The checks were written after the errors were known**, and they were adjusted on the same data. The first run

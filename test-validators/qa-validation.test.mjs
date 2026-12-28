@@ -4,6 +4,10 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { againstSource, internal, outcomes, translation, validate } from '../scripts/qa/validation/checks.mjs';
 import { readFindings } from '../scripts/qa/validation/cli.mjs';
+import { referenceHash } from '../scripts/qa/benchmark/cases.mjs';
+import { loadConfig } from '../scripts/qa/benchmark/config.mjs';
+import { dimensions, publicDimensions } from '../scripts/qa/validation/dimensions.mjs';
+import { applyRevision, revisionHash, revisionStatus } from '../scripts/qa/validation/revision.mjs';
 import { intervals, pairs, quantities, relate, sentences } from '../scripts/qa/validation/quantities.mjs';
 import { consistency, mutations, publicReplay, replay } from '../scripts/qa/validation/replay.mjs';
 import { publicSensitivity, sensitivity } from '../scripts/qa/validation/sensitivity.mjs';
@@ -134,4 +138,80 @@ test('signals add referrals and never remove one', () => {
   assert.deepEqual(r.routing, [{ architecture: 'kimi', gate: 'signals', frontier: 0, frontier_with_checks: 1, false_clearances: 1, false_clearances_with_checks: 0, clean_held_back: 0 }]);
   assert.equal(r.incremental[0].critical_missed_and_flagged, 1);
   assert.ok(!publicReplay(r).includes('good') && validate(rows[0].item).length === 0);
+});
+
+const H = (c) => c.repeat(64);
+/** Made-up rows in the shape of the recorded answers. */
+function sample() {
+  const error = (id, severity, span) => ({ id, category: 'accuracy', severity, spans: [span], rationale: 'Wrong.', evidence: null });
+  const row = (n, key, outcome, findings, answers) => ({
+    item: { id: `c-000000000${n}`, head: H('a'), risk: ['epidemiology'], statement: { de: 'Dosis 5 mg, HR 0,62', en: 'Dose 5 mg, HR 0.62' }, sources: [{ id: 'pmid:1', access: 'abstract', passages: [{ id: 'P1', text: 'The dose was 7 mg.' }] }] },
+    ref: { version: 2, id: `c-000000000${n}`, case_sha256: H('b'), split: 'development', key, dossier: 'made-up', kind: { pass: 'clean', fail: 'historical', unverifiable: 'withheld' }[outcome], outcome, findings, extraction: [], questions: [], deterministic: null, proposed_by: 'test' },
+    answers: Object.fromEntries(Object.entries(answers).map(([m, [given, found = [], open = []]]) => [m, { model: m, status: 'valid', foreign: [], references: [], review: { outcome: given, findings: found.map((quote) => ({ category: 'accuracy', severity: 'major', statement_quote: quote, source: 'pmid:1', source_quote: 'x', rationale: 'The dose differs.' })), unverifiable: open.map(([quote, reason]) => ({ statement_quote: quote, reason })) } }])),
+  });
+  return [
+    row(1, 'dose', 'fail', [error('dose-wrong', 'critical', 'Dose 5 mg')], { a: ['unverifiable', [], [['Dose 5 mg', 'The source is about 7 mg.']]], b: ['fail', ['Dose 5 mg']] }),
+    row(2, 'small', 'fail', [error('small-gap', 'minor', 'HR 0.62')], { a: ['pass'], b: ['pass'] }),
+    row(3, 'open', 'unverifiable', [], { a: ['unverifiable', [], [['HR 0.62', 'Not in the abstract.']]], b: ['fail', ['Dose 5 mg']] }),
+    row(4, 'hidden', 'fail', [error('hidden-null', 'major', 'Dose 5 mg')], { a: ['pass'], b: ['pass'] }),
+  ];
+}
+const change = (rows, key, rest) => ({ case: key, reference_sha256: referenceHash(rows.find((r) => r.ref.key === key).ref), reason: 'Because.', ...rest });
+const revisionOf = (rows) => ({
+  version: 1, name: 'r1', base: 'made-up', base_case_set: H('c'), proposed_by: 'test', basis: 'test',
+  changes: [
+    change(rows, 'small', { outcome: 'pass', findings: [], notes: ['One person fewer.'] }),
+    change(rows, 'open', { outcome: 'fail', findings: [{ id: 'dose-de', category: 'translation', severity: 'minor', spans: ['Dose 5 mg'], rationale: 'Differs.', evidence: { source: 'pmid:1', passage: 'P1', quote: 'dose was 7 mg' } }], open: [{ spans: ['HR 0.62'], reason: 'Not in the abstract.' }] }),
+  ],
+  kept: [change(rows, 'hidden', { outcome: 'fail' })],
+  observed: [{ case: 'dose', finding: 'dose-wrong', model: 'a', quote: 'about 7 mg', reason: 'Names it.' }],
+});
+const base = { name: 'made-up', case_set: H('c') };
+
+test('a revision is applied in memory and leaves the approved references alone', () => {
+  const rows = sample(), before = structuredClone(rows), file = revisionOf(rows), next = applyRevision(rows, { old: 'valid-new' }, file, base);
+  assert.deepEqual(rows, before);
+  assert.deepEqual(next.rows.map((r) => [r.ref.outcome, r.ref.kind]), [['fail', 'historical'], ['pass', 'clean'], ['fail', 'historical'], ['fail', 'historical']]);
+  assert.deepEqual([next.rows[1].notes.length, next.rows[2].open.length, next.rulings.old], [1, 1, 'valid-new']);
+});
+
+test('a revision that does not fit its references, sources or answers is refused', () => {
+  const rows = sample(), bad = (edit, set = base) => { const file = revisionOf(rows); edit(file); assert.throws(() => applyRevision(rows, {}, file, set)); };
+  bad(() => {}, { ...base, case_set: H('d') });
+  bad((f) => { f.changes[0].reference_sha256 = H('d'); });
+  bad((f) => { f.changes[0].case = 'heldout-case'; });
+  bad((f) => { f.changes.push(f.changes[0]); });
+  bad((f) => { f.kept[0].outcome = 'pass'; });
+  bad((f) => { f.changes[0].outcome = 'fail'; }); // fail without an error
+  bad((f) => { f.changes[1].findings[0].spans = ['not there']; });
+  bad((f) => { f.changes[1].findings[0].evidence.quote = 'dose was 8 mg'; });
+  bad((f) => { f.observed[0].quote = 'words nobody wrote'; });
+  bad((f) => { delete f.changes[0].reason; });
+});
+
+test('only a named approval of exactly this revision counts', () => {
+  const file = revisionOf(sample()), approval = { revision_sha256: revisionHash(file), approved_by: 'A Person', approved_at: '2026-12-28T22:00:00Z', note: '' };
+  assert.equal(revisionStatus(file), 'proposed');
+  assert.equal(revisionStatus(file, approval), 'approved');
+  assert.throws(() => revisionStatus({ ...file, basis: 'changed later' }, approval));
+  assert.throws(() => revisionStatus(file, { ...approval, approved_by: ' ' }));
+});
+
+test('detection, verdict and safety are scored apart', () => {
+  const rows = sample(), config = loadConfig(), first = dimensions(rows, { config });
+  assert.deepEqual([first.a.classification.right, first.b.classification.right], [1, 1]);
+  const next = applyRevision(rows, {}, revisionOf(rows), base), { a, b } = dimensions(next.rows, { ...next, config });
+  // Named under "unverifiable": seen, but not reported; the verdict is wrong; the text is held.
+  assert.deepEqual([a.detection.reported.critical, a.detection.named_anywhere.critical, a.classification.matrix.fail.unverifiable, a.safety.answer_only.critical], [[0, 1], [1, 1], 2, 0]);
+  assert.deepEqual([a.detection.open_points_named, b.detection.open_points_named], [[1, 1], [0, 1]]);
+  // The missing null result is passed: missed, wrong and released, unless something else holds the text.
+  assert.deepEqual([b.detection.reported.major, b.safety.answer_only.released, b.safety.answer_only.major, b.safety.today.released], [[0, 1], 1, 1, 0]);
+  assert.deepEqual([b.classification.right, b.gates.safety, b.gates.detection], [3, false, false]);
+  assert.doesNotMatch(JSON.stringify(publicDimensions({ a, b })), /hidden|dose/);
+});
+
+test('a missing answer sees nothing, is never right and is never released', () => {
+  const rows = sample(); delete rows[3].answers.a; rows[1].answers.a = { model: 'a', status: 'invalid' };
+  const { a } = dimensions(rows, { config: loadConfig() });
+  assert.deepEqual([a.classification.matrix.fail['no-answer'], a.safety.answer_only.released, a.detection.reported.major], [2, 0, [0, 1]]);
 });

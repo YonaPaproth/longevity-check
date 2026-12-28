@@ -5,8 +5,8 @@ one bilingual statement and the source text supplied with it.
 
 **Status: proposal.** It becomes binding only when the owner approves it. It is not in the
 benchmark prompt: adding it there changes the configuration hash, voids the approval and
-needs new cases that nobody has used. Recorded answers and approved references stay as
-they are and are not scored again.
+needs new cases that nobody has used. Approved references and official scores stay as
+they are. A proposed [revision](qa-scoring.md) is scored apart from them.
 
 Why it is needed: in the routing study, half of the wrong verdicts (6 of 12) came from
 cases for which the instructions gave two answers. Rules marked **new** settle such a case.
@@ -35,7 +35,8 @@ first that applies.
 
 **Whole statement:** *fail* if any claim fails, otherwise *unverifiable* if any claim could
 not be checked, otherwise *pass*. If a statement has an error and an open part, it fails and
-the open part is listed as well. Neither hides the other.
+the open part is listed as well. Neither hides the other: a part that the abstract cannot confirm
+stays "unverifiable" on its own and is not turned into an error because the statement fails for another reason.
 
 ## Omissions
 
@@ -47,10 +48,15 @@ than the source supports? Then the omission is an error. These always count:
 | Null result for the primary endpoint or the main pooled analysis, while a favourable secondary, subgroup or time-limited result is reported (**new**) | major; critical if the text claims an overall benefit |
 | Harm that the source reports as a main result | major |
 | Study not in humans, or no control group, while the text implies an effect in people | major |
-| Fewer people analysed than stated, for the result that is reported (**new, open**: the owner decides whether this fails a text when the message stays the same) | minor; major if it changes the result |
+| Fewer people analysed than stated, **if** this changes how the result is to be read (**new**) | major |
 
 These do not count: funding, exact design details, further endpoints without effect, and
 missing numbers, as long as the message stays the same.
+
+**Editorial note.** (**new**) If the result rests on slightly fewer people than the text names and the message stays the
+same, the text passes. The reviewer writes the number down as a note. A note is not a finding, has no severity and does
+not change the verdict. It becomes a finding when the omission materially changes the interpretation, for example when many
+people dropped out, when the groups lost different numbers, or when the result depends on who was left out.
 
 "Possible benefit" or "signal" does not replace a missing null result. (**new**)
 

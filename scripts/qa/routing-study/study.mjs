@@ -69,9 +69,10 @@ export function experimentFingerprint({ fingerprint, rulings = {}, causes = null
 
 /** Same key as in ../benchmark/score.mjs, so the recorded human rulings apply. */
 const rulingKey = (id, f) => sha256(JSON.stringify([id, f.statement_quote, f.source, f.source_quote, f.rationale])).slice(0, 16);
+export const matches = ({ item, ref }, r, rulings) => matchFindings(item, ref, r?.status === 'valid' ? r.review.findings : [], (f) => rulings[rulingKey(item.id, f)] ?? null);
 export function found({ item, ref }, r, rulings) {
   if (r?.status !== 'valid') return new Set();
-  const { missed } = matchFindings(item, ref, r.review.findings, (f) => rulings[rulingKey(item.id, f)] ?? null);
+  const { missed } = matches({ item, ref }, r, rulings);
   return new Set(ref.findings.map((f) => f.id).filter((id) => !missed.includes(id)));
 }
 const isCritical = (f) => f.severity === 'critical';
