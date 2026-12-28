@@ -54,7 +54,7 @@ export function quantities(text, locale) {
     const unit = unitAfter(rest);
     if (unit === null && !/^-?(?:mal|fold|fach\p{L}*)(?!\p{L})/iu.test(rest) && /^(?:-?\p{L}|-\d+(?:\.\d+)?-?\p{L})/u.test(rest) && !/^-\d+(?:\.\d+)?-?(?:s|sec|min|hour|day|week|month|year|fold|fach|mal|mg)/i.test(rest)) continue;
     const v = value(m[0], locale);
-    if (Number.isFinite(v)) out.push({ value: v, unit, at: m.index, raw: `${m[0]}${rest.slice(0, 12)}`.replace(/\u2009/g, ' ').trim() });
+    if (Number.isFinite(v)) out.push({ value: v, sign: /(?:^|[\s(=:,])-$/.test(before) ? '-' : /\+$/.test(before) ? '+' : null, unit, at: m.index, raw: `${m[0]}${rest.slice(0, 12)}`.replace(/\u2009/g, ' ').trim() });
   }
   // "2 to 5 mg", "6-40 months": the first number has the unit of the second one.
   out.forEach((q, i) => { const next = out[i + 1]; if (!q.unit && next?.unit && /^\d[\d.,\u2009]*\s*(?:-|to|bis|und|and|or|oder|vs\.?)\s*$/i.test(s.slice(q.at, next.at))) q.unit = next.unit; });

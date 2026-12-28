@@ -20,6 +20,7 @@ Without `--public` the output names cases or dossiers and belongs in an ignored 
 | source | `number-not-in-source` | the number is nowhere in the supplied text; the detail shows a value ten, 100 or 1,000 times larger or smaller |
 | source | `unit-not-in-source` | the number is there, but only with another unit or basis |
 | source | `interval-differs-from-source` | same estimate with other limits, or same limits with another estimate |
+| source | `sign-differs-from-source` | a written plus where the source has a minus, or the reverse; also an interval mirrored at zero |
 | source | `groups-swapped` | of several "A vs. B" pairs, some follow the order of the source and some reverse it |
 | source | `direction-differs-from-source` | "less" here, "more" there, for the same pair |
 | source | `effect-against-source` | an effect on a listed outcome where the source reports none, or the reverse |
@@ -82,5 +83,7 @@ Returning texts on a check alone is not allowed today.
 - The checks read free text. They do not know which group or outcome a number belongs to. A swap is seen only if another
   pair keeps the order of the source, or if a direction word contradicts it.
 - Effects are compared for a short list of outcomes. Others are skipped without a note.
+- A right number given for the wrong endpoint is not noticed. A test pins this gap. An unsigned number is not compared by sign,
+  because "fell by 2.5" and "-2.5" say the same.
 - Omissions, wrong publications and wrong conclusions from right numbers are out of reach.
 - Injection resistance was not tested, and no held-out case was opened.

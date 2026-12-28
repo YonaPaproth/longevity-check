@@ -74,11 +74,18 @@ export function againstSource(statement, sources) {
     const add = (check, detail) => out.push({ check, locale, detail });
     for (const q of quantities(statement[locale], locale)) {
       const all = have.map((h) => relate(q, h));
-      if (all.includes('same') || spelled.has(q.value)) continue;
+      if (all.includes('same') || spelled.has(q.value)) {
+        // Only written signs count: "fell by 2.5" and "-2.5" say the same.
+        const signs = have.filter((_, n) => all[n] === 'same').map((h) => h.sign);
+        if (q.sign && signs.length && signs.every((x) => x && x !== q.sign)) add('sign-differs-from-source', `${q.sign}${q.raw}`);
+        continue;
+      }
       const scaled = have.find((h) => [10, 100, 1000].some((f) => relate({ ...q, value: q.value / f }, h) === 'same' || relate({ ...q, value: q.value * f }, h) === 'same') && h.unit && q.unit);
       add(all.includes('unit') ? 'unit-not-in-source' : 'number-not-in-source', scaled ? `${q.raw} (source: ${scaled.raw})` : q.raw);
     }
     for (const i of intervals(statement[locale], locale)) {
+      const flip = (x) => (x === null ? null : -x);
+      if (sourceIntervals.some((h) => i.estimate !== 0 && same(h.estimate, flip(i.estimate)) && same(h.low, flip(i.high)) && same(h.high, flip(i.low)))) { add('sign-differs-from-source', `${i.estimate} [${i.low}, ${i.high}]`); continue; }
       const hit = sourceIntervals.filter((h) => (same(h.low, i.low) && same(h.high, i.high)) || same(h.estimate, i.estimate));
       if (hit.length && !hit.some((h) => same(h.low, i.low) && same(h.high, i.high) && (h.estimate === null || i.estimate === null || same(h.estimate, i.estimate)))) add('interval-differs-from-source', `${i.estimate} [${i.low}, ${i.high}]`);
     }

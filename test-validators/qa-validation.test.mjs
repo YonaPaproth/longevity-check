@@ -74,6 +74,18 @@ test('swapped groups, a changed interval and a turned effect are noticed', () =>
   assert.deepEqual(outcomes('Mood did not change. Pain improved, but pain was unchanged later.'), { mood: 'null', pain: 'mixed' });
 });
 
+test('the gaps of the earlier number check: sign, unit and groups are now noticed, a wrong endpoint is not', () => {
+  const text = source('Weight changed by -2.5 kg (difference -2.5; 95% CI -4.0 to -1.0). Headache occurred in 9% with the drug vs. 4% with placebo, nausea in 7%. Pain: 30% vs. 20%. The dose was 200 mg.');
+  const check = (en) => names(againstSource({ de: '', en }, text));
+  assert.deepEqual(check('Weight changed by +2.5 kg.'), ['sign-differs-from-source']);
+  assert.deepEqual(check('Weight fell by 2.5 kg.'), []);
+  assert.ok(check('difference 2.5; 95% CI 1.0 to 4.0').includes('sign-differs-from-source'));
+  assert.ok(check('Headache: 4 vs. 9%. Pain: 30 vs. 20%.').includes('groups-swapped'));
+  assert.deepEqual(check('The dose was 200 mcg.'), ['unit-not-in-source']);
+  assert.deepEqual(check('Headache: 4 vs. 9%.'), []); // gap: one pair alone, without a direction word
+  assert.deepEqual(check('Nausea occurred in 9%.'), []); // gap: number of another endpoint
+});
+
 test('German and English have to agree', () => {
   assert.deepEqual(translation({ de: '1.250 Personen, 2× täglich 300 mg über 12 Wochen. Die Stimmung änderte sich nicht.', en: '1,250 people, 300 mg twice daily for 12 weeks. Mood did not change.' }), []);
   assert.deepEqual(names(translation({ de: '300 mg', en: '300 mcg' })), ['unit-differs', 'unit-differs']);
