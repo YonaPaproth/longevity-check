@@ -20,3 +20,28 @@ for (const [path, text] of PAGES) {
     await expect(main).not.toContainText(/\b(?:25|50|125|225) mg\b/);
   });
 }
+
+// Fairvital's 10,000 IU capsule is for every tenth day. A visitor must see that wherever the pack size is shown.
+const INTERVAL: [string, RegExp][] = [
+  ['/produkte/fairvital-vitamin-d3-k2/', /90\s*Portionen\/Packung, eine alle 10 Tage/],
+  ['/en/products/fairvital-vitamin-d3-k2/', /Servings\/pack, one every 10 days\s*90/],
+  ['/wirkstoffe/vitamin-d3-k2/', /90 Portionen\/Packung, eine alle 10 Tage/],
+  ['/en/ingredients/vitamin-d3-k2/', /90 servings\/pack, one every 10 days/],
+];
+
+for (const [path, text] of INTERVAL) {
+  test(`${path} shows the ten-day interval`, async ({ page }) => {
+    await page.goto(path);
+    const main = page.locator('main');
+    // Other products on the page do have 90-day packs, so look only at Fairvital's own text.
+    const isProduct = path.includes('/pro');
+    const own = isProduct ? main.locator('section, div').filter({ hasText: text }).last() : main.locator('a[href*="fairvital-vitamin-d3-k2"]').first();
+    await expect(own).toContainText(text);
+    await expect(own).not.toContainText(/\b90 (?:Tage|days)|\b900\b/);
+    if (isProduct) {
+      const price = main.getByText(/\/ Packung \(/);
+      if (path.startsWith('/produkte')) await expect(price.first()).toHaveText('/ Packung (90 Portionen, eine alle 10 Tage)');
+      await expect(main.getByText(/Nicht täglich einnehmen|Do not take it daily/).first()).toBeVisible();
+    }
+  });
+}
