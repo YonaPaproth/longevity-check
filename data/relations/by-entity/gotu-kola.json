@@ -5,36 +5,34 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "haut",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "leberwerte",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-28878245",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:28685790"
+      "source": "pmid:28878245",
+      "evidence_level": "meta_analysis"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-24278045",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:24006008",
+      "source": "pmid:24278045",
       "evidence_level": "human_observational"
     },
     {
@@ -42,7 +40,8 @@
       "target": "studie-19924039",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:11297858"
+      "source": "pmid:19924039",
+      "evidence_level": "expert_review"
     }
   ]
 }

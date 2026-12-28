@@ -42,7 +42,9 @@ QUALITY_MAP = {
     'RCT': 'high',
     'Multicenter Study': 'high',
     'Controlled Clinical Trial': 'high',
-    'Clinical Trial Phase III': 'high',
+    # A phase says nothing about randomization, so all four are treated alike
+    'Clinical Trial Phase IV': 'moderate',
+    'Clinical Trial Phase III': 'moderate',
     'Clinical Trial Phase II': 'moderate',
     'Clinical Trial Phase I': 'moderate',
     'Clinical Trial': 'moderate',

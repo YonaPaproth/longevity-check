@@ -11,6 +11,7 @@
 
 import cytoscape from 'cytoscape';
 import type { CollectionReturnValue, Core, EdgeSingular, NodeSingular } from 'cytoscape';
+import { STUDY_TIERS } from '../lib/study-types';
 
 const ENTITY_COLORS: Record<string, string> = {
   ingredient:       '#0d9488',
@@ -99,7 +100,7 @@ type GraphEdge = {
 
 let searchQuery = '';
 let activeTypes = new Set<string>();
-let activeEvidenceLevel = '';  // '' = all, 'meta_analysis', 'human_rct', 'human_observational', 'expert_review'
+let activeEvidenceLevel = '';  // '' = all, otherwise a key of STUDY_TIERS
 let layoutMode: 'map' | 'structured' = 'structured';
 let cy: Core | null = null;
 let selectedNodeId: string | null = null;
@@ -1237,6 +1238,11 @@ async function initGraph() {
         },
       },
       {
+        // No recorded source: visibly different from a sourced link. Study clusters are only a grouping.
+        selector: 'edge[!relationSource][relation != "cluster_of"]',
+        style: { 'line-style': 'dashed' },
+      },
+      {
         selector: 'edge.ks-active',
         style: {
           'opacity': 0.5,
@@ -1318,28 +1324,12 @@ async function initGraph() {
   // ── Evidence level filter chips ──────────────────────────────────────────
   const evFilterRow = document.getElementById('ks-evidence-filters');
   if (evFilterRow) {
-    const evLevels = locale === 'en'
-      ? [
-          { key: '', label: 'All evidence' },
-          { key: 'meta_analysis', label: 'Meta-Analysis' },
-          { key: 'human_rct', label: 'RCT' },
-          { key: 'human_observational', label: 'Observational' },
-          { key: 'expert_review', label: 'Review' },
-        ]
-      : [
-          { key: '', label: 'Alle Evidenz' },
-          { key: 'meta_analysis', label: 'Meta-Analyse' },
-          { key: 'human_rct', label: 'RCT' },
-          { key: 'human_observational', label: 'Beobachtung' },
-          { key: 'expert_review', label: 'Review' },
-        ];
+    const evLevels = [
+      { key: '', label: locale === 'en' ? 'All evidence' : 'Alle Evidenz' },
+      ...STUDY_TIERS.map(tier => ({ key: tier.key, label: locale === 'en' ? tier.en : tier.de })),
+    ];
 
-    const evColors: Record<string, string> = {
-      meta_analysis: '#0d9488',
-      human_rct: '#3b82f6',
-      human_observational: '#f59e0b',
-      expert_review: '#94a3b8',
-    };
+    const evColors: Record<string, string> = Object.fromEntries(STUDY_TIERS.map(tier => [tier.key, tier.color]));
 
     for (const ev of evLevels) {
       const btn = document.createElement('button');

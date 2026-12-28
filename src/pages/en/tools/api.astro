@@ -135,8 +135,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
     "source": "magnesium",
     "target": "blutdruck",
     "relation": "wird_eingesetzt_fuer",
-    "confidence": 0.9,
-    "relationSource": "expert-review"
+    "confidence": 0.7
   }, {
     "source": "magnesium",
     "target": "studie-23853635",
@@ -263,8 +262,11 @@ efsa_approved = filter(ingredients, efsaClaimsAllowed == true)
         <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> No rate limiting, but please use fairly (static CDN, no database)</li>
         <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> CORS: open (static files on Vercel CDN)</li>
         <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Every entity has <code class="bg-slate-100 px-1 rounded text-xs">updatedAt</code> for freshness checks</li>
-        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Every edge has <code class="bg-slate-100 px-1 rounded text-xs">relationSource</code> (provenance: pmid / efsa-register / expert-review / product-yaml)</li>
-        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Study edges additionally have <code class="bg-slate-100 px-1 rounded text-xs">evidenceLevel</code>: meta_analysis / human_rct / human_observational / expert_review</li>
+        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Edges have <code class="bg-slate-100 px-1 rounded text-xs">relationSource</code> (provenance: pmid / efsa-register / product-yaml) when a source is recorded; without the field the link is unsourced</li>
+        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Study edges additionally have <code class="bg-slate-100 px-1 rounded text-xs">evidenceLevel</code>: meta_analysis / systematic_review / human_rct / human_trial / human_observational / expert_review. It describes the study design, not the quality or relevance of the study, and is absent when the study type is not recorded</li>
+        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> <span><strong>Changed on 2026-12-28:</strong> the value <code>expert-review</code> is gone from <code>relationSource</code>, and <code>efsa-register</code> appears only where a source was recorded. Treat <code>relationSource</code> as optional: an edge without it is unsourced, not verified. <code>confidence</code> is an editorial weight, not proof.</span></li>
+        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> <span><strong>New <code>evidenceLevel</code> values:</strong> <code>systematic_review</code> (before: meta_analysis) and <code>human_trial</code> (trials not confirmed as randomized, before: human_rct). Handle unknown values without failing.</span></li>
+        <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> <span><code>doseMg</code> and <code>typicalDoseMg</code> are always in mg, so 25 µg is 0.025. For combined vitamin D3 + K2 they give the vitamin D3 amount.</span></li>
         <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Studies include <code class="bg-slate-100 px-1 rounded text-xs">study_type</code>, <code class="bg-slate-100 px-1 rounded text-xs">evidence_quality</code>, <code class="bg-slate-100 px-1 rounded text-xs">n</code>, <code class="bg-slate-100 px-1 rounded text-xs">coi</code> (where available)</li>
         <li class="flex gap-2"><span class="text-teal-600 shrink-0">•</span> Source code: <a href="https://github.com/YonaPaproth/longevity-check" class="text-teal-600 hover:underline">github.com/YonaPaproth/longevity-check</a></li>
       </ul>
