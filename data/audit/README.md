@@ -38,11 +38,31 @@ The contact address is used for the "polite" pools of Unpaywall and OpenAlex (it
 
 ## Integrity audit across all dossiers
 
-`scripts/audit-dossier-integrity.py` (Python 3 with PyYAML) counts how often known defect types occur across all ingredient dossiers: cited identifiers that belong to another paper, study types mapped too high, evidence levels that do not fit the listed studies, dose units and dose basis, aliases of distinct forms, safety ratings without scope, relations without a source, and product scores above their ingredient. It is read-only, uses no language model and is not a CI gate.
+`scripts/audit-dossier-integrity.py` (Python 3 with PyYAML) counts how often known defect types occur across all ingredient dossiers and products. It is read-only, uses no language model, approves nothing and is not a CI gate. Its tests run with `pnpm test:validators`.
 
 ```bash
-python3 scripts/audit-dossier-integrity.py --fetch-pubmed reports/pubmed.json   # network: eutils.ncbi.nlm.nih.gov
-python3 scripts/audit-dossier-integrity.py --metadata reports/pubmed.json --details reports/details.json --queue reports/queue.csv
+python3 scripts/audit-dossier-integrity.py --fetch-pubmed     # network: eutils.ncbi.nlm.nih.gov
+python3 scripts/audit-dossier-integrity.py --metadata reports/integrity-audit/pubmed.json --summary --details --queue
 ```
 
-The printed summary and `--summary` contain counts only. `--details`, `--queue` and the PubMed file are private review material and belong in the git-ignored `reports/`. A hit is a reason to look, never a finding on its own. Signals that match words or numbers (`A6`, `A8`, `H2`, `H3`, `I1`) have many false positives.
+**Private output.** The printed summary and `--summary` hold counts only. `--details`, `--queue` and the PubMed file (with abstracts) are private review material. A flag without a file name writes to `reports/integrity-audit/`. Inside a Git repository the script accepts only paths below `reports/` or `audit-private/` that Git confirms as ignored and untracked. It resolves symbolic links and `..` first and refuses other destinations before it reads or fetches anything.
+
+**How to read a hit.** Every hit is a reason to look, never a verdict. Each check states its kind:
+
+| Kind | Meaning |
+|---|---|
+| `confirmed-conflict` | Two metadata records disagree on identifier, title, year or study type |
+| `structural` | A field is missing, shared or contradictory by plain comparison |
+| `heuristic` | Word, number or threshold match, with many false positives |
+| `review-candidate` | A scientific judgement is needed, for example on an evidence level |
+| `unavailable` | No metadata to compare with |
+
+**How to read no hit.** The coverage table counts records as `checked` (a comparison took place, not that the record is right), `unverifiable` (the data cannot answer the question) or `unchecked` (unreadable, not loaded, or outside a curated table). The summary also records the audited commit, uncommitted content changes, the script hash and how many studies have a title, DOI, authors, publication types and abstract.
+
+**Citation identity.** A title that differs strongly from the paper behind the identifier is a conflict even if the first author matches. DOIs are compared where the record states one.
+
+**Evidence levels.** The script separates meta-analyses, systematic reviews, randomized, non-randomized and uncontrolled trials, and keeps a plain "Clinical Trial" as unclear. Listed designs can contradict a level but never confirm it.
+
+**Product scores.** The highest score per evidence level is a triage heuristic, not a scoring rule. For a product with several ingredients, the strongest one does not count as evidence for the combination. The verdict calculation is tested against `src/utils/scoring.ts`.
+
+**Queue.** Dossiers without a recorded content review are in the track `first-review`. Reviewed ones are in `regression` and go through the same checks, because a merged review is not a lasting verification. Add new review pull requests to `PRIOR_REVIEWS` in the script.
