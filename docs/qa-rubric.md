@@ -6,7 +6,7 @@ one bilingual statement and the source text supplied with it.
 **Status: proposal.** It becomes binding only when the owner approves it. It is not in the
 benchmark prompt: adding it there changes the configuration hash, voids the approval and
 needs new cases that nobody has used. Approved references and official scores stay as
-they are. A proposed [revision](qa-scoring.md) is scored apart from them.
+they are. An approved [revision](qa-scoring.md) for future runs is scored apart from them.
 
 Why it is needed: in the routing study, half of the wrong verdicts (6 of 12) came from
 cases for which the instructions gave two answers. Rules marked **new** settle such a case.

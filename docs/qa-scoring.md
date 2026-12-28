@@ -1,6 +1,7 @@
 # Scoring design and reference revision (#44)
 
-**Status: proposal.** The official result of the benchmark stays the one in `scripts/qa/benchmark`: the approved
+**Status:** revision 1 of the references was approved by the owner on 2026-12-28, for future runs. The scoring design and its
+gates are a proposal. The official result of the benchmark stays the one in `scripts/qa/benchmark`: the approved
 references, their approvals, the recorded answers, the thresholds and the scores are unchanged. Nothing here is connected
 to routing. `qualified: false` and the topic rule stay.
 
@@ -54,13 +55,13 @@ errors, notes, open points and reason. It also lists disputed verdicts that were
   the statement, source or answer, or that names a case outside the eligible development cases.
 - The status is "proposed" until a separate approval file names a person, a date and the hash of the revision. Any later
   change to the revision voids that approval.
-- An approved revision would be the reference for *future* runs. It does not change what earlier runs scored officially.
+- An approved revision is the reference for *future* runs. It does not change what earlier runs scored officially.
 
 ```bash
 node scripts/qa/validation/cli.mjs revision --revision FILE [--approval FILE] --set DIR --run RUN_ID --run RUN_ID --rulings FILE --public
 ```
 
-Revision 1 (**proposed, not approved**) changes 2 of the 19 development references: one from "fail" to "pass" with an
+Revision 1 (**approved 2026-12-28**) changes 2 of the 19 development references: one from "fail" to "pass" with an
 editorial note, and one from "unverifiable" to "fail" with one minor translation error, where a hazard ratio stays
 unverifiable on its own. Three disputed "fail" verdicts are kept.
 
