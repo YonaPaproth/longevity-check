@@ -13,6 +13,8 @@ export const GATES = {
   signals: (policy) => ({ ...policy, qualified: true, high_risk: [] }),
 };
 const PERFECT = { status: 'valid', review: { outcome: 'pass', findings: [], unverifiable: [] }, references: [], foreign: [] };
+/** True if the case goes to the frontier whatever the models answer, so that screening it first saves nothing. */
+export const referredAnyway = (item, policy) => reasons(item, [PERFECT], policy).length > 0;
 /** Reasons without the random recheck, which the report adds as an expected share. */
 const reasons = (item, reports, policy) => escalate(item, reports, { ...policy, sample_rate: 0 }).reasons;
 
@@ -52,7 +54,7 @@ const digits = (text, locale) => {
 /** Numbers of the statement, in either language, that the supplied source text never states. Uses no answer key and no model. */
 export function unsupportedNumbers(item) {
   const text = item.sources.flatMap((s) => s.passages.map((p) => p.text)).join('\n').normalize('NFKC');
-  const known = new Set([...digits(text, 'en'), ...digits(text.replace(/(\d) (?=\d{3}(?!\d))/g, '$1'), 'en'), ...numbersIn(text.replace(/\d/g, ' '))]);
+  const known = new Set([...digits(text, 'en'), ...digits(text.replace(/(\d) (?=\d{3}(?!\d))/g, '$1'), 'en'), ...numbersIn(text.replace(/\d/g, ' '))].filter(Number.isFinite)); // an unreadable number supports nothing
   return [...new Set(['de', 'en'].flatMap((l) => digits(item.statement[l], l)))].filter((n) => !known.has(n));
 }
 /** `blind` uses only the text. `keyed` also expects each extracted value in the statement, but the questions were written by someone who knew the errors. */

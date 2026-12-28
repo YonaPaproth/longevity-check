@@ -61,6 +61,10 @@ not proposals. Every gate keeps the referral of cases without source text.
 - *Break-even*: screening cost divided by cleared cases. Below that price per frontier
   review, sending everything to the frontier is cheaper. "With recheck" keeps the random
   recheck of 20% of cleared cases as an expected share.
+- *Topic first*: the gate is known before any model is asked. A router that applies it first pays
+  only for cases that could still be cleared. The plain figures assume every case is screened,
+  as in the benchmark, which also gives a second opinion on the referred cases.
+- False clearances are counted before the random recheck, which would catch some of them.
 - Costs are list prices recorded with the answers. A frontier review is assumed to be
   right, because no frontier answers are recorded.
 - *Causes* (`--causes FILE`) are a reader's judgement. The tool checks that each wrong

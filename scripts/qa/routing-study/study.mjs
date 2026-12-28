@@ -4,7 +4,7 @@ import path from 'node:path';
 import { candidateCase, caseHash, isApproved, readApprovals, readManifest, reference, referenceHash } from '../benchmark/cases.mjs';
 import { Refused, sha256 } from '../benchmark/config.mjs';
 import { matchFindings } from '../benchmark/score.mjs';
-import { ARCHITECTURES, evidenceAgrees, GATES, unsupportedNumbers } from './policies.mjs';
+import { ARCHITECTURES, evidenceAgrees, GATES, referredAnyway, unsupportedNumbers } from './policies.mjs';
 
 const EXPECTED = 19;
 const CAUSES = ['evidence-interpretation', 'limitations', 'missing-information', 'scoring-rubric'];
@@ -78,6 +78,9 @@ export function study({ rows, config, rulings = {}, options = {} }) {
     });
     const cleared = cases.filter((c) => c.cleared), wrong = cleared.filter((c) => c.expected !== 'pass');
     const usd = add(per.flatMap((r) => roles.map((k) => r.answers[k]?.usd)));
+    // Topics and missing source text are known before any model is asked, so those cases need no screening at all.
+    const asked = per.filter((r) => !referredAnyway(r.item, policy));
+    const needed = add(asked.flatMap((r) => roles.map((k) => r.answers[k]?.usd)));
     results.push({
       architecture: name, gate, total: cases.length, frontier: cases.length - cleared.length, cleared: cleared.length,
       clean_cleared: cleared.length - wrong.length, clean: cases.filter((c) => c.expected === 'pass').length,
@@ -89,6 +92,7 @@ export function study({ rows, config, rulings = {}, options = {} }) {
       returned: cases.filter((c) => c.verdict === 'fail').length, wrongly_returned: cases.filter((c) => c.verdict === 'fail' && c.expected !== 'fail').length,
       screening_usd: usd, pass_usd: add(per.flatMap((r) => roles.map((k) => r.answers[k]?.pass_usd))),
       break_even: breakEven(usd, cleared.length), break_even_with_recheck: breakEven(usd, cleared.length, recheck),
+      screened_if_topic_first: asked.length, topic_first_usd: needed, break_even_topic_first: breakEven(needed, cleared.length, recheck),
       cases,
     });
   }
@@ -105,11 +109,11 @@ export function study({ rows, config, rulings = {}, options = {} }) {
 }
 
 /** Total cost per case with a frontier review at `price`, for a stream in which `cleanShare` of the cases are clean. */
-export function costPerCase(r, { price, cleanShare = r.clean / r.total, recheck = 0, modelFactor = 1 }) {
+export function costPerCase(r, { price, cleanShare = r.clean / r.total, recheck = 0, modelFactor = 1, topicFirst = false }) {
   const dirty = r.total - r.clean;
-  const cleared = cleanShare * r.clean_cleared / r.clean + (dirty ? (1 - cleanShare) * r.false_clearances / dirty : 0);
+  const cleared = (r.clean ? cleanShare * r.clean_cleared / r.clean : 0) + (dirty ? (1 - cleanShare) * r.false_clearances / dirty : 0);
   const saved = cleared * (1 - recheck);
-  const screening = r.screening_usd === null ? null : modelFactor * r.screening_usd / r.total;
+  const screening = r.screening_usd === null ? null : modelFactor * (topicFirst ? r.topic_first_usd : r.screening_usd) / r.total;
   return { cost: screening === null ? null : screening + (1 - saved) * price, break_even: div(screening, saved) };
 }
 

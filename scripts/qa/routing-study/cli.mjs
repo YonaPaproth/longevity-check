@@ -23,8 +23,8 @@ export function publicSummary(s) {
   const at = (gate) => s.results.filter((r) => r.gate === gate);
   return [
     `${s.total} development cases. Injection: not tested. Exploratory; approves nothing.`, '',
-    table(['Architecture', 'Gate', 'Frontier', 'Cleared (clean)', 'False clearances (critical)', 'Verdicts right', 'Critical missed by screen', 'and cleared', 'Screening cost', 'Break-even', 'Break-even with recheck'],
-      s.results.map((r) => [r.architecture, r.gate, `${r.frontier}/${r.total}`, `${r.cleared} (${r.clean_cleared}/${r.clean})`, `${r.false_clearances} (${r.critical_false_clearances})`, `${r.verdicts_right}/${r.total}`, r.critical_missed_by_screen, r.critical_missed_and_cleared, usd(r.screening_usd), usd(r.break_even), usd(r.break_even_with_recheck)])), '',
+    table(['Architecture', 'Gate', 'Frontier', 'Cleared (clean)', 'False clearances (critical)', 'Verdicts right', 'Critical missed by screen', 'and cleared', 'Screening cost', 'Break-even', 'Break-even with recheck', 'Screened if topic first', 'Its cost', 'Its break-even with recheck'],
+      s.results.map((r) => [r.architecture, r.gate, `${r.frontier}/${r.total}`, `${r.cleared} (${r.clean_cleared}/${r.clean})`, `${r.false_clearances} (${r.critical_false_clearances})`, `${r.verdicts_right}/${r.total}`, r.critical_missed_by_screen, r.critical_missed_and_cleared, usd(r.screening_usd), usd(r.break_even), usd(r.break_even_with_recheck), r.screened_if_topic_first, usd(r.topic_first_usd), usd(r.break_even_topic_first)])), '',
     'Not allowed today: agreed errors go straight to the author (counts wrong returns).',
     table(['Architecture', 'Returned', 'Wrongly returned'], at('signals').map((r) => [r.architecture, r.returned, r.wrongly_returned])), '',
     `Wrong verdicts shared: ${s.errors.shared.map((g) => `${g.models.join('+')} ${g.cases.length}`).join(', ')}.`,
@@ -46,6 +46,7 @@ export function main(argv, print = console.log) {
   if (v.public) return print(publicSummary(s));
   const cost = s.results.filter((r) => r.cleared && r.gate !== 'production').map((r) => ({
     architecture: r.architecture, gate: r.gate,
+    by_price_topic_first: Object.fromEntries([0.02, 0.05, 0.1, 0.25, 0.5, 1, 2].map((price) => [price, costPerCase(r, { price, recheck: s.recheck, topicFirst: true }).cost])),
     by_price: Object.fromEntries([0.02, 0.05, 0.1, 0.25, 0.5, 1, 2].map((price) => [price, costPerCase(r, { price, recheck: s.recheck }).cost])),
     break_even_by_clean_share: Object.fromEntries([0.3, 0.6, 0.9].map((cleanShare) => [cleanShare, costPerCase(r, { price: 0, cleanShare, recheck: s.recheck }).break_even])),
     break_even_by_model_price: Object.fromEntries([0.5, 1, 2].map((modelFactor) => [modelFactor, costPerCase(r, { price: 0, modelFactor, recheck: s.recheck }).break_even])),

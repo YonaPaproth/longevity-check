@@ -88,6 +88,8 @@ test('numeric check reads both notations and flags numbers the source does not s
   const say = (de, en) => ({ ...item, statement: { de, en } });
   assert.deepEqual(unsupportedNumbers(say('2.000 mg', '2,000 mg')), [2000]); // not read as 2.0
   assert.deepEqual(unsupportedNumbers(say('200 mg, 0,48', '200 mg, 0.47')), [0.48]);
+  const odd = { ...item, sources: item.sources.map((x) => ({ ...x, passages: [{ id: 'P1', text: 'Version 1.2.3, 200 mg, P = 0.47' }] })) };
+  assert.equal(unsupportedNumbers({ ...odd, statement: { de: '4.5.6', en: '200 mg' } }).length, 1); // an unreadable number in the source hides nothing
   assert.deepEqual(numericSignals(item, reply(item), false), []);
   assert.deepEqual(numericSignals(say('Studie', 'Trial'), reply(item), false), []);
   assert.deepEqual(numericSignals(say('Studie', 'Trial'), reply(item), true), ['value-not-in-statement']);
@@ -102,6 +104,14 @@ test('break-even price and cost per case', () => {
   const { cost, break_even: even } = costPerCase(r, { price: 0.2 });
   assert.ok(Math.abs(cost - 0.2) < 1e-12 && Math.abs(even - 0.2) < 1e-12); // at the break-even price both ways cost the same
   assert.equal(costPerCase(r, { price: 1, cleanShare: 0 }).break_even, null);
+});
+
+test('cases that are referred anyway need no screening cost', () => {
+  const s = study({ rows: rows(), config });
+  const topics = pick(s, 'kimi', 'topics'), open = pick(s, 'kimi', 'signals'), now = pick(s, 'kimi', 'production');
+  assert.deepEqual([topics.screened_if_topic_first, open.screened_if_topic_first, now.screened_if_topic_first], [17, 19, 0]);
+  assert.ok(topics.topic_first_usd < topics.screening_usd && Math.abs(open.topic_first_usd - open.screening_usd) < 1e-12);
+  assert.equal(now.break_even_topic_first, null);
 });
 
 test('every wrong verdict needs exactly one cause', () => {
