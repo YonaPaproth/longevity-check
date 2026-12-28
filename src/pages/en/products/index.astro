@@ -6,6 +6,7 @@ import ProductTransparencyIllustration from '../../../components/illustrations/P
 import { getCollection } from 'astro:content';
 import { compositeScore } from '../../../utils/scoring';
 import { formatLabelledDose } from '../../../utils/dose';
+import { formatIntervalPack } from '../../../utils/pack';
 
 const allProducts = await getCollection('enProducts');
 const allIngredients = await getCollection('enIngredients');
@@ -210,7 +211,7 @@ const usedCategories = [...new Set(groups.map(g => g.category))];
                   <VerdictBadge verdict={d.verdict} note={d.verdictNote} hideNote={true} />
                 </div>
                 <div class="text-xs text-slate-500 leading-5">
-                  {packDays} days / pack
+                  {formatIntervalPack(d.servingsPerPack, d.servingIntervalDays, 'en') ?? `${packDays} days / pack`}
                 </div>
               </div>
             </div>

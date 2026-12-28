@@ -70,6 +70,10 @@ interface ProductSource {
     priceEur: number;
     doseMg: number;
     servingsPerPack: number;
+    /** Days one serving covers, only if more than one. servingsPerPack always counts servings. */
+    servingIntervalDays?: number;
+    /** Manufacturer's identifiers. Kept in the source, not printed on pages. */
+    identifiers?: { article?: string; pzn?: string; gtin?: string };
     pricePerDayEur: number;
     form: string;
     availableInDE: boolean;
@@ -169,6 +173,7 @@ function buildFrontmatter(source: ProductSource, locale: 'de' | 'en'): string {
   lines.push(`priceEur: ${formatPrice(meta.priceEur)}`);
   lines.push(`doseMg: ${meta.doseMg}`);
   lines.push(`servingsPerPack: ${meta.servingsPerPack}`);
+  if (meta.servingIntervalDays) lines.push(`servingIntervalDays: ${meta.servingIntervalDays}`);
   lines.push(`pricePerDayEur: ${formatPrice(meta.pricePerDayEur)}`);
   lines.push(`publishedAt: ${formatDate(meta.publishedAt)}`);
   if (meta.lastPriceCheck) lines.push(`lastPriceCheck: ${formatDate(meta.lastPriceCheck)}`);
