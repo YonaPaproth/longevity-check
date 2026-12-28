@@ -264,10 +264,6 @@ relations:
     target: resveratrol
     direction: outgoing
     confidence: 0.7
-  - relation: hat_interaktion_mit
-    target: vitamin-d3-k2
-    direction: outgoing
-    confidence: 0.7
   - relation: hat_nebenwirkung
     target: nw-magen-darm-beschwerden
     direction: outgoing

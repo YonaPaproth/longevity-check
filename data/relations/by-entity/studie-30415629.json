@@ -3,6 +3,14 @@
   "relations": [
     {
       "relation": "basiert_auf_studie",
+      "target": "vitamin-d3-k2",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:30415629",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
       "target": "vitamin-d3",
       "direction": "incoming",
       "confidence": 0.9,

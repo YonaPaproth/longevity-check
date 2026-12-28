@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 9
     explanation:
-      de: "Vitamin D3 und K2 besitzen vergleichsweise gute Datenlage für Knochen- und Herzgesundheit, besonders kombiniert."
-      en: "Vitamin D3 and K2 have comparatively strong evidence for bone and cardiovascular health, especially in combination."
+      de: "Für Vitamin D und Vitamin K sind EU-Angaben zu normalen Knochen zugelassen. Ein Zusatznutzen der Kombination gegenüber D3 allein ist bei Gesunden nicht gezeigt."
+      en: "EU claims on normal bones are authorised for vitamin D and vitamin K. An added benefit of the combination over D3 alone has not been shown in healthy people."
   valueForMoney:
     score: 10
     explanation:
@@ -59,10 +59,11 @@ locales:
       description: "Jede vegane Kapsel liefert 20000 IU (500 µg) Vitamin D3 aus Lanolin plus 200 µg Vitamin K2 als all-trans Menaquinon-7. Als Trägeröl dient kaltgepresstes Olivenöl."
       pros:
         - "Hergestellt und abgefüllt in Deutschland"
-        - "Hohe K2-Dosis für bessere Calciumlenkung"
+        - "Enthält K2 als all-trans MK-7"
         - "Sehr günstiger Preis pro Depotportion"
         - "Vegane Softgels trotz Ölträger"
       cons:
+        - "20.000 IE auf einmal: Hohe Einzeldosen sollten laut BfR nur auf ärztliche Anweisung eingenommen werden"
         - "Depotdosierung erfordert verantwortungsvolle Anwendung"
         - "Enthält Sojalecithin als Emulgator"
       usage: "1 Kapsel alle 7–14 Tage mit einer fettreichen Mahlzeit, je nach Blutwerten. Einnahmeplan mit Laborwerten (25-OH-D3) abstimmen."
@@ -73,10 +74,11 @@ locales:
       description: "Each vegan capsule delivers 20,000 IU (500 µg) vitamin D3 from lanolin plus 200 µg vitamin K2 as all-trans menaquinone-7. Cold-pressed olive oil serves as the carrier."
       pros:
         - "Manufactured and filled in Germany"
-        - "High K2 dose for better calcium direction"
+        - "Contains K2 as all-trans MK-7"
         - "Very affordable price per depot serving"
         - "Vegan softgels despite oil carrier"
       cons:
+        - "20,000 IU at once: according to the BfR, high single doses should only be taken on medical advice"
         - "Depot dosing requires responsible use"
         - "Contains soy lecithin as emulsifier"
       usage: "1 capsule every 7–14 days with a fat-rich meal, depending on blood levels. Align dosing schedule with lab values (25-OH-D3)."

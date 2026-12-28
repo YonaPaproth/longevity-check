@@ -2,12 +2,6 @@
   "entity": "vitamin-d3",
   "relations": [
     {
-      "relation": "hat_interaktion_mit",
-      "target": "vitamin-d3-k2",
-      "direction": "incoming",
-      "confidence": 0.7
-    },
-    {
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",

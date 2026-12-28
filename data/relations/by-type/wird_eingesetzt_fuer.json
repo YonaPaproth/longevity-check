@@ -1,6 +1,6 @@
 {
   "type": "wird_eingesetzt_fuer",
-  "count": 511,
+  "count": 505,
   "relations": [
     {
       "subject": "5-htp",
@@ -2418,53 +2418,31 @@
     },
     {
       "subject": "vitamin-d3-k2",
-      "target": "immunsystem",
-      "confidence": 0.7
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "blutdruck",
-      "confidence": 0.7
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "blutzucker",
-      "confidence": 0.7
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "herz-kreislauf",
-      "confidence": 0.7
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "gelenke",
-      "confidence": 0.7
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "haut",
-      "confidence": 0.7
+      "target": "knochen",
+      "confidence": 0.7,
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu normalen Knochen; in VITAL nicht weniger Knochenbrüche (PMID 35939577)"
     },
     {
       "subject": "vitamin-d3-k2",
       "target": "muskel",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu Vitamin D und normaler Muskelfunktion"
     },
     {
       "subject": "vitamin-d3-k2",
-      "target": "verdauung",
-      "confidence": 0.7
+      "target": "immunsystem",
+      "confidence": 0.7,
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu Vitamin D und normaler Funktion des Immunsystems"
     },
     {
       "subject": "vitamin-d3-k2",
-      "target": "knochen",
-      "confidence": 0.7
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "leber",
-      "confidence": 0.7
+      "target": "herz-kreislauf",
+      "confidence": 0.7,
+      "source": "pmid:42661461",
+      "note": "Uneinheitlich: Kalkwert der Herzkranzgefäße stieg langsamer, Aortenklappe ohne Effekt (PMID 35465686), Ereignisse mit D3 allein nicht seltener (PMID 30415629)"
     },
     {
       "subject": "vitamin-d3",

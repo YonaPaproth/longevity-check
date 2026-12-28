@@ -3,7 +3,7 @@
   "tool": "validate-kg",
   "note": "Known KG findings accepted as a regression baseline. Do not edit by hand: regenerate with `pnpm validate:kg:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "errors": 135,
+    "errors": 134,
     "warnings": 63
   },
   "entries": [
@@ -814,14 +814,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-32045577.json\" references source entity \"studie-32045577\" which has no entity file",
       "file": "data/relations/by-entity/studie-32045577.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-32234639.json|Relation file \"data/relations/by-entity/studie-32234639.json\" references source entity \"studie-32234639\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-32234639.json\" references source entity \"studie-32234639\" which has no entity file",
-      "file": "data/relations/by-entity/studie-32234639.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-32245095.json|Relation file \"data/relations/by-entity/studie-32245095.json\" references source entity \"studie-32245095\" which has no entity file",
