@@ -257,6 +257,8 @@ test('a finding counts only if it quotes the wrong part; the same error in both 
   const f = good['pmid:1'].findings[0];
   assert.equal(matchFindings(item, ref, [{ ...f, statement_quote: 'Substance A' }]).missed.length, 1);
   assert.deepEqual(matchFindings(item, ref, [f, f]).rows.map((r) => r.match), ['null-as-effect', null]);
+  assert.equal(matchFindings(item, ref, [{ ...f, statement_quote: 'verbesserte den primären Endpunkt. / improved the primary endpoint.' }]).missed.length, 0);
+  assert.equal(matchFindings(item, ref, [{ ...f, statement_quote: 'something invented / also invented' }]).missed.length, 1);
   const answers = structuredClone(good);
   answers['pmid:1'].findings.push({ ...f, statement_quote: 'verbesserte den primären Endpunkt' });
   const [m] = (await scored(t, reviewer({ answers }))).models;
@@ -318,6 +320,18 @@ test('an invalid answer is a miss, a provider error is not an answer at all', as
   const error = await vercelGateway(raw.provider, { key: 'k', fetchImpl: async () => new Response('{}', { status: 500 }) }).catalog().catch((e) => e);
   const [down] = (await scored(t, reviewer({ completion: { error } }))).models;
   assert.deepEqual([down.completion.hit, down.critical_recall.of, down.verdict.result], [0, 0, 'undecided']);
+});
+
+test('an answer to an older version of a case is set aside', async (t) => {
+  const built = build();
+  const config = live(), store = tmp(t);
+  const { id } = await run({ config, cases: built.map((b) => b.item), split: 'heldout', provider: reviewer(), store, mode: 'live' });
+  const s = spec();
+  s.cases[1].id = built[1].item.id;
+  s.cases[1].statement.en = 'Substance B: 50 mg daily.';
+  const next = build(s);
+  const { models: [m] } = await score({ config, cases: next.map((b) => b.item), references: next.map((b) => b.ref), approvals: approve(next), results: readRuns(path.join(store, 'live'), [id])[0].results, split: 'heldout' });
+  assert.deepEqual([m.superseded, m.missing.absent, m.critical_recall.value, m.clean_specificity.of], [2, 2, 1, 0]);
 });
 
 test('small samples show wide limits', () => {

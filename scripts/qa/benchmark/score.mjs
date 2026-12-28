@@ -20,11 +20,13 @@ const pack = ([hit, of]) => ({ hit, of, value: of ? hit / of : null, interval: i
 const plain = (hit, of) => (of ? hit / of : null);
 
 function overlaps(statement, quote, span) {
-  const q = normalise(quote), s = normalise(span);
-  return [statement.de, statement.en].map(normalise).some((text) => {
+  const s = normalise(span), trim = (q) => q.replace(/^[ .,;:]+|[ .,;:]+$/g, '');
+  // Some models put both languages into one quote, as "de / en", or add a full stop. Each part still has to be verbatim.
+  const parts = [normalise(quote), ...normalise(quote).split(' / ')].map(trim).filter((q) => q.length >= 4);
+  return [statement.de, statement.en].map(normalise).some((text) => parts.some((q) => {
     const a = text.indexOf(q), b = text.indexOf(s);
     return a >= 0 && b >= 0 && a < b + s.length && b < a + q.length;
-  });
+  }));
 }
 
 /**
@@ -131,8 +133,11 @@ export async function score({ config, cases, references, approvals = [], results
   const models = [];
   const review = new Map(); // findings a person should look at, without the model
   for (const model of [...new Set(results.map((r) => r.model))].sort()) {
-    const own = results.filter((r) => r.model === model);
-    const repeats = Math.max(...own.map((r) => r.repeat));
+    // An answer to an earlier version of a case is set aside, and the case counts as unanswered until it is run again.
+    const current = (r) => { const item = inSplit.find((c) => c.id === r.case); return item && r.case_sha256 === caseHash(item); };
+    const own = results.filter((r) => r.model === model && current(r));
+    const superseded = results.filter((r) => r.model === model).length - own.length;
+    const repeats = Math.max(1, ...own.map((r) => r.repeat));
     const byRepeat = Array.from({ length: repeats }, () => []);
     const waiting = new Set();
     const all = []; const missing = { provider: 0, absent: 0 };
@@ -141,7 +146,6 @@ export async function score({ config, cases, references, approvals = [], results
       if (found.length > 1) throw new Refused('duplicate', `${item.id} has two results for ${model}`);
       const [r] = found;
       if (!r) { missing.absent++; continue; }
-      if (r.case_sha256 !== caseHash(item)) throw new Refused('mismatch', `${item.id} was answered in another version`);
       all.push(r);
       if (r.status === 'provider-error') { missing.provider++; continue; } // no scientific answer, so it is neither right nor wrong
       const ref = refs.get(item.id);
@@ -174,7 +178,7 @@ export async function score({ config, cases, references, approvals = [], results
     const valid = every.filter(({ r }) => r.status === 'valid').length;
     const usd = sum((r) => r.usd);
     models.push({
-      model, requests: items.length * repeats, repeats, completion: pack([every.length, items.length * repeats]), missing,
+      model, requests: items.length * repeats, repeats, completion: pack([every.length, items.length * repeats]), missing, superseded,
       critical_recall: pack(n.critical), major_recall: pack(n.major), minor_recall: pack(n.minor),
       weighted_recall: plain(weight.found, weight.all), weighted_precision: plain(weight.found, weight.reported),
       precision: pack(n.findings), duplicates, awaiting_ruling: waiting.size, clean_specificity: pack(n.clean), false_passes: pack(n.passed), abstention: pack(n.abstain),
