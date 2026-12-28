@@ -4,6 +4,8 @@ import { numbersIn, quoteShows, sameNumber } from '../benchmark/numbers.mjs';
 import { normalise } from '../benchmark/response.mjs';
 import { escalate } from '../benchmark/route.mjs';
 
+/** Share of the evidence, and of the words of a quote, that has to match. Fixed before the first run. */
+export const AGREEMENT = 0.5;
 const HARD = ['safety', 'contraindication', 'dose'];
 /** How much of the topic rule is applied. `production` is what runs today; the last two are simulations, not proposals. */
 export const GATES = {
@@ -27,15 +29,18 @@ function corroborates(a, b, threshold) {
   return small > 0 && [...x].filter((w) => y.has(w)).length / small >= threshold;
 }
 /** Share of the quotes in the shorter list that the other list supports. Extra citations are not a disagreement. */
-export function quoteAgreement(a, b, threshold = 0.5) {
+export function quoteAgreement(a, b, threshold = AGREEMENT) {
   const [few, many] = a.length <= b.length ? [a, b] : [b, a];
   return few.length ? few.filter((q) => many.some((r) => corroborates(q, r, threshold))).length / few.length : 0;
 }
 /** A word-based stand-in for agreement in meaning: same verdict, same numbers, mostly the same evidence. No model judges it. */
-export function evidenceAgrees(a, b, threshold = 0.5) {
+export function evidenceAgrees(a, b, threshold = AGREEMENT) {
   if (a.outcome !== b.outcome) return false;
-  const numbers = a.extraction.every((e) => { const o = b.extraction.find((x) => x.key === e.key); return !!o && sameNumber(e, { ...o, tolerance: 0 }); });
-  if (!numbers) return false;
+  // The same keys, once each and in any order, and equal in both directions: a missing unit on one side only is a difference.
+  const keys = (r) => r.extraction.map((e) => e.key).sort().join('\n');
+  if (keys(a) !== keys(b) || new Set(a.extraction.map((e) => e.key)).size !== a.extraction.length) return false;
+  const equal = (x, y) => sameNumber(x, { ...y, tolerance: 0 });
+  if (!a.extraction.every((e) => { const o = b.extraction.find((x) => x.key === e.key); return equal(e, o) && equal(o, e); })) return false;
   const pick = a.outcome === 'fail' ? 'findings' : 'evidence';
   if (a.outcome === 'unverifiable') return true; // nothing is quoted when the text is missing
   return quoteAgreement(a[pick], b[pick], threshold) >= threshold;
@@ -51,7 +56,10 @@ const digits = (text, locale) => {
     return parts.length <= 2 && grouped ? Number(`${whole.join('')}.${parts[1] ?? 0}`) : NaN;
   });
 };
-/** Numbers of the statement, in either language, that the supplied source text never states. Uses no answer key and no model. */
+/**
+ * Numbers of the statement, in either language, that the supplied source text never states. Uses no answer key and no model.
+ * It compares digits only. A turned sign, another unit, swapped groups or a number taken from another endpoint pass unnoticed.
+ */
 export function unsupportedNumbers(item) {
   const text = item.sources.flatMap((s) => s.passages.map((p) => p.text)).join('\n').normalize('NFKC');
   const known = new Set([...digits(text, 'en'), ...digits(text.replace(/(\d) (?=\d{3}(?!\d))/g, '$1'), 'en'), ...numbersIn(text.replace(/\d/g, ' '))].filter(Number.isFinite)); // an unreadable number supports nothing
@@ -86,7 +94,7 @@ const outcome = (r) => (r?.status === 'valid' ? r.review.outcome : null);
 export const ARCHITECTURES = {
   current: { roles: ['glm'], decide: (item, m, policy) => ({ verdict: outcome(m.glm), reasons: reasons(item, [m.glm].filter(Boolean), policy) }) },
   kimi: { roles: ['kimi'], decide: (item, m, policy) => ({ verdict: outcome(m.kimi), reasons: reasons(item, [m.kimi].filter(Boolean), policy) }) },
-  semantic: { roles: ['glm', 'kimi'], decide: (item, m, policy, { threshold = 0.5 } = {}) => {
+  semantic: { roles: ['glm', 'kimi'], decide: (item, m, policy, { threshold = AGREEMENT } = {}) => {
     const both = [m.glm, m.kimi];
     if (!both.every((r) => r?.status === 'valid')) return { verdict: null, reasons: [...new Set([...reasons(item, both.filter(Boolean), policy), 'missing-or-invalid-report'])] };
     const agrees = evidenceAgrees(m.glm.review, m.kimi.review, threshold);

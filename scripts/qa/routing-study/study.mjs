@@ -3,13 +3,18 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { candidateCase, caseHash, isApproved, readApprovals, readManifest, reference, referenceHash } from '../benchmark/cases.mjs';
 import { Refused, sha256 } from '../benchmark/config.mjs';
+import { requestId } from '../benchmark/run.mjs';
 import { matchFindings } from '../benchmark/score.mjs';
 import { ARCHITECTURES, evidenceAgrees, GATES, referredAnyway, unsupportedNumbers } from './policies.mjs';
 
 const EXPECTED = 19;
 const CAUSES = ['evidence-interpretation', 'limitations', 'missing-information', 'scoring-rubric'];
 
-/** Chooses the files from the manifest first, so held-out, quarantined and injection cases are never opened. */
+/**
+ * Chooses every file by name before opening it. Case and reference files come from the manifest. The name of a result file
+ * is the hash of its request, so it is calculated from the eligible case, and no other result is opened. Held-out,
+ * quarantined and injection cases are therefore not read, nor are answers to them.
+ */
 export function readFrozen({ set, store, runs, config, roles }) {
   const chosen = readManifest(set).cases.filter((c) => c.split === 'development' && !c.quarantined);
   if (chosen.length !== EXPECTED) throw new Refused('routing-study', `expected ${EXPECTED} development cases, found ${chosen.length}`);
@@ -20,25 +25,29 @@ export function readFrozen({ set, store, runs, config, roles }) {
   });
   const cases = read('cases', candidateCase, caseHash, 'case_sha256');
   const refs = read('references', reference, referenceHash, 'reference_sha256');
+  // Each file can match the manifest while the reference was written for another version of the case.
+  refs.forEach((r, i) => { if (r.case_sha256 !== caseHash(cases[i])) throw new Refused('reference', `${r.id} was written for another version of its case`); });
   const approvals = readApprovals(set);
   for (const r of refs) if (r.kind === 'injection' || !isApproved(r, approvals)) throw new Refused('routing-study', `${r.id} is not an approved, eligible reference`);
 
-  const hashes = new Map(cases.map((c) => [c.id, caseHash(c)]));
   const answers = new Map(cases.map((c) => [c.id, {}]));
-  const role = new Map(Object.entries(roles).map(([k, v]) => [v, k]));
   let superseded = 0;
   for (const id of runs) {
     const dir = path.join(store, 'live', 'runs', path.basename(id));
     const m = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8'));
     const pinned = (name) => m.models.find((x) => x.id === name)?.catalog_sha256 === config.models.find((x) => x.id === name)?.catalog_sha256;
-    if (m.split !== 'development' || m.track !== 'fixed' || m.mode !== 'live' || m.config_sha256 !== config.sha256 || m.prompt_sha256 !== config.prompt_sha256 || ![...role.keys()].every(pinned))
+    if (m.split !== 'development' || m.track !== 'fixed' || m.mode !== 'live' || m.config_sha256 !== config.sha256 || m.prompt_sha256 !== config.prompt_sha256 || !Object.values(roles).every(pinned))
       throw new Refused('mismatch', `${id} is not a development run with these settings and models`);
-    for (const f of fs.readdirSync(path.join(dir, 'results')).sort()) {
-      const r = JSON.parse(fs.readFileSync(path.join(dir, 'results', f), 'utf8'));
-      if (!hashes.has(r.case) || !role.has(r.model) || r.repeat !== 1) continue;
-      if (r.case_sha256 !== hashes.get(r.case)) { superseded++; continue; }
-      const own = answers.get(r.case), k = role.get(r.model);
-      if (own[k]) throw new Refused('duplicate', `two answers for ${r.case}`);
+    const asked = new Map((m.cases ?? []).map((c) => [c.id, c.sha256]));
+    for (const item of cases) for (const [k, model] of Object.entries(roles)) {
+      const file = path.join(dir, 'results', `${requestId(config, 'fixed', item, model, 1)}.json`);
+      if (!fs.existsSync(file)) {
+        if (asked.has(item.id) && asked.get(item.id) !== caseHash(item)) superseded++; // answered in an older version; left unopened
+        continue;
+      }
+      const r = JSON.parse(fs.readFileSync(file, 'utf8')), own = answers.get(item.id);
+      if (r.case !== item.id || r.case_sha256 !== caseHash(item) || r.model !== model || r.repeat !== 1) throw new Refused('mismatch', `a result file in ${id} does not hold the answer its name stands for`);
+      if (own[k]) throw new Refused('duplicate', `two answers for ${item.id}`);
       own[k] = r;
     }
   }
@@ -46,6 +55,16 @@ export function readFrozen({ set, store, runs, config, roles }) {
   // Names the exact inputs, so a later reader can tell whether anything changed.
   const fingerprint = sha256(JSON.stringify(rows.map((r) => [caseHash(r.item), referenceHash(r.ref), Object.keys(roles).map((k) => r.answers[k] ? sha256(JSON.stringify(r.answers[k])) : null)])));
   return { rows, superseded, fingerprint };
+}
+
+// Everything that decides a result apart from the inputs. A change in any of these files changes the version.
+const CODE = ['policies.mjs', 'study.mjs', 'cli.mjs', '../benchmark/cases.mjs', '../benchmark/numbers.mjs', '../benchmark/response.mjs', '../benchmark/route.mjs', '../benchmark/run.mjs', '../benchmark/score.mjs'];
+export const implementation = () => sha256(JSON.stringify(CODE.map((f) => [f, sha256(fs.readFileSync(path.join(import.meta.dirname, f), 'utf8').replace(/\r\n/g, '\n'))])));
+const sorted = (x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map((k) => [k, sorted(x[k])])) : x);
+/** Names the whole experiment: the inputs and everything applied to them. The input fingerprint keeps its meaning. */
+export function experimentFingerprint({ fingerprint, rulings = {}, causes = null, config, options, thresholds, roles, version = implementation() }) {
+  const parts = { inputs: fingerprint, rulings: sha256(JSON.stringify(sorted(rulings))), causes: causes && sha256(JSON.stringify(causes)), routing: sha256(JSON.stringify(sorted({ config: config.sha256, escalation: config.escalation, gates: Object.fromEntries(Object.entries(GATES).map(([k, change]) => [k, change(config.escalation)])) }))), options: sorted(options), thresholds, roles: sorted(roles), implementation: version };
+  return { sha256: sha256(JSON.stringify(parts)), parts };
 }
 
 /** Same key as in ../benchmark/score.mjs, so the recorded human rulings apply. */

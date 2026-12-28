@@ -5,7 +5,8 @@ import { parseArgs } from 'node:util';
 import { resolveRoot } from '../../lib/repo-root.mjs';
 import { privateDir } from '../benchmark/cli.mjs';
 import { loadConfig, Refused } from '../benchmark/config.mjs';
-import { costPerCase, countCauses, readFrozen, study, sweep } from './study.mjs';
+import { AGREEMENT } from './policies.mjs';
+import { costPerCase, countCauses, experimentFingerprint, readFrozen, study, sweep } from './study.mjs';
 
 const USAGE = `Usage: node scripts/qa/routing-study/cli.mjs --set DIR --run ID [--run ID] [options]
   --store DIR      recorded runs (default reports/qa-benchmark)
@@ -15,6 +16,8 @@ const USAGE = `Usage: node scripts/qa/routing-study/cli.mjs --set DIR --run ID [
   --keyed          numeric check also uses the extraction questions (optimistic, see docs/qa-routing-study.md)
   --public         totals only, without case names`;
 export const ROLES = { glm: 'zai/glm-5.3', kimi: 'moonshotai/kimi-k3.1-pro', deepseek: 'deepseek/deepseek-v4.1-flash-1214' };
+
+const SWEEP = [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1];
 
 const usd = (v) => (v === null ? 'none' : `$${v.toFixed(3)}`);
 const table = (head, rows) => [`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map((r) => `| ${r.join(' | ')} |`)].join('\n');
@@ -41,9 +44,11 @@ export function main(argv, print = console.log) {
   const json = (file) => JSON.parse(fs.readFileSync(path.resolve(file), 'utf8'));
   const roles = { ...ROLES, ...(v.glm ? { glm: v.glm } : {}) };
   const { rows, superseded, fingerprint } = readFrozen({ set: privateDir(root, v.set), store: privateDir(root, v.store), runs: v.run, config, roles });
-  const s = study({ rows, config, rulings: v.rulings ? json(v.rulings) : {}, options: { keyed: v.keyed } });
-  if (v.causes) s.causes = countCauses(s.errors, json(v.causes));
-  if (v.public) return print(publicSummary(s));
+  const rulings = v.rulings ? json(v.rulings) : {}, causes = v.causes ? json(v.causes) : null, options = { keyed: v.keyed, threshold: AGREEMENT };
+  const s = study({ rows, config, rulings, options });
+  if (causes) s.causes = countCauses(s.errors, causes);
+  const experiment = experimentFingerprint({ fingerprint, rulings, causes, config, options, thresholds: { used: AGREEMENT, sweep: SWEEP }, roles });
+  if (v.public) return print(`${publicSummary(s)}\nInputs ${fingerprint}\nExperiment ${experiment.sha256}`);
   const cost = s.results.filter((r) => r.cleared && r.gate !== 'production').map((r) => ({
     architecture: r.architecture, gate: r.gate,
     by_price_topic_first: Object.fromEntries([0.02, 0.05, 0.1, 0.25, 0.5, 1, 2].map((price) => [price, costPerCase(r, { price, recheck: s.recheck, topicFirst: true }).cost])),
@@ -51,7 +56,7 @@ export function main(argv, print = console.log) {
     break_even_by_clean_share: Object.fromEntries([0.3, 0.6, 0.9].map((cleanShare) => [cleanShare, costPerCase(r, { price: 0, cleanShare, recheck: s.recheck }).break_even])),
     break_even_by_model_price: Object.fromEntries([0.5, 1, 2].map((modelFactor) => [modelFactor, costPerCase(r, { price: 0, modelFactor, recheck: s.recheck }).break_even])),
   }));
-  return print(JSON.stringify({ fingerprint, roles, superseded, ...s, cost, threshold_sweep: sweep(rows, config, [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]) }, null, 1));
+  return print(JSON.stringify({ fingerprint, experiment, roles, superseded, ...s, cost, threshold_sweep: sweep(rows, config, SWEEP) }, null, 1));
 }
 
 if (process.argv[1] && import.meta.filename === fs.realpathSync(process.argv[1])) {
