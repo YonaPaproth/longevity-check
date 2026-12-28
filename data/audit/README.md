@@ -35,3 +35,14 @@ pnpm fulltext:links -- --check-coverage            # offline: cited references m
 The contact address is used for the "polite" pools of Unpaywall and OpenAlex (it can also be set with `FULLTEXT_LINKS_EMAIL`) and is never written to the output. Answers are cached in `.cache/fulltext-links/` (git-ignored); a rerun makes almost no requests. `--offline` uses the cache only and reports a miss as "unresolved", never as "no full text".
 
 `--check-coverage` is a manual check, not a CI gate: regenerating needs network access, so CI only checks the structure of the committed file. Run it after adding a citation.
+
+## Integrity audit across all dossiers
+
+`scripts/audit-dossier-integrity.py` (Python 3 with PyYAML) counts how often known defect types occur across all ingredient dossiers: cited identifiers that belong to another paper, study types mapped too high, evidence levels that do not fit the listed studies, dose units and dose basis, aliases of distinct forms, safety ratings without scope, relations without a source, and product scores above their ingredient. It is read-only, uses no language model and is not a CI gate.
+
+```bash
+python3 scripts/audit-dossier-integrity.py --fetch-pubmed reports/pubmed.json   # network: eutils.ncbi.nlm.nih.gov
+python3 scripts/audit-dossier-integrity.py --metadata reports/pubmed.json --details reports/details.json --queue reports/queue.csv
+```
+
+The printed summary and `--summary` contain counts only. `--details`, `--queue` and the PubMed file are private review material and belong in the git-ignored `reports/`. A hit is a reason to look, never a finding on its own. Signals that match words or numbers (`A6`, `A8`, `H2`, `H3`, `I1`) have many false positives.
