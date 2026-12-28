@@ -11,10 +11,10 @@
     "disallow_prompt_training": true
   },
   "models": [
-    { "id": "zai/glm-5.3", "max_usd_per_mtok": { "input": 1.4, "output": 4.4 }, "monthly_allowance_usd": 100, "catalog_sha256": null },
-    { "id": "zai/glm-5.4", "max_usd_per_mtok": { "input": 1.4, "output": 4.4 }, "monthly_allowance_usd": 75, "catalog_sha256": null },
-    { "id": "moonshotai/kimi-k3.1-pro", "max_usd_per_mtok": { "input": 2, "output": 10 }, "monthly_allowance_usd": 25, "catalog_sha256": null },
-    { "id": "deepseek/deepseek-v4.1-flash-1214", "max_usd_per_mtok": { "input": 0.3, "output": 1.2 }, "monthly_allowance_usd": 50, "catalog_sha256": null }
+    { "id": "zai/glm-5.3", "max_usd_per_mtok": { "input": 1.4, "output": 4.4 }, "monthly_allowance_usd": 100, "catalog_sha256": "7a14bc5bc71f61256467bae235887470de1f8e881cbe1861176780dd4e1a0bf8" },
+    { "id": "zai/glm-5.4", "max_usd_per_mtok": { "input": 1.4, "output": 4.4 }, "monthly_allowance_usd": 75, "catalog_sha256": "9c218338f8fe0b00e26b3e30a8f13abbf0685af8014ba81f9cbffae089f59374" },
+    { "id": "moonshotai/kimi-k3.1-pro", "max_usd_per_mtok": { "input": 2, "output": 10 }, "monthly_allowance_usd": 25, "catalog_sha256": "3e97d9f46525976fb2d46135d121ab045f670f35cc37163eec24b34e8674eab4" },
+    { "id": "deepseek/deepseek-v4.1-flash-1214", "max_usd_per_mtok": { "input": 0.3, "output": 1.2 }, "monthly_allowance_usd": 50, "catalog_sha256": "793f75f048682f3f3798bd685f0bc12e743523ff5ffbe0cf81888fe4ac1f79e8" }
   ],
   "repeats": { "development": 1, "heldout": 2 },
   "temperature": 0,

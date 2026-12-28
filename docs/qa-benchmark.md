@@ -35,7 +35,8 @@ Before a live run, in this order:
    later. Set it as `MIKROSCORE_BENCH_TOKEN_PASS_KEY` in the environment. Never
    put it in a file, a chat or a command line.
 4. **Pins.** `pnpm qa:benchmark pin` reads the public model catalog without a
-   key. Copy each `catalog_sha256` into `config.json` and review the change.
+   key. The committed fingerprints are from 2026-12-28. If an entry has changed
+   since, copy the new `catalog_sha256` into `config.json` and review the change.
 5. **Approval.** The owner fills in `authorization` with their GitHub login,
    the date and the value of `pnpm qa:benchmark hash`. Any later change to
    configuration, prompt or schema voids it.
@@ -57,9 +58,8 @@ installed: the runner calls the Gateway's HTTP API directly.
 The fingerprint covers ID, release date, context size and prices of the catalog
 entry. A live run reads the catalog again and stops if an entry changed. For the
 three models without a dated snapshot, a silent change of weights behind the
-same ID cannot be detected. The IDs come from the Token Pass documentation of
-2026-12-28; the fingerprints are still empty because the live catalog was not
-reachable when this was written.
+same ID cannot be detected. IDs and fingerprints were read from the live catalog
+on 2026-12-28. The catalog tags all of them as open-weights except GLM 5.4.
 
 ## Design
 
@@ -161,8 +161,8 @@ the pass itself: **$5 for one month**. The $5 pass also has a five-hour window o
 The estimate assumes 3,000 output tokens per answer, reasoning included. That is
 a guess until the first run. If every answer used the full 12,000 tokens, the
 list price would be $21.05, but the limits stop at $15 in total and $6 per model,
-so a model could then finish only part of its cases. Prices are the higher of two
-published values on 2026-12-28.
+so a model could then finish only part of its cases. The prices used are at or above
+those in the live catalog on 2026-12-28.
 
 Human time is the larger cost: 47 references to approve, plus a ruling on each
 unmatched finding.

@@ -157,7 +157,7 @@ test('the gateway request names only the pass, retention and training rules', as
 test('models are pinned to the live catalog', async (t) => {
   assert.throws(() => resolveModels(raw.models, catalog().slice(1)), code('unknown-model'));
   assert.throws(() => resolveModels(raw.models, catalog().map((m) => ({ ...m, pricing: { input: '1', output: '1' } }))), code('price'));
-  await assert.rejects(go(t, { config: live({ models: raw.models.slice(0, 1) }), provider: reviewer() }), code('not-pinned'));
+  await assert.rejects(go(t, { config: live({ models: [{ ...raw.models[0], catalog_sha256: null }] }), provider: reviewer() }), code('not-pinned'));
   await assert.rejects(go(t, { config: live({ models: [{ ...raw.models[0], catalog_sha256: PIN }] }), provider: reviewer() }), code('catalog-changed'));
 });
 
