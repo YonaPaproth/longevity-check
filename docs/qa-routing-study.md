@@ -4,8 +4,8 @@ Question: which way of combining cheap models would send fewer claims to a front
 review, what would slip through, and at what frontier price would it pay?
 
 The experiment replays recorded answers to the 19 approved development cases. It makes
-no call, opens no held-out, quarantined or injection case, and changes no reference,
-threshold or production rule. `scripts/qa/benchmark/route.mjs` stays the only routing
+no call and changes no reference, threshold or production rule. (What it opens: see
+"Input integrity".) `scripts/qa/benchmark/route.mjs` stays the only routing
 policy; the experiment calls it. A result approves nothing. The earlier comparison of
 model pairs is a separate record.
 
@@ -14,6 +14,20 @@ node scripts/qa/routing-study/cli.mjs --set reports/qa-benchmark/set-3 --run RUN
 ```
 
 Without `--public` the output names cases and belongs in an ignored directory.
+
+## Input integrity
+
+- Case and reference files are chosen from the manifest. Each has to match its manifest hash,
+  and each reference has to be written for exactly the case it is used with.
+- The name of a result file is the hash of its request (configuration, track, case, model, repeat).
+  The experiment calculates the names for the eligible cases and opens only those. Results of
+  held-out, quarantined or injection cases, other models and older case versions stay unopened.
+  What an opened file says about case, model and version must fit its name.
+- The run manifest is opened. It lists case IDs and hashes of the whole run, but no text, answer or label.
+  `approvals.json` and the rulings file are read whole; rulings are keyed by hash.
+- *Input fingerprint* covers cases, references and answers. *Experiment fingerprint* adds the
+  rulings, causes, routing configuration and gates, options, thresholds, model roles and a hash of the code. Two outputs
+  with the same experiment fingerprint come from the same experiment.
 
 ## Architectures
 
@@ -30,11 +44,13 @@ A reported error or an open point always goes to the frontier, except where a ma
 
 - **Evidence agreement** compares words, because no model may judge it here. Two quotes
   support each other if they come from the same source and share at least half of the
-  shorter quote's words. Half of the shorter evidence list must be supported. The
+  shorter quote's words. Half of the shorter evidence list must be supported.
+  Both answers must have the same extraction keys, and each number must match in both directions, with unit and sign. The
   threshold was fixed before the first run; the output shows other values too.
 - **Numeric check.** Each number in the German or English statement has to occur in the
-  source text, and each value DeepSeek extracted needs a quote that shows it. It cannot
-  see swapped groups or a wrong meaning.
+  source text, and each value DeepSeek extracted needs a quote that shows it. It compares
+  digits only. It does **not** notice a reversed sign, milligram instead of microgram, swapped
+  treatment arms, or a right number given for the wrong endpoint or comparator. Tests pin these gaps.
 - **`--keyed`** also expects each extracted value in the statement. This is optimistic:
   the extraction questions were written by someone who knew the errors, so they point at them.
 
