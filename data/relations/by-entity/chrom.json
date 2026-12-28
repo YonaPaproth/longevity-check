@@ -5,15 +5,13 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "blutzucker",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "leberwerte",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -40,15 +38,13 @@
       "relation": "hat_interaktion_mit",
       "target": "eisen",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_interaktion_mit",
       "target": "quercetin",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     }
   ]
 }

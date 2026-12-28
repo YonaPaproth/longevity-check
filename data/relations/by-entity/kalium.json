@@ -5,29 +5,25 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "blutdruck",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "herz-kreislauf",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "muskel",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "kontraindiziert_bei",
       "target": "kontra-nierenerkrankung",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_regulatorischen_status",

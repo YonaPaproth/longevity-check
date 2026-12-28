@@ -5,22 +5,19 @@
       "relation": "benoetigt_biomarker_check",
       "target": "folsaeure",
       "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "vitamin-b6",
       "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "tmg",
       "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "benoetigt_biomarker_check",
@@ -33,8 +30,7 @@
       "relation": "benoetigt_biomarker_check",
       "target": "betain",
       "direction": "incoming",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     }
   ]
 }

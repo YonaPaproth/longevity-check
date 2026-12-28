@@ -4,6 +4,7 @@ import EvidenceBadge from '../../../components/EvidenceBadge.astro';
 import VerdictBadge from '../../../components/VerdictBadge.astro';
 import { getCollection } from 'astro:content';
 import { compositeScore } from '../../../utils/scoring';
+import { formatDose } from '../../../utils/dose';
 
 export async function getStaticPaths() {
   const categories = [
@@ -174,9 +175,11 @@ const formLabel: Record<string, string> = {
                       <span class="font-medium bg-slate-50 text-slate-500 rounded-full px-3 py-1 border border-slate-200">
                         {formLabel[d.form] ?? d.form}
                       </span>
-                      <span class="font-medium bg-slate-50 text-slate-500 rounded-full px-3 py-1 border border-slate-200">
-                        {d.doseMg} mg
-                      </span>
+                      {formatDose(d.doseMg, 'de') && (
+                        <span class="font-medium bg-slate-50 text-slate-500 rounded-full px-3 py-1 border border-slate-200">
+                          {formatDose(d.doseMg, 'de')}
+                        </span>
+                      )}
                     </div>
                     <h3 class="text-xl font-semibold text-slate-900 mb-2">{d.title}</h3>
                     <p class="text-sm text-slate-600 leading-6 max-w-3xl">{d.summary}</p>

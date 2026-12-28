@@ -6,184 +6,161 @@
       "target": "pterostilben",
       "direction": "incoming",
       "confidence": 0.7,
-      "note": "Pterostilben ist chemisch eng verwandt mit Resveratrol (zwei Methylgruppen statt Hydroxylgruppen), höhere Bioverfügbarkeit ~80%",
-      "source": "expert-review"
+      "note": "Pterostilben ist chemisch eng verwandt mit Resveratrol (zwei Methylgruppen statt Hydroxylgruppen), höhere Bioverfügbarkeit ~80%"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Inkonsistente RCT-Daten; eine Studie fand Gedächtnisverbesserung bei postmenopausalen Frauen (Evans 2017)",
-      "source": "expert-review"
+      "note": "Inkonsistente RCT-Daten; eine Studie fand Gedächtnisverbesserung bei postmenopausalen Frauen (Evans 2017)"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "immunsystem",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Immunmodulierende Effekte in Zellstudien; Humanevidenz fehlt weitgehend",
-      "source": "expert-review"
+      "note": "Immunmodulierende Effekte in Zellstudien; Humanevidenz fehlt weitgehend"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "blutdruck",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Keine signifikante Blutdrucksenkung in Meta-Analyse Sahebkar 2016 (11 RCTs)",
-      "source": "expert-review"
+      "note": "Keine signifikante Blutdrucksenkung in Meta-Analyse Sahebkar 2016 (11 RCTs)"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "blutzucker",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Fasting glucose -4,4 mg/dL in Meta-Analyse 2016; kein Effekt in Umbrella-Review 2026",
-      "source": "expert-review"
+      "note": "Fasting glucose -4,4 mg/dL in Meta-Analyse 2016; kein Effekt in Umbrella-Review 2026"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "herz-kreislauf",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Triglyceride -6,5 mg/dL (11 RCTs); keine konsistenten kardiovaskulären Endpunktdaten",
-      "source": "expert-review"
+      "note": "Triglyceride -6,5 mg/dL (11 RCTs); keine konsistenten kardiovaskulären Endpunktdaten"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "verdauung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Einfluss auf Darmmikrobiom in Tierstudien; keine belastbaren Humanstudien",
-      "source": "expert-review"
+      "note": "Einfluss auf Darmmikrobiom in Tierstudien; keine belastbaren Humanstudien"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "alterung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "SIRT1-Aktivierung und Calorienbeschränkungs-Mimetikum in Tiermodellen; kein Humanbeleg für Longevity",
-      "source": "expert-review"
+      "note": "SIRT1-Aktivierung und Calorienbeschränkungs-Mimetikum in Tiermodellen; kein Humanbeleg für Longevity"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "oxidativer-stress",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Antioxidative Eigenschaften in vitro; systemische Wirkung bei oraler Einnahme durch Bioverfügbarkeit limitiert",
-      "source": "expert-review"
+      "note": "Antioxidative Eigenschaften in vitro; systemische Wirkung bei oraler Einnahme durch Bioverfügbarkeit limitiert"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "leber",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Hepatoprotektive Effekte in Tierstudien und kleinen Humanstudien bei NAFLD",
-      "source": "expert-review"
+      "note": "Hepatoprotektive Effekte in Tierstudien und kleinen Humanstudien bei NAFLD"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "migraene",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Sehr begrenzte Evidenz; keine belastbaren RCTs",
-      "source": "expert-review"
+      "note": "Sehr begrenzte Evidenz; keine belastbaren RCTs"
     },
     {
       "relation": "wirkt_ueber",
       "target": "atp-synthese",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Mitochondriale Biogenese via PGC-1α in Tiermodellen; kein Humanbeleg",
-      "source": "expert-review"
+      "note": "Mitochondriale Biogenese via PGC-1α in Tiermodellen; kein Humanbeleg"
     },
     {
       "relation": "wirkt_ueber",
       "target": "ampk-aktivierung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Indirekt über PDE4-Hemmung → cAMP → AMPK → SIRT1-Aktivierung",
-      "source": "expert-review"
+      "note": "Indirekt über PDE4-Hemmung → cAMP → AMPK → SIRT1-Aktivierung"
     },
     {
       "relation": "wirkt_ueber",
       "target": "sirt1-aktivierung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "SIRT1-Aktivierung als primäres molekulares Target; direkte vs. indirekte Aktivierung umstritten",
-      "source": "expert-review"
+      "note": "SIRT1-Aktivierung als primäres molekulares Target; direkte vs. indirekte Aktivierung umstritten"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "crp",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "CRP kein signifikanter Effekt in Meta-Analyse 2016; Entzündungsmarker-Monitoring bei Langzeitanwendung sinnvoll",
-      "source": "expert-review"
+      "note": "CRP kein signifikanter Effekt in Meta-Analyse 2016; Entzündungsmarker-Monitoring bei Langzeitanwendung sinnvoll"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "tsh",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "Phytoöstrogene Eigenschaften; Schilddrüsenfunktion bei langfristiger Einnahme beobachten",
-      "source": "expert-review"
+      "note": "Phytoöstrogene Eigenschaften; Schilddrüsenfunktion bei langfristiger Einnahme beobachten"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "leberwerte",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "Leberwertekontrolle bei Langzeitanwendung empfohlen; First-Pass in der Leber",
-      "source": "expert-review"
+      "note": "Leberwertekontrolle bei Langzeitanwendung empfohlen; First-Pass in der Leber"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "cholesterin",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "LDL-C-Senkung einzig konsistenter Effekt in Umbrella-Review 2026 (SMD-Analyse)",
-      "source": "expert-review"
+      "note": "LDL-C-Senkung einzig konsistenter Effekt in Umbrella-Review 2026 (SMD-Analyse)"
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "nüchternblutzucker",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "Fasting glucose moderat gesenkt in Studien mit Diabetikern; kein Effekt in Umbrella-Review 2026",
-      "source": "expert-review"
+      "note": "Fasting glucose moderat gesenkt in Studien mit Diabetikern; kein Effekt in Umbrella-Review 2026"
     },
     {
       "relation": "hat_interaktion_mit",
       "target": "nac",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Kombinationsprotokoll theoretisch synergistisch (antioxidativer Schutz); keine klinischen Daten",
-      "source": "expert-review"
+      "note": "Kombinationsprotokoll theoretisch synergistisch (antioxidativer Schutz); keine klinischen Daten"
     },
     {
       "relation": "kontraindiziert_bei",
       "target": "kontra-blutgerinnungsstoerung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "CYP2C9-Hemmung und Thrombozytenaggregationshemmung → erhöhtes Blutungsrisiko bei Antikoagulantien",
-      "source": "expert-review"
+      "note": "CYP2C9-Hemmung und Thrombozytenaggregationshemmung → erhöhtes Blutungsrisiko bei Antikoagulantien"
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-magen-darm-beschwerden",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Übelkeit, Durchfall, Blähungen bei Dosen >2.000 mg/Tag",
-      "source": "expert-review"
+      "note": "Übelkeit, Durchfall, Blähungen bei Dosen >2.000 mg/Tag"
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-kopfschmerzen",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Kopfschmerzen gelegentlich berichtet; genaue Inzidenz unbekannt",
-      "source": "expert-review"
+      "note": "Kopfschmerzen gelegentlich berichtet; genaue Inzidenz unbekannt"
     },
     {
       "relation": "hat_regulatorischen_status",

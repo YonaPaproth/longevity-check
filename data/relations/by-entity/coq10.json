@@ -5,122 +5,105 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "herz-kreislauf",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "confidence": 0.8
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "herzinsuffizienz",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "confidence": 0.8
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "blutdruck",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "myopathie",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "confidence": 0.8
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "alterung",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "muskelgesundheit",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "atp-synthese",
       "direction": "outgoing",
-      "confidence": 0.85,
-      "source": "expert-review"
+      "confidence": 0.85
     },
     {
       "relation": "wirkt_ueber",
       "target": "mitochondrial-biogenese",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "antioxidative-abwehr",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "coq10-spiegel",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "expert-review"
+      "confidence": 0.8
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "troponin",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "bnp",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "ejektionsfraktion",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_interaktion_mit",
       "target": "statin",
       "direction": "outgoing",
       "confidence": 0.85,
-      "note": "Statine hemmen die CoQ10-Synthese über den Mevalonat-Weg; Supplementation kann Myopathie-Symptome lindern",
-      "source": "expert-review"
+      "note": "Statine hemmen die CoQ10-Synthese über den Mevalonat-Weg; Supplementation kann Myopathie-Symptome lindern"
     },
     {
       "relation": "hat_interaktion_mit",
       "target": "selen",
       "direction": "outgoing",
       "confidence": 0.75,
-      "note": "KiSel-10 Studie: Kombination Selen + CoQ10 zeigte Mortalitätsreduktion bei älteren Menschen",
-      "source": "expert-review"
+      "note": "KiSel-10 Studie: Kombination Selen + CoQ10 zeigte Mortalitätsreduktion bei älteren Menschen"
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-magen-beschwerden",
       "direction": "outgoing",
-      "confidence": 0.5,
-      "source": "expert-review"
+      "confidence": 0.5
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-schlaflosigkeit",
       "direction": "outgoing",
-      "confidence": 0.4,
-      "source": "expert-review"
+      "confidence": 0.4
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -134,8 +117,7 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "fertilitat",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "basiert_auf_studie",

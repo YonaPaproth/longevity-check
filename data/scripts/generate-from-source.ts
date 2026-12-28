@@ -364,17 +364,18 @@ const STUDY_TYPE_TO_EVIDENCE: Record<string, string> = {
   'Meta-Analysis': 'meta_analysis',
   'Systematic Review': 'meta_analysis',
   'RCT': 'human_rct',
-  'Controlled Clinical Trial': 'human_rct',
-  'Clinical Trial': 'human_rct',
-  'Clinical Trial Phase I': 'human_rct',
-  'Clinical Trial Phase II': 'human_rct',
-  'Clinical Trial Phase III': 'human_rct',
-  'Multicenter Study': 'human_rct',
+  // Human trials not confirmed as randomized: never human_rct
+  'Controlled Clinical Trial': 'human_trial',
+  'Clinical Trial': 'human_trial',
+  'Clinical Trial Phase I': 'human_trial',
+  'Clinical Trial Phase II': 'human_trial',
+  'Clinical Trial Phase III': 'human_trial',
+  'Clinical Trial Phase IV': 'human_trial',
+  'Uncontrolled Trial': 'human_trial',
+  'Multicenter Study': 'human_trial',
   'Observational Study': 'human_observational',
   'Comparative Study': 'human_observational',
   'Evaluation Study': 'human_observational',
-  // Human trial without a comparator: never human_rct
-  'Uncontrolled Trial': 'human_observational',
   'Validation Study': 'human_observational',
   'Twin Study': 'human_observational',
   'Case Report': 'human_observational',
@@ -387,15 +388,14 @@ function enrichRelations(relations: Array<Record<string, unknown>>): Array<Recor
   return relations.map(rel => {
     const enriched = { ...rel };
 
-    // Add source if missing
+    // Add source only where it follows from the relation itself. Any other relation
+    // without a source stays unsourced: never claim a review that did not happen.
     if (!enriched.source) {
       if (rel.relation === 'hat_regulatorischen_status') {
         enriched.source = 'efsa-register';
       } else if (rel.relation === 'basiert_auf_studie') {
         // Should already have source, but fallback
         enriched.source = `pmid:${String(rel.target ?? '').replace('studie-', '')}`;
-      } else {
-        enriched.source = 'expert-review';
       }
     }
 

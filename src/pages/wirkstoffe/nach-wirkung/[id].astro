@@ -26,7 +26,7 @@ const ingredientMap = new Map(allIngredients.map(i => [i.data.slug, i.data]));
 const confidenceMap = new Map<string, number>();
 const evidenceTierMap = new Map<string, string>();
 const studyCountMap = new Map<string, number>();
-const EV_TIER_RANK: Record<string, number> = { meta_analysis: 4, human_rct: 3, human_observational: 2, expert_review: 1 };
+const EV_TIER_RANK: Record<string, number> = { meta_analysis: 5, human_rct: 4, human_trial: 3, human_observational: 2, expert_review: 1 };
 
 // Load study registry for study_type lookups
 const studyTypeMap = new Map<string, string>();
@@ -39,9 +39,11 @@ try {
 
 const STUDY_TYPE_TO_TIER: Record<string, string> = {
   'Meta-Analysis': 'meta_analysis', 'Systematic Review': 'meta_analysis',
-  'RCT': 'human_rct', 'Controlled Clinical Trial': 'human_rct',
-  'Clinical Trial': 'human_rct', 'Multicenter Study': 'human_rct',
-  'Observational Study': 'human_observational', 'Comparative Study': 'human_observational', 'Uncontrolled Trial': 'human_observational',
+  'RCT': 'human_rct',
+  // Not confirmed as randomized: never human_rct
+  'Controlled Clinical Trial': 'human_trial', 'Uncontrolled Trial': 'human_trial',
+  'Clinical Trial': 'human_trial', 'Multicenter Study': 'human_trial',
+  'Observational Study': 'human_observational', 'Comparative Study': 'human_observational',
   'Case Report': 'human_observational', 'Journal Article': 'expert_review',
   'Review': 'expert_review', 'Preprint': 'expert_review',
 };
@@ -107,7 +109,7 @@ for (const slug of ingredientIds) {
   } catch {}
 }
 
-const EV_TIER_RANK_SORT: Record<string, number> = { meta_analysis: 4, human_rct: 3, human_observational: 2, expert_review: 1 };
+const EV_TIER_RANK_SORT: Record<string, number> = { meta_analysis: 5, human_rct: 4, human_trial: 3, human_observational: 2, expert_review: 1 };
 
 const matched = ingredientIds
   .map((slug: string) => ingredientMap.get(slug))
@@ -142,12 +144,13 @@ const safetyStyle: Record<string, string> = {
 };
 
 const tierLabel: Record<string, string> = {
-  meta_analysis: 'Meta-Analyse', human_rct: 'RCT',
+  meta_analysis: 'Meta-Analyse', human_rct: 'RCT', human_trial: 'Klinische Studie',
   human_observational: 'Beobachtung', expert_review: 'Übersichtsarbeit',
 };
 const tierStyle: Record<string, string> = {
   meta_analysis: 'bg-teal-100 text-teal-800',
   human_rct: 'bg-blue-100 text-blue-800',
+  human_trial: 'bg-indigo-100 text-indigo-800',
   human_observational: 'bg-amber-100 text-amber-800',
   expert_review: 'bg-slate-100 text-slate-600',
 };

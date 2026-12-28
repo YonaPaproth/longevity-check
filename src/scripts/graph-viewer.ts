@@ -99,7 +99,7 @@ type GraphEdge = {
 
 let searchQuery = '';
 let activeTypes = new Set<string>();
-let activeEvidenceLevel = '';  // '' = all, 'meta_analysis', 'human_rct', 'human_observational', 'expert_review'
+let activeEvidenceLevel = '';  // '' = all, 'meta_analysis', 'human_rct', 'human_trial', 'human_observational', 'expert_review'
 let layoutMode: 'map' | 'structured' = 'structured';
 let cy: Core | null = null;
 let selectedNodeId: string | null = null;
@@ -1323,6 +1323,7 @@ async function initGraph() {
           { key: '', label: 'All evidence' },
           { key: 'meta_analysis', label: 'Meta-Analysis' },
           { key: 'human_rct', label: 'RCT' },
+          { key: 'human_trial', label: 'Clinical Trial' },
           { key: 'human_observational', label: 'Observational' },
           { key: 'expert_review', label: 'Review' },
         ]
@@ -1330,6 +1331,7 @@ async function initGraph() {
           { key: '', label: 'Alle Evidenz' },
           { key: 'meta_analysis', label: 'Meta-Analyse' },
           { key: 'human_rct', label: 'RCT' },
+          { key: 'human_trial', label: 'Klinische Studie' },
           { key: 'human_observational', label: 'Beobachtung' },
           { key: 'expert_review', label: 'Review' },
         ];
@@ -1337,6 +1339,7 @@ async function initGraph() {
     const evColors: Record<string, string> = {
       meta_analysis: '#0d9488',
       human_rct: '#3b82f6',
+      human_trial: '#6366f1',
       human_observational: '#f59e0b',
       expert_review: '#94a3b8',
     };

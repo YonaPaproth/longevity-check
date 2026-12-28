@@ -6,6 +6,7 @@ import VerdictBadge from '../../../components/VerdictBadge.astro';
 import EvidenceResearchIllustration from '../../../components/illustrations/EvidenceResearchIllustration.astro';
 import { getCollection, render } from 'astro:content';
 import { compositeScore } from '../../../utils/scoring';
+import { formatDose } from '../../../utils/dose';
 
 export async function getStaticPaths() {
   const ingredients = await getCollection('enIngredients');
@@ -129,9 +130,9 @@ const efsaStatus = d.efsa_health_claims_allowed
         <span class:list={['rounded-full px-2.5 py-1 text-xs font-medium', safetyStyle[d.safety_rating]]}>
           Safety: {safetyText}
         </span>
-        {d.typical_dose_mg && (
+        {formatDose(d.typical_dose_mg, 'en') && (
           <span class="rounded-full px-2.5 py-1 text-xs font-medium bg-slate-100 text-slate-700">
-            Study dose: {d.typical_dose_mg} mg/day
+            Study dose: {formatDose(d.typical_dose_mg, 'en')}
           </span>
         )}
       </div>
@@ -284,7 +285,7 @@ const efsaStatus = d.efsa_health_claims_allowed
                       <p class="text-xs text-slate-500">
                         {p.data.vendor}
                         <span class="mx-1 text-slate-300">·</span>
-                        {p.data.doseMg} mg
+                        {formatDose(p.data.doseMg, 'en') ?? '–'}
                         <span class="mx-1 text-slate-300">·</span>
                         €{p.data.pricePerDayEur.toFixed(2)}/day
                         <span class="mx-1 text-slate-300">·</span>

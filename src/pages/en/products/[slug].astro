@@ -7,6 +7,7 @@ import LegalNotice from '../../../components/LegalNotice.astro';
 import ProductTransparencyIllustration from '../../../components/illustrations/ProductTransparencyIllustration.astro';
 import { getCollection, render } from 'astro:content';
 import { compositeScore } from '../../../utils/scoring';
+import { formatDose } from '../../../utils/dose';
 
 export async function getStaticPaths() {
   const products = await getCollection('enProducts');
@@ -95,7 +96,7 @@ const ratingLabels: Record<string, string> = {
     <div class="mb-8">
       <p class="text-sm text-slate-500 mb-1">Product Review</p>
       <h1 class="text-2xl font-bold text-slate-900 mb-2">{d.title}</h1>
-      <p class="text-sm text-slate-500">{d.vendor} · {formLabel[d.form] ?? d.form} · {d.doseMg} mg</p>
+      <p class="text-sm text-slate-500">{d.vendor} · {formLabel[d.form] ?? d.form} · {formatDose(d.doseMg, 'en') ?? 'dose not stated in mg'}</p>
     </div>
 
     <!-- Specs grid -->
@@ -106,7 +107,7 @@ const ratingLabels: Record<string, string> = {
       </div>
       <div class="bg-slate-50 rounded-xl p-4 text-center">
         <p class="text-xs text-slate-400 mb-1">Dose</p>
-        <p class="text-lg font-bold text-slate-900">{d.doseMg} mg</p>
+        <p class="text-lg font-bold text-slate-900">{formatDose(d.doseMg, 'en') ?? '–'}</p>
       </div>
       <div class="bg-slate-50 rounded-xl p-4 text-center">
         <p class="text-xs text-slate-400 mb-1">Servings/pack</p>

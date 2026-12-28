@@ -5,29 +5,25 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "leber",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "methylierung",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-blutdruckabfall",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_regulatorischen_status",
@@ -50,7 +46,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:17490963",
-      "evidence_level": "human_observational"
+      "evidence_level": "human_trial"
     },
     {
       "relation": "basiert_auf_studie",
