@@ -6,6 +6,7 @@ import { parseArgs } from 'node:util';
 import { resolveRoot } from '../../lib/repo-root.mjs';
 import { assertBlind, buildCases, caseHash, isApproved, readApprovals, readCases, readManifest, readReferences, SPLITS, syntheticSpec, syntheticText, writeCases } from './cases.mjs';
 import { loadConfig, Refused } from './config.mjs';
+import { pairReport, pairSummary } from './pairs.mjs';
 import { alwaysPass, resolveModels, vercelGateway } from './providers.mjs';
 import { exportPacket, importAnswers, plan, readRuns, run } from './run.mjs';
 import { score } from './score.mjs';
@@ -18,6 +19,8 @@ Offline
   verify    --set DIR                           hashes, splits, blinding and approvals of a case set, counts only
   simulate  [--set DIR] [--split S] [--track T] whole pipeline with a stand-in that passes everything
   score     --run ID [--run ID] [--set DIR] [--split S] [--mode live|simulate] [--rulings FILE] [--include-pending] [--public]
+  pairs     --set DIR --run ID [--run ID] --model A --model B --model C [--rulings FILE] [--public]
+                                                compares model pairs on recorded development answers
   export    --set DIR --split S --out DIR       blind packet for a reviewer outside the gateway (frontier baseline)
   import    --set DIR --split S --answers DIR --label NAME
   hash                                          configuration hash that an approval has to name
@@ -135,6 +138,12 @@ export async function main(argv, { env = process.env, fetchImpl = fetch, print =
       const rulings = v.rulings ? JSON.parse(fs.readFileSync(v.rulings, 'utf8')) : {};
       const result = await score({ config, cases: cases(), references, results: runs.flatMap((r) => r.results), split: v.split, rulings, approvals: v.set ? readApprovals(privateDir(root, v.set)) : [], includePending: v['include-pending'] });
       return v.public ? print(publicSummary(result, tracks[0])) : json(result);
+    }
+    case 'pairs': {
+      if (need('model').length !== 3) throw new UsageError('pairs needs exactly three --model');
+      const rulings = v.rulings ? JSON.parse(fs.readFileSync(v.rulings, 'utf8')) : {};
+      const result = await pairReport({ config, set: privateDir(root, need('set')), store: store(), runs: need('run'), models: v.model, rulings });
+      return v.public ? print(pairSummary(result)) : json(result);
     }
     default: throw new UsageError(`unknown command "${command}"`);
   }

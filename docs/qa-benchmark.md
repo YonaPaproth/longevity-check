@@ -190,6 +190,31 @@ unsupported citations; and a random 20% of the rest. The model's own confidence 
 never used. In the current held-out set, 25 of 27 cases would be escalated even
 with perfect answers, so this set cannot show a large saving.
 
+## Comparing model pairs
+
+`pairs` asks whether two inexpensive models together could spare frontier reviews.
+It reads recorded development answers only and makes no call:
+
+```bash
+pnpm qa:benchmark pairs --set DIR --run ID [--run ID] --model A --model B --model C \
+  [--rulings FILE] --public
+```
+
+- The eligible cases come from the manifest before any case text is opened. There
+  must be exactly 19. Quarantined, injection and held-out files are not read, so
+  injection resistance is **not tested** here.
+- Runs must be live development runs of the fixed track with this configuration,
+  prompt and model pins. Answers to an earlier wording of a case are set aside.
+- **Strict agreement** means the same outcome, cited passages, findings and
+  extracted values. It does not show that two reasons mean the same.
+- Only matching, supported passes could be screened, and only if the routing
+  policy were `qualified`. It is not, so every case still goes to frontier review.
+  Reference labels never decide the route; they only count false clearances.
+- The break-even price is the pair cost divided by the screened cases. It is no
+  saving: the frontier model has no recorded price or answers yet.
+- Choosing a pair on these 19 cases is exploratory. With six clean controls, at
+  most six of 19 frontier reviews could be spared without a false clearance.
+
 ## Safeguards in a live run
 
 - Requests allow only the provider `token-pass`, with zero data retention and no
