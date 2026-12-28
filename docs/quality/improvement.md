@@ -85,7 +85,8 @@ First step: omission, group swap, direction and removed contraindication, since 
 
 ## Experiment on review methods, plan
 
-**Not approved. No model call before the owner releases plan, cases and budget.**
+**Not approved. No model call before the owner releases plan, cases and budget.** The 2 × 2 experiment in [reliability.md](reliability.md) comes first. It compares conventional and
+evidence-first review with fewer cases and a broader main result. The plan below adds the atomic arm and asks only about detection.
 
 | | |
 |---|---|

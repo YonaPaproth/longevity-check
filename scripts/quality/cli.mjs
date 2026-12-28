@@ -10,6 +10,7 @@ import { readFindings } from '../qa/validation/cli.mjs';
 import { consistency } from '../qa/validation/replay.mjs';
 import { census, draw, frames, reviewCounts } from './census.mjs';
 import { pairedSample, precisionSample, zeroDefectSample } from './metrics.mjs';
+import { correctedRate, costs, humanHours, passAllK, passAtK, power } from './reliability.mjs';
 import { describesProduction, LANES, readMeasurements, values } from './records.mjs';
 
 const USAGE = `Usage: pnpm quality census [--names]        opportunities and recalculated values of all published content
@@ -19,6 +20,7 @@ const USAGE = `Usage: pnpm quality census [--names]        opportunities and rec
        pnpm quality tables                   defect and FMEA tables of the documentation
        pnpm quality draw --seed TEXT --frame statements|dossiers|products --n N    reproducible random sample
        pnpm quality samples                  sample sizes used in the plans
+       pnpm quality reliability              sample size and cost tables of docs/quality/reliability.md
 census and synthetic print a record that can be stored under data/quality/measurements after a look at it.`;
 
 const load = (root, name) => JSON.parse(fs.readFileSync(path.join(root, 'data/quality', name), 'utf8'));
@@ -32,6 +34,31 @@ export function tables(root) {
   return {
     defects: table(['Code', 'Defect', 'CTQ', 'Usual severity', 'Opportunity', 'Control today'], t.defects.map((d) => [d.id, d.name, d.ctq, d.usual_severity, `\`${d.opportunity}\``, d.control])),
     fmea: table(['ID', 'Failure', 'S', 'O', 'D', 'S×O×D', 'Evidence', 'Action'], order.map((e) => [e.id, e.failure, e.severity, e.occurrence, e.detection, e.severity * e.occurrence * e.detection, e.evidence, e.action])),
+  };
+}
+
+/** Planning tables for repeated runs. Everything comes from data/quality/reliability-plan.json and a fixed seed. */
+export function reliabilityTables(root) {
+  const plan = load(root, 'reliability-plan.json'), { sd, per_dossier } = plan.power, whole = (x) => (x > 0.995 && x < 1 ? '> 99%' : `${Math.round(100 * x)}%`), money = (x) => `$${x < 10 ? x.toFixed(2) : Math.round(x)}`;
+  const even = { base_single: 0.75, base_evidence: 0.85, frontier_single: 0.85, frontier_evidence: 0.95 }, joint = { ...even, base_evidence: 0.8, frontier_single: 0.8 };
+  const small = { base_single: 0.8, base_evidence: 0.85, frontier_single: 0.85, frontier_evidence: 0.9 };
+  const drop = { drop: (c) => c.base_evidence - c.base_single };
+  const size = (label, cases, runs) => {
+    const p = (cells, options) => power({ cells, cases, runs, per_dossier, sd: sd[label], ...options });
+    return [label, cases, runs, whole(p(even, { alpha: 0.025 }).model), whole(p(small, { alpha: 0.025 }).model), whole(p(joint).interaction), whole(p(even, { contrasts: drop }).drop)];
+  };
+  const c = costs(plan), once = c.slice(0, -1), sum = (k) => once.reduce((s, x) => s + x[k], 0), h = plan.human;
+  const answers = (i) => plan.stages[i].arms.reduce((s, a) => s + a.models.length * a.items * a.runs, 0);
+  return {
+    chance: table(['One run succeeds', 'At least one of 3', 'All 3', 'All 5'], [50, 75, 90, 95, 99].map((p) => [`${p}%`, ...[1 - (1 - p / 100) ** 3, (p / 100) ** 3, (p / 100) ** 5].map(whole)])),
+    estimates: table(['Successes in 5 runs', 'pass@3', 'pass^3', '(c/5)³, too high'], [1, 2, 3, 4, 5].map((k) => [k, whole(passAtK(k, 5, 3)), whole(passAllK(k, 5, 3)), whole((k / 5) ** 3)])),
+    size: table(['Systems', 'Cases', 'Runs', 'Main effect 10 points', 'Main effect 5 points', 'Interaction 10 points', 'One system drops 10 points'], Object.keys(sd).flatMap((label) => [[30, 3], [50, 3], [81, 1], [81, 3], [160, 3]].map(([m, n]) => size(label, m, n)))),
+    evaluator: table(['Labelled answers per class', 'Evaluator right 80%', '90%', '95%'], [25, 50, 100, 200].map((m) => [m, ...[0.8, 0.9, 0.95].map((q) => { const r = correctedRate({ hit: 194, of: 243 }, { hit: q * m, of: m }, { hit: q * m, of: m }); return `± ${(100 * r.half).toFixed(0)}`; })])),
+    cost: table(['Stage', 'Content', 'Model calls', 'Low', 'Planned', 'High'], [...c.map((s) => [s.id, s.name, s.calls.toLocaleString('en-US'), ...['low', 'planned', 'high'].map((k) => money(s[k]))]).toSpliced(-1, 0, ['', '**R1 to R6**', sum('calls').toLocaleString('en-US'), ...['low', 'planned', 'high'].map((k) => `**${money(sum(k))}**`)])]),
+    human: table(['Work', 'Items', 'Hours, both people together'], [
+      ['Reference of the pilot (the 50 statements of the agreement study)', 50, Math.round(humanHours({ items: 50, ...h }))], ['Reference of the experiment (the 81 statements of the audit)', 81, Math.round(humanHours({ items: 81, ...h }))],
+      ['Findings that code cannot match, R1 and R2', Math.round(((answers(0) + answers(1)) * h.rulings_per_100_answers) / 100), Math.round(((answers(0) + answers(1)) * h.rulings_per_100_answers * h.ruling_minutes) / 6000)],
+    ]),
   };
 }
 
@@ -84,6 +111,7 @@ export function main(argv, print = console.log) {
     }
     case 'report': return print(report(root));
     case 'tables': { const t = tables(root); return print(`${t.defects}\n\n${t.fmea}`); }
+    case 'reliability': return print(Object.values(reliabilityTables(root)).join('\n\n'));
     case 'samples': return print(JSON.stringify({
       zero_defects_below: Object.fromEntries([0.05, 0.02, 0.01].map((x) => [x, zeroDefectSample(x)])),
       precision: { 'expected 30%, ±10 points': precisionSample(0.3, 0.1), 'the same, grouped by dossier (design effect 1.5)': precisionSample(0.3, 0.1, 1.5) },

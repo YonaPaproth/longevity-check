@@ -9,6 +9,8 @@ routing, and `qualified: false` stays. The method is Lean Six Sigma, reduced to 
 | [defects.md](defects.md) | Defect codes, severities, opportunities |
 | [measurement.md](measurement.md) | Metrics, first values, production audit, reviewer agreement, dashboard |
 | [improvement.md](improvement.md) | FMEA, corrective action, mutation tests, experiment |
+| [reliability.md](reliability.md) | Repeated runs, frontier baseline, 2 × 2 experiment, evaluators, cost |
+| [reliability-research.md](reliability-research.md) | Papers behind the reliability design |
 
 Data: `data/quality/` (taxonomy, FMEA, dated measurements). Code: `scripts/quality/`, run with `pnpm quality`.
 
@@ -39,8 +41,8 @@ them the pages were live. How far this holds for the other dossiers is unknown.
 **Scope.** Ingredient dossiers, product pages, both languages, calculated values, knowledge graph and data feed.
 Not in scope: design, speed, search ranking.
 
-**Roles.** The owner approves definitions, limits, corrections and releases. A second qualified person, named by the owner, judges
-independently. AI may propose, count and check. It never approves and never settles a dispute.
+**Roles.** The owner approves definitions, limits, corrections and releases. Sarah, named by the owner on 2026-12-28 as
+second reviewer, judges independently of the owner. AI may propose, count and check. It never approves and never settles a dispute.
 
 ## Critical-to-quality characteristics
 
@@ -84,6 +86,6 @@ independently. AI may propose, count and check. It never approves and never sett
 ## Decisions for the owner
 
 1. Approve taxonomy 1.0.0 and the characteristics.
-2. Name the second qualified person for the reference standard.
+2. ~~Name the second qualified person for the reference standard.~~ Sarah, 2026-12-28.
 3. Approve the time for the agreement study and the first audit. The size is in [measurement.md](measurement.md).
 4. Decide whether a page with an unresolved critical defect is corrected within 24 hours or has the passage removed.
