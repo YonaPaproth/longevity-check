@@ -15,6 +15,7 @@ export async function GET() {
       ingredientId: d.ingredient,
       priceEur: d.priceEur,
       servings: d.servingsPerPack,
+      servingIntervalDays: d.servingIntervalDays ?? 1,
       pricePerDay: d.pricePerDayEur,
       doseMg: d.doseMg,
       form: d.form,

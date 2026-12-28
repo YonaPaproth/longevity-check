@@ -69,6 +69,7 @@ const products = defineCollection({
     priceEur: z.number(),
     doseMg: z.number(),
     servingsPerPack: z.number(),
+    servingIntervalDays: z.number().int().min(2).optional(), // days one serving covers; absent = daily
     pricePerDayEur: z.number(),
     featuredImage: z.string().optional(),
     publishedAt: z.coerce.date(),
@@ -184,6 +185,7 @@ const enProducts = defineCollection({
     priceEur: z.number(),
     doseMg: z.number(),
     servingsPerPack: z.number(),
+    servingIntervalDays: z.number().int().min(2).optional(), // days one serving covers; absent = daily
     pricePerDayEur: z.number(),
     featuredImage: z.string().optional(),
     publishedAt: z.coerce.date(),
