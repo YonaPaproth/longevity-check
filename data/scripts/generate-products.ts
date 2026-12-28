@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 
 import { join, basename } from 'path';
 import { execSync } from 'child_process';
 import matter from 'gray-matter';
+import { entityDate } from './lib/entity-date';
 
 const ROOT = join(import.meta.dirname, '../..');
 const SOURCES_DIR = join(ROOT, 'data/sources/products');
@@ -265,7 +266,7 @@ function generateEntity(source: ProductSource): object {
     form: source.meta.form,
     verdict: autoVerdict(compositeScore(source.ratings), source.ratings?.evidenceForIngredient?.score),
     compositeScore: Math.round(compositeScore(source.ratings) * 100) / 100,
-    updatedAt: new Date().toISOString().split('T')[0],
+    updatedAt: entityDate(join(OUT_ENTITIES, `${source.id}.json`), source.meta.updatedAt),
   };
 }
 

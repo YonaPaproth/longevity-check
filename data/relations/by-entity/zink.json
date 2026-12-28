@@ -85,8 +85,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -115,7 +114,8 @@
       "target": "studie-24388876",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:24388876"
+      "source": "pmid:24388876",
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "wird_eingesetzt_fuer",

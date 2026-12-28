@@ -137,8 +137,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -154,7 +153,7 @@
       "target": "studie-18442638",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:19800084",
+      "source": "pmid:18442638",
       "note": "RCT n=116: HbA1c -2,0PP, Nüchternblutzucker -3,5 mmol/L vs. Metformin",
       "evidence_level": "human_rct"
     },
@@ -172,7 +171,7 @@
       "target": "studie-41505913",
       "direction": "outgoing",
       "confidence": 0.85,
-      "source": "pmid:20150526",
+      "source": "pmid:41505913",
       "note": "AMPK-Aktivierung Mechanismus, Insulinsensitivität in Tiermodell",
       "evidence_level": "human_rct"
     }

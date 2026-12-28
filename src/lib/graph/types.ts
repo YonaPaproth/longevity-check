@@ -1,4 +1,5 @@
 import type { ExternalIds } from '../external-ids';
+import type { StudyTier } from '../study-types';
 
 /**
  * Core TypeScript types for the MikroScore knowledge graph.
@@ -121,6 +122,7 @@ export interface GraphRelation {
   confidence?: number;
   evidence_strength?: string;
   source?: string;
+  evidence_level?: StudyTier;
   note?: string;
 }
 
@@ -157,8 +159,8 @@ export interface GraphEdge {
   confidence: number;
   /** Provenance of this relation (e.g. "pmid:23853635", "efsa-register"); absent when no source is recorded */
   relationSource?: string;
-  /** Evidence level derived from study type (e.g. "meta_analysis", "human_rct") */
-  evidenceLevel?: string;
+  /** Design category of the linked study, see src/lib/study-types.ts; absent when the type is not recorded */
+  evidenceLevel?: StudyTier;
 }
 
 /** Full graph data shape (matches /data/graph*.json endpoint contract) */

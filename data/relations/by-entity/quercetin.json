@@ -107,22 +107,23 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-30616998",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:31578601"
+      "source": "pmid:30616998",
+      "evidence_level": "human_trial"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-41564845",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:32233013"
+      "source": "pmid:41564845",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",

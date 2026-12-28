@@ -119,15 +119,15 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-9294217",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:9294217"
+      "source": "pmid:9294217",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
