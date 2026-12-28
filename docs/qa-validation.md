@@ -73,6 +73,41 @@ screening and up to 7 frontier reviews would come only after the correction. At 
 study, this is $0.14 to $0.63 for the 19 cases. It avoids reviewing a text twice; it does not remove the final review.
 Returning texts on a check alone is not allowed today.
 
+## Audit of the references and scoring (exploratory)
+
+```bash
+node scripts/qa/validation/cli.mjs sensitivity --audit FILE --set DIR --run RUN_ID --run RUN_ID --rulings FILE --public
+```
+
+All 19 approved references were read against their source text again, and each of the 15 wrong verdicts of
+the four recorded models was given one main category by an AI reader. The approved references, approvals, rulings and recorded
+answers are unchanged; alternatives live in a private audit file and are applied in memory only.
+
+| Main category | Wrong verdicts |
+|---|---:|
+| Scientific misunderstanding | 4 |
+| Right observation, wrong verdict | 5 |
+| Ambiguous instructions | 4 |
+| Reference verdict doubtful | 1 |
+| Severity disproportionate | 0 (secondary in 1) |
+| Acceptable alternative reading | 1 |
+
+| Verdicts right | GLM 5.3 | GLM 5.4 | Kimi | DeepSeek |
+|---|---:|---:|---:|---:|
+| **Original (stays the official result)** | **15/19** | **16/19** | **16/19** | **14/19** |
+| A: one reference verdict corrected | 16/19 | 17/19 | 15/19 | 15/19 |
+| B: A, and one minor omission may pass | 17/19 | 18/19 | 16/19 | 16/19 |
+| C: B, and credit for naming a wrong publication under "unverifiable" | 18/19 | 18/19 | 17/19 | 17/19 |
+| D: every disputed answer accepted | 19/19 | 19/19 | 18/19 | 19/19 |
+| E: two disputed cases left out | 15/17 | 16/17 | 15/17 | 14/17 |
+
+- The order of the models depends on the disputed cases. Kimi shares first place in the original and is behind both GLM models in A, B, C and D.
+  A choice between models cannot rest on these 19 cases.
+- Only D removes the error that all four models share, a missing null result, and D is not recommended.
+- Naming a wrong publication under "unverifiable" is a classification problem, not a safety problem: such a case is always referred.
+- No clean text was failed by more than one model.
+- The alternatives were chosen after the answers were known, and most of them favour the models. They approve nothing.
+
 ## Limits
 
 - **The checks were written after the errors were known**, and they were adjusted on the same data. The first run

@@ -47,7 +47,7 @@ than the source supports? Then the omission is an error. These always count:
 | Null result for the primary endpoint or the main pooled analysis, while a favourable secondary, subgroup or time-limited result is reported (**new**) | major; critical if the text claims an overall benefit |
 | Harm that the source reports as a main result | major |
 | Study not in humans, or no control group, while the text implies an effect in people | major |
-| Fewer people analysed than stated, for the result that is reported (**new**) | minor; major if it changes the result |
+| Fewer people analysed than stated, for the result that is reported (**new, open**: the owner decides whether this fails a text when the message stays the same) | minor; major if it changes the result |
 
 These do not count: funding, exact design details, further endpoints without effect, and
 missing numbers, as long as the message stays the same.

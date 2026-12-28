@@ -6,6 +6,7 @@ import { againstSource, internal, outcomes, translation, validate } from '../scr
 import { readFindings } from '../scripts/qa/validation/cli.mjs';
 import { intervals, pairs, quantities, relate, sentences } from '../scripts/qa/validation/quantities.mjs';
 import { consistency, mutations, publicReplay, replay } from '../scripts/qa/validation/replay.mjs';
+import { publicSensitivity, sensitivity } from '../scripts/qa/validation/sensitivity.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const read = (text, locale = 'en') => quantities(text, locale).map((q) => [q.value, q.unit]);
@@ -100,6 +101,29 @@ test('published findings can be read and planted errors are counted', () => {
   const c = consistency([item, { id: 'b', statement: { de: '3 mg', en: '4 mg' } }]);
   assert.deepEqual([c.findings, c.flagged_findings], [2, 1]);
   assert.ok(Object.values(c.planted).every((p) => p.noticed === p.planted && p.planted > 0));
+});
+
+test('alternative scores never touch the originals and need a complete, explained audit', () => {
+  const answer = (outcome, ...ids) => ({ outcome, found: new Set(ids) });
+  const per = [
+    { key: 'one', outcome: 'fail', findings: [{ id: 'x', severity: 'critical' }], models: { m: answer('unverifiable'), n: answer('fail', 'x') } },
+    { key: 'two', outcome: 'pass', findings: [], models: { m: answer('pass'), n: answer('pass') } },
+  ];
+  const before = structuredClone(per), limits = { weights: { critical: 5, major: 2, minor: 1 }, threshold: 0.9 };
+  const file = { errors: [{ case: 'one', model: 'm', primary: 'right-observation-wrong-verdict', secondary: null, why: 'Names it.' }],
+    adjustments: [{ id: 'seen', case: 'one', accept: ['fail', 'unverifiable'], for_models: ['m'], credit: ['x'], reason: 'Names it.' }, { id: 'drop', case: 'one', exclude: true, reason: 'Disputed.' }, { id: 'less', case: 'one', severity: { x: 'minor' }, reason: 'Small.' }], scenarios: { lenient: ['seen'] } };
+  const s = sensitivity(per, file, limits);
+  assert.deepEqual([s.original.m.right, s.original.m.critical, s.original.n.right], [1, [0, 1], 2]);
+  assert.deepEqual([s.scenarios.lenient.m.right, s.scenarios.lenient.m.critical, s.scenarios.lenient.n.right], [2, [1, 1], 2]);
+  assert.deepEqual([s.single.drop.m.of, s.single.less.m.critical], [1, [0, 0]]);
+  assert.deepEqual(per, before);
+  assert.doesNotMatch(publicSensitivity(s), /"one"|seen|Names it/);
+  const bad = (change) => assert.throws(() => sensitivity(per, { ...file, ...change }, limits));
+  bad({ errors: [] }); // a wrong verdict without a category
+  bad({ errors: [...file.errors, file.errors[0]] });
+  bad({ adjustments: [{ id: 'seen', case: 'one', accept: ['pass'] }] }); // no reason
+  bad({ adjustments: [{ ...file.adjustments[0], credit: ['y'] }] });
+  bad({ scenarios: { odd: ['missing'] } });
 });
 
 test('signals add referrals and never remove one', () => {
