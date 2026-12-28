@@ -5,50 +5,47 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "stress",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "oxidativer-stress",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "atp-synthese",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "leberwerte",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-16424117",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:16614413"
+      "source": "pmid:16424117",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-26226960",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:22805162"
+      "source": "pmid:26226960",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",

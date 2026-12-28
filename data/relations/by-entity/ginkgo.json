@@ -5,22 +5,20 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-19160216",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:19821345",
+      "source": "pmid:19160216",
       "evidence_level": "meta_analysis"
     },
     {
@@ -28,14 +26,16 @@
       "target": "studie-41641880",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:22440494"
+      "source": "pmid:41641880",
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-11772128",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:16007253"
+      "source": "pmid:11772128",
+      "evidence_level": "systematic_review"
     }
   ]
 }

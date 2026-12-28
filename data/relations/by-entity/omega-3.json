@@ -5,8 +5,7 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "herz-kreislauf",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -28,8 +27,7 @@
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -109,7 +107,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:20638827",
-      "evidence_level": "human_rct"
+      "evidence_level": "human_trial"
     }
   ]
 }

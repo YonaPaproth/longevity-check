@@ -5,44 +5,43 @@
       "relation": "hat_interaktion_mit",
       "target": "5-htp",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "serotonin-synthese",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-6764927",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:6818213"
+      "source": "pmid:6764927",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-20651948",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:19734380",
-      "evidence_level": "human_rct"
+      "source": "pmid:20651948",
+      "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-33574223",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:23689751"
+      "source": "pmid:33574223",
+      "evidence_level": "systematic_review"
     }
   ]
 }

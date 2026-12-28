@@ -5,43 +5,38 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "leber",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "methylierung",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "homocystein",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "benoetigt_biomarker_check",
       "target": "leberwerte",
       "direction": "outgoing",
-      "confidence": 0.6,
-      "source": "expert-review"
+      "confidence": 0.6
     },
     {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
       "target": "studie-15321791",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:15466943",
+      "source": "pmid:15321791",
       "evidence_level": "meta_analysis"
     },
     {
@@ -49,7 +44,7 @@
       "target": "studie-21747945",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:21485974",
+      "source": "pmid:21747945",
       "evidence_level": "human_observational"
     }
   ]

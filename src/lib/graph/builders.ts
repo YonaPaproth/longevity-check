@@ -162,6 +162,13 @@ export function buildFullGraph(
           ...(rel.source && { relationSource: rel.source }),
           ...(rel.evidence_level && { evidenceLevel: rel.evidence_level }),
         });
+      } else {
+        // The same link stored on both ends: the copy read first may lack source or category.
+        const edge = edgeMap.get(key)!;
+        edge.relationSource ??= rel.source;
+        edge.evidenceLevel ??= rel.evidence_level;
+        if (!edge.relationSource) delete edge.relationSource;
+        if (!edge.evidenceLevel) delete edge.evidenceLevel;
       }
     }
   }
