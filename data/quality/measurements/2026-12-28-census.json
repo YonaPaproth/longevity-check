@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "id": "2026-12-28-census",
+ "taken_at": "2026-12-28",
+ "commit": "fbb04d44d9a846fc96f6b3e09486498725c723f5",
+ "taxonomy": "1.0.0",
+ "lane": "deterministic-census",
+ "selection": "all",
+ "source": "pnpm quality census",
+ "limits": [
+  "Compares stored fields with each other. It does not see whether the fields are true.",
+  "A signal is a question. Nobody has confirmed these as defects."
+ ],
+ "metrics": [
+  {
+   "name": "price_per_day_mismatch",
+   "opportunity": "price_per_day",
+   "hit": 4,
+   "of": 298,
+   "meaning": "signals"
+  },
+  {
+   "name": "verdict_mismatch",
+   "opportunity": "verdict",
+   "hit": 1,
+   "of": 298,
+   "meaning": "signals"
+  },
+  {
+   "name": "product_numbers_differ_de_en",
+   "opportunity": "product_translation",
+   "hit": 0,
+   "of": 297,
+   "meaning": "signals"
+  },
+  {
+   "name": "study_statement_differs_de_en",
+   "opportunity": "study_translation",
+   "hit": 7,
+   "of": 399,
+   "meaning": "signals"
+  }
+ ]
+}

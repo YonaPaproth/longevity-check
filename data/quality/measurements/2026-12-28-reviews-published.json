@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "id": "2026-12-28-reviews-published",
+ "taken_at": "2026-12-28",
+ "commit": "fbb04d44d9a846fc96f6b3e09486498725c723f5",
+ "taxonomy": "1.0.0",
+ "lane": "retrospective-review",
+ "selection": "purposive",
+ "source": "pnpm quality reviews, first and second independent reviews of 2026-12-27",
+ "limits": [
+  "Pages as they were live, so every finding escaped to readers. All findings were corrected.",
+  "The dossiers were picked because of suspected problems, so the shares are higher than for a random page.",
+  "One AI reviewer whose own error rate is unknown.",
+  "Claims were chosen by the packet or the reviewer, not by a fixed rule, so they are not opportunities and there is no DPMO."
+ ],
+ "metrics": [
+  {
+   "name": "first_pass",
+   "opportunity": null,
+   "hit": 0,
+   "of": 4,
+   "meaning": "successes"
+  },
+  {
+   "name": "claims_with_finding",
+   "opportunity": null,
+   "hit": 38,
+   "of": 62,
+   "meaning": "defects",
+   "groups": 4,
+   "note": "39 findings: 3 critical, 33 major, 3 minor"
+  },
+  {
+   "name": "resolved_at_second_review",
+   "opportunity": null,
+   "hit": 39,
+   "of": 39,
+   "meaning": "successes",
+   "note": "The second reviews reported 9 further errors, overlooked before or new; the cause was not recorded."
+  }
+ ]
+}

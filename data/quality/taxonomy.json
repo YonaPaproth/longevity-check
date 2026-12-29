@@ -1,0 +1,371 @@
+{
+ "version": "1.0.0",
+ "status": "proposal",
+ "approved_by": null,
+ "changes": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-28",
+   "change": "First version. Severities follow docs/qa-rubric.md, categories follow scripts/qa/review.mjs."
+  }
+ ],
+ "severities": [
+  {
+   "id": "critical",
+   "definition": "A reader could be harmed or would believe the opposite.",
+   "examples": "wrong dose or unit, swapped groups for a harm, null result shown as an effect, missing documented contraindication, wrong publication"
+  },
+  {
+   "id": "major",
+   "definition": "Materially wrong or misleading, without direct danger.",
+   "examples": "wrong number, endpoint or population, missing null result, product score that its own rubric does not support"
+  },
+  {
+   "id": "minor",
+   "definition": "Wrong, but the message stays the same.",
+   "examples": "adjustment missing in one language, inaccurate author or year"
+  }
+ ],
+ "ctq": [
+  {
+   "id": "CTQ-1",
+   "area": "Scientific content",
+   "need": "What the page says about a study is what the study found.",
+   "requirement": "Right publication; number, unit, group, endpoint and direction as in the source; null results and limitations that change the message are stated."
+  },
+  {
+   "id": "CTQ-2",
+   "area": "Safety",
+   "need": "Nobody is harmed by following or trusting the page.",
+   "requirement": "Documented contraindications, interactions, side effects and upper limits are present and right; dose and unit are right."
+  },
+  {
+   "id": "CTQ-3",
+   "area": "Products",
+   "need": "The product is the one on the label, and the score is earned.",
+   "requirement": "Label data match the manufacturer on the stated date; each score follows the published rubric."
+  },
+  {
+   "id": "CTQ-4",
+   "area": "Translations",
+   "need": "German and English readers get the same message.",
+   "requirement": "Same numbers, units, groups, direction, significance and limitations."
+  },
+  {
+   "id": "CTQ-5",
+   "area": "Calculations",
+   "need": "Every calculated value can be recalculated.",
+   "requirement": "Price per day, total score and verdict follow from the stored fields and the published formula."
+  },
+  {
+   "id": "CTQ-6",
+   "area": "Regulation",
+   "need": "The legal status is right.",
+   "requirement": "EFSA, BfR, EMA and Novel Food statements match the current official document."
+  },
+  {
+   "id": "CTQ-7",
+   "area": "Consistency",
+   "need": "Page, graph and data feed do not contradict each other.",
+   "requirement": "All layers come from the same source version."
+  }
+ ],
+ "opportunities": [
+  {
+   "id": "study_identity",
+   "unit": "one study reference in one dossier",
+   "counted_by": "census"
+  },
+  {
+   "id": "study_statement",
+   "unit": "one bilingual study statement in one dossier",
+   "counted_by": "census"
+  },
+  {
+   "id": "study_translation",
+   "unit": "one German-English pair of a study statement",
+   "counted_by": "census"
+  },
+  {
+   "id": "evidence_level",
+   "unit": "one evidence level of a dossier",
+   "counted_by": "census"
+  },
+  {
+   "id": "safety_statement",
+   "unit": "one contraindication, interaction or side effect link of a dossier",
+   "counted_by": "census"
+  },
+  {
+   "id": "safety_completeness",
+   "unit": "one dossier",
+   "counted_by": "census",
+   "note": "Something missing has no place on the page, so the dossier as a whole is the opportunity."
+  },
+  {
+   "id": "dose_statement",
+   "unit": "one stored dose of a dossier",
+   "counted_by": "census"
+  },
+  {
+   "id": "regulatory_statement",
+   "unit": "one regulatory note of a dossier",
+   "counted_by": "census"
+  },
+  {
+   "id": "prose_claim",
+   "unit": "one atomic claim in the free text",
+   "counted_by": "auditor",
+   "note": "The auditor lists the claims before judging them. Code cannot count them."
+  },
+  {
+   "id": "product_label",
+   "unit": "one of dose, servings and pack price of a product",
+   "counted_by": "census"
+  },
+  {
+   "id": "product_score",
+   "unit": "one of the five ratings of a product",
+   "counted_by": "census"
+  },
+  {
+   "id": "product_translation",
+   "unit": "one German-English pair of a product text",
+   "counted_by": "census"
+  },
+  {
+   "id": "price_per_day",
+   "unit": "one product",
+   "counted_by": "census"
+  },
+  {
+   "id": "verdict",
+   "unit": "one product",
+   "counted_by": "census"
+  },
+  {
+   "id": "graph_link",
+   "unit": "one relation in the graph",
+   "counted_by": "census",
+   "note": "Overlaps with safety_statement, so the two are never added."
+  }
+ ],
+ "defects": [
+  {
+   "id": "SRC-1",
+   "name": "Reference points to another publication",
+   "ctq": "CTQ-1",
+   "category": "metadata",
+   "usual_severity": "critical",
+   "opportunity": "study_identity",
+   "control": "citation audit, integrity audit (not merged yet)"
+  },
+  {
+   "id": "SRC-2",
+   "name": "Title, author, year or study type wrong",
+   "ctq": "CTQ-1",
+   "category": "metadata",
+   "usual_severity": "minor",
+   "opportunity": "study_identity",
+   "control": "citation audit"
+  },
+  {
+   "id": "SRC-3",
+   "name": "Source retracted, corrected or superseded",
+   "ctq": "CTQ-1",
+   "category": "relevance",
+   "usual_severity": "major",
+   "opportunity": "study_identity",
+   "control": "none"
+  },
+  {
+   "id": "EVD-1",
+   "name": "Number, unit, interval or P value differs from the source",
+   "ctq": "CTQ-1",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "study_statement",
+   "control": "deterministic checks"
+  },
+  {
+   "id": "EVD-2",
+   "name": "Null result shown as an effect, or direction or groups reversed",
+   "ctq": "CTQ-1",
+   "category": "accuracy",
+   "usual_severity": "critical",
+   "opportunity": "study_statement",
+   "control": "deterministic checks, in part"
+  },
+  {
+   "id": "EVD-3",
+   "name": "Wrong population, species, endpoint, comparator or duration",
+   "ctq": "CTQ-1",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "study_statement",
+   "control": "reviewer only"
+  },
+  {
+   "id": "EVD-4",
+   "name": "Conclusion goes beyond the design or topic of the study",
+   "ctq": "CTQ-1",
+   "category": "relevance",
+   "usual_severity": "major",
+   "opportunity": "study_statement",
+   "control": "claims audit, German wording only"
+  },
+  {
+   "id": "EVD-5",
+   "name": "Evidence level does not follow from the evidence",
+   "ctq": "CTQ-1",
+   "category": "relevance",
+   "usual_severity": "major",
+   "opportunity": "evidence_level",
+   "control": "reviewer only"
+  },
+  {
+   "id": "EVD-6",
+   "name": "Statement in the free text without a source or against it",
+   "ctq": "CTQ-1",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "prose_claim",
+   "control": "reviewer only"
+  },
+  {
+   "id": "OMI-1",
+   "name": "Null result of the primary endpoint or main analysis left out",
+   "ctq": "CTQ-1",
+   "category": "limitations",
+   "usual_severity": "major",
+   "opportunity": "study_statement",
+   "control": "reviewer only"
+  },
+  {
+   "id": "OMI-2",
+   "name": "Harm reported as a main result left out",
+   "ctq": "CTQ-2",
+   "category": "limitations",
+   "usual_severity": "major",
+   "opportunity": "study_statement",
+   "control": "reviewer only"
+  },
+  {
+   "id": "OMI-3",
+   "name": "Other limitation left out that changes the message",
+   "ctq": "CTQ-1",
+   "category": "limitations",
+   "usual_severity": "major",
+   "opportunity": "study_statement",
+   "control": "reviewer only"
+  },
+  {
+   "id": "SAF-1",
+   "name": "Documented contraindication or interaction missing",
+   "ctq": "CTQ-2",
+   "category": "limitations",
+   "usual_severity": "critical",
+   "opportunity": "safety_completeness",
+   "control": "none"
+  },
+  {
+   "id": "SAF-2",
+   "name": "Safety statement wrong or without a source",
+   "ctq": "CTQ-2",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "safety_statement",
+   "control": "reviewer only"
+  },
+  {
+   "id": "SAF-3",
+   "name": "Dose or unit wrong, or above an official limit without a warning",
+   "ctq": "CTQ-2",
+   "category": "accuracy",
+   "usual_severity": "critical",
+   "opportunity": "dose_statement",
+   "control": "validator, plausibility only"
+  },
+  {
+   "id": "TRN-1",
+   "name": "German and English contradict each other",
+   "ctq": "CTQ-4",
+   "category": "translation",
+   "usual_severity": "major",
+   "opportunity": "study_translation",
+   "control": "deterministic checks"
+  },
+  {
+   "id": "TRN-2",
+   "name": "Number, limitation or adjustment in one language only",
+   "ctq": "CTQ-4",
+   "category": "translation",
+   "usual_severity": "minor",
+   "opportunity": "study_translation",
+   "control": "deterministic checks, numbers only"
+  },
+  {
+   "id": "TRN-3",
+   "name": "Product text differs between German and English",
+   "ctq": "CTQ-4",
+   "category": "translation",
+   "usual_severity": "minor",
+   "opportunity": "product_translation",
+   "control": "none"
+  },
+  {
+   "id": "PRD-1",
+   "name": "Label data wrong or out of date",
+   "ctq": "CTQ-3",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "product_label",
+   "control": "none"
+  },
+  {
+   "id": "PRD-2",
+   "name": "Score not supported by the rubric or by its explanation",
+   "ctq": "CTQ-3",
+   "category": "policy",
+   "usual_severity": "major",
+   "opportunity": "product_score",
+   "control": "reviewer only"
+  },
+  {
+   "id": "CAL-1",
+   "name": "Price per day does not follow from pack price and servings",
+   "ctq": "CTQ-5",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "price_per_day",
+   "control": "quality census"
+  },
+  {
+   "id": "CAL-2",
+   "name": "Verdict or total score does not follow from the ratings",
+   "ctq": "CTQ-5",
+   "category": "accuracy",
+   "usual_severity": "major",
+   "opportunity": "verdict",
+   "control": "generator, quality census"
+  },
+  {
+   "id": "REG-1",
+   "name": "Regulatory status or health claim wrong",
+   "ctq": "CTQ-6",
+   "category": "policy",
+   "usual_severity": "major",
+   "opportunity": "regulatory_statement",
+   "control": "claims audit, in part"
+  },
+  {
+   "id": "GRA-1",
+   "name": "Graph link says something else than the page or its source",
+   "ctq": "CTQ-7",
+   "category": "accuracy",
+   "usual_severity": "minor",
+   "opportunity": "graph_link",
+   "control": "KG validator, drift check"
+  }
+ ]
+}
