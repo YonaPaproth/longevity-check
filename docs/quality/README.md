@@ -9,6 +9,7 @@ routing, and `qualified: false` stays. The method is Lean Six Sigma, reduced to 
 | [defects.md](defects.md) | Defect codes, severities, opportunities |
 | [measurement.md](measurement.md) | Metrics, first values, production audit, reviewer agreement, dashboard |
 | [improvement.md](improvement.md) | FMEA, corrective action, mutation tests, experiment |
+| [baseline-audit.md](baseline-audit.md) | First random audit: 30 statements, two separate judges |
 | [reliability.md](reliability.md) | Repeated runs, frontier baseline, 2 × 2 experiment, evaluators, cost |
 | [reliability-research.md](reliability-research.md) | Papers behind the reliability design |
 

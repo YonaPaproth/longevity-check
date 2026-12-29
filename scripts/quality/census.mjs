@@ -55,8 +55,21 @@ export const draw = (ids, seed, n) => {
   if (!seed || n > ids.length) throw new Error('a sample needs a seed and enough items');
   return ids.map((id) => [sha256(`${seed}|${id}`), id]).sort((a, b) => (a[0] < b[0] ? -1 : 1)).slice(0, n).map(([, id]) => id);
 };
+/** Every study statement a reader can see, German and English side by side. Key: `dossier#position`. */
+export function publishedStatements(root) {
+  const dir = { de: path.join(root, 'src/content/ingredients'), en: path.join(root, 'src/content/en/ingredients') }, all = new Map();
+  for (const f of new Set([...list(dir.de, '.mdx'), ...list(dir.en, '.mdx')])) {
+    const [de, en] = ['de', 'en'].map((l) => (fs.existsSync(path.join(dir[l], f)) ? matter(fs.readFileSync(path.join(dir[l], f), 'utf8')).data : null));
+    for (let i = 0; i < Math.max(de?.key_studies?.length ?? 0, en?.key_studies?.length ?? 0); i++) {
+      const [a, b] = [de?.key_studies?.[i], en?.key_studies?.[i]];
+      if (!a?.finding || !b?.finding || String(a.pmid ?? a.url) !== String(b.pmid ?? b.url)) throw new Error(`${f}: study ${i + 1} differs between the German and the English page`);
+      all.set(`${f.slice(0, -4)}#${i + 1}`, { ingredient: { de: de.title, en: en.title }, de: a.finding, en: b.finding, study: { title: a.title, authors: a.authors, year: a.year, pmid: a.pmid ?? null, doi: a.doi ?? null, url: a.url ?? null } });
+    }
+  }
+  return all;
+}
 export function frames(root) {
   const slugs = (dir) => list(path.join(root, dir), '.yaml').map((f) => f.slice(0, -5));
-  const dossiers = slugs('data/sources/ingredients');
-  return { dossiers, products: slugs('data/sources/products'), statements: dossiers.flatMap((d) => (yaml(path.join(root, 'data/sources/ingredients', `${d}.yaml`)).key_studies ?? []).map((s, i) => `${d}#${i + 1}`)) };
+  // Statements come from the pages, not from the YAML sources: some pages still show studies that their source no longer has.
+  return { dossiers: slugs('data/sources/ingredients'), products: slugs('data/sources/products'), statements: [...publishedStatements(root).keys()] };
 }

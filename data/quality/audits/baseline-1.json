@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "id": "baseline-1",
+ "decided_at": "2026-12-29",
+ "requested_by": "Yona",
+ "seed": "29bb426298d6f1899cdbcae88c37e0b62c2fdf05",
+ "seed_rule": "Head of main on the day the audit was decided. The rule was written down in docs/quality/measurement.md the day before. Drawn once; no second draw.",
+ "frame": "statements",
+ "size": 30,
+ "taxonomy": "1.0.0",
+ "reviewers": [
+  "Yona",
+  "Sarah"
+ ],
+ "frame_size": 430,
+ "frame_sha256": "af6697d99ebffbdce7d88b31137238d86a989eb4f4016137795387de4f51d9b6",
+ "sample_sha256": "e5f7b1a1b86aeacb4aa9aa39edf8eca012b60a9b106d799a2221c2d314b8e345",
+ "limits": [
+  "Covers study statements only, not free text, scores, safety completeness or product data.",
+  "30 statements give about ± 16 points at a defect rate of 30%.",
+  "Both reviewers run the site, and some statements may be known to them. They mark these."
+ ]
+}

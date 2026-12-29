@@ -1,6 +1,6 @@
 # Agent reliability and frontier benchmarking, design (#44)
 
-**Status: proposal. Nothing here has been run.** No model is called before the owner approves the cases, the plan and the budget. Approvals, references,
+**Status: framework, deferred by the owner on 2026-12-29.** Production quality comes first, starting with the [baseline audit](baseline-audit.md). **Nothing here has been run.** No model is called before the owner approves the cases, the plan and the budget. Approvals, references,
 recorded answers, official scores and routing stay as they are, and `qualified: false` stays. Tests with injected instructions are deferred.
 
 Papers and what we took from them: [reliability-research.md](reliability-research.md). Numbers: `data/quality/reliability-plan.json`, shown by `pnpm quality reliability`.

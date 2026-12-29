@@ -50,6 +50,8 @@ The census values are signals. Nobody has checked them against the products.
 
 ## Production audit, protocol
 
+The first one is the [baseline audit](baseline-audit.md) with 30 statements.
+
 1. **Fix the plan first.** Taxonomy version, sizes and seed are written down before anyone looks at the content.
 2. **Draw at random** with `pnpm quality draw`. The seed is the commit hash of `main` on the agreed day, so nobody can choose the items.
    Items corrected recently stay in. An item is replaced only if it no longer exists.
