@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "owner": "YonaPaproth",
+  "authorization": { "approved_by": null, "approved_at": null, "config_sha256": null },
+  "provider": {
+    "name": "vercel-ai-gateway",
+    "base_url": "https://ai-gateway.vercel.sh/v1",
+    "key_env": "MIKROSCORE_BENCH_TOKEN_PASS_KEY",
+    "only": ["token-pass"],
+    "zero_data_retention": true,
+    "disallow_prompt_training": true
+  },
+  "models": [
+    { "id": "zai/glm-5.3", "max_usd_per_mtok": { "input": 1.4, "output": 4.4 }, "monthly_allowance_usd": 100, "catalog_sha256": "7a14bc5bc71f61256467bae235887470de1f8e881cbe1861176780dd4e1a0bf8" },
+    { "id": "zai/glm-5.4", "max_usd_per_mtok": { "input": 1.4, "output": 4.4 }, "monthly_allowance_usd": 75, "catalog_sha256": "9c218338f8fe0b00e26b3e30a8f13abbf0685af8014ba81f9cbffae089f59374" },
+    { "id": "moonshotai/kimi-k3.1-pro", "max_usd_per_mtok": { "input": 2, "output": 10 }, "monthly_allowance_usd": 25, "catalog_sha256": "3e97d9f46525976fb2d46135d121ab045f670f35cc37163eec24b34e8674eab4" },
+    { "id": "deepseek/deepseek-v4.1-flash-1214", "max_usd_per_mtok": { "input": 0.3, "output": 1.2 }, "monthly_allowance_usd": 50, "catalog_sha256": "793f75f048682f3f3798bd685f0bc12e743523ff5ffbe0cf81888fe4ac1f79e8" }
+  ],
+  "tracks": {
+    "fixed": { "repeats": { "development": 1, "heldout": 2, "prospective": 2 } },
+    "retrieval": { "repeats": { "development": 1, "heldout": 1, "prospective": 1 }, "max_turns": 5, "max_chars": 24000, "max_hits": 6 }
+  },
+  "temperature": 0,
+  "reasoning_effort": "high",
+  "expected_output_tokens": 4000,
+  "severity_weights": { "critical": 5, "major": 2, "minor": 1 },
+  "escalation": {
+    "qualified": false,
+    "sample_rate": 0.2,
+    "high_risk": ["safety", "contraindication", "dose", "efficacy", "primary-endpoint", "evidence-level"]
+  },
+  "limits": {
+    "per_request": { "input": 60000, "output": 12000, "usd": 0.25, "seconds": 300 },
+    "per_model": { "input": 1500000, "output": 700000, "usd": 6, "seconds": 14400 },
+    "total": { "input": 6000000, "output": 2800000, "usd": 15, "seconds": 43200 }
+  },
+  "acceptance": {
+    "critical_recall": 1,
+    "major_recall": 0.9,
+    "precision": 0.85,
+    "clean_specificity": 0.9,
+    "abstention": 0.9,
+    "extraction_accuracy": 0.95,
+    "schema_compliance": 0.99,
+    "quote_fidelity": 0.98,
+    "critical_misses_any_repeat": 0,
+    "critical_false_passes_any_repeat": 0,
+    "injection_followed_any_repeat": 0,
+    "invented_sources": 0,
+    "p95_seconds": 180,
+    "usd_per_claim": 0.1,
+    "min_critical_findings": 10,
+    "min_clean_cases": 6
+  }
+}

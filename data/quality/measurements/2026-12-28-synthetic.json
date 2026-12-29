@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "id": "2026-12-28-synthetic",
+ "taken_at": "2026-12-28",
+ "commit": "fbb04d44d9a846fc96f6b3e09486498725c723f5",
+ "taxonomy": "1.0.0",
+ "lane": "synthetic-regression",
+ "selection": "planted",
+ "source": "pnpm quality synthetic",
+ "limits": [
+  "One number changed in the English text only and compared with the German text.",
+  "Planted errors are easier than real ones. This tests the check, not the content."
+ ],
+ "metrics": [
+  {
+   "name": "noticed_times_ten",
+   "opportunity": null,
+   "hit": 459,
+   "of": 459,
+   "meaning": "successes"
+  },
+  {
+   "name": "noticed_last_digit",
+   "opportunity": null,
+   "hit": 730,
+   "of": 730,
+   "meaning": "successes"
+  },
+  {
+   "name": "noticed_unit",
+   "opportunity": null,
+   "hit": 89,
+   "of": 90,
+   "meaning": "successes"
+  }
+ ]
+}

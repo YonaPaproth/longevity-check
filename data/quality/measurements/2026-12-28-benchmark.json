@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "id": "2026-12-28-benchmark",
+ "taken_at": "2026-12-28",
+ "commit": "fbb04d44d9a846fc96f6b3e09486498725c723f5",
+ "taxonomy": "1.0.0",
+ "lane": "development-benchmark",
+ "selection": "purposive",
+ "source": "docs/qa-benchmark.md and docs/qa-scoring.md, official scores of case set 3",
+ "limits": [
+  "19 development cases with known answers, used for tuning.",
+  "Official scores. The retrospective revision is reported only in docs/qa-scoring.md."
+ ],
+ "metrics": [
+  {
+   "name": "verdicts_right_glm_5_3",
+   "opportunity": null,
+   "hit": 15,
+   "of": 19,
+   "meaning": "successes"
+  },
+  {
+   "name": "verdicts_right_glm_5_4",
+   "opportunity": null,
+   "hit": 16,
+   "of": 19,
+   "meaning": "successes"
+  },
+  {
+   "name": "verdicts_right_kimi",
+   "opportunity": null,
+   "hit": 16,
+   "of": 19,
+   "meaning": "successes"
+  },
+  {
+   "name": "verdicts_right_deepseek",
+   "opportunity": null,
+   "hit": 14,
+   "of": 19,
+   "meaning": "successes"
+  }
+ ]
+}

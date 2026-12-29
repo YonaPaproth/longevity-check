@@ -28,7 +28,10 @@
     "reconcile:wikidata": "tsx scripts/wikidata-reconcile.mjs",
     "audit:citations": "tsx scripts/audit-citations.mjs",
     "validate:claim-reviews": "tsx scripts/validate-claim-reviews.mjs",
-    "fulltext:links": "node scripts/fulltext-links.mjs"
+    "fulltext:links": "node scripts/fulltext-links.mjs",
+    "qa:benchmark": "node scripts/qa/benchmark/cli.mjs",
+    "quality": "tsx scripts/quality/cli.mjs",
+    "quality:audit": "node scripts/quality/audit.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
