@@ -56,3 +56,21 @@ test('BIOGENA: label amounts, price and blood thinner warning in both languages'
     assert.equal(data.servingIntervalDays, undefined);
   }
 });
+
+for (const [locale, dir, usage, never, daily] of [
+  ['de', 'src/content/products', /1 Tablette alle zwei Tage/, /Nicht täglich einnehmen/, /(?:Kapseln?|Tabletten?) (?:täglich|pro Tag|am Tag)/i],
+  ['en', 'src/content/en/products', /1 tablet every two days/, /Do not take it daily/, /(?:capsules?|tablets?) (?:daily|per day|a day|every day)/i],
+]) {
+  test(`Sunday Natural D3+K2 2000 ${locale}: label form, pack and one tablet every two days`, () => {
+    const { data, content } = read(`${dir}/sunday-natural-d3-k2-2000.mdx`);
+    assert.equal(data.form, 'tablet');
+    assert.equal(data.servingsPerPack, 180);
+    assert.equal(data.servingIntervalDays, 2);
+    assert.equal(data.pricePerDayEur, Math.round(data.priceEur / 180 / 2 * 100) / 100);
+    assert.match(content, usage);
+    assert.match(content, never);
+    const all = JSON.stringify(data) + content;
+    assert.doesNotMatch(all, daily);
+    assert.doesNotMatch(all, /Flechten|lichen|Kapsel|capsule/i);
+  });
+}
