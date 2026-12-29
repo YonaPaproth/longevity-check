@@ -6,6 +6,8 @@ import VerdictBadge from '../../components/VerdictBadge.astro';
 import EvidenceResearchIllustration from '../../components/illustrations/EvidenceResearchIllustration.astro';
 import { getCollection, render } from 'astro:content';
 import { compositeScore } from '../../utils/scoring';
+import { formatLabelledDose } from '../../utils/dose';
+import { formatIntervalPack } from '../../utils/pack';
 
 export async function getStaticPaths() {
   const ingredients = await getCollection('ingredients');
@@ -133,9 +135,9 @@ const efsaStatus = d.efsa_health_claims_allowed
         <span class:list={['rounded-full px-2.5 py-1 text-xs font-medium', safetyStyle[d.safety_rating]]}>
           Sicherheit: {safetyText}
         </span>
-        {d.typical_dose_mg && (
+        {formatLabelledDose(d.typical_dose_mg, 'de', d.slug) && (
           <span class="rounded-full px-2.5 py-1 text-xs font-medium bg-slate-100 text-slate-700">
-            Studiendosis: {d.typical_dose_mg} mg/Tag
+            Studiendosis: {formatLabelledDose(d.typical_dose_mg, 'de', d.slug)}
           </span>
         )}
       </div>
@@ -288,11 +290,11 @@ const efsaStatus = d.efsa_health_claims_allowed
                       <p class="text-xs text-slate-500">
                         {p.data.vendor}
                         <span class="mx-1 text-slate-300">·</span>
-                        {p.data.doseMg} mg
+                        {formatLabelledDose(p.data.doseMg, 'de', p.data.ingredient, p.data.slug) ?? '–'}
                         <span class="mx-1 text-slate-300">·</span>
                         {p.data.pricePerDayEur.toFixed(2)} €/Tag
                         <span class="mx-1 text-slate-300">·</span>
-                        {p.data.servingsPerPack} Tage/Packung
+                        {formatIntervalPack(p.data.servingsPerPack, p.data.servingIntervalDays, 'de') ?? `${p.data.servingsPerPack} Tage/Packung`}
                       </p>
                     </div>
                   </div>

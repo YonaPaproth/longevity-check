@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 
 import { join, basename } from 'path';
 import { execSync } from 'child_process';
 import matter from 'gray-matter';
+import { entityDate } from './lib/entity-date';
 
 const ROOT = join(import.meta.dirname, '../..');
 const SOURCES_DIR = join(ROOT, 'data/sources/products');
@@ -69,6 +70,10 @@ interface ProductSource {
     priceEur: number;
     doseMg: number;
     servingsPerPack: number;
+    /** Days one serving covers, only if more than one. servingsPerPack always counts servings. */
+    servingIntervalDays?: number;
+    /** Manufacturer's identifiers. Kept in the source, not printed on pages. */
+    identifiers?: { article?: string; pzn?: string; gtin?: string };
     pricePerDayEur: number;
     form: string;
     availableInDE: boolean;
@@ -168,6 +173,7 @@ function buildFrontmatter(source: ProductSource, locale: 'de' | 'en'): string {
   lines.push(`priceEur: ${formatPrice(meta.priceEur)}`);
   lines.push(`doseMg: ${meta.doseMg}`);
   lines.push(`servingsPerPack: ${meta.servingsPerPack}`);
+  if (meta.servingIntervalDays) lines.push(`servingIntervalDays: ${meta.servingIntervalDays}`);
   lines.push(`pricePerDayEur: ${formatPrice(meta.pricePerDayEur)}`);
   lines.push(`publishedAt: ${formatDate(meta.publishedAt)}`);
   if (meta.lastPriceCheck) lines.push(`lastPriceCheck: ${formatDate(meta.lastPriceCheck)}`);
@@ -265,7 +271,7 @@ function generateEntity(source: ProductSource): object {
     form: source.meta.form,
     verdict: autoVerdict(compositeScore(source.ratings), source.ratings?.evidenceForIngredient?.score),
     compositeScore: Math.round(compositeScore(source.ratings) * 100) / 100,
-    updatedAt: new Date().toISOString().split('T')[0],
+    updatedAt: entityDate(join(OUT_ENTITIES, `${source.id}.json`), source.meta.updatedAt),
   };
 }
 

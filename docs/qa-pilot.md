@@ -1,6 +1,7 @@
 # Shadow QA (#44), phase one
 
 Phase two adds packets, a durable ledger and budgets: see [qa-orchestration.md](qa-orchestration.md).
+For the offline comparison of inexpensive models, see [qa-benchmark.md](qa-benchmark.md).
 
 Only an explicitly dispatched local simulation. Existing CI uses pinned read-only
 jobs and a separate trusted baseline guard. Keep those checks and human review.

@@ -1,209 +1,176 @@
 {
   "type": "hat_interaktion_mit",
-  "count": 67,
+  "count": 64,
   "relations": [
     {
       "subject": "5-htp",
       "target": "l-tryptophan",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "5-htp",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "akkermansia",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "apigenin",
       "target": "gaba",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "apigenin",
       "target": "nmn",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "apigenin",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "ashwagandha",
       "target": "gaba",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "ashwagandha",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "berberine",
       "target": "warfarin",
       "confidence": 0.8,
-      "source": "expert-review",
       "note": "CYP2C9-Hemmung → erhöhte Antikoagulantien-Spiegel → Blutungsrisiko"
     },
     {
       "subject": "berberine",
       "target": "metformin",
       "confidence": 0.85,
-      "source": "expert-review",
       "note": "Additiver blutzuckersenkender Effekt über AMPK → Hypoglykämiegefahr bei Kombination"
     },
     {
       "subject": "berberine",
       "target": "ciclosporin",
       "confidence": 0.8,
-      "source": "expert-review",
       "note": "CYP3A4-Hemmung → klinisch signifikant erhöhte Ciclosporin-Spiegel dokumentiert"
     },
     {
       "subject": "betain",
       "target": "vitamin-e",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "calcium",
       "target": "eisen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "calcium",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "calcium",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "calcium",
       "target": "zink",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "coq10",
       "target": "statin",
       "confidence": 0.85,
-      "source": "expert-review",
       "note": "Statine hemmen die CoQ10-Synthese über den Mevalonat-Weg; Supplementation kann Myopathie-Symptome lindern"
     },
     {
       "subject": "coq10",
       "target": "selen",
       "confidence": 0.75,
-      "source": "expert-review",
       "note": "KiSel-10 Studie: Kombination Selen + CoQ10 zeigte Mortalitätsreduktion bei älteren Menschen"
     },
     {
       "subject": "curcumin",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "curcumin",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "curcumin",
       "target": "piperin",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "egcg",
       "target": "eisen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "egcg",
       "target": "koffein",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "egcg",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "eisen",
       "target": "bor",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "eisen",
       "target": "chrom",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "gaba",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "glycin",
       "target": "glutathion",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "glycin",
       "target": "glynac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "glycin",
       "target": "kollagen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "glycin",
       "target": "kreatin",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "glycin",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "kreatin",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "kupfer",
@@ -215,8 +182,7 @@
     {
       "subject": "l-citrullin",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "l-reuteri-6475",
@@ -228,160 +194,129 @@
     {
       "subject": "l-theanin",
       "target": "gaba",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "l-theanin",
       "target": "koffein",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "l-tyrosin",
       "target": "kontra-mao-hemmer",
       "confidence": 0.7,
-      "source": "expert-review",
       "note": "Vorsorgliche Warnung: nicht mit MAO-Hemmern kombinieren. Eine formelle Gegenanzeige ist hier nur für Phenelzin belegt"
     },
     {
       "subject": "melatonin",
       "target": "same",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "myo-inositol",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "glutathion",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "glynac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "glycin",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "calcium",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "curcumin",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "kreatin",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "probiotika",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "nac",
       "target": "resveratrol",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "nac",
-      "target": "vitamin-d3-k2",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "probiotika",
       "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "pterostilben",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "pterostilben",
       "target": "resveratrol",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "pterostilben",
       "target": "sulforaphan",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "quercetin",
       "target": "chrom",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "resveratrol",
       "target": "nac",
       "confidence": 0.7,
-      "source": "expert-review",
       "note": "Kombinationsprotokoll theoretisch synergistisch (antioxidativer Schutz); keine klinischen Daten"
     },
     {
       "subject": "spermidine",
       "target": "eisen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "spermidine",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "sulforaphan",
       "target": "glutathion",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "sulforaphan",
       "target": "jod",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "sulforaphan",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "sulforaphan",
       "target": "vitamin-c",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "vitamin-b12",
@@ -393,26 +328,12 @@
     {
       "subject": "vitamin-c",
       "target": "eisen",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "subject": "vitamin-c",
       "target": "nr",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "nac",
-      "confidence": 0.7,
-      "source": "expert-review"
-    },
-    {
-      "subject": "vitamin-d3-k2",
-      "target": "vitamin-d3",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     }
   ]
 }

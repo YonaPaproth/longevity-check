@@ -5,36 +5,33 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "calcium",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "vitamin-c",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "vitamin-k2",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "taurin",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "vitamin-d3-k2",
       "direction": "incoming",
       "confidence": 0.7,
-      "source": "expert-review"
+      "source": "efsa-register",
+      "note": "Zugelassene EU-Angabe zu normalen Knochen; in VITAL nicht weniger Knochenbrüche (PMID 35939577)"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -48,15 +45,13 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "eisen",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "bor",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -70,50 +65,43 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "magnesium",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "kollagen",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "vitamin-d3",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "phosphor",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "mangan",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "vitamin-k1",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "vitamin-a",
       "direction": "incoming",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     }
   ]
 }

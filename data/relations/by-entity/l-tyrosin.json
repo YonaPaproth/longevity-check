@@ -5,15 +5,13 @@
       "relation": "wird_eingesetzt_fuer",
       "target": "kognition",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "wirkt_ueber",
       "target": "dopamin-synthese",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "kontraindiziert_bei",
@@ -28,36 +26,31 @@
       "target": "kontra-mao-hemmer",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Vorsorgliche Warnung: nicht mit MAO-Hemmern kombinieren. Eine formelle Gegenanzeige ist hier nur für Phenelzin belegt",
-      "source": "expert-review"
+      "note": "Vorsorgliche Warnung: nicht mit MAO-Hemmern kombinieren. Eine formelle Gegenanzeige ist hier nur für Phenelzin belegt"
     },
     {
       "relation": "kontraindiziert_bei",
       "target": "kontra-schilddruesenerkrankung",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-magen-darm-beschwerden",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_nebenwirkung",
       "target": "nw-kopfschmerzen",
       "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "expert-review"
+      "confidence": 0.7
     },
     {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
-      "confidence": 1,
-      "source": "efsa-register"
+      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -89,7 +82,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:8029265",
-      "evidence_level": "human_rct"
+      "evidence_level": "human_trial"
     },
     {
       "relation": "basiert_auf_studie",
@@ -97,7 +90,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:10548261",
-      "evidence_level": "human_rct"
+      "evidence_level": "human_trial"
     },
     {
       "relation": "basiert_auf_studie",
@@ -113,7 +106,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:17290373",
-      "evidence_level": "human_rct"
+      "evidence_level": "human_trial"
     },
     {
       "relation": "basiert_auf_studie",
@@ -121,7 +114,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:25797188",
-      "evidence_level": "meta_analysis"
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "basiert_auf_studie",

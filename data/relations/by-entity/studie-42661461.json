@@ -1,0 +1,21 @@
+{
+  "entity": "studie-42661461",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "vitamin-d3-k2",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:42661461",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "herz-kreislauf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:42661461",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

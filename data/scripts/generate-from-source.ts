@@ -18,6 +18,9 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'fs';
 import { join, basename } from 'path';
 import { ingredientIdentity, type ExternalIds } from '../../src/lib/external-ids';
+import { enrichRelation } from '../../src/lib/relation-provenance';
+import { studyTier } from '../../src/lib/study-types';
+import { entityDate } from './lib/entity-date';
 import matter from 'gray-matter';
 
 const ROOT = join(import.meta.dirname, '../..');
@@ -350,7 +353,7 @@ function generateEntity(source: IngredientSource): object {
     safety: meta.safety_rating,
     ...(meta.safety_scope && { safety_scope: meta.safety_scope }),
     efsa_approved: meta.efsa_health_claims_allowed,
-    updatedAt: new Date().toISOString().split('T')[0],
+    updatedAt: entityDate(join(OUT_ENTITIES, `${id}.json`), meta.updatedAt),
     ...(meta.typical_dose_mg !== undefined ? { typical_dose_mg: meta.typical_dose_mg } : {}),
     ...(meta.external_ids && { external_ids: meta.external_ids }),
   };
@@ -358,70 +361,10 @@ function generateEntity(source: IngredientSource): object {
 
 // ── KG relations generation ───────────────────────────────────────────────────
 
-// ── Relation enrichment: source + evidence_level ────────────────────────────
-
-const STUDY_TYPE_TO_EVIDENCE: Record<string, string> = {
-  'Meta-Analysis': 'meta_analysis',
-  'Systematic Review': 'meta_analysis',
-  'RCT': 'human_rct',
-  'Controlled Clinical Trial': 'human_rct',
-  'Clinical Trial': 'human_rct',
-  'Clinical Trial Phase I': 'human_rct',
-  'Clinical Trial Phase II': 'human_rct',
-  'Clinical Trial Phase III': 'human_rct',
-  'Multicenter Study': 'human_rct',
-  'Observational Study': 'human_observational',
-  'Comparative Study': 'human_observational',
-  'Evaluation Study': 'human_observational',
-  // Human trial without a comparator: never human_rct
-  'Uncontrolled Trial': 'human_observational',
-  'Validation Study': 'human_observational',
-  'Twin Study': 'human_observational',
-  'Case Report': 'human_observational',
-  'Review': 'expert_review',
-  'Preprint': 'expert_review',
-  'Journal Article': 'expert_review',
-};
-
-function enrichRelations(relations: Array<Record<string, unknown>>): Array<Record<string, unknown>> {
-  return relations.map(rel => {
-    const enriched = { ...rel };
-
-    // Add source if missing
-    if (!enriched.source) {
-      if (rel.relation === 'hat_regulatorischen_status') {
-        enriched.source = 'efsa-register';
-      } else if (rel.relation === 'basiert_auf_studie') {
-        // Should already have source, but fallback
-        enriched.source = `pmid:${String(rel.target ?? '').replace('studie-', '')}`;
-      } else {
-        enriched.source = 'expert-review';
-      }
-    }
-
-    // Add evidence_level for basiert_auf_studie from study registry
-    if (rel.relation === 'basiert_auf_studie' && rel.target) {
-      const targetId = String(rel.target);
-      // Find study in registry by studie-XXXXX format
-      for (const [studyId, meta] of studyRegistry) {
-        const studieKey = `studie-${meta.pmid || studyId.replace('pmid-', '')}`;
-        if (studieKey === targetId || studyId === targetId) {
-          if (meta.study_type) {
-            enriched.evidence_level = STUDY_TYPE_TO_EVIDENCE[meta.study_type] ?? 'expert_review';
-          }
-          break;
-        }
-      }
-    }
-
-    return enriched;
-  });
-}
-
 function generateRelations(source: IngredientSource): object {
   return {
     entity: source.id,
-    relations: enrichRelations(source.relations),
+    relations: source.relations.map(rel => enrichRelation(rel, studyRegistry)),
   };
 }
 
@@ -486,7 +429,7 @@ function generateStudyTargetRelations(source: IngredientSource): void {
           direction: 'outgoing',
           confidence: 0.9,
           source: `pmid:${meta.pmid}`,
-          evidence_level: STUDY_TYPE_TO_EVIDENCE[meta.study_type ?? ''] ?? 'expert_review',
+          ...(studyTier(meta.study_type) && { evidence_level: studyTier(meta.study_type) }),
         });
       }
     }

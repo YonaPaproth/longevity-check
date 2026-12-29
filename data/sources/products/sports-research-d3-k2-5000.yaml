@@ -11,7 +11,7 @@ meta:
   vendorUrl: "https://www.sportsresearch.com"
   affiliateUrl: ""
   priceEur: 22.9
-  doseMg: 125
+  doseMg: 0.125
   servingsPerPack: 60
   pricePerDayEur: 0.38
   form: softgel
@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 9
     explanation:
-      de: "D3+K2 hat starke Evidenz für Knochen, Immunfunktion und Calcium-Verwertung. 5000 IU ist eine gängige Erhaltungsdosis."
-      en: "D3+K2 has strong evidence for bone health, immune function, and calcium utilization. 5000 IU is a common maintenance dose."
+      de: "Für Vitamin D und Vitamin K sind EU-Angaben zu normalen Knochen zugelassen. Ein Zusatznutzen der Kombination gegenüber D3 allein ist bei Gesunden nicht gezeigt."
+      en: "EU claims on normal bones are authorised for vitamin D and vitamin K. An added benefit of the combination over D3 alone has not been shown in healthy people."
   valueForMoney:
     score: 7
     explanation:
@@ -58,12 +58,13 @@ locales:
     body:
       description: "Sports Research kombiniert veganes Vitamin D3 aus Flechten (5000 IU) mit Vitamin K2 als MK-7 (100 µg) in einem Kokosöl-Softgel. Die Öl-Basis ist für fettlösliche Vitamine ideal, da sie die Absorption ohne zusätzliche Fettquelle ermöglicht."
       pros:
-        - "5000 IU D3 — höhere Dosis als viele Kombiprodukte, gut für Mangel-Ausgleich"
-        - "100 µg K2 als MK-7 — klinisch relevante Menge"
+        - "5000 IU D3: höhere Dosis als viele Kombiprodukte, nur bei ärztlich festgestelltem Bedarf"
+        - "100 µg K2 als MK-7"
         - "Veganes D3 aus Flechten"
         - "Kokosöl als Trägerfett maximiert Absorption"
         - "Plant-based Softgel-Hülle"
       cons:
+        - "Über den BfR-Empfehlungen für Nahrungsergänzungsmittel (5000 IE D3, 100 µg K2; auch über der EFSA-Obergrenze von 4000 IE; empfohlen sind bis etwa 800 IE D3 und höchstens 25 µg K2 pro Tag)"
         - "5000 IU ist für tägliche Dauereinnahme ohne Bluttest möglicherweise zu hoch"
         - "60 Softgels = 2 Monate, relativ kleine Packung"
         - "Kein all-trans MK-7 spezifiziert"
@@ -74,12 +75,13 @@ locales:
     body:
       description: "Sports Research combines vegan vitamin D3 from lichen (5000 IU) with vitamin K2 as MK-7 (100 µg) in a coconut oil softgel. The oil base is ideal for fat-soluble vitamins, enabling absorption without an additional fat source."
       pros:
-        - "5000 IU D3 — higher dose than many combination products, good for correcting deficiency"
-        - "100 µg K2 as MK-7 — clinically relevant amount"
+        - "5000 IU D3: higher dose than many combination products, only for a need confirmed by a doctor"
+        - "100 µg K2 as MK-7"
         - "Vegan D3 from lichen"
         - "Coconut oil carrier maximizes absorption"
         - "Plant-based softgel shell"
       cons:
+        - "Above the BfR recommendations for food supplements (5000 IU D3, 100 µg K2; also above the EFSA upper level of 4000 IU; recommended are up to about 800 IU D3 and at most 25 µg K2 per day)"
         - "5000 IU may be too high for daily long-term use without a blood test"
         - "60 softgels = 2-month supply, relatively small pack"
         - "Not specified as all-trans MK-7"
