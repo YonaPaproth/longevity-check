@@ -3,8 +3,8 @@
   "tool": "validate-kg",
   "note": "Known KG findings accepted as a regression baseline. Do not edit by hand: regenerate with `pnpm validate:kg:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "errors": 131,
-    "warnings": 60
+    "errors": 130,
+    "warnings": 59
   },
   "entries": [
     {
@@ -126,14 +126,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-17336393.json\" references source entity \"studie-17336393\" which has no entity file",
       "file": "data/relations/by-entity/studie-17336393.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-17619763.json|Relation file \"data/relations/by-entity/studie-17619763.json\" references source entity \"studie-17619763\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-17619763.json\" references source entity \"studie-17619763\" which has no entity file",
-      "file": "data/relations/by-entity/studie-17619763.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-17952759.json|Relation file \"data/relations/by-entity/studie-17952759.json\" references source entity \"studie-17952759\" which has no entity file",
@@ -1302,14 +1294,6 @@
       "rootCause": "study-entity-migration-pending",
       "message": "Entity \"phosphor\" references study target \"studie-24500942\" which has no entity file yet (migration pending)",
       "file": "data/relations/by-entity/phosphor.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/piperin.json|Entity \"piperin\" references study target \"studie-17619763\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"piperin\" references study target \"studie-17619763\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/piperin.json"
     },
     {
       "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/pqq.json|Entity \"pqq\" references study target \"studie-19321502\" which has no entity file yet (migration pending)",

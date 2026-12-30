@@ -204,6 +204,22 @@
       "target": "jod",
       "direction": "incoming",
       "confidence": 0.7
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-17987447",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:17987447",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-3917507",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:3917507",
+      "evidence_level": "expert_review"
     }
   ]
 }
