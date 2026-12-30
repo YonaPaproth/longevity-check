@@ -3,8 +3,8 @@
   "tool": "validate-kg",
   "note": "Known KG findings accepted as a regression baseline. Do not edit by hand: regenerate with `pnpm validate:kg:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "errors": 134,
-    "warnings": 63
+    "errors": 131,
+    "warnings": 60
   },
   "entries": [
     {
@@ -232,14 +232,6 @@
       "file": "data/relations/by-entity/studie-19402938.json"
     },
     {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-19628196.json|Relation file \"data/relations/by-entity/studie-19628196.json\" references source entity \"studie-19628196\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-19628196.json\" references source entity \"studie-19628196\" which has no entity file",
-      "file": "data/relations/by-entity/studie-19628196.json"
-    },
-    {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-19861941.json|Relation file \"data/relations/by-entity/studie-19861941.json\" references source entity \"studie-19861941\" which has no entity file",
       "severity": "error",
       "code": "MISSING_RELATION_SOURCE",
@@ -334,14 +326,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-20660279.json\" references source entity \"studie-20660279\" which has no entity file",
       "file": "data/relations/by-entity/studie-20660279.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-21062282.json|Relation file \"data/relations/by-entity/studie-21062282.json\" references source entity \"studie-21062282\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-21062282.json\" references source entity \"studie-21062282\" which has no entity file",
-      "file": "data/relations/by-entity/studie-21062282.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-21127935.json|Relation file \"data/relations/by-entity/studie-21127935.json\" references source entity \"studie-21127935\" which has no entity file",
@@ -598,14 +582,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-25159881.json\" references source entity \"studie-25159881\" which has no entity file",
       "file": "data/relations/by-entity/studie-25159881.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-25196580.json|Relation file \"data/relations/by-entity/studie-25196580.json\" references source entity \"studie-25196580\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-25196580.json\" references source entity \"studie-25196580\" which has no entity file",
-      "file": "data/relations/by-entity/studie-25196580.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-25743043.json|Relation file \"data/relations/by-entity/studie-25743043.json\" references source entity \"studie-25743043\" which has no entity file",
@@ -1152,22 +1128,6 @@
       "file": "data/relations/by-entity/glycin.json"
     },
     {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/gynostemma.json|Entity \"gynostemma\" references study target \"studie-19628196\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"gynostemma\" references study target \"studie-19628196\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/gynostemma.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/gynostemma.json|Entity \"gynostemma\" references study target \"studie-21062282\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"gynostemma\" references study target \"studie-21062282\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/gynostemma.json"
-    },
-    {
       "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/hesperidin.json|Entity \"hesperidin\" references study target \"studie-23810870\" which has no entity file yet (migration pending)",
       "severity": "warning",
       "code": "MISSING_STUDY_ENTITY",
@@ -1230,14 +1190,6 @@
       "rootCause": "study-entity-migration-pending",
       "message": "Entity \"kaempferol\" references study target \"studie-21127935\" which has no entity file yet (migration pending)",
       "file": "data/relations/by-entity/kaempferol.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/kuerbiskernoel.json|Entity \"kuerbiskernoel\" references study target \"studie-25196580\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"kuerbiskernoel\" references study target \"studie-25196580\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/kuerbiskernoel.json"
     },
     {
       "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/luteolin.json|Entity \"luteolin\" references study target \"studie-18499654\" which has no entity file yet (migration pending)",

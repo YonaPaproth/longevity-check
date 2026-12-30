@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 450
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -26,44 +26,58 @@ efsa_notes:
     No EFSA Health Claims approved. Available in Europe as herbal tea and dietary supplement. Regulatory status straightforward due to traditional food classification.
 
 key_studies:
-  - ref: pmid-23804546
+  - ref: pmid-21978948
+    finding:
+      de: >-
+        Laborstudie: Zwei Pflanzenstoffe aus Gynostemma (Damulin A und B) aktivierten AMPK in Muskelzellkulturen und steigerten dort die Glukoseaufnahme. Eine Wirkung beim Menschen wurde nicht untersucht.
+      en: >-
+        Laboratory study: two plant compounds from Gynostemma (damulins A and B) activated AMPK in cultured muscle cells and increased glucose uptake there. Effects in humans were not studied.
+  - ref: pmid-20213586
     targets: [blutzucker]
     finding:
       de: >-
-        RCT: Gynostemma-Tee war mit Veränderungen verbundene Insulinsensitivität und war mit niedrigeren Werten verbundene Nüchternblutzucker bei adipösen Probanden nach 8 Wochen.
+        RCT (24 Personen mit Typ-2-Diabetes ohne Medikamente, 12 Wochen): Der Nüchternblutzucker sank mit 6 g Gynostemma-Tee täglich um 3,0 mmol/l, mit Placebo-Tee um 0,6 mmol/l. Blutfette, Körpermaße und Blutdruck unterschieden sich nicht. Sehr kleine Studie.
       en: >-
-        RCT: Gynostemma tea was associated with improved insulin sensitivity and statistically significant reductions in fasting blood glucose in obese subjects after 8 weeks of daily consumption.
-  - ref: pmid-19628196
+        RCT (24 drug-naïve type 2 diabetic patients, 12 weeks): fasting glucose fell by 3.0 mmol/L with 6 g of Gynostemma tea daily and by 0.6 mmol/L with placebo tea. Blood lipids, body measurements and blood pressure did not differ. Very small study.
+  - ref: pmid-23804546
+    finding:
+      de: >-
+        RCT (80 Personen mit Adipositas, 12 Wochen): Mit 450 mg eines hitzebehandelten Gynostemma-Extrakts täglich nahmen Körpergewicht, Körperfett und Bauchfettfläche stärker ab als mit Placebo. Zur Studie sind zwei Korrekturen erschienen (2015 und 2020).
+      en: >-
+        RCT (80 participants with obesity, 12 weeks): body weight, body fat and abdominal fat area decreased more with 450 mg of a heat-processed Gynostemma extract daily than with placebo. Two corrections to this paper have been published (2015 and 2020).
+  - ref: pmid-36091752
     targets: [herz-kreislauf]
     finding:
       de: >-
-        Humanpilot: Gynostemma war mit niedrigeren Werten verbundene LDL-Cholesterin und Triglyzeride nach 4 Wochen bei Personen mit leicht war mit höheren Werten verbundenen Blutfettwerten.
+        Systematische Übersicht (22 RCTs, 2.407 Personen mit Fettstoffwechselstörungen): Gynostemma zusätzlich zu Lipidsenkern senkte Triglyzeride und LDL-Cholesterin stärker als Lipidsenker allein. Nur eine der 22 Studien hatte ein niedriges Verzerrungsrisiko.
       en: >-
-        Human pilot study: Gynostemma tea was associated with reductions in LDL cholesterol and triglycerides after 4 weeks in subjects with elevated baseline lipid levels.
+        Systematic review (22 RCTs, 2,407 participants with dyslipidemia): Gynostemma added to lipid-lowering drugs reduced triglycerides and LDL cholesterol more than the drugs alone. Only one of the 22 trials had a low risk of bias.
 
 locales:
   de:
     summary: >-
-      Gynostemma ist ein adaptogenes Kraut aus Südostasien, das AMPK aktiviert – ähnlich wie Metformin – und mit gesundes Altern-Populationen in China assoziiert wird.
+      Gynostemma ist ein adaptogenes Kraut aus Südostasien, das in Zellstudien AMPK aktiviert. Kleine Humanstudien zeigen Effekte auf Blutzucker, Blutfette und Gewicht.
     evidenceSummary: >-
-      Gynostemma aktiviert AMPK in Tier- und Zellstudien. Humanstudien zeigen positive Effekte auf Blutfette, Blutzucker und Entzündungsmarker. Keine gesundes Altern-RCTs beim Menschen.
+      Inhaltsstoffe von Gynostemma aktivieren AMPK in Zellstudien. Humanstudien zeigen Effekte auf Blutzucker, Körpergewicht und, zusätzlich zu Lipidsenkern, auf Blutfette. Die Studien sind meist klein oder anfällig für Verzerrungen. Keine RCTs zu gesundem Altern beim Menschen.
     body: |
       ## Was ist Gynostemma?
       
       Gynostemma pentaphyllum – auf Chinesisch **Jiaogulan** – ist ein Kletterkraut aus Südostasien, das in der Region Guizhou (China) angebaut wird, wo überdurchschnittlich viele Hundertjährige leben. Es wird dort seit Jahrhunderten als Tee getrunken.
       
-      Der entscheidende Mechanismus: Gynostemma enthält **Gypenoside**, die den Energie-Sensor **AMPK** (AMP-aktivierte Proteinkinase) aktivieren. AMPK ist ein zentraler Regulator von Stoffwechsel und Zellalterung – derselbe Signalweg, der durch Metformin, Intervallfasten und Sport aktiviert wird.
+      Der entscheidende Mechanismus: Gynostemma enthält **Gypenoside**, die den Energie-Sensor **AMPK** (AMP-aktivierte Proteinkinase) aktivieren. AMPK ist ein zentraler Regulator von Stoffwechsel und Zellalterung. Belegt ist die Aktivierung durch Gynostemma-Inhaltsstoffe in Zellkulturen (Nguyen 2011), nicht beim Menschen.
       
       ## Was sagen die Studien wirklich?
       
       ### Das Positive
       - AMPK-Aktivierung ist einer der stärksten und am besten belegten gesundes-Alten-Mechanismen
-      - Humanstudien zeigen Verbesserung von Blutzucker, Insulinsensitivität und Blutfetten
+      - Blutzucker: In einer RCT mit 24 Personen mit Typ-2-Diabetes sank der Nüchternblutzucker mit Gynostemma-Tee stärker als mit Placebo-Tee (Huyen 2010)
+      - Gewicht: In einer RCT mit 80 Personen mit Adipositas nahm das Körpergewicht mit 450 mg Extrakt stärker ab als mit Placebo (Park 2014)
+      - Blutfette: Eine Übersicht über 22 RCTs fand niedrigere Triglyzeride und LDL-Werte, wenn Gynostemma zusätzlich zu Lipidsenkern genommen wurde (Dai 2022)
       - Traditionelle Verwendung über Jahrhunderte ohne bekannte Schäden
       - Preiswert (als Tee sehr günstig)
       
       ### Das Problem
-      - Humanstudien meist klein und kurzfristig
+      - Humanstudien meist klein und kurzfristig; nur eine der 22 RCTs zu Blutfetten hatte ein niedriges Verzerrungsrisiko
       - Wirkstoff-Standardisierung bei Supplements variiert stark
       - Keine direkten Endpunkte zu gesundem Altern beim Menschen
       - AMPK-Aktivierung allein garantiert kein längeres Leben
@@ -76,9 +90,9 @@ locales:
 
   en:
     summary: >-
-      Gynostemma (Jiaogulan) is an adaptogenic herb from Southeast Asia that activates AMPK like metformin, and is associated with longevity in Chinese populations.
+      Gynostemma (Jiaogulan) is an adaptogenic herb from Southeast Asia that activates AMPK in cell studies. Small human studies show effects on blood glucose, blood lipids and weight.
     evidenceSummary: >-
-      Gynostemma activates AMPK in animal and cell studies. Human studies show positive effects on blood lipids, blood glucose, and inflammatory markers. No human longevity RCTs exist.
+      Compounds from Gynostemma activate AMPK in cell studies. Human studies show effects on blood glucose, body weight and, when added to lipid-lowering drugs, blood lipids. Most trials are small or prone to bias. There are no human RCTs on healthy ageing.
     body: |
       ## What is Gynostemma?
 
@@ -97,21 +111,23 @@ locales:
       - Activation of autophagy (cellular cleaning and maintenance)
       - Enhanced NAD+ recycling
 
-      These are the same adaptive responses triggered by caloric restriction, intermittent fasting, intense exercise, and metformin. The significance is substantial: multiple long-term studies in mice and non-human primates have shown that AMPK activation correlates with extended lifespan and improved healthspan.
+      These adaptive responses are also triggered by caloric restriction, intermittent fasting and intense exercise. The significance is substantial: multiple long-term studies in mice and non-human primates have shown that AMPK activation correlates with extended lifespan and improved healthspan.
 
-      What makes Gynostemma interesting is that it appears to activate AMPK through natural botanical compounds, without requiring prescription drugs or extreme lifestyle interventions. For practical purposes, this means Gynostemma operates through a well-characterized and highly relevant longevity mechanism.
+      For Gynostemma itself, AMPK activation has been shown for isolated plant compounds in cell cultures. Whether a tea or supplement activates AMPK in humans to a relevant degree has not been shown by the studies cited here.
 
       ## What Does the Evidence Actually Show?
 
       ### Mechanism Studies
 
-      The 2011 study by Nguyen et al. demonstrated that Gynostemma pentaphyllum extract activated AMPK in cultured adipose (fat) and skeletal muscle cells in a dose-dependent manner. The effect was comparable in magnitude to metformin stimulation, yet Gynostemma produced these metabolic improvements without the gastrointestinal side effects that commonly affect metformin users. This cell-level evidence establishes the biological plausibility and validates the mechanism.
+      Nguyen et al. (2011) isolated two saponins from Gynostemma pentaphyllum, damulin A and damulin B. Both activated AMPK in cultured muscle cells and increased glucose uptake and fat oxidation there. This is laboratory evidence for a plausible mechanism. It does not show an effect in humans.
 
       ### Human Metabolic Studies
 
-      The clearest human evidence comes from metabolic intervention trials. Müller et al. (2012) conducted a randomized controlled trial in obese subjects, providing Gynostemma tea for 8 weeks. The study found statistically significant improvements in fasting blood glucose and markers of insulin sensitivity – key determinants of metabolic health and longevity risk. Eight weeks is long enough to see genuine metabolic adaptation, though not sufficient to assess effects on true longevity endpoints.
+      Huyen et al. (2010) randomized 24 drug-naïve type 2 diabetic patients to 6 g of Gynostemma tea or placebo tea daily for 12 weeks. Fasting glucose fell by 3.0 mmol/L in the tea group and by 0.6 mmol/L in the placebo group. Blood lipids, body measurements and blood pressure did not differ between the groups. The study is very small, and its results cannot be applied to people with normal blood glucose.
 
-      A third key study, Olsson et al. (2009), was a human pilot study examining lipid effects. It found that Gynostemma tea consumption was associated with reductions in LDL cholesterol and triglycerides after just 4 weeks in subjects with elevated baseline lipid levels – particularly relevant given that elevated lipids are a cardiovascular risk factor in aging populations.
+      Park et al. (2014) gave 80 participants with obesity either 450 mg of a heat-processed extract or placebo daily for 12 weeks. Body weight, body fat and total abdominal fat area decreased more in the extract group. Two corrections to this paper have been published (2015 and 2020).
+
+      A systematic review by Dai et al. (2022) covered 22 randomized trials with 2,407 participants with dyslipidemia. When Gynostemma was added to lipid-lowering drugs, triglycerides and LDL cholesterol were lower than with the drugs alone. Only one of the 22 trials had a low risk of bias, and the authors rate the certainty of the evidence as very low to moderate, depending on the comparison.
 
       ### The Limitations
 
@@ -119,7 +135,7 @@ locales:
 
       - **No human lifespan data**: There are no randomized controlled trials measuring lifespan extension in humans treated with Gynostemma. The longevity association comes from epidemiological observation of populations in Guizhou Province who consume Gynostemma traditionally, not from prospective controlled trials.
 
-      - **Small studies, short duration**: The human RCTs are modest in sample size (typically 50–100 subjects) and duration (4–8 weeks). Longer-term studies would substantially strengthen the evidence.
+      - **Small studies, short duration**: The two individual human RCTs described above had 24 and 80 participants and lasted 12 weeks. Longer-term studies would substantially strengthen the evidence.
 
       - **Standardization variability**: Gynostemma supplements vary widely in standardization of gypenosides. Without clear standardization, potency is unpredictable. The most robust studies used standardized extracts with defined gypeonoside content.
 
@@ -127,7 +143,7 @@ locales:
 
       ## Safety Profile
 
-      Gynostemma has a strong safety profile, particularly when consumed as a traditional tea. It has been used for centuries without documented adverse effects in populations that consume it regularly. Clinical trials have reported no serious adverse effects at doses up to 900 mg daily of standardized extract for periods of 8–12 weeks.
+      Gynostemma has a strong safety profile, particularly when consumed as a traditional tea. It has been used for centuries without documented adverse effects in populations that consume it regularly. In the 12-week trial by Park et al. (2014), 450 mg of extract daily caused no clinically significant changes in the safety parameters measured.
 
       At high doses, some subjects report mild gastrointestinal discomfort (nausea, diarrhea), similar to the dose-dependent effects seen with other adaptogens and herbal beverages. This resolves with dose reduction.
 
@@ -145,7 +161,7 @@ locales:
 
       **As a supplement**: Standardized extracts (usually standardized to 40–50% gypenosides) are available from supplement manufacturers, typically in 300–500 mg capsule form. These offer consistency but at higher cost (€15–30 per month).
 
-      **Expected timeline**: Metabolic improvements in blood glucose and lipid markers typically appear after 4–8 weeks of consistent daily use, consistent with the clinical trial evidence.
+      **Expected timeline**: The two individual trials described above assessed their results after 12 weeks of daily use.
 
       ## Bottom Line
 
@@ -195,7 +211,22 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
+    target: studie-21978948
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:21978948"
+  - relation: basiert_auf_studie
+    target: studie-20213586
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20213586"
+  - relation: basiert_auf_studie
     target: studie-23804546
     direction: outgoing
     confidence: 0.9
-    source: "pmid:22784345"
+    source: "pmid:23804546"
+  - relation: basiert_auf_studie
+    target: studie-36091752
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:36091752"

@@ -1,0 +1,21 @@
+{
+  "entity": "studie-24872936",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "kuerbiskernoel",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:24872936",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "untersucht",
+      "target": "blase",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24872936",
+      "evidence_level": "human_trial"
+    }
+  ]
+}

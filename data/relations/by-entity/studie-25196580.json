@@ -5,8 +5,17 @@
       "relation": "basiert_auf_studie",
       "target": "kuerbiskernoel",
       "direction": "incoming",
-      "confidence": 0.8,
-      "source": "pmid:25196580"
+      "confidence": 0.9,
+      "source": "pmid:25196580",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "prostata",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:25196580",
+      "evidence_level": "human_rct"
     }
   ]
 }

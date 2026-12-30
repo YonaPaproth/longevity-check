@@ -3,8 +3,8 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 157,
-    "new": 100
+    "modified": 150,
+    "new": 96
   },
   "entries": [
     {
@@ -14,10 +14,10 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|f757536e8dbe1b3a",
+      "fingerprint": "modified|data/index.json|4af6ee900b44391f",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 78
+      "changedLines": 76
     },
     {
       "fingerprint": "modified|data/relations/by-entity/baicalin.json|61c8e0a2aac8fb1f",
@@ -50,12 +50,6 @@
       "changedLines": 15
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/gynostemma.json|0d4e89199ce6e187",
-      "kind": "modified",
-      "file": "data/relations/by-entity/gynostemma.json",
-      "changedLines": 15
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/hesperidin.json|540d2ec6869c016b",
       "kind": "modified",
       "file": "data/relations/by-entity/hesperidin.json",
@@ -78,12 +72,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/kaempferol.json",
       "changedLines": 21
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/kuerbiskernoel.json|8592af9c86e9a4f1",
-      "kind": "modified",
-      "file": "data/relations/by-entity/kuerbiskernoel.json",
-      "changedLines": 7
     },
     {
       "fingerprint": "modified|data/relations/by-entity/luteolin.json|6e7aa947753b0012",
@@ -239,12 +227,6 @@
       "fingerprint": "modified|data/relations/by-entity/studie-19321502.json|3cefa49d9bffdf27",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-19321502.json",
-      "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-19628196.json|eac90f4af21a7740",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-19628196.json",
       "changedLines": 8
     },
     {
@@ -518,28 +500,28 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|b4b65f33db0823ba",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|841b7b31c7ce988b",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 368
+      "changedLines": 350
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|f73927d7c82e9134",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|5ac5d5b9a56d8d7c",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 764
+      "changedLines": 740
     },
     {
-      "fingerprint": "modified|data/study-index.csv|7a5868299c33cf91",
+      "fingerprint": "modified|data/study-index.csv|0d9e2cb87384f304",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 64
+      "changedLines": 62
     },
     {
-      "fingerprint": "modified|data/study-index.json|d9b4470cbd086e47",
+      "fingerprint": "modified|data/study-index.json|5755f116a98724fb",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 131
+      "changedLines": 127
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -572,12 +554,6 @@
       "changedLines": 11
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/gynostemma.mdx|91113832e770f057",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/hesperidin.mdx|292d636855241750",
       "kind": "modified",
       "file": "src/content/en/ingredients/hesperidin.mdx",
@@ -600,12 +576,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/kaempferol.mdx",
       "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/kuerbiskernoel.mdx|544220a04eaf1b15",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/kuerbiskernoel.mdx",
-      "changedLines": 17
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/luteolin.mdx|1a91898eb23e51b8",
@@ -776,12 +746,6 @@
       "changedLines": 11
     },
     {
-      "fingerprint": "modified|src/content/ingredients/gynostemma.mdx|2b86f5f3caf4f7d9",
-      "kind": "modified",
-      "file": "src/content/ingredients/gynostemma.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/ingredients/hesperidin.mdx|385cd9cb18fe5443",
       "kind": "modified",
       "file": "src/content/ingredients/hesperidin.mdx",
@@ -804,12 +768,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/kaempferol.mdx",
       "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/kuerbiskernoel.mdx|8b5f8bf700485706",
-      "kind": "modified",
-      "file": "src/content/ingredients/kuerbiskernoel.mdx",
-      "changedLines": 17
     },
     {
       "fingerprint": "modified|src/content/ingredients/luteolin.mdx|c03026f289178c7e",
@@ -974,12 +932,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-17004914.json|c4bdcfe793256cd2",
-      "kind": "new",
-      "file": "data/entities/studies/studie-17004914.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-17138823.json|488bd353d153e1cb",
       "kind": "new",
       "file": "data/entities/studies/studie-17138823.json",
@@ -1007,12 +959,6 @@
       "fingerprint": "new|data/entities/studies/studie-19321502.json|377d0b20b1ac3c8e",
       "kind": "new",
       "file": "data/entities/studies/studie-19321502.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-19628196.json|aa9703805dabbb03",
-      "kind": "new",
-      "file": "data/entities/studies/studie-19628196.json",
       "changedLines": 0
     },
     {
@@ -1436,12 +1382,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-17004914.json|34a62b34665dc2fc",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-17004914.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-19574616.json|e78bda575f919086",
       "kind": "new",
       "file": "data/relations/by-entity/studie-19574616.json",
@@ -1475,12 +1415,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-23176389.json|3f1fb58cdf3ee775",
       "kind": "new",
       "file": "data/relations/by-entity/studie-23176389.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-23804546.json|65dc88b8591285bb",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-23804546.json",
       "changedLines": 0
     },
     {

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1000
   publishedAt: "2026-06-26"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -25,20 +25,34 @@ efsa_notes:
     No approved health claims for pumpkin seed oil in the EU.
 
 key_studies:
-  - ref: pmid-17004914
-    targets: [blutdruck, prostata]
+  - ref: pmid-25196580
+    targets: [prostata]
     finding:
       de: >-
-        Pilotstudie: Kürbiskernöl allein und in Kombination mit Saw Palmetto verbesserte BPH-Symptome und Lebensqualität.
+        RCT (GRANU, 1.431 Männer mit BPH-Beschwerden, 12 Monate): Kürbiskern-Extrakt schnitt nicht besser ab als Placebo. Mit ganzen Kürbiskernen (2 × 5 g täglich) sprachen 58,5 % an, mit Placebo 47,3 %. Kürbiskernöl wurde nicht geprüft; die Autoren fordern eine Bestätigungsstudie.
       en: >-
-        Pilot study: Pumpkin seed oil alone and combined with saw palmetto improved BPH symptoms and quality of life.
+        RCT (GRANU, 1,431 men with BPH symptoms, 12 months): pumpkin seed extract did no better than placebo. With whole pumpkin seeds (5 g twice daily) 58.5% responded, with placebo 47.3%. Pumpkin seed oil was not tested; the authors call for a confirmatory study.
+  - ref: pmid-20098586
+    targets: [prostata]
+    finding:
+      de: >-
+        RCT (47 Männer mit BPH, vier Gruppen, 12 Monate): Mit 320 mg Kürbiskernöl täglich besserten sich Symptome (IPSS) und Lebensqualität gegenüber dem Ausgangswert. Zwischen den Gruppen, auch gegenüber Placebo, gab es keinen statistisch signifikanten Unterschied.
+      en: >-
+        RCT (47 men with BPH, four groups, 12 months): with 320 mg of pumpkin seed oil daily, symptoms (IPSS) and quality of life improved compared with baseline. There was no statistically significant difference between the groups, including placebo.
+  - ref: pmid-24872936
+    targets: [blase]
+    finding:
+      de: >-
+        Offene Studie ohne Kontrollgruppe (45 Frauen und Männer mit überaktiver Blase, 12 Wochen): Mit 10 g Öl aus Cucurbita maxima täglich sank der Symptomwert (OABSS). Ohne Vergleichsgruppe lässt sich ein Placeboeffekt nicht ausschließen.
+      en: >-
+        Open-label study without a control group (45 women and men with overactive bladder, 12 weeks): the symptom score (OABSS) fell with 10 g of oil from Cucurbita maxima daily. Without a comparison group, a placebo effect cannot be ruled out.
 
 locales:
   de:
     summary: >-
-      Kürbiskernöl enthält Phytosterole und Delta-7-Sterine, die in Zusammenhang mit Prostata- und Blasengesundheit stehen. Moderate Evidenz aus kleinen RCTs.
+      Kürbiskernöl enthält Phytosterole und Delta-7-Sterine, die in Zusammenhang mit Prostata- und Blasengesundheit stehen. Ein Vorteil gegenüber Placebo ist für das Öl nicht belegt.
     evidenceSummary: >-
-      Einige kleine RCTs zeigen Verbesserungen bei BPH-Symptomen (IPSS-Score). Mechanismen über 5-Alpha-Reduktase-Hemmung und Phytosterole. Insgesamt moderate Evidenz, größere Studien fehlen.
+      In einer kleinen RCT besserten sich BPH-Symptome (IPSS-Score) mit Kürbiskernöl gegenüber dem Ausgangswert, aber nicht signifikant gegenüber Placebo. Die große GRANU-Studie prüfte Kürbiskerne und einen Extrakt, nicht das Öl. Größere Studien mit Kürbiskernöl fehlen.
     body: |
       ## Wirkweise
       
@@ -46,7 +60,9 @@ locales:
       
       ## Evidenzlage
       
-      Die größte Studie (Vahlensieck 2015, n=1431) zeigte signifikante IPSS-Verbesserungen bei milder BPH. Allerdings war die Effektgröße moderat, und die Studie wurde teilweise von der Industrie finanziert. Für Blasengesundheit bei Frauen gibt es erste positive Daten (Nishimura 2014), aber nur mit kleiner Stichprobe.
+      Die größte Studie (GRANU, Vahlensieck 2015, 1.431 Männer mit BPH-Beschwerden, 12 Monate) prüfte ganze Kürbiskerne und einen Kürbiskern-Extrakt, nicht Kürbiskernöl. Der Extrakt schnitt nicht besser ab als Placebo. Mit ganzen Kernen besserte sich der IPSS bei 58,5 % der Männer um mindestens 5 Punkte, mit Placebo bei 47,3 %. Die Autoren halten eine Bestätigungsstudie für nötig.
+
+      Kürbiskernöl selbst wurde in einer kleinen RCT über 12 Monate untersucht (Hong 2009, 47 Männer in vier Gruppen). Symptome und Lebensqualität besserten sich gegenüber dem Ausgangswert, der Unterschied zu Placebo war aber statistisch nicht signifikant. Bei überaktiver Blase gibt es eine offene Studie ohne Kontrollgruppe mit 45 Frauen und Männern (Nishimura 2014). Die Symptome nahmen ab, ein Placeboeffekt lässt sich aber nicht ausschließen.
       
       ## Sicherheit
       
@@ -58,9 +74,9 @@ locales:
 
   en:
     summary: >-
-      Pumpkin seed oil contains phytosterols and delta-7 sterols linked to prostate and bladder health. Moderate evidence from small RCTs.
+      Pumpkin seed oil contains phytosterols and delta-7 sterols linked to prostate and bladder health. A benefit over placebo has not been shown for the oil.
     evidenceSummary: >-
-      Several small RCTs show improvements in BPH symptoms (IPSS score). Mechanisms via 5-alpha-reductase inhibition and phytosterols. Overall moderate evidence, larger studies needed.
+      In one small RCT, BPH symptoms (IPSS score) improved with pumpkin seed oil compared with baseline, but not significantly compared with placebo. The large GRANU study tested pumpkin seeds and an extract, not the oil. Larger studies of pumpkin seed oil are lacking.
     body: |
       ## Mechanism of Action
       
@@ -68,7 +84,9 @@ locales:
       
       ## Evidence
       
-      The largest study (Vahlensieck 2015, n=1431) showed significant IPSS improvements in mild BPH. However, the effect size was moderate and the study was partially industry-funded. For bladder health in women, initial positive data exists (Nishimura 2014) but with a small sample size only.
+      The largest study (GRANU, Vahlensieck 2015, 1,431 men with BPH symptoms, 12 months) tested whole pumpkin seeds and a pumpkin seed extract, not pumpkin seed oil. The extract did no better than placebo. With whole seeds, the IPSS improved by at least 5 points in 58.5% of the men, compared with 47.3% on placebo. The authors consider a confirmatory study necessary.
+
+      Pumpkin seed oil itself was studied in a small 12-month RCT (Hong 2009, 47 men in four groups). Symptoms and quality of life improved compared with baseline, but the difference from placebo was not statistically significant. For overactive bladder, there is one open-label study without a control group in 45 women and men (Nishimura 2014). Symptoms decreased, but a placebo effect cannot be ruled out.
       
       ## Safety
       
@@ -95,3 +113,18 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-25196580
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:25196580"
+  - relation: basiert_auf_studie
+    target: studie-20098586
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20098586"
+  - relation: basiert_auf_studie
+    target: studie-24872936
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:24872936"

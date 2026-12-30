@@ -18,6 +18,22 @@
       "target": "selen",
       "direction": "incoming",
       "confidence": 0.6
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-25196580",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:25196580",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-20098586",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:20098586",
+      "evidence_level": "human_rct"
     }
   ]
 }

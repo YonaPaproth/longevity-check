@@ -127,6 +127,14 @@
       "target": "myo-inositol",
       "direction": "incoming",
       "confidence": 0.7
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-20213586",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:20213586",
+      "evidence_level": "human_rct"
     }
   ]
 }
