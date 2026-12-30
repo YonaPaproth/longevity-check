@@ -221,6 +221,10 @@ test('a real quote is not enough: the reading of all five aspects has to be comp
   assert.match(errors(answer({ findings: [defect({ aspects: ['statistics', 'intervention'] })] })), /intervention is called a match/);
   assert.match(errors(answer({ findings: [defect({ source_quote: 'was much better than placebo' })] })), /not in the named passage/);
   assert.match(errors(answer({ findings: [defect({ passage: 'P2' })] })), /not in the named passage/);
+  const absent = (o) => errors(answer({ reading: reading(1, { ...DIFFERS, endpoint: entry('endpoint', 'not_in_source', { statement_quote: 'sleep quality', ...o }) }) }));
+  const near = { source: 'pmid:1', passage: 'P2', source_quote: 'placebo for 8 weeks' };
+  assert.equal(absent({}), ''); assert.equal(absent(near), '', '"not_in_source" may show what the source says instead');
+  assert.match(absent({ ...near, passage: 'P1' }), /not in the named passage/); assert.match(absent({ ...near, passage: null }), /does not fit the source quote/);
   assert.match(errors(answer({ outcome: 'pass', findings: [], reading: reading(1, { endpoint: entry('endpoint', 'not_in_source', { statement_quote: 'sleep quality' }) }) })), /could not be checked/);
   assert.match(errors(answer({ outcome: 'pass' })), /outcome does not fit/);
   const invented = checkReview(answer({ reading: reading(1, { ...DIFFERS, population: entry('population', 'match', { statement_quote: 'in 40 adults', source: 'pmid:1', passage: 'P2', source_quote: 'Forty healthy adults received' }) }) }), item);

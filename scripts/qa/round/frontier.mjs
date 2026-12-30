@@ -73,8 +73,10 @@ export function checkReview(raw, item) {
     const said = r.relation !== 'not_in_statement', sourced = ['match', 'differs'].includes(r.relation);
     if ((r.statement_quote !== null) !== said) errors.push(`${r.aspect}: "${r.relation}" does not fit the statement quote`);
     else if (said && !inStatement(item, r.statement_quote)) errors.push(`${r.aspect}: statement quote is not in the statement`);
-    if ([r.source, r.passage, r.source_quote].some((x) => (x !== null) !== sourced)) errors.push(`${r.aspect}: "${r.relation}" does not fit the source quote`);
-    else if (sourced && !located(r)) errors.push(`${r.aspect}: source quote is not in the named passage`);
+    const given = [r.source, r.passage, r.source_quote].filter((x) => x !== null).length;
+    // "not_in_source" may quote the nearest passage to show what the source reports instead.
+    if (given !== (sourced ? 3 : 0) && !(r.relation === 'not_in_source' && given === 3)) errors.push(`${r.aspect}: "${r.relation}" does not fit the source quote`);
+    else if (given && !located(r)) errors.push(`${r.aspect}: source quote is not in the named passage`);
     else if (r.relation === 'match') {
       const has = numbers(r.source_quote), lost = numbers(r.statement_quote).filter((n) => !has.includes(n));
       if (lost.length) warnings.push(`${r.aspect}: ${lost.join(', ')} is called a match but is not in the source quote`);
