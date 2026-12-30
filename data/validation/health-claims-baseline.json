@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1416,
-    "high": 594,
+    "total": 1415,
+    "high": 593,
     "medium": 822
   },
   "entries": [
@@ -5631,14 +5631,6 @@
       "file": "src/content/en/ingredients/nac.mdx",
       "match": "stress",
       "excerpt": "- **Kumar et al. (2021, n=24 older adults):** GlyNAC supplementation (NAC 600 mg + glycine 600 mg, twice daily) for 16 weeks normalized glutathione to young-adult levels, improved…"
-    },
-    {
-      "fingerprint": "7d407456dac5d5c1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/probiotika.mdx",
-      "match": "gut belegt",
-      "excerpt": "evidenceSummary: \"Stammspezifische Wirkung für definierte Indikationen gut belegt: Antibiotika-Diarrhö (RR 0,58), IBS-Symptome (NNT ~7). EFSA lehnte alle generischen Probiotika-Cl…"
     },
     {
       "fingerprint": "7d4f173acdd10e1b",

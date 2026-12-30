@@ -1,12 +1,20 @@
 {
-  "entity": "studie-25780308",
+  "entity": "studie-25070051",
   "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "probiotika",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:25070051",
+      "evidence_level": "meta_analysis"
+    },
     {
       "relation": "untersucht",
       "target": "schmerz",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:25780308",
+      "source": "pmid:25070051",
       "evidence_level": "meta_analysis"
     },
     {
@@ -14,7 +22,7 @@
       "target": "verdauung",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:25780308",
+      "source": "pmid:25070051",
       "evidence_level": "meta_analysis"
     }
   ]

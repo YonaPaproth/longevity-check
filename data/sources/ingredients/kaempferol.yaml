@@ -15,7 +15,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 100
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -24,13 +24,13 @@ efsa_notes:
     No approved health claims exist in the EU for kaempferol regarding antioxidant, vascular, or aging-related effects.
 
 key_studies:
-  - ref: pmid-20018833
+  - ref: pmid-21428901
     targets: [entzuendung, oxidativer-stress]
     finding:
       de: >-
-        Kaempferol wird diskutiert konzeptionell attraktiv, klinisch aber noch weit von gesicherten Aussagen entfernt.
+        Übersichtsarbeit: Einige Beobachtungsstudien verbinden kaempferolhaltige Lebensmittel mit einem geringeren Risiko für Krebs und Herz-Kreislauf-Erkrankungen. Zahlreiche weitere Wirkungen wurden in präklinischen Studien beschrieben.
       en: >-
-        Kaempferol discussed as conceptually attractive, but clinically still far from definitive evidence.
+        Review: some observational studies link foods containing kaempferol with a lower risk of cancer and cardiovascular disease. Numerous other effects are described from preclinical studies.
 
 locales:
   de:
@@ -74,16 +74,15 @@ locales:
 
       ## Preclinical Evidence
 
-      The preclinical literature on kaempferol is broad but shallow. Calderón-Montaño et al.'s 2011 review in *Molecular Nutrition & Food Research* is one of the most comprehensive overviews. It documents kaempferol's activity in cancer cell lines (apoptosis, cell-cycle arrest), neuroprotection in Alzheimer's and Parkinson's models, cardiovascular effects in isolated vessel preparations, and modulation of inflammatory pathways in macrophages. None of this is disputed.
+      The preclinical literature on kaempferol is broad but shallow. Calderón-Montaño et al.'s 2011 review in *Mini-Reviews in Medicinal Chemistry* lists antioxidant, anti-inflammatory, antimicrobial, anticancer, cardioprotective and neuroprotective activity, among others, from preclinical studies.
 
       However, preclinical breadth does not equal clinical relevance. Animal models (mostly rodent) show dose-dependent effects, but rodent physiology and lifespan differ profoundly from humans. Scaling from a nanomolar IC50 in a cell culture to an oral supplement dose that reaches target tissues at pharmacologically active concentrations in humans is a leap that requires human evidence to justify.
 
       ## Human Evidence—The Problem
 
-      As Beecher noted in his 2003 review in *The Journal of Nutrition*, dietary flavonols are "interesting from a food perspective" but kaempferol as an isolated supplement has almost no human data. A literature search reveals:
+      Kaempferol as an isolated supplement has almost no human data. The main gaps:
 
       - **No randomized controlled trials** specifically testing kaempferol supplementation for any outcome (aging markers, cardiovascular health, cognitive function)
-      - **No pharmacokinetic studies** in humans establishing reliable plasma or tissue concentrations after oral dosing
       - **No bioavailability comparisons** between food sources and isolated supplements
       - **No long-term safety data** in humans
 
@@ -131,3 +130,8 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-21428901
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:21428901"
