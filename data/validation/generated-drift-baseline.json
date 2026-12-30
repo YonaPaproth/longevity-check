@@ -3,8 +3,8 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 146,
-    "new": 95
+    "modified": 142,
+    "new": 94
   },
   "entries": [
     {
@@ -14,10 +14,10 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|5e135252a0848240",
+      "fingerprint": "modified|data/index.json|3d3623ece0620ab5",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 75
+      "changedLines": 74
     },
     {
       "fingerprint": "modified|data/relations/by-entity/baicalin.json|61c8e0a2aac8fb1f",
@@ -66,12 +66,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/jod.json",
       "changedLines": 15
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/kaempferol.json|7aecc02df29282b1",
-      "kind": "modified",
-      "file": "data/relations/by-entity/kaempferol.json",
-      "changedLines": 21
     },
     {
       "fingerprint": "modified|data/relations/by-entity/luteolin.json|6e7aa947753b0012",
@@ -233,12 +227,6 @@
       "fingerprint": "modified|data/relations/by-entity/studie-20005244.json|65d64353b09f33fc",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-20005244.json",
-      "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-20018833.json|b3caafb836616b53",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-20018833.json",
       "changedLines": 16
     },
     {
@@ -488,28 +476,28 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|9967303bfa3bd506",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|f983c862bbd56a85",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 332
+      "changedLines": 314
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|fc93f81b34ab4356",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|01f0e422595da872",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 728
+      "changedLines": 716
     },
     {
-      "fingerprint": "modified|data/study-index.csv|883e1af70cf25a59",
+      "fingerprint": "modified|data/study-index.csv|e964ffbf8f01ab0a",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 60
+      "changedLines": 58
     },
     {
-      "fingerprint": "modified|data/study-index.json|bbf4906806233718",
+      "fingerprint": "modified|data/study-index.json|94a455e1d22ef2e5",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 123
+      "changedLines": 119
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -558,12 +546,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/jod.mdx",
       "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/kaempferol.mdx|498b52b9dd634181",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/kaempferol.mdx",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/luteolin.mdx|1a91898eb23e51b8",
@@ -744,12 +726,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/jod.mdx",
       "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/kaempferol.mdx|b23e54b48be8087e",
-      "kind": "modified",
-      "file": "src/content/ingredients/kaempferol.mdx",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|src/content/ingredients/luteolin.mdx|c03026f289178c7e",
@@ -941,12 +917,6 @@
       "fingerprint": "new|data/entities/studies/studie-20005244.json|020218133f9caeec",
       "kind": "new",
       "file": "data/entities/studies/studie-20005244.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-20018833.json|38361613e803dc81",
-      "kind": "new",
-      "file": "data/entities/studies/studie-20018833.json",
       "changedLines": 0
     },
     {
