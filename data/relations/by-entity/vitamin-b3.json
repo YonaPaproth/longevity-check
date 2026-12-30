@@ -57,24 +57,18 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-23676243",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:23676243"
-    },
-    {
-      "relation": "basiert_auf_studie",
       "target": "studie-25014686",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:25014686"
+      "source": "pmid:25014686",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-18454811",
+      "target": "studie-18429699",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:18454811",
+      "source": "pmid:18429699",
       "evidence_level": "expert_review"
     }
   ]

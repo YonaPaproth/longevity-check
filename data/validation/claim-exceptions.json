@@ -307,6 +307,51 @@
       "reason": "States who took part in the trial (PMID 20213586) and its measured result. Not advice to treat diabetes.",
       "approvedBy": "Yona Paproth",
       "approvedAt": "2026-12-30"
+    },
+    {
+      "file": "src/content/ingredients/magnesium.mdx",
+      "rule": "disease-treatment",
+      "match": "diabetes",
+      "sentence": "Meta-Analyse (5 RCTs, 384 Personen mit Prädiabetes): Der wichtigste Endpunkt, der Nüchternzucker, sank nicht signifikant.",
+      "reason": "Names the enrolled population and reports a null result (PMID 41641401).",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-30"
+    },
+    {
+      "file": "src/content/ingredients/magnesium.mdx",
+      "rule": "disease-treatment",
+      "match": "diabetes",
+      "sentence": "**Prädiabetes — Meta-Analyse 2026:** Eine Meta-Analyse von 5 RCTs mit 384 Personen (PMID 41641401) fand beim wichtigsten Endpunkt, dem Nüchternzucker, keinen signifikanten Effekt.",
+      "reason": "Names the enrolled population and reports a null result (PMID 41641401).",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-30"
+    },
+    {
+      "file": "src/content/en/ingredients/vitamin-b3.mdx",
+      "rule": "disease-treatment",
+      "match": "diabetes",
+      "sentence": "More frequent were serious disturbances in diabetes control (+3.7 percentage points), new diabetes diagnoses (+1.3), serious infections (+1.4) and serious bleeding (+0.7).",
+      "reason": "Reports serious harms found in a trial (PMID 25014686), not a benefit of niacin.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-30"
+    },
+    {
+      "file": "src/content/en/ingredients/vitamin-b3.mdx",
+      "rule": "disease-treatment",
+      "match": "diabetes",
+      "sentence": "Serious disturbances in diabetes control (+3.7 percentage points), new diabetes diagnoses (+1.3), serious infections (+1.4) and serious bleeding (+0.7) were more frequent.",
+      "reason": "Reports serious harms found in a trial (PMID 25014686), not a benefit of niacin.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-30"
+    },
+    {
+      "file": "src/content/ingredients/vitamin-b3.mdx",
+      "rule": "disease-treatment",
+      "match": "Diabetes",
+      "sentence": "Häufiger waren schwere Störungen der Diabeteseinstellung (+3,7 Prozentpunkte), neue Diabetes-Diagnosen (+1,3), schwere Infektionen (+1,4) und schwere Blutungen (+0,7).",
+      "reason": "Reports serious harms found in a trial (PMID 25014686), not a benefit of niacin.",
+      "approvedBy": "Yona Paproth",
+      "approvedAt": "2026-12-30"
     }
   ]
 }
