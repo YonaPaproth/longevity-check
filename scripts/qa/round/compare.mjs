@@ -69,7 +69,7 @@ export function compare({ id, item, reviews }, verdicts, decisions) {
 }
 
 /** Reasons why a person has to decide. An empty list means "nothing reported", not "approved". */
-export function reasons(row, { access, signals = [], frontier }) {
+export function reasons(row, { access, signals = [], study = { marks: [], doubts: [] }, frontier }) {
   const out = [];
   if (!frontier) out.push('frontier-review-missing');
   if (Object.values(row.outcomes).includes(null)) out.push('answer-missing-or-invalid');
@@ -83,6 +83,7 @@ export function reasons(row, { access, signals = [], frontier }) {
   if (row.findings.length) out.push('finding-reported');
   if (row.warnings.length) out.push('warning');
   if (signals.length) out.push('audit-signal');
+  if (study.marks.length || study.doubts.length) out.push('study-questioned');
   if (access !== 'full-text') out.push(access === 'abstract' ? 'abstract-only' : 'no-source-text');
   return out;
 }
