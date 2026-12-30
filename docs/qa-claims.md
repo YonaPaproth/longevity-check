@@ -45,25 +45,30 @@ Replies are stored, so each model gets the same reply to the same query.
 ## Proposed integration
 
 ```text
-statement ─► 1 deterministic audit ─► 2 first reviewer ─► 3 frontier review ─► 4 person
-             (scripts/audit-dossier-     GLM 5.4, linked     sees statement and    decides on
-              integrity.py)              text supplied       evidence, not 1 or 2  packets
+statement ─► 1 deterministic ─► 2 evidence frozen ─► 3 two low-cost ─► 4 frontier review ─► 5 person
+             audit                by code              reviewers          sees statement and   decides on
+                                                       GLM 5.4 and        evidence, not 1      packets
+                                                       DeepSeek V4.1      or 3
+                                                       Flash
 ```
 
 1. **Audit first.** The audit of #60 compares titles, authors, years and numbers with PubMed. It
    costs nothing and answers a question that small models often leave open: is this the right paper?
    A signal is a reason to look, not a verdict.
-2. **First reviewer.** It gets the linked publication from code, so finding the source is no task
-   for the model. Search is for the case that the linked paper is wrong and a better one is needed.
-3. **Frontier review.** Every statement still goes there. `queue` sets the order only: signals for a
+2. **Evidence by code.** Code fetches and freezes the linked publication, so finding the source is no
+   task for a model. Search is for the case that the linked paper is wrong and a better one is needed.
+3. **Two reviewers, independent of each other.** GLM 5.4 and DeepSeek V4.1 Flash are the candidate
+   configuration for a preliminary review (owner decision, 2026-12-30). They are not qualified as
+   final reviewers, and their agreement approves nothing. A missing or invalid answer stays open.
+4. **Frontier review.** Every statement still goes there. `queue` sets the order only: signals for a
    wrong publication, then critical and major findings, other signals, open answers, minor findings.
    `escalate` treats a signal as one more reason for a frontier review; it can never remove one.
-4. **Person.** Packets are written for critical findings, open or uncertain cases and questions of
+5. **Person.** Packets are written for critical findings, open or uncertain cases and questions of
    judgement. Corrections go through the normal pull request.
 
 **When selective escalation may start.** The owner sets `escalation.qualified` in a reviewed change,
-and only after the held-out sample below was answered once and all thresholds in `config.json` are
-met. Safety, dose, efficacy and the other listed topics keep their frontier review even then.
+and only after a held-out sample with references checked by people was answered once and all
+thresholds in `config.json` are met. Safety, dose, efficacy and the other listed topics keep their frontier review even then.
 
 ## Held-out sample
 
@@ -72,7 +77,12 @@ statements from 331 eligible ones, one per publication. Statements, dossiers and
 earlier reviews were left out. The salt, the list and the texts are private.
 
 - Nobody opens it, no model sees it and no correction is derived from it before the workflow is final.
-- Two people write references from the publications first, independently of each other.
+- References come before any low-cost model runs. A second human reviewer is not available for now, so
+  two frontier models from different providers propose them blind and independently, each with a quote
+  and a locator that code finds in the frozen text. The owner decides all critical, high-risk and
+  disputed cases and a random part of the agreed ones (owner decision, 2026-12-30).
+- These references are labelled **provisional**. They can reject a workflow. They cannot qualify
+  selective escalation, because the reviewers may share errors that no second person has checked.
 - It is used once. If a statement in it is corrected in the meantime, the frozen version counts.
 - If someone or something opens it early, that is added to `looked_at_by`, and it no longer counts
   as held-out.
@@ -85,5 +95,7 @@ values in the file.
 - The check against the publications was made by an AI. It is no second human review.
 - A set of 30 statements gives wide intervals. It can reject a workflow, not qualify one.
 - "Cannot tell" on a wrong statement counts as not found, but not as a false approval.
-- Whether a gateway key is itself restricted to the pass cannot be read through the API. The code
-  allows no other provider, checks each response and compares the paid balance.
+- Whether a gateway key is itself restricted to the pass cannot be read through the API. Each request
+  therefore allows only the provider `token-pass`; Vercel documents that such a request fails with
+  `429` or `403` when the pass is used up and does not fall back. The code also checks each response
+  and compares the paid balance after a run. Create the key with "Restrict to Token Pass only" as well.
