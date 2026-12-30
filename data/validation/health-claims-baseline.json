@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1395,
-    "high": 585,
+    "total": 1398,
+    "high": 588,
     "medium": 810
   },
   "entries": [
@@ -6681,6 +6681,14 @@
       "excerpt": "That makes it interesting for MikroScore because it pulls resveratrol out of the vague anti-aging bucket and into a concrete clinical context. Even if generalizability is limited,…"
     },
     {
+      "fingerprint": "98dcbbd15ce64878",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verbessert",
+      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Einschlafzeit nach 10 Wochen etwa 5 Minuten kürzer als mit Placebo, Schlafdauer verlängert. Effekte…"
+    },
+    {
       "fingerprint": "98f2aaa9c6636b5a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7455,6 +7463,14 @@
       "file": "src/content/en/ingredients/pqq.mdx",
       "match": "neurodegenerative",
       "excerpt": "**Healthy vs. Diseased Populations:** Nearly all existing PQQ studies involve healthy volunteers. Efficacy in patients with confirmed mitochondrial disease, neurodegenerative cond…"
+    },
+    {
+      "fingerprint": "a9df0ed68219f249",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verbessert",
+      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Einschlafzeit etwa 5 Minuten kürzer als mit Placebo (29,0 vs. 33,9 min; p = …"
     },
     {
       "fingerprint": "a9ef7e7c16093818",
@@ -9959,6 +9975,14 @@
       "file": "src/content/en/ingredients/ginseng.mdx",
       "match": "longevity",
       "excerpt": "The ingredient is not \"proven\" for cognitive enhancement, longevity, or broad stress resilience, and EU regulators have declined to authorize such claims. If you choose to use it,…"
+    },
+    {
+      "fingerprint": "e2b89a064afc0589",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verlängert",
+      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Einschlafzeit nach 10 Wochen etwa 5 Minuten kürzer als mit Placebo, Schlafdauer verlängert. Effekte…"
     },
     {
       "fingerprint": "e30234ef4269e197",
