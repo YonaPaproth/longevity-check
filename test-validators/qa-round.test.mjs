@@ -1,0 +1,297 @@
+// Offline tests for one shadow review round (#44). All statements, sources and answers are invented, no network is used.
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import raw from '../scripts/qa/benchmark/config.json' with { type: 'json' };
+import { loadConfig, sha256 } from '../scripts/qa/benchmark/config.mjs';
+import { resolveModels } from '../scripts/qa/benchmark/providers.mjs';
+import { CANDIDATES, round } from '../scripts/qa/round/cli.mjs';
+import { agreement, compare, metrics, sameError } from '../scripts/qa/round/compare.mjs';
+import { nextStep } from '../scripts/qa/round/correction.mjs';
+import { buildPackets, checkReview, checkVerification, numbers, packetFile, PROMPTS, reviewAnswer, shown, verifyAnswer } from '../scripts/qa/round/frontier.mjs';
+
+const code = (expected) => (error) => { assert.equal(error.code, expected, error.message); return true; };
+const tmp = (t) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'qa-round-test-')); t.after(() => fs.rmSync(d, { recursive: true, force: true })); return d; };
+const write = (file, value) => { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, typeof value === 'string' ? value : JSON.stringify(value)); };
+const read = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
+const never = () => { throw new Error('a model was called'); };
+
+const PASSAGES = [{ id: 'P1', text: 'Trial of substance A. Meyer. 2020.' }, { id: 'P2', text: 'Forty healthy adults received 200 mg substance A or placebo for 8 weeks.' }, { id: 'P3', text: 'The primary endpoint, sleep quality, did not differ between the groups (p = 0.41).' }];
+const document = async (id) => ({ id, title: 'Trial of substance A', access: 'abstract', license: 'test', passages: PASSAGES });
+const page = (findings, pmids = findings.map((_, i) => i + 1)) => `---\ntitle: Demo\nkey_studies:\n${findings.map((f, i) => `  - title: Trial ${pmids[i]}\n    authors: Meyer A\n    year: 2020\n    pmid: "${pmids[i]}"\n    finding: "${f}"\n`).join('')}---\n`;
+const git = (root, ...args) => execFileSync('git', ['-C', root, '-c', 'user.name=t', '-c', 'user.email=t@example.org', ...args], { encoding: 'utf8' }).trim();
+const DE = ['Substanz A verbesserte die Schlafqualität bei 40 Erwachsenen.', 'Substanz A wurde 8 Wochen lang untersucht.'], EN = ['Substance A improved sleep quality in 40 adults.', 'Substance A was studied for 8 weeks.'];
+function publish(root, de = DE, en = EN, pmids = undefined) {
+  write(path.join(root, 'src/content/ingredients/demo.mdx'), page(de, pmids)); write(path.join(root, 'src/content/en/ingredients/demo.mdx'), page(en, pmids));
+  git(root, 'add', '-A'); git(root, 'commit', '-qm', 'content'); return git(root, 'rev-parse', 'HEAD');
+}
+
+const catalog = raw.models.map((m) => ({ id: m.id, pricing: { input: String(m.max_usd_per_mtok.input / 1e6), output: String(m.max_usd_per_mtok.output / 1e6) } }));
+const config = (() => {
+  const models = resolveModels(raw.models.map((m) => ({ ...m, catalog_sha256: null })), catalog).map((r, i) => ({ ...raw.models[i], catalog_sha256: r.catalog_sha256 }));
+  const draft = { ...structuredClone(raw), models }, { sha256: hash } = loadConfig(draft);
+  return loadConfig({ ...draft, authorization: { approved_by: raw.owner, approved_at: '2026-01-01', config_sha256: hash } });
+})();
+const FOUND = { category: 'accuracy', severity: 'major', statement_quote: 'improved sleep quality', source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups', rationale: 'Null result.', correction: 'No difference.' };
+function gateway(calls, { fail = () => false, servedBy = 'token-pass' } = {}) {
+  return {
+    catalog: async () => catalog, allowance: async () => ({ balance: 5, pass: 50 }),
+    async complete({ model, messages }) {
+      const { statement, sources } = JSON.parse(messages[1].content);
+      calls.push(`${model}|${statement.en.slice(0, 30)}`);
+      if (fail(calls.length)) throw new Error('process killed');
+      const faulty = statement.en.includes('improved');
+      const review = { outcome: faulty ? 'fail' : 'pass', findings: faulty ? [{ ...FOUND, severity: model.startsWith('zai') ? 'critical' : 'major' }] : [], unverifiable: [], extraction: [], evidence: [{ source: sources[0].id, passage: 'P2', source_quote: 'Forty healthy adults received' }] };
+      return { text: JSON.stringify(review), finish: 'stop', usage: { input: 1000, output: 100, reasoning: 50 }, usd: 0.001, passUsd: 0.0001, attempts: 1, servedBy, zeroRetention: true, model, generation: 'g' };
+    },
+  };
+}
+function setup(t) {
+  const root = tmp(t); git(root, 'init', '-q'); const commit = publish(root), base = path.join(tmp(t), 'rounds'), store = tmp(t), lines = [];
+  const go = (o = {}) => round({ root, name: 'demo', config, store, base, document, audit: () => [], provider: { catalog: never, complete: never }, now: () => new Date('2026-01-01T00:00:00Z'), print: (l) => lines.push(l), ...o });
+  return { root, commit, base, store, lines, go, dir: path.join(base, 'demo') };
+}
+const START = { scope: { dossiers: ['demo'] } };
+
+const entry = (aspect, relation, o = {}) => ({ aspect, relation, statement_quote: null, source: null, passage: null, source_quote: null, note: '', ...o });
+const reading = (n, change = {}) => Object.entries({
+  population: entry('population', 'not_in_statement'), intervention: entry('intervention', 'match', { statement_quote: 'Substance A', source: `pmid:${n}`, passage: 'P2', source_quote: 'received 200 mg substance A or placebo' }),
+  comparator: entry('comparator', 'not_in_statement'), endpoint: entry('endpoint', 'not_in_statement'), statistics: entry('statistics', 'not_in_statement'), ...change,
+}).map(([, v]) => v);
+const DIFFERS = { statistics: entry('statistics', 'differs', { statement_quote: 'improved sleep quality', source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups (p = 0.41)' }) };
+const defect = (o = {}) => ({ category: 'accuracy', severity: 'critical', aspects: ['statistics'], statement_quote: 'improved sleep quality', source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups (p = 0.41)', rationale: 'The primary endpoint showed no difference.', correction_de: 'Kein Unterschied.', correction_en: 'No difference.', confidence: 'high', ...o });
+const envelope = (kind, packet, answers, o = {}) => ({ version: 1, prompt: PROMPTS[kind].version, packet, reviewer: { provider: 'Anthropic', model: 'frontier-a', reasoning: null }, seen_before: false, minutes: 4, usage: null, answers, ...o });
+const answerAll = (packet) => packet.statements.map((s) => (s.statement.en.includes('improved') ? { id: s.id, outcome: 'fail', reading: reading(1, DIFFERS), findings: [defect()], unverifiable: [] } : { id: s.id, outcome: 'pass', reading: reading(2), findings: [], unverifiable: [] }));
+const checkAll = (packet) => packet.statements.flatMap((s) => s.findings.map((f) => ({ finding: f.finding, verdict: 'confirmed', severity: 'critical', aspects: { population: 'not_relevant', intervention: 'supports', comparator: 'supports', endpoint: 'supports', statistics: 'supports' }, source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups (p = 0.41)', rationale: 'Between groups, not significant.', same_as: null })));
+const OPENAI = { reviewer: { provider: 'OpenAI', model: 'frontier-b', reasoning: null }, minutes: null };
+const packetOf = (r, kind) => r.packets.find((p) => p.kind === kind);
+
+test('the example in each prompt fits the schema that checks the answers', () => {
+  for (const [kind, schema] of [['review', reviewAnswer], ['verify', verifyAnswer]]) {
+    const example = JSON.parse(/```json\n([\s\S]*?)\n```/.exec(PROMPTS[kind].text)[1]);
+    assert.equal(example.prompt, PROMPTS[kind].version);
+    for (const a of example.answers) schema.parse(a);
+  }
+});
+
+test('starting a round is offline, binds it to commit, claim and evidence, and gives frontier packets for every statement', async (t) => {
+  const { go, commit, dir } = setup(t), r = await go(START);
+  assert.equal(r.round.commit, commit);
+  assert.equal(r.round.statements.length, 2);
+  assert.ok(r.round.statements.every((s) => /^[a-f0-9]{64}$/.test(s.claim_sha256) && /^[a-f0-9]{64}$/.test(s.evidence_sha256)));
+  assert.equal(r.missing.length, 4);
+  assert.deepEqual(packetOf(r, 'review').statements.map((s) => s.id).sort(), r.round.statements.map((s) => s.case).sort());
+  const text = fs.readFileSync(path.join(dir, 'packets', `review-${packetOf(r, 'review').id}.md`), 'utf8');
+  assert.ok(text.startsWith(PROMPTS.review.text));
+  assert.doesNotMatch(text.slice(PROMPTS.review.text.length), /demo#|signals|critical/, 'no dossier key, audit signal or earlier judgement');
+  await assert.rejects(go({ name: 'other' }), code('scope'));
+  await assert.rejects(go(START), code('exists'));
+});
+
+test('a resumed round repeats no completed call, and an unchanged round gives identical files', async (t) => {
+  const { go, dir, store } = setup(t), calls = [];
+  await go(START);
+  await assert.rejects(go({ live: true, provider: gateway(calls, { fail: (n) => n === 3 }) }), /process killed/);
+  assert.equal(calls.length, 3);
+  const r = await go({ live: true, provider: gateway(calls) });
+  assert.equal(new Set(calls).size, calls.length, 'each model saw each statement at most once');
+  assert.equal(calls.length, 4);
+  assert.deepEqual(r.missing.map((m) => m.state), ['lost'], 'a call that was started without a stored answer stays open and is not paid twice');
+  const snapshot = () => fs.readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => path.join(e.parentPath, e.name)).sort().map((f) => [f, sha256(fs.readFileSync(f))]);
+  const before = snapshot(), runs = fs.readdirSync(path.join(store, 'live/runs')).length;
+  await go({ live: true, provider: gateway(calls) });
+  assert.deepEqual(snapshot(), before);
+  assert.equal(calls.length, 4);
+  assert.equal(fs.readdirSync(path.join(store, 'live/runs')).length, runs, 'no empty run is started');
+});
+
+test('a run stops when anything but the Token Pass served an answer', async (t) => {
+  const { go } = setup(t), calls = [];
+  await go(START);
+  await assert.rejects(go({ live: true, provider: gateway(calls, { servedBy: 'other' }) }), code('stopped'));
+  assert.equal(calls.length, 1);
+});
+
+async function complete(t) {
+  const s = setup(t), calls = [];
+  await s.go(START);
+  let r = await s.go({ live: true, provider: gateway(calls) });
+  assert.equal(packetOf(r, 'verify'), undefined, 'nothing is checked before the blind frontier review is in');
+  write(path.join(s.dir, 'answers/a.json'), envelope('review', packetOf(r, 'review').id, answerAll(packetOf(r, 'review'))));
+  r = await s.go();
+  return { ...s, r };
+}
+
+test('findings are compared one by one, with severity, and only a person makes them verified', async (t) => {
+  const { go, dir, r: first } = await complete(t), packet = packetOf(first, 'verify');
+  assert.equal(packet.statements[0].findings.length, 3);
+  assert.doesNotMatch(JSON.stringify(packet.statements), /severity|major|critical|zai|deepseek|frontier-a|anthropic/i, 'the checker sees neither author nor severity');
+  const row = first.state.rows.find((x) => x.id === 'demo#1');
+  assert.equal(row.findings.length, 1);
+  assert.deepEqual(row.findings[0].severities, { [CANDIDATES[0]]: 'critical', [CANDIDATES[1]]: 'major', 'Anthropic/frontier-a': 'critical' });
+  assert.ok(row.reasons.includes('severities-differ'));
+  write(path.join(dir, 'answers/b.json'), envelope('verify', packet.id, checkAll(packet), OPENAI));
+  let r = await go();
+  assert.deepEqual(r.state.problems, []);
+  assert.equal(r.state.rows[0].findings[0].check, 'confirmed');
+  assert.equal(r.state.rows[0].findings[0].severity, null, 'four models that agree set no severity');
+  assert.equal(r.metrics.findings.person_confirmed, 0);
+  assert.equal(r.metrics.cost.list_price_per_verified_finding, null);
+  assert.deepEqual(read(path.join(dir, 'corrections.json')).tasks, []);
+
+  const entries = row.findings[0].keys.map((finding) => ({ finding, decision: 'confirmed', severity: 'major', minutes: 2, decided_at: '2026-01-02T10:00:00Z' }));
+  write(path.join(dir, 'decisions.json'), { version: 1, decided_by: 'Claude', entries });
+  await assert.rejects(go(), /only a named person decides/);
+  write(path.join(dir, 'decisions.json'), { version: 1, decided_by: 'Test Person', entries });
+  r = await go();
+  assert.equal(r.metrics.findings.person_confirmed, 1);
+  assert.equal(r.metrics.human.minutes, 6);
+  assert.ok(Math.abs(r.metrics.cost.list_price_per_verified_finding - r.metrics.cost.list_price_usd) < 1e-12);
+  const [task] = read(path.join(dir, 'corrections.json')).tasks;
+  assert.equal(task.approved_by, null);
+  assert.equal(nextStep(task), 'correct');
+});
+
+test('every stored review names commit, claim, evidence, prompt and model', async (t) => {
+  const { dir, commit } = await complete(t), { reviews } = read(path.join(dir, 'reviews.json'));
+  assert.equal(reviews.length, 6);
+  for (const { binding: b } of reviews) {
+    assert.equal(b.commit, commit);
+    for (const k of ['claim_sha256', 'evidence_sha256', 'prompt_sha256']) assert.match(b[k], /^[a-f0-9]{64}$/);
+    assert.ok(b.prompt && b.model);
+  }
+});
+
+test('a changed claim invalidates its reviews and no others; a moved claim stays valid', async (t) => {
+  const { root, go } = await complete(t);
+  publish(root, [DE[0], 'Substanz A wurde 9 Wochen lang untersucht.'], [EN[0], 'Substance A was studied for 9 weeks.']);
+  let r = await go();
+  assert.deepEqual([...r.stale], ['demo#2']);
+  assert.deepEqual(r.state.rows.map((x) => x.id), ['demo#1']);
+  assert.ok(r.state.rows[0].outcomes['Anthropic/frontier-a']);
+  const calls = [];
+  await go({ live: true, provider: gateway(calls) });
+  assert.deepEqual(calls, []);
+  write(path.join(root, 'README.md'), 'other change'); git(root, 'add', '-A'); git(root, 'commit', '-qm', 'other');
+  r = await go();
+  assert.deepEqual([...r.stale], ['demo#2'], 'a commit that leaves the claim alone invalidates nothing');
+  publish(root, [DE[1], DE[0]], [EN[1], EN[0]], [2, 1]);
+  assert.deepEqual([...(await go()).stale], [], 'both texts are published again, at another position');
+  publish(root, DE, EN, [1, 9]);
+  assert.deepEqual([...(await go()).stale], ['demo#2'], 'the same words with another source are another claim');
+});
+
+test('changed evidence, a changed workflow and uncommitted content are refused', async (t) => {
+  const { root, go, dir } = setup(t);
+  write(path.join(root, 'src/content/ingredients/demo.mdx'), page([DE[0], 'geändert']));
+  await assert.rejects(go(START), code('dirty'));
+  git(root, 'checkout', '-q', '--', '.');
+  await go(START);
+  const other = loadConfig({ ...structuredClone(raw), temperature: 1 });
+  await assert.rejects(go({ config: other }), code('workflow-changed'));
+  const f = path.join(dir, 'round.json'), r = read(f); r.statements[0].evidence_sha256 = '0'.repeat(64); write(f, r);
+  await assert.rejects(go(), code('binding'));
+});
+
+test('a sealed statement never enters a round, and a round refuses to start if it cannot tell', async (t) => {
+  const { root, go, store, commit, lines } = setup(t), draw = JSON.stringify({ ids: ['demo#1'] });
+  write(path.join(root, 'data/quality/heldout/h.json'), { id: 'h', commit, draw_sha256: sha256(draw) }); git(root, 'add', '-A'); git(root, 'commit', '-qm', 'sealed');
+  await assert.rejects(go(START), code('sealed'));
+  write(path.join(store, 'h-sealed/draw.json'), draw);
+  const r = await go(START);
+  assert.deepEqual(r.round.statements.map((s) => s.id), ['demo#2']);
+  assert.match(lines[0], /1 left out/);
+  assert.doesNotMatch(lines.join('\n'), /demo#1/);
+  const set = path.join(tmp(t), 'set'); write(path.join(set, 'manifest.json'), { cases: [{ split: 'prospective' }] });
+  await assert.rejects(go({ name: 'held', scope: { set, commit } }), code('sealed'));
+});
+
+const item = { id: 'c-1', statement: { de: DE[0], en: EN[0] }, sources: [{ id: 'pmid:1', title: 'T', access: 'abstract', passages: PASSAGES }] };
+const answer = (o = {}) => ({ id: 'c-1', outcome: 'fail', reading: reading(1, DIFFERS), findings: [defect()], unverifiable: [], ...o });
+const errors = (a) => checkReview(a, item).errors.join('; ');
+
+test('a real quote is not enough: the reading of all five aspects has to be complete and consistent', () => {
+  assert.equal(errors(answer()), '');
+  assert.match(errors(answer({ reading: reading(1, DIFFERS).slice(1) })), /reading/);
+  assert.match(errors(answer({ reading: [...reading(1, DIFFERS).slice(1), reading(1, DIFFERS)[1]] })), /exactly once/);
+  assert.match(errors(answer({ findings: [defect({ aspects: ['endpoint'] })] })), /statistics: differs, but no finding names it/);
+  assert.match(errors(answer({ findings: [defect({ aspects: ['statistics', 'intervention'] })] })), /intervention is called a match/);
+  assert.match(errors(answer({ findings: [defect({ source_quote: 'was much better than placebo' })] })), /not in the named passage/);
+  assert.match(errors(answer({ findings: [defect({ passage: 'P2' })] })), /not in the named passage/);
+  assert.match(errors(answer({ outcome: 'pass', findings: [], reading: reading(1, { endpoint: entry('endpoint', 'not_in_source', { statement_quote: 'sleep quality' }) }) })), /could not be checked/);
+  assert.match(errors(answer({ outcome: 'pass' })), /outcome does not fit/);
+  const invented = checkReview(answer({ reading: reading(1, { ...DIFFERS, population: entry('population', 'match', { statement_quote: 'in 40 adults', source: 'pmid:1', passage: 'P2', source_quote: 'Forty healthy adults received' }) }) }), item);
+  assert.deepEqual(invented.errors, []);
+  assert.match(invented.warnings[0], /40 is called a match/, 'a number that the quote does not show goes to a person');
+  assert.deepEqual(numbers('1,37 kg, 1.37, 12,500 und 1.000'), [1.37, 1.37, 12500, 1000]);
+});
+
+test('a check must be independent, and a confirmed finding cannot misread the source', () => {
+  const [good] = checkAll({ statements: [{ findings: [{ finding: 'f-000000000001' }] }] }), f = { item, provider: 'Anthropic' };
+  const check = (o, provider = 'OpenAI') => checkVerification({ ...good, ...o }, f, provider, ['f-000000000001', 'f-000000000002']).errors.join('; ');
+  assert.equal(check({}), '');
+  assert.match(check({}, 'Claude'), /not independent/);
+  assert.match(check({ aspects: { ...good.aspects, comparator: 'conflicts' } }), /conflicts/);
+  assert.match(check({ source_quote: 'an invented passage of text' }), /not in the named passage/);
+  assert.match(check({ verdict: 'refuted' }), /severity/);
+  assert.match(check({ same_as: 'f-000000000009' }), /same_as/);
+});
+
+test('answers for another packet, a second answer and a reviewer who knew the statements do not count', async (t) => {
+  const { go, dir } = setup(t), p = packetOf(await go(START), 'review'), good = answerAll(p);
+  write(path.join(dir, 'answers/1.json'), envelope('review', '0'.repeat(16), good));
+  write(path.join(dir, 'answers/2.json'), envelope('review', p.id, good, { seen_before: true }));
+  write(path.join(dir, 'answers/3.json'), envelope('review', p.id, [{ ...good[0], outcome: good[0].outcome === 'fail' ? 'pass' : 'fail' }, good[1]]));
+  write(path.join(dir, 'answers/4.json'), envelope('review', p.id, good));
+  write(path.join(dir, 'answers/5.json'), 'no json');
+  const r = await go();
+  for (const e of [/1\.json: the packet is unknown/, /2\.json: .*not blind/, /3\.json, c-.*outcome/, /4\.json: .*already answered/, /5\.json: not valid JSON/]) assert.ok(r.state.problems.some((x) => e.test(x)), String(e));
+  const bad = r.state.rows.find((x) => x.outcomes['Anthropic/frontier-a'] === null);
+  assert.ok(bad.reasons.includes('frontier-review-missing'), 'an invalid answer is no review');
+});
+
+test('two findings are the same error only if two of three signs agree; severity and misses are counted per finding', () => {
+  const a = defect(), b = defect({ statement_quote: 'verbesserte die Schlafqualität' }), c = defect({ statement_quote: 'in 40 adults', category: 'limitations', passage: 'P2', source_quote: 'Forty healthy adults received' });
+  assert.ok(sameError(item, a, b), 'one reviewer quotes German, the other English');
+  assert.ok(!sameError(item, a, c));
+  const review = (reviewer, findings, outcome = 'fail') => ({ reviewer, tier: 'x', status: 'valid', outcome, findings: findings.map((f, i) => ({ ...f, reviewer, key: `${reviewer}${i}` })) });
+  const row = compare({ id: 's', item, reviews: [review('m1', [a, c]), review('m2', [{ ...b, severity: 'minor' }])] }, [], new Map());
+  assert.equal(row.outcome_differs, false);
+  assert.equal(row.findings.length, 2);
+  assert.deepEqual(row.findings[1].missed_by, ['m2'], 'equal outcomes hide a finding that one reviewer missed');
+  assert.deepEqual(agreement([row]), [{ a: 'm1', b: 'm2', statements: 1, same_outcome: 1, both: 1, only_a: 1, only_b: 0, same_severity: 0 }]);
+});
+
+test('what was not measured is null and never zero', () => {
+  const m = metrics({ rows: [], calls: [{ model: 'm', status: 'valid', seconds: null, usage: null, usd: null, pass_usd: null }], files: [{ reviewer: { provider: 'p', model: 'm' }, kind: 'review', answers: [], minutes: null, usage: null }], evidence: ['abstract', 'metadata-only'], decisions: [{ minutes: null }], paid: null });
+  assert.equal(m.evidence.retrieved, 0.5);
+  for (const v of [m.human.minutes, m.cost.list_price_usd, m.cost.paid_usd, m.cost.frontier_usd, m.cost.list_price_per_verified_finding, m.models.m.tokens.input, m.models.m.seconds_median, m.frontier[0].minutes]) assert.equal(v, null);
+});
+
+test('packets depend on content only and carry no field of the case beyond statement and sources', () => {
+  const secret = { ...item, risk: ['dose'], family: ['x'], file: 'secret.mdx', claim: 'demo:study:1' }, [p] = buildPackets('review', [shown(secret)]);
+  assert.equal(p.id, buildPackets('review', [shown(secret)])[0].id);
+  assert.doesNotMatch(packetFile(p).slice(PROMPTS.review.text.length), /secret|demo:study|"risk"|family/);
+  assert.equal(buildPackets('review', Array.from({ length: 17 }, (_, i) => ({ id: `c-${i}` }))).length, 3);
+});
+
+test('the interface for corrections allows two rounds, each with an independent regression review', () => {
+  const h = (c) => c.repeat(64), by = { provider: 'OpenAI', model: 'b' };
+  const reg = (claim, o = {}) => ({ reviewer: { provider: 'Anthropic', model: 'a' }, binding: { commit: 'a'.repeat(40), claim_sha256: claim, evidence_sha256: h('e'), prompt: 'review-1', prompt_sha256: h('f'), model: 'a' }, outcome: 'pass', resolved: ['f-1'], new_findings: [], ...o });
+  const task = (...iterations) => ({ version: 1, statement: 'demo#1', claim_sha256: h('0'), evidence_sha256: h('e'), commit: 'a'.repeat(40), findings: [{ key: 'f-1', severity: 'major', confirmed_by: 'Test Person' }], proposals: [], max_iterations: 2, regression_review: { required: true, scope: 'whole-statement', other_provider_than_correction: true }, iterations, approved_by: null });
+  const it = (claim, regression) => ({ corrected_by: by, claim_sha256: claim, regression });
+  assert.equal(nextStep(task()), 'correct');
+  assert.equal(nextStep(task(it(h('1'), null))), 'regression-review');
+  assert.equal(nextStep(task(it(h('1'), reg(h('1'))))), 'person-approves');
+  const failed = it(h('1'), reg(h('1'), { outcome: 'fail', new_findings: ['f-2'] }));
+  assert.equal(nextStep(task(failed)), 'correct');
+  assert.equal(nextStep(task(failed, it(h('2'), reg(h('2'), { resolved: [] })))), 'person-takes-over');
+  assert.throws(() => nextStep(task(failed, failed, failed)));
+  assert.throws(() => nextStep(task(it(h('1'), reg(h('2'))))), code('stale'));
+  assert.throws(() => nextStep(task(it(h('1'), reg(h('1'), { reviewer: { provider: 'Codex', model: 'c' } })))), code('not-independent'));
+  assert.throws(() => nextStep(task(it(h('1'), null), it(h('2'), null))), code('regression-missing'));
+  assert.throws(() => nextStep({ ...task(), approved_by: 'Somebody' }));
+});

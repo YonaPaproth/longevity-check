@@ -29,6 +29,11 @@ const NOTES = [
   /\s*\((?:nur Abstract geprüft|abstract only)\)/gi, /[;,]\s*(?:nur Abstract geprüft|abstract only)(?=\))/gi, /,\s*(?:nur Abstract geprüft|abstract only)(?=\.)/gi,
 ];
 const withoutNotes = (s) => NOTES.reduce((t, n) => t.replace(n, ''), s).trim();
+/** What a reviewer sees of a published statement: both languages without review notes, and the citation shown on the page. */
+export const shownStatement = ({ de, en, study }) => {
+  const cite = `${study.authors} (${study.year}). ${study.title}`;
+  return { de: `${withoutNotes(de)}\n[Angegebene Quelle: ${cite}]`, en: `${withoutNotes(en)}\n[Source shown: ${cite}]` };
+};
 /** Topics come from the wording alone, before anyone has judged the statement. Every study statement concerns efficacy. */
 export const topics = (s) => ['efficacy', ...(/\d\s?(?:mg|µg|μg|mcg|g|iu|ie)\b/i.test(s) ? ['dose'] : []), ...(/sicher|safe|advers|nebenwirk|risik|risk|mortal|sterblich/i.test(s) ? ['safety'] : [])];
 
@@ -45,7 +50,7 @@ export async function prepare(items, { document, split, name, day, origin }) {
     const base = {
       key: id.replace('#', '-'), dossier, split, kind: 'withheld', family: [doc ? doc.id.replace(':', '-') : `${dossier}-${n}`], risk: topics(`${de} ${en}`),
       claim: `${dossier}:study:${n}`, file: `src/content/ingredients/${dossier}.mdx`, line: 1, extraction: [], outcome: 'unverifiable', findings: [], deterministic: null,
-      statement: { de: `${withoutNotes(de)}\n[Angegebene Quelle: ${cite}]`, en: `${withoutNotes(en)}\n[Source shown: ${cite}]` }, questions: ['No reference yet.'], proposed_by: 'placeholder, not a judgement',
+      statement: shownStatement({ de, en, study }), questions: ['No reference yet.'], proposed_by: 'placeholder, not a judgement',
     };
     if (doc) texts.set(doc.id, doc.passages.map((p) => p.text).join('\n\n'));
     const shown = { id: 'page:citation', title: cite, access: 'metadata-only', license: 'n/a', captured_at: day, provenance: origin, text_file: null };
@@ -89,7 +94,7 @@ export const adjudication = z.strictObject({
     correction: z.strictObject({ de: text, en: text }).nullable(), question: text.nullable(), note: z.string().default(''),
   })),
 });
-const keyOf = (item) => item.claim.replace(/^(.+):study:(\d+)$/, '$1#$2');
+export const keyOf = (item) => item.claim.replace(/^(.+):study:(\d+)$/, '$1#$2');
 
 /** A quote has to be in the frozen text. One that is not needs an address where a person can read it. */
 export function checkAdjudication(raw, cases) {

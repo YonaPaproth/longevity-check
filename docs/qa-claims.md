@@ -6,6 +6,7 @@ approves. Results about real statements are private and are not part of this rep
 `pnpm qa:claims` supports one round of review: freeze the evidence, collect blind answers from
 people and models, check what matters against the publications, and hand a person short packets.
 The models themselves run through [`pnpm qa:benchmark`](qa-benchmark.md).
+[`pnpm qa:round`](qa-round.md) connects these steps in one command that can be resumed.
 
 ## Rules
 
