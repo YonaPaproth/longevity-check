@@ -78,7 +78,7 @@ const specSchema = z.strictObject({
 });
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-const plain = (xml) => xml.replace(/<[^>]+>/g, ' ')
+export const plain = (xml) => xml.replace(/<[^>]+>/g, ' ')
   .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
   .replace(/&(amp|lt|gt|quot|apos|nbsp);/g, (_, n) => ENTITIES[n]).replace(/\s+/g, ' ').trim();
 
@@ -207,6 +207,16 @@ export const isApproved = (ref, approvals) => {
 const load = (dir, schema) => fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => schema.parse(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))));
 export const readCases = (dir) => frozen(dir, load(path.join(dir, 'cases'), candidateCase), 'case_sha256', caseHash);
 export const readReferences = (dir) => frozen(dir, load(path.join(dir, 'references'), reference), 'reference_sha256', referenceHash);
+/** Eligible development cases, chosen from the manifest before any case text is opened. Other files are not read. */
+export function readDevelopment(dir) {
+  const chosen = readManifest(dir).cases.filter((c) => c.split === 'development' && !c.quarantined);
+  const one = (kindDir, schema, hashOf, field) => chosen.map((c) => {
+    const x = schema.parse(JSON.parse(fs.readFileSync(path.join(dir, kindDir, `${c.id}.json`), 'utf8')));
+    if (x.id !== c.id || hashOf(x) !== c[field]) throw new Refused('manifest', `${dir} does not match its manifest`);
+    return x;
+  });
+  return { cases: one('cases', candidateCase, caseHash, 'case_sha256'), references: one('references', reference, referenceHash, 'reference_sha256') };
+}
 export const caseSetHash = (cases) => sha256(cases.map((c) => sha256(JSON.stringify(c))).sort().join('\n'));
 
 /** The public synthetic rows from phase one. They test the pipeline and say nothing about a model. */

@@ -30,6 +30,7 @@
     "validate:claim-reviews": "tsx scripts/validate-claim-reviews.mjs",
     "fulltext:links": "node scripts/fulltext-links.mjs",
     "qa:benchmark": "node scripts/qa/benchmark/cli.mjs",
+    "qa:claims": "node scripts/qa/claims.mjs",
     "quality": "tsx scripts/quality/cli.mjs",
     "quality:audit": "node scripts/quality/audit.mjs"
   },

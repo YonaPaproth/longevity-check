@@ -9,6 +9,7 @@ import { buildCases, isApproved, passages, readApprovals, readCases, referenceHa
 import { main, privateDir } from '../scripts/qa/benchmark/cli.mjs';
 import { loadConfig } from '../scripts/qa/benchmark/config.mjs';
 import { openLibrary } from '../scripts/qa/benchmark/library.mjs';
+import { pubmedLibrary } from '../scripts/qa/benchmark/literature.mjs';
 import { numbersIn, quoteShows, sameNumber } from '../scripts/qa/benchmark/numbers.mjs';
 import { buildMessages } from '../scripts/qa/benchmark/prompt.mjs';
 import { alwaysPass, gatewayBody, resolveModels, vercelGateway } from '../scripts/qa/benchmark/providers.mjs';
@@ -402,4 +403,59 @@ test('private material may only go where Git ignores it', (t) => {
 
 test('the plan reserves at least what it expects', () => {
   for (const track of ['fixed', 'retrieval']) for (const p of [plan(loadConfig(), build().map((b) => b.item), track)]) assert.ok(p.rows.every((r) => r.worst_usd >= r.expected_usd && r.too_large.length === 0));
+});
+
+const RECORD = (pmid, title, abstract) => `<PubmedArticle><MedlineCitation><PMID>${pmid}</PMID><Article><Journal><JournalIssue><PubDate><Year>2020</Year></PubDate></JournalIssue><Title>Journal</Title></Journal><ArticleTitle>${title}</ArticleTitle><Abstract><AbstractText Label="RESULTS">${abstract}</AbstractText></Abstract><AuthorList><Author><LastName>Meyer</LastName></Author></AuthorList><PublicationTypeList><PublicationType>Trial</PublicationType></PublicationTypeList></Article><CommentsCorrectionsList><CommentsCorrections><PMID>999</PMID></CommentsCorrections></CommentsCorrectionsList></MedlineCitation></PubmedArticle>`;
+/** Stand-in for PubMed, Europe PMC and PMC. */
+const literature = (calls) => async (url) => {
+  calls.push(url);
+  if (url.includes('esearch')) return new Response(JSON.stringify({ esearchresult: { idlist: url.includes('nothing') ? [] : ['7'] } }));
+  if (url.includes('europepmc')) return new Response(JSON.stringify({ resultList: { result: [{ isOpenAccess: 'N', pmcid: 'PMC7' }] } }));
+  if (url.includes('db=pmc')) throw new Error('full text without an open licence was requested');
+  return new Response(`<PubmedArticleSet>${RECORD(7, 'Trial of substance A', 'The primary endpoint did not differ from placebo.')}</PubmedArticleSet>`);
+};
+
+test('PubMed as a library: replies are stored, licences respected, and only opened text counts', async (t) => {
+  const calls = [], dir = tmp(t), limits = { max_chars: 5000, max_hits: 3 };
+  const library = pubmedLibrary({ dir, fetchImpl: literature(calls), pause: 0 })([], null, limits);
+  const [hit] = await library.search('substance A');
+  assert.equal(hit.source, 'pmid:7');
+  assert.match(hit.snippet, /Meyer\. Journal\. 2020/);
+  assert.equal(library.seen().length, 0, 'a search result is not evidence');
+  const opened = await library.open('pmid:7');
+  assert.equal(opened.access, 'abstract');
+  assert.match(opened.passages[1].text, /^RESULTS: The primary endpoint/);
+  assert.equal(library.seen()[0].passages.length, 2);
+  assert.match((await library.search('nothing')).hint, /No hits/);
+  assert.deepEqual(await library.open('page:citation'), { error: 'not in the library' });
+  const before = calls.length;
+  await pubmedLibrary({ dir, fetchImpl: never, pause: 0 })([], null, limits).search('substance A');
+  assert.equal(calls.length, before, 'the second model gets the stored reply');
+});
+
+test('a model can search PubMed in the retrieval track, and the run records which library it used', async (t) => {
+  const turns = [
+    { action: 'search', query: 'substance A', source: null, from: null, review: null },
+    { action: 'open', query: null, source: 'pmid:7', from: null, review: null },
+    { action: 'answer', query: null, source: null, from: null, review: { ...good['pmid:1'], evidence: [], extraction: [{ ...good['pmid:3'].extraction[0] }], findings: [{ ...good['pmid:1'].findings[0], source: 'pmid:7', source_quote: 'The primary endpoint did not differ from placebo' }] } },
+  ];
+  const provider = { ...alwaysPass(), complete: async ({ model, messages }) => ({ text: JSON.stringify(turns[messages.filter((m) => m.role === 'assistant').length]), finish: 'stop', usage: { input: 1, output: 1, reasoning: 0 }, usd: 0, passUsd: 0, attempts: 1, servedBy: 'token-pass', zeroRetention: true, model, generation: null }) };
+  const dir = tmp(t), config = live(), store = tmp(t);
+  const cases = build().map((b) => b.item).slice(0, 1);
+  const open = pubmedLibrary({ dir, fetchImpl: literature([]), pause: 0 });
+  await assert.rejects(run({ config, cases, split: 'heldout', provider, store, mode: 'simulate', literature: open }), code('track'));
+  const { id } = await run({ config, cases, split: 'heldout', track: 'retrieval', provider, store, mode: 'simulate', literature: open });
+  const [{ manifest, results }] = readRuns(path.join(store, 'simulate'), [id]);
+  assert.equal(manifest.library, 'pubmed');
+  assert.equal(results[0].status, 'valid', JSON.stringify(results[0].errors));
+  assert.ok(results[0].references.every((r) => r.verdict === 'ok'));
+});
+
+test('another configuration file changes the models but not the safeguards', async (t) => {
+  const file = path.join(tmp(t), 'config.json'), out = [];
+  fs.writeFileSync(file, JSON.stringify({ ...raw, models: raw.models.slice(0, 1) }));
+  await main(['plan', '--config', file], { print: (s) => out.push(JSON.parse(s)), fetchImpl: never });
+  assert.deepEqual([...new Set(out[0].rows.map((r) => r.model))], [raw.models[0].id]);
+  fs.writeFileSync(file, JSON.stringify({ ...raw, provider: { ...raw.provider, only: ['openai'] } }));
+  await assert.rejects(main(['plan', '--config', file], { print: () => {}, fetchImpl: never }));
 });
