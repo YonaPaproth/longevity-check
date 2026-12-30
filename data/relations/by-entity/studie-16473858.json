@@ -2,9 +2,9 @@
   "entity": "studie-16473858",
   "relations": [
     {
-      "relation": "untersucht",
-      "target": "oxidativer-stress",
-      "direction": "outgoing",
+      "relation": "basiert_auf_studie",
+      "target": "melatonin",
+      "direction": "incoming",
       "confidence": 0.9,
       "source": "pmid:16473858",
       "evidence_level": "expert_review"

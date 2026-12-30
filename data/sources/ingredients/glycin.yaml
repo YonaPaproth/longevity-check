@@ -28,23 +28,30 @@ key_studies:
     targets: [energie, kognition, schlaf]
     finding:
       de: >-
-        RCT (n=11): 3 g Glycin vor dem Schlafen war mit Veränderungen verbundene Schlafqualität, Tagesmüdigkeit und kognitive Funktion am nächsten Morgen.
+        Randomisierte Crossover-Studie (10 gesunde Männer, 7 ausgewertet; drei Nächte mit verkürztem Schlaf): Mit 3 g Glycin vor dem Schlafen war die Tagesmüdigkeit nur am ersten Tag geringer als mit Placebo. Die Reaktionszeit im Vigilanztest war an Tag 1 und 3 kürzer; die übrigen Leistungstests zeigten keinen signifikanten Unterschied. Die Schlafqualität wurde nicht als Ergebnis gemessen.
       en: >-
-        RCT (n=11): 3 g glycine before sleep was associated with improvements in sleep quality, daytime fatigue, and next-morning cognitive function (polysomnography-confirmed).
-  - ref: pmid-28759885
-    targets: [schlaf, verdauung]
+        Randomised crossover trial (10 healthy men, 7 analysed; three nights of restricted sleep): with 3 g glycine before sleep, daytime fatigue was lower than with placebo on the first day only. Reaction time in the psychomotor vigilance test was shorter on days 1 and 3; the other performance tests showed no significant difference. Sleep quality was not measured as an outcome.
+  - ref: pmid-35975308
+    targets: [energie, oxidativer-stress, entzuendung]
     finding:
       de: >-
-        Review: Glycin wird für Glutathion, Kollagen, Hämoglobin, Kreatin und Porphyrine benötigt – täglicher Bedarf übersteigt körpereigene Synthese ab mittlerem Alter.
+        RCT (24 ältere Erwachsene, je 12 mit GlyNAC oder Placebo, 16 Wochen): Mit GlyNAC, nicht mit Placebo, besserten sich unter anderem Glutathionmangel, oxidativer Stress, Mitochondrienfunktion, Insulinresistenz und körperliche Funktion. Geprüft wurde die Kombination aus Glycin und NAC, nicht Glycin allein.
       en: >-
-        Review: Glycine is required for glutathione, collagen, hemoglobin, creatine, and porphyrins—daily physiological requirements exceed endogenous synthesis capacity from midlife onward.
+        RCT (24 older adults, 12 each on GlyNAC or placebo, 16 weeks): with GlyNAC, but not with placebo, glutathione deficiency, oxidative stress, mitochondrial function, insulin resistance and physical function improved, among others. The trial tested the combination of glycine and NAC, not glycine alone.
+  - ref: pmid-23615880
+    targets: [verdauung]
+    finding:
+      de: >-
+        Review: Der Körper nutzt Glycin unter anderem für Glutathion, Häm, Kreatin und Gallensäuren. Weil die Eigensynthese nach Ansicht der Autoren nicht ausreicht, stufen sie Glycin als bedingt essenziell ein.
+      en: >-
+        Review: the body uses glycine for glutathione, haem, creatine and bile acids, among others. Because the authors consider its own synthesis insufficient, they classify glycine as conditionally essential.
 
 locales:
   de:
     summary: >-
       Glycin ist die kleinste Aminosäure und wird für Glutathion, Kollagen und Kreatin benötigt. Als GlyNAC-Kombination wird es auch im Zusammenhang mit Alterung-Hallmarks untersucht.
     evidenceSummary: >-
-      Vergleichsweise gut untersuchte Wirkung auf Schlafqualität (RCT). Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, oxidativem Stress und Mitochondrienfunktion bei älteren Menschen.
+      Zum Schlaf gibt es kleine Studien; die hier verlinkte wertete 7 Personen aus und maß Müdigkeit und Leistung am Tag, nicht die Schlafqualität. Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, oxidativem Stress und Mitochondrienfunktion bei älteren Menschen.
     body: |
       ## Was ist Glycin?
       
@@ -71,9 +78,9 @@ locales:
       ## Schlaf-Effekt: einer der besten belegten Supplementeffekte
       
       3 g Glycin 30 Minuten vor dem Schlafen:
-      - Verkürzte Einschlafzeit und war mit Veränderungen verbundene Schlafstruktur (PSG-bestätigt)
-      - Reduzierte Tagesmüdigkeit am Folgetag (gemessen mit Fatigue-Scores)
-      - Mechanismus: Glycin war mit niedrigeren Werten verbunden die Körperkerntemperatur (vasodilatorisch) – ein bekannter Schlafauslöser
+      - Kürzere Zeit bis zum Einschlafen und bis zum Tiefschlaf in der Polysomnographie, ohne Änderung der Schlafarchitektur, bei Menschen mit unbefriedigendem Schlaf ([Yamadera 2007](https://doi.org/10.1111/j.1479-8425.2007.00262.x))
+      - Weniger Tagesmüdigkeit nach verkürztem Schlaf, aber nur am ersten von drei Tagen (Bannai 2012, 7 Ausgewertete)
+      - Möglicher Mechanismus: erweiterte Blutgefäße und dadurch eine niedrigere Körperkerntemperatur, wie sie beim Einschlafen üblich ist
       
       ## Ist Glycin sicher?
       
@@ -87,7 +94,7 @@ locales:
     summary: >-
       Glycine is the smallest amino acid, required for glutathione, collagen, and creatine. In GlyNAC form, it shows promise for aging markers in older adults.
     evidenceSummary: >-
-      Well-documented effect on sleep quality (RCT). As GlyNAC combined with NAC, smaller RCTs show significant improvements in glutathione status, oxidative stress, and mitochondrial function in older adults.
+      There are small sleep studies; the one linked here analysed 7 people and measured daytime fatigue and performance, not sleep quality. As GlyNAC combined with NAC, smaller RCTs show significant improvements in glutathione status, oxidative stress, and mitochondrial function in older adults.
     body: |
       ## What Is Glycine?
 
@@ -125,9 +132,9 @@ locales:
       - Walking speed increased by approximately 0.1 m/s (clinically meaningful in older adults; 0.05–0.1 m/s change predicts mortality)
       - Grip strength improved modestly but significantly
 
-      The 2022 follow-up trial (n=43, 24 weeks) replicated and extended these findings, showing improvements in 8 of 9 measured hallmarks of aging.
+      A placebo-controlled trial in 24 older adults (12 per group, 16 weeks; PMID: 35975308) also reported improvements in glutathione deficiency, oxidative stress, mitochondrial function, insulin resistance and physical function with GlyNAC, but not with placebo.
 
-      **Critical Limitations**: Small sample sizes (n=24–43), single-center trials from a single research group, 24-week duration only. No long-term follow-up beyond 6 months. Independent replication trials are underway but not yet published. The magnitude of biological benefit requires confirmation before broad clinical recommendation; however, the consistency of biomarker changes is encouraging.
+      **Critical Limitations**: Small sample sizes (24 older adults in the placebo-controlled trial), single-center trials from a single research group, no more than 24 weeks. No long-term follow-up beyond 6 months. Independent replication trials are underway but not yet published. The magnitude of biological benefit requires confirmation before broad clinical recommendation; however, the consistency of biomarker changes is encouraging.
 
       ## Sleep: One of the Best-Documented Supplement Effects
 
@@ -136,11 +143,9 @@ locales:
       **Dosing Protocol**: 3 g glycine, dissolved in water or a light beverage, consumed 30 minutes before bedtime
 
       **Observed Effects**:
-      - Shortened sleep latency (time to fall asleep) by approximately 10–15 minutes
-      - Polysomnography confirmed improved sleep architecture: increased slow-wave sleep (deep sleep), higher sleep efficiency, fewer arousals
-      - Reduced next-day fatigue and daytime somnolence (measured with validated fatigue scales like the Fatigue Assessment Scale)
+      - Shorter time to sleep onset and to slow-wave sleep on polysomnography, without changes in sleep architecture, in people with unsatisfactory sleep ([Yamadera 2007](https://doi.org/10.1111/j.1479-8425.2007.00262.x))
+      - Less daytime fatigue after restricted sleep, but only on the first of three days (Bannai 2012, 7 people analysed)
       - No rebound insomnia or tolerance development upon discontinuation
-      - Effect develops over 3–5 nights; cumulative over 1–2 weeks
 
       **Proposed Mechanism**: Glycine causes **peripheral vasodilation**—widening of blood vessels in skin and extremities—thereby lowering core body temperature. Core body temperature drop is a fundamental circadian sleep trigger; thermoreceptors in the preoptic anterior hypothalamus (the body's thermostat) detect this change and promote sleep onset. Additionally, glycine binds to spinal and brainstem glycine receptors (part of inhibitory neurotransmission), suppressing arousal-promoting neural pathways.
 
@@ -160,7 +165,7 @@ locales:
 
       Glycine is inexpensive (typically €0.08–0.15 per gram), demonstrably safe, and supported by solid evidence for sleep optimization and as a component of age-targeted strategies.
 
-      **For sleep optimization**: 3 g glycine, 30 minutes before bed, on an empty stomach or after a light meal. Allow 3–5 nights for full effect to manifest.
+      **For sleep optimization**: 3 g glycine, 30 minutes before bed, on an empty stomach or after a light meal.
 
       **For GlyNAC-based aging support**: 1.33 g glycine combined with 1 g NAC daily, divided into morning and evening doses. This ratio reflects the stoichiometry of glutathione synthesis. Expect 8–12 weeks before biomarker changes become apparent. Plasma glutathione can be measured in specialized reference labs (HPLC-based assays) if you wish to track response; most general practitioners are unfamiliar with this measurement.
 
@@ -245,7 +250,17 @@ relations:
     target: studie-22529837
     direction: outgoing
     confidence: 0.9
-    source: "pmid:23171544"
+    source: "pmid:22529837"
+  - relation: basiert_auf_studie
+    target: studie-35975308
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:35975308"
+  - relation: basiert_auf_studie
+    target: studie-23615880
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23615880"
   - relation: basiert_auf_studie
     target: studie-33587619
     direction: outgoing

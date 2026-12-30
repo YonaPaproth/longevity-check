@@ -84,6 +84,30 @@
       "target": "rhodiola",
       "direction": "incoming",
       "confidence": 0.7
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-15649737",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:15649737",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-16473858",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:16473858",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-22529837",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:22529837",
+      "evidence_level": "expert_review"
     }
   ]
 }
