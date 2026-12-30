@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 0
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -34,13 +34,13 @@ key_studies:
         Meta-Analyse (63 RCTs, n=11.811): Probiotika reduzierten Antibiotika-assoziierte Diarrhö um 42% (RR 0,58). Stärkste Evidenz für Lactobacillus rhamnosus GG und Saccharomyces boulardii CNCM I-745.
       en: >-
         Meta-analysis (63 RCTs, n=11,811): Probiotics reduced antibiotic-associated diarrhea by 42% (RR 0.58). Strongest evidence for Lactobacillus rhamnosus GG and Saccharomyces boulardii CNCM I-745.
-  - ref: pmid-25780308
+  - ref: pmid-25070051
     targets: [schmerz, verdauung]
     finding:
       de: >-
-        Meta-Analyse (43 RCTs): Probiotika reduzierten IBS-Symptome und Bauchschmerzen signifikant vs. Placebo. NNT ca. 7. Effekte stammabhängig; kein einzelner überlegener Stamm identifiziert.
+        Meta-Analyse (43 RCTs zu Pro-, Prä- und Synbiotika bei Reizdarm und chronischer Verstopfung): Unter Probiotika blieben Reizdarm-Beschwerden seltener bestehen als unter Placebo (RR 0,79; 95%-KI 0,70–0,89). Welche Arten und Stämme am besten wirken, ist unklar.
       en: >-
-        Meta-analysis (43 RCTs): Probiotics significantly reduced IBS symptoms and abdominal pain vs. placebo. NNT approximately 7. Effects strain-dependent; no single superior strain identified.
+        Meta-analysis (43 RCTs of probiotics, prebiotics and synbiotics in irritable bowel syndrome and chronic constipation): IBS symptoms persisted less often with probiotics than with placebo (RR 0.79; 95% CI 0.70–0.89). Which species and strains work best is unclear.
   - ref: pmid-28611480
     targets: [schlaf]
     finding:
@@ -61,7 +61,7 @@ locales:
     summary: >-
       Probiotika sind lebende Mikroorganismen mit stammspezifischen Eigenschaften im Darm-Kontext. Das Hauptproblem ist die Produktqualität: Viele Angebote sind nur begrenzt dokumentiert.
     evidenceSummary: >-
-      Stammspezifische Wirkung für definierte Indikationen gut belegt: Antibiotika-Diarrhö (RR 0,58), IBS-Symptome (NNT ~7). EFSA lehnte alle generischen Probiotika-Claims ab — nicht mangels Wirkung, sondern wegen fehlender Stamm-Indikations-Spezifität. Produktqualität variiert stark.
+      Stammspezifische Wirkung für definierte Indikationen vergleichsweise gut untersucht: Antibiotika-Diarrhö (RR 0,58), IBS-Symptome (RR 0,79). EFSA lehnte alle generischen Probiotika-Claims ab — nicht mangels Wirkung, sondern wegen fehlender Stamm-Indikations-Spezifität. Produktqualität variiert stark.
     body: |
       ## Was sind Probiotika?
 
@@ -85,7 +85,7 @@ locales:
 
       **Antibiotika-assoziierte Diarrhö (AAD):** Das stärkste Evidenzgebiet. Die Meta-Analyse von Hempel et al. (63 RCTs, n=11.811) zeigt RR 0,58 — also 42% Risikoreduktion. NNT: etwa 13. Stärkste Evidenz: *L. rhamnosus GG* und *S. boulardii CNCM I-745*. Diese Stämme sind auch für *Clostridioides difficile*-assoziierte Diarrhö untersucht, mit moderater Evidenz.
 
-      **Reizdarmsyndrom (IBS):** Meta-Analyse Ford et al. (43 RCTs): signifikante Verbesserung von globalen IBS-Symptomen und Bauchschmerzen, NNT ~7. Kein einzelner Stamm klar überlegen; Multispecies-Präparate gut untersucht. Effekte sind moderat, aber reproduzierbar.
+      **Reizdarmsyndrom (IBS):** Meta-Analyse Ford et al. 2014 (43 RCTs zu Pro-, Prä- und Synbiotika bei Reizdarm und Verstopfung): Unter Probiotika blieben IBS-Symptome seltener bestehen als unter Placebo (RR 0,79; 95%-KI 0,70–0,89), auch Bauchschmerzen und Blähungen besserten sich. Welche Arten und Stämme am besten wirken, ist unklar.
 
       **Reisediarrhö:** *S. boulardii* und *L. rhamnosus GG* zeigen präventive Effekte in RCTs. Effektgröße variiert nach Reiseland und Exposition.
 
@@ -147,7 +147,7 @@ locales:
     summary: >-
       Probiotics are live microorganisms with strain-specific effects. Strong evidence for antibiotic diarrhea and IBS; product quality varies dramatically.
     evidenceSummary: >-
-      Strain-specific effects well-documented: antibiotic-associated diarrhea (RR 0.58, 63 RCTs), IBS symptoms (NNT ~7, 43 RCTs). EFSA rejected all generic probiotic claims—not for lack of efficacy, but because effects are strain-specific. Product quality varies widely.
+      Strain-specific effects well-documented: antibiotic-associated diarrhea (RR 0.58, 63 RCTs), persisting IBS symptoms (RR 0.79). EFSA rejected all generic probiotic claims—not for lack of efficacy, but because effects are strain-specific. Product quality varies widely.
     body: |
       ## What Are Probiotics?
 
@@ -171,7 +171,7 @@ locales:
 
       **Antibiotic-associated diarrhea (AAD):** The strongest evidence area. The Hempel et al. meta-analysis (63 RCTs, n=11,811) shows RR 0.58—a 42% risk reduction. NNT: approximately 13. Strongest evidence: *L. rhamnosus GG* and *S. boulardii CNCM I-745*. These strains are also studied for *Clostridioides difficile*-associated diarrhea, with moderate evidence.
 
-      **Irritable bowel syndrome (IBS):** Ford et al. meta-analysis (43 RCTs): significant improvement in global IBS symptoms and abdominal pain, NNT ~7. No single strain clearly superior; multi-species preparations are well-studied. Effects are moderate but reproducible.
+      **Irritable bowel syndrome (IBS):** Ford et al. 2014 meta-analysis (43 RCTs of probiotics, prebiotics and synbiotics in IBS and constipation): IBS symptoms persisted less often with probiotics than with placebo (RR 0.79; 95% CI 0.70–0.89), and abdominal pain and bloating improved. Which species and strains work best is unclear.
 
       **Traveler's diarrhea:** *S. boulardii* and *L. rhamnosus GG* show preventive effects in RCTs. Effect size varies by destination and exposure.
 
@@ -296,10 +296,10 @@ relations:
     confidence: 0.9
     source: "pmid:22570464"
   - relation: basiert_auf_studie
-    target: studie-25780308
+    target: studie-25070051
     direction: outgoing
     confidence: 0.9
-    source: "pmid:25780308"
+    source: "pmid:25070051"
   - relation: basiert_auf_studie
     target: studie-28611480
     direction: outgoing

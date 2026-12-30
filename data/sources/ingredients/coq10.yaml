@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 200
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-19"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -27,13 +27,13 @@ efsa_notes:
     EFSA rejected a health claim application for CoQ10 (contribution to normal heart function) in 2010, citing insufficient evidence. CoQ10 products may not make health claims in the EU.
 
 key_studies:
-  - ref: pmid-40563319
+  - ref: pmid-22626835
     targets: [herz-kreislauf, schmerz, verdauung]
     finding:
       de: >-
-        RCT (n=443, ältere Schweden): Kombination Selen + CoQ10 über 4 Jahre reduzierte kardiovaskuläre Mortalität um 54% (HR 0,46; 95%-CI 0,28–0,77). Beachtlich, aber noch nicht unabhängig repliziert.
+        RCT (n=443, ältere Menschen in Schweden, 5,2 Jahre): Unter Selen plus CoQ10 starben 5,9 % an Herz-Kreislauf-Erkrankungen, unter Placebo 12,6 % (p = 0,015). Geprüft wurde nur die Kombination, nicht CoQ10 allein.
       en: >-
-        RCT (n=443, older Swedish adults): Selenium + CoQ10 combination over 4 years reduced cardiovascular mortality by 54% (HR 0.46; 95% CI 0.28–0.77). Impressive, but not yet independently replicated.
+        RCT (n=443, older people in Sweden, 5.2 years): 5.9% died of cardiovascular disease with selenium plus CoQ10 and 12.6% with placebo (p = 0.015). Only the combination was tested, not CoQ10 alone.
   - ref: pmid-25282031
     targets: [herz-kreislauf, schmerz]
     finding:
@@ -93,7 +93,7 @@ locales:
 
       ### Ältere Menschen
 
-      **KiSel-10 (Alehagen 2013, n=443)**: Kombination aus Selen + CoQ10 über 4 Jahre reduzierte kardiovaskuläre Mortalität bei älteren Schweden um **54% (HR 0,46)**. Das ist ein beeindruckendes Ergebnis – aber die Studie war relativ klein und kombinierte zwei Substanzen; unabhängige Replikation steht aus.
+      **KiSel-10 (Alehagen 2013, n=443)**: In 5,2 Jahren starben unter Selen + CoQ10 **5,9 %** der älteren Teilnehmenden an Herz-Kreislauf-Erkrankungen, unter Placebo **12,6 %** (p = 0,015). Das ist ein beeindruckendes Ergebnis – aber die Studie war relativ klein und kombinierte zwei Substanzen; unabhängige Replikation steht aus.
 
       ## Blutdruck
 
@@ -118,7 +118,7 @@ locales:
 
       2. **Keine etablierte Wirkung bei gesunden Menschen.** Studien bei jungen, gesunden Probanden ohne Herzerkrankung oder Statin-Einsatz existieren praktisch nicht.
 
-      3. **KiSel-10 kombiniert zwei Substanzen.** Es ist unklar, wie viel des 54%-Mortalitätseffekts auf CoQ10 vs. Selen entfällt.
+      3. **KiSel-10 kombiniert zwei Substanzen.** Es ist unklar, wie viel des Mortalitätseffekts auf CoQ10 vs. Selen entfällt.
 
       4. **Ubiquinol vs. Ubiquinon: Direkter Vergleich fehlt.** Für klinische Endpunkte gibt es keine RCTs, die die beiden Formen direkt vergleichen.
 
@@ -145,7 +145,7 @@ locales:
     summary: >-
       CoQ10 reduces mortality in heart failure (Q-SYMBIO); relieves statin-induced muscle pain. In healthy individuals without heart disease, benefits are unproven.
     evidenceSummary: >-
-      Q-SYMBIO (n=420) shows mortality reduction in heart failure; KiSel-10 (n=443) shows 54% cardiovascular mortality reduction in older adults (combined with selenium). Small RCTs support benefit in statin-induced myopathy. No established role in healthy individuals. EFSA rejected health claim in 2010.
+      Q-SYMBIO (n=420) shows mortality reduction in heart failure; KiSel-10 (n=443) shows lower cardiovascular mortality in older adults (5.9% vs. 12.6%, combined with selenium). Small RCTs support benefit in statin-induced myopathy. No established role in healthy individuals. EFSA rejected health claim in 2010.
     body: |
       ## What Is CoQ10?
 
@@ -170,7 +170,7 @@ locales:
 
       ### Older Adults
 
-      **KiSel-10 (Alehagen 2013, n=443):** A combination of selenium + CoQ10 over 4 years reduced cardiovascular mortality in older Swedish adults by **54% (HR 0.46)**. Impressive—but the study was relatively small and combined two substances; independent replication is needed.
+      **KiSel-10 (Alehagen 2013, n=443):** Over 5.2 years, **5.9%** of older Swedish adults died of cardiovascular disease with selenium + CoQ10, compared with **12.6%** with placebo (p = 0.015). Impressive—but the study was relatively small and combined two substances; independent replication is needed.
 
       ## Blood Pressure
 
@@ -195,7 +195,7 @@ locales:
 
       2. **No established benefit in healthy people.** Studies in young, healthy individuals without heart disease or statin use are virtually absent.
 
-      3. **KiSel-10 combines two substances.** It is unclear how much of the 54% mortality reduction is attributable to CoQ10 vs. selenium.
+      3. **KiSel-10 combines two substances.** It is unclear how much of the mortality reduction is attributable to CoQ10 vs. selenium.
 
       4. **Ubiquinol vs. ubiquinone: head-to-head comparison missing.** No RCTs directly compare the two forms for clinical endpoints.
 
@@ -299,10 +299,10 @@ relations:
     direction: outgoing
     confidence: 0.6
   - relation: basiert_auf_studie
-    target: studie-40563319
+    target: studie-22626835
     direction: outgoing
     confidence: 0.9
-    source: "pmid:23097267"
+    source: "pmid:22626835"
   - relation: basiert_auf_studie
     target: studie-25282031
     direction: outgoing

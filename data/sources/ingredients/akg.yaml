@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1000
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -33,13 +33,13 @@ key_studies:
         Tierstudie: AKG war mit Veränderungen verbundene einige Altersmarker bei Mäusen. Spannend, aber kein Humanbeweis.
       en: >-
         Animal study: AKG was associated with improvements in several aging markers in mice. Mechanistically interesting, but no human evidence.
-  - ref: pmid-38088214
+  - ref: pmid-34952764
     targets: [alterung, energie]
     finding:
       de: >-
-        Review: AKG ist metabolisch wichtig, doch daraus folgt nicht automatisch ein Nutzen als Supplement.
+        Übersichtsarbeit (2022): Hinweise auf eine längere gesunde Lebensspanne stammen aus Würmern und Mäusen. Neuere Studien, die einen Nutzen gegen Alterung beim Menschen zeigen, fehlten.
       en: >-
-        Review: AKG is metabolically central, but metabolic importance does not automatically translate to supplemental benefit in healthy humans.
+        Review (2022): signs of a longer healthy lifespan come from worms and mice. There were no recent studies showing a benefit against ageing in people.
 
 locales:
   de:
@@ -156,7 +156,7 @@ relations:
     confidence: 0.9
     source: "pmid:32877690"
   - relation: basiert_auf_studie
-    target: studie-38088214
+    target: studie-34952764
     direction: outgoing
     confidence: 0.9
-    source: "pmid:38088214"
+    source: "pmid:34952764"

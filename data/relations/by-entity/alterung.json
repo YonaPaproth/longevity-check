@@ -210,6 +210,14 @@
       "target": "jod",
       "direction": "incoming",
       "confidence": 0.7
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-34952764",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:34952764",
+      "evidence_level": "expert_review"
     }
   ]
 }
