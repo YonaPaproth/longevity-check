@@ -1,0 +1,29 @@
+{
+  "entity": "studie-21428901",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "kaempferol",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:21428901",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "entzuendung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:21428901",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "oxidativer-stress",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:21428901",
+      "evidence_level": "expert_review"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entity": "studie-22626835",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "coq10",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:22626835",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "herz-kreislauf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:22626835",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "schmerz",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:22626835",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "verdauung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:22626835",
+      "evidence_level": "human_rct"
+    }
+  ]
+}
