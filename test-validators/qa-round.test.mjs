@@ -265,6 +265,15 @@ test('two findings are the same error only if two of three signs agree; severity
   assert.deepEqual(agreement([row]), [{ a: 'm1', b: 'm2', statements: 1, same_outcome: 1, both: 1, only_a: 1, only_b: 0, same_severity: 0 }]);
 });
 
+test('a German and an English quote with the same numbers are one error, even if the source is quoted elsewhere', () => {
+  const two = { ...item, statement: { de: 'Substanz A: Dauer –22,5 min vs. Placebo, n=40.', en: 'Substance A: duration –22.5 min vs. placebo, n=40.' } };
+  const de = defect({ statement_quote: 'Dauer –22,5 min vs. Placebo' }), at = (o) => defect({ passage: 'P2', source_quote: 'Forty healthy adults received', ...o });
+  assert.ok(sameError(two, de, at({ statement_quote: 'duration –22.5 min' })));
+  assert.ok(!sameError(two, de, at({ statement_quote: 'n=40' })), 'another number is another error');
+  assert.ok(!sameError(two, de, at({ statement_quote: 'duration –22.5 min', category: 'limitations' })), 'one sign is not enough');
+  assert.ok(!sameError(two, defect({ statement_quote: 'Substanz A' }), at({ statement_quote: 'Substance A' })), 'no number, no match');
+});
+
 test('what was not measured is null and never zero', () => {
   const m = metrics({ rows: [], calls: [{ model: 'm', status: 'valid', seconds: null, usage: null, usd: null, pass_usd: null }], files: [{ reviewer: { provider: 'p', model: 'm' }, kind: 'review', answers: [], minutes: null, usage: null }], evidence: ['abstract', 'metadata-only'], decisions: [{ minutes: null }], paid: null });
   assert.equal(m.evidence.retrieved, 0.5);
