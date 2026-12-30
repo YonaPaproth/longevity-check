@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "id": "2026-12-28-reviews-changes",
+ "taken_at": "2026-12-28",
+ "commit": "fbb04d44d9a846fc96f6b3e09486498725c723f5",
+ "taxonomy": "1.0.0",
+ "lane": "retrospective-review",
+ "selection": "purposive",
+ "source": "pnpm quality reviews, independent reviews of four correcting changes, 2026-12-27",
+ "limits": [
+  "Reviewed before the change was merged. The text had already been corrected once by its author.",
+  "The dossiers were picked because of suspected problems, so the shares are higher than for a random page.",
+  "One AI reviewer whose own error rate is unknown.",
+  "Claims were chosen by the packet or the reviewer, not by a fixed rule, so they are not opportunities and there is no DPMO."
+ ],
+ "metrics": [
+  {
+   "name": "first_pass",
+   "opportunity": null,
+   "hit": 0,
+   "of": 4,
+   "meaning": "successes"
+  },
+  {
+   "name": "claims_with_finding",
+   "opportunity": null,
+   "hit": 21,
+   "of": 74,
+   "meaning": "defects",
+   "groups": 4,
+   "note": "28 findings: 0 critical, 18 major, 10 minor"
+  },
+  {
+   "name": "resolved_at_second_review",
+   "opportunity": null,
+   "hit": 19,
+   "of": 20,
+   "meaning": "successes",
+   "note": "Three of the four dossiers had a second review. It reported 1 further error."
+  }
+ ]
+}

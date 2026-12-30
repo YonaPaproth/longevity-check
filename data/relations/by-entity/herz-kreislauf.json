@@ -194,6 +194,14 @@
       "target": "jod",
       "direction": "incoming",
       "confidence": 0.7
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-36091752",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:36091752",
+      "evidence_level": "systematic_review"
     }
   ]
 }
