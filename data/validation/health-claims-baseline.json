@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1426,
-    "high": 589,
-    "medium": 837
+    "total": 1395,
+    "high": 585,
+    "medium": 810
   },
   "entries": [
     {

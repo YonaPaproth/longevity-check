@@ -12,11 +12,19 @@ const touches = (texts, a, b) => texts.map(normalise).some((t) => {
   const [x, y] = [a, b].map((q) => { const v = normalise(q); return v.length < 4 ? -1 : t.indexOf(v); });
   return x >= 0 && y >= 0 && x < y + normalise(b).length && y < x + normalise(a).length;
 });
+const numbers = (quote) => [...new Set(normalise(quote).match(/\d+(?:[.,]\d+)*/g) ?? [])].map((n) => n.replace(',', '.')).sort().join(' ');
+/** One reviewer may quote the German text and the other the English one: then the same numbers mark the same words. */
+const translated = ({ de, en }, a, b) => {
+  const only = (quote) => { const [x, y] = [de, en].map((t) => touches([t], quote, quote)); return x === y ? null : x ? 'de' : 'en'; };
+  const [x, y] = [only(a), only(b)];
+  return Boolean(x && y && x !== y && numbers(a) && numbers(a) === numbers(b));
+};
 /** Two of three have to agree: the same words of the statement, the same words of the source, the same kind of error. */
 export function sameError(item, a, b) {
   const passage = item.sources.find((s) => s.id === a.source)?.passages.find((p) => p.id === a.passage)?.text ?? '';
   const source = a.source === b.source && a.passage === b.passage && touches([passage], a.source_quote, b.source_quote);
-  return [touches([item.statement.de, item.statement.en], a.statement_quote, b.statement_quote), source, a.category === b.category].filter(Boolean).length >= 2;
+  const words = touches([item.statement.de, item.statement.en], a.statement_quote, b.statement_quote) || translated(item.statement, a.statement_quote, b.statement_quote);
+  return [words, source, a.category === b.category].filter(Boolean).length >= 2;
 }
 
 /** Groups findings about one statement. An independent checker can join two groups with `same_as`. */

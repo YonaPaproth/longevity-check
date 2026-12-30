@@ -50,8 +50,8 @@ as a proposal, and by a person for good.** The low-cost candidates keep the prom
 such table; their findings go through step 4 like all others.
 
 **Single findings.** Two findings count as the same error if at least two of three signs agree: the words of the statement,
-the words of the source, the category. The report shows for each finding who reported it, who missed it, each severity and
-the result of the check. Equal outcomes do not hide different reasons.
+the words of the source, the category. A German and an English quote count as the same words if they hold the same numbers.
+The report shows for each finding who reported it, who missed it, each severity and the result of the check. Equal outcomes do not hide different reasons.
 
 **No consensus as truth.** Agreement is counted and never turned into a result. `severity` and `verified` come only from
 `decisions.json`. "Nothing reported" is not "approved".

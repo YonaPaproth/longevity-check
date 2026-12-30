@@ -3,7 +3,7 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 134,
+    "modified": 133,
     "new": 89
   },
   "entries": [
@@ -12,12 +12,6 @@
       "kind": "modified",
       "file": "data/entities/studies/studie-33587619.json",
       "changedLines": 4
-    },
-    {
-      "fingerprint": "modified|data/entities/studies/studie-35975308.json|9e420648d5c7666b",
-      "kind": "modified",
-      "file": "data/entities/studies/studie-35975308.json",
-      "changedLines": 2
     },
     {
       "fingerprint": "modified|data/index.json|f5fd7ac921312f25",
