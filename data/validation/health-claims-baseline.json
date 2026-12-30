@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1415,
-    "high": 593,
-    "medium": 822
+    "total": 1409,
+    "high": 588,
+    "medium": 821
   },
   "entries": [
     {
@@ -4329,30 +4329,6 @@
       "excerpt": "MegaFood Blood Builder ist eines der bekannteren Eisenprodukte im US-Markt. Der Reiz liegt weniger in puristischer Formulierungslogik als in der **kompletten Blutaufbau-Erzählung*…"
     },
     {
-      "fingerprint": "5f39f15e6da70bab",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
-    },
-    {
-      "fingerprint": "5f39f15e6da70bab",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Diabetes",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
-    },
-    {
-      "fingerprint": "5f39f15e6da70bab",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
-    },
-    {
       "fingerprint": "6024f398f2828526",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7497,14 +7473,6 @@
       "excerpt": "### Stress, Angst, Schlaf, PMS"
     },
     {
-      "fingerprint": "a77260d0a73cf116",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Systematische Review und Meta-Analyse bei Prädiabetes: orale Magnesiumsupplementierung verbesserte glykämische und kardiometabolische Parameter in einer Population mit h…"
-    },
-    {
       "fingerprint": "a7af8f2a052e425e",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9111,14 +9079,6 @@
       "file": "src/content/ingredients/selen.mdx",
       "match": "Stress",
       "excerpt": "- Schutz der Zellen vor oxidativem Stress (via GPx-Enzyme)"
-    },
-    {
-      "fingerprint": "cb0436eaa7645cae",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Wundermittel",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
     },
     {
       "fingerprint": "cb9037c39c74bb41",
@@ -10767,14 +10727,6 @@
       "file": "src/content/en/ingredients/bacopa.mdx",
       "match": "stress",
       "excerpt": "evidenceSummary: \"Bacopa is studied for memory, attention, and stress in multiple human trials. Evidence is notably stronger than many plant-derived nootropics, but effects remain…"
-    },
-    {
-      "fingerprint": "f2b702b645862cb7",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "**Prediabetes — new 2026 meta-level signal:** A systematic review and meta-analysis (PMID 41641401) consolidates the human evidence at the point where magnesium is most clinically…"
     },
     {
       "fingerprint": "f2cd8da44d76e12a",

@@ -1,0 +1,21 @@
+{
+  "entity": "studie-17987447",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "piperin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:17987447",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "verdauung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:17987447",
+      "evidence_level": "expert_review"
+    }
+  ]
+}
