@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 50
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -26,13 +26,20 @@ efsa_notes:
     In the EU, niacin has approved health claims for energy metabolism, mental function, skin and nervous system support. However, high-dose products may be assessed differently both regulatorily and for safety compared to standard supplements.
 
 key_studies:
-  - ref: pmid-18454811
-    targets: [energie, verdauung]
+  - ref: pmid-25014686
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Review zu Biochemie und Stoffwechsel: Niacin ist zentral für NAD/NADP und damit für Energie- und Redoxstoffwechsel.
+        RCT (25.673 Menschen mit Gefäßerkrankung, 3,9 Jahre): 2 g Retard-Niacin plus Laropiprant zusätzlich zu Statinen senkten schwere Gefäßereignisse nicht signifikant (Rate Ratio 0,96; 95%-KI 0,90–1,03). Häufiger waren schwere Störungen der Diabeteseinstellung (+3,7 Prozentpunkte), neue Diabetes-Diagnosen (+1,3), schwere Infektionen (+1,4) und schwere Blutungen (+0,7). Gilt für diese Kombination, nicht für jedes Vitamin-B3-Präparat.
       en: >-
-        Review of biochemistry and metabolism: Niacin is central to NAD/NADP function and thus to energy and redox metabolism.
+        RCT (25,673 people with vascular disease, 3.9 years): 2 g of extended-release niacin plus laropiprant on top of statins did not significantly reduce major vascular events (rate ratio 0.96; 95% CI 0.90–1.03). More frequent were serious disturbances in diabetes control (+3.7 percentage points), new diabetes diagnoses (+1.3), serious infections (+1.4) and serious bleeding (+0.7). This applies to this combination, not to every form of vitamin B3.
+  - ref: pmid-18429699
+    targets: [energie]
+    finding:
+      de: >-
+        Übersichtsarbeit: Nicotinsäure und Nicotinamid sind Vorstufen von NAD+. Den Grundbedarf decken Tryptophan aus der Nahrung oder weniger als 20 mg Niacin pro Tag.
+      en: >-
+        Review: nicotinic acid and nicotinamide are precursors of NAD+. Dietary tryptophan or less than 20 mg of niacin per day covers the baseline requirement.
 
 locales:
   de:
@@ -104,7 +111,7 @@ locales:
 
       ## The evidence for cardiovascular effects is sobering
 
-      Large trials have repeatedly disappointed. The **HPS2-THRIVE trial** enrolled 25,673 high-risk patients and tested extended-release niacin combined with laropiprant (to reduce flushing). Despite favorable changes in HDL and triglycerides, the trial showed **no reduction in cardiovascular events** and actually more adverse events in the niacin group.
+      Large trials have repeatedly disappointed. The **HPS2-THRIVE trial** enrolled 25,673 high-risk patients and tested extended-release niacin combined with laropiprant (to reduce flushing). Despite lower LDL and higher HDL, the trial showed **no significant reduction in major vascular events** (rate ratio 0.96; 95% CI 0.90–1.03). Serious disturbances in diabetes control (+3.7 percentage points), new diabetes diagnoses (+1.3), serious infections (+1.4) and serious bleeding (+0.7) were more frequent. These results apply to extended-release niacin plus laropiprant, not to every form of vitamin B3.
 
       The lipid effects are real but clinically underwhelming in the modern statin era. Most cardiologists have moved away from niacin monotherapy.
 
@@ -191,3 +198,13 @@ relations:
     target: efsa-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-25014686
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:25014686"
+  - relation: basiert_auf_studie
+    target: studie-18429699
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18429699"

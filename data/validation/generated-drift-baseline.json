@@ -3,8 +3,8 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 150,
-    "new": 96
+    "modified": 146,
+    "new": 95
   },
   "entries": [
     {
@@ -14,10 +14,10 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|bb2062ab9c829f38",
+      "fingerprint": "modified|data/index.json|5e135252a0848240",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 76
+      "changedLines": 75
     },
     {
       "fingerprint": "modified|data/relations/by-entity/baicalin.json|61c8e0a2aac8fb1f",
@@ -204,12 +204,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/studie-17619763.json",
       "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-18454811.json|09946a259b97d6d8",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-18454811.json",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-18515024.json|a970bf7d5c9c69d3",
@@ -476,12 +470,6 @@
       "changedLines": 14
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/vitamin-b3.json|4c386b8e88493112",
-      "kind": "modified",
-      "file": "data/relations/by-entity/vitamin-b3.json",
-      "changedLines": 22
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/vitamin-c.json|a9edc8cd287730a8",
       "kind": "modified",
       "file": "data/relations/by-entity/vitamin-c.json",
@@ -500,28 +488,28 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|88b13977410e1d7a",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|9967303bfa3bd506",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 350
+      "changedLines": 332
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|d87ccd931dece6bc",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|fc93f81b34ab4356",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 740
+      "changedLines": 728
     },
     {
-      "fingerprint": "modified|data/study-index.csv|0d9e2cb87384f304",
+      "fingerprint": "modified|data/study-index.csv|883e1af70cf25a59",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 62
+      "changedLines": 60
     },
     {
-      "fingerprint": "modified|data/study-index.json|163253e9329a409e",
+      "fingerprint": "modified|data/study-index.json|bbf4906806233718",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 127
+      "changedLines": 123
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -690,12 +678,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/tongkat-ali.mdx",
       "changedLines": 12
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/vitamin-b3.mdx|7eaf1e2d009b1397",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/vitamin-b3.mdx",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/vitamin-c.mdx|cbd30ede4362eacc",
@@ -884,12 +866,6 @@
       "changedLines": 12
     },
     {
-      "fingerprint": "modified|src/content/ingredients/vitamin-b3.mdx|491de6ad18d68a09",
-      "kind": "modified",
-      "file": "src/content/ingredients/vitamin-b3.mdx",
-      "changedLines": 16
-    },
-    {
       "fingerprint": "modified|src/content/ingredients/vitamin-c.mdx|fc4570b763e88202",
       "kind": "modified",
       "file": "src/content/ingredients/vitamin-c.mdx",
@@ -941,12 +917,6 @@
       "fingerprint": "new|data/entities/studies/studie-17619763.json|4d7d124ca5c32180",
       "kind": "new",
       "file": "data/entities/studies/studie-17619763.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-18454811.json|2313bd5eb5441920",
-      "kind": "new",
-      "file": "data/entities/studies/studie-18454811.json",
       "changedLines": 0
     },
     {

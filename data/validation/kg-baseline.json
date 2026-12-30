@@ -3,8 +3,8 @@
   "tool": "validate-kg",
   "note": "Known KG findings accepted as a regression baseline. Do not edit by hand: regenerate with `pnpm validate:kg:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "errors": 131,
-    "warnings": 60
+    "errors": 128,
+    "warnings": 57
   },
   "entries": [
     {
@@ -150,14 +150,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-18072817.json\" references source entity \"studie-18072817\" which has no entity file",
       "file": "data/relations/by-entity/studie-18072817.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-18454811.json|Relation file \"data/relations/by-entity/studie-18454811.json\" references source entity \"studie-18454811\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-18454811.json\" references source entity \"studie-18454811\" which has no entity file",
-      "file": "data/relations/by-entity/studie-18454811.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-18461736.json|Relation file \"data/relations/by-entity/studie-18461736.json\" references source entity \"studie-18461736\" which has no entity file",
@@ -480,14 +472,6 @@
       "file": "data/relations/by-entity/studie-23675558.json"
     },
     {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-23676243.json|Relation file \"data/relations/by-entity/studie-23676243.json\" references source entity \"studie-23676243\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-23676243.json\" references source entity \"studie-23676243\" which has no entity file",
-      "file": "data/relations/by-entity/studie-23676243.json"
-    },
-    {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-23717060.json|Relation file \"data/relations/by-entity/studie-23717060.json\" references source entity \"studie-23717060\" which has no entity file",
       "severity": "error",
       "code": "MISSING_RELATION_SOURCE",
@@ -566,14 +550,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-24891972.json\" references source entity \"studie-24891972\" which has no entity file",
       "file": "data/relations/by-entity/studie-24891972.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-25014686.json|Relation file \"data/relations/by-entity/studie-25014686.json\" references source entity \"studie-25014686\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-25014686.json\" references source entity \"studie-25014686\" which has no entity file",
-      "file": "data/relations/by-entity/studie-25014686.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-25159881.json|Relation file \"data/relations/by-entity/studie-25159881.json\" references source entity \"studie-25159881\" which has no entity file",
@@ -1462,30 +1438,6 @@
       "rootCause": "study-entity-migration-pending",
       "message": "Entity \"tongkat-ali\" references study target \"studie-23754792\" which has no entity file yet (migration pending)",
       "file": "data/relations/by-entity/tongkat-ali.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/vitamin-b3.json|Entity \"vitamin-b3\" references study target \"studie-18454811\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"vitamin-b3\" references study target \"studie-18454811\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/vitamin-b3.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/vitamin-b3.json|Entity \"vitamin-b3\" references study target \"studie-23676243\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"vitamin-b3\" references study target \"studie-23676243\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/vitamin-b3.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/vitamin-b3.json|Entity \"vitamin-b3\" references study target \"studie-25014686\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"vitamin-b3\" references study target \"studie-25014686\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/vitamin-b3.json"
     },
     {
       "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/vitamin-c.json|Entity \"vitamin-c\" references study target \"studie-23675558\" which has no entity file yet (migration pending)",
