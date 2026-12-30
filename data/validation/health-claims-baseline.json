@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1421,
-    "high": 599,
+    "total": 1416,
+    "high": 594,
     "medium": 822
   },
   "entries": [
@@ -4017,22 +4017,6 @@
       "excerpt": "summary: \"500 mg Setria-Glutathion pro Kapsel, Jarrow legt Fokus auf Preis-Leistung und Reinheit.\""
     },
     {
-      "fingerprint": "568195f599237718",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "The clearest human evidence comes from metabolic intervention trials. Müller et al. (2012) conducted a randomized controlled trial in obese subjects, providing Gynostemma tea for …"
-    },
-    {
-      "fingerprint": "568195f599237718",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "The clearest human evidence comes from metabolic intervention trials. Müller et al. (2012) conducted a randomized controlled trial in obese subjects, providing Gynostemma tea for …"
-    },
-    {
       "fingerprint": "56f595988e3be5c3",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7185,14 +7169,6 @@
       "excerpt": "## Curcumin (II) + MSM: Knie-Arthrose"
     },
     {
-      "fingerprint": "a0b896effabb7c37",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "summary: \"Gynostemma (Jiaogulan) is an adaptogenic herb from Southeast Asia that activates AMPK like metformin, and is associated with longevity in Chinese populations.\""
-    },
-    {
       "fingerprint": "a0b9a4a344d1bff5",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7479,14 +7455,6 @@
       "file": "src/content/research-review/2026-07-11.mdx",
       "match": "Diabetes",
       "excerpt": "Journal: *J Diabetes Metab Disord*"
-    },
-    {
-      "fingerprint": "a5e979053cec6b8e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "What makes Gynostemma interesting is that it appears to activate AMPK through natural botanical compounds, without requiring prescription drugs or extreme lifestyle interventions.…"
     },
     {
       "fingerprint": "a5f405fbc79f1247",
@@ -9975,14 +9943,6 @@
       "file": "src/content/products/jarrow-ashwagandha-ksm66.mdx",
       "match": "Stressreduktion",
       "excerpt": "- **Dosierung:** Für maximale Stressreduktion empfehlen Studien 600 mg täglich — mit einer Kapsel kommt man auf die Hälfte"
-    },
-    {
-      "fingerprint": "dffd3ec54b3b3540",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "evidenceSummary: \"Gynostemma activates AMPK in animal and cell studies. Human studies show positive effects on blood lipids, blood glucose, and inflammatory markers. No human long…"
     },
     {
       "fingerprint": "e01b47a1fb6b45ad",

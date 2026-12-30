@@ -1,0 +1,21 @@
+{
+  "entity": "studie-20213586",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "gynostemma",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:20213586",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "blutzucker",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:20213586",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

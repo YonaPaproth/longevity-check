@@ -1,0 +1,21 @@
+{
+  "entity": "studie-20098586",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "kuerbiskernoel",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:20098586",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "prostata",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:20098586",
+      "evidence_level": "human_rct"
+    }
+  ]
+}
