@@ -4,11 +4,13 @@ import { sha256 } from './config.mjs';
 /**
  * @param item candidate case (its `risk` topics are set per claim, whether or not the claim is wrong)
  * @param reports one entry per answer to this claim: { status, review, references, foreign }
+ * @param signals codes of the deterministic audit for this claim; a signal can only add a review, never remove one
  * @returns {{ route: 'frontier'|'frontier-sample'|'screened', reasons: string[] }}
  */
-export function escalate(item, reports, policy) {
+export function escalate(item, reports, policy, signals = []) {
   const reasons = new Set();
   if (!policy.qualified) reasons.add('not-qualified'); // shadow mode: nothing is cleared without a frontier review
+  if (signals.length) reasons.add('audit-signal');
   for (const topic of item.risk) if (policy.high_risk.includes(topic)) reasons.add(`topic-${topic}`);
   if (!reports.length || reports.some((r) => r.status !== 'valid')) reasons.add('missing-or-invalid-report');
   const valid = reports.filter((r) => r.status === 'valid');

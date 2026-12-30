@@ -98,10 +98,10 @@ async function call({ config, provider, budget, model, attempt, messages, schema
 
 /** Works through one case. Fixed track: one call. Retrieval track: at most max_turns calls over the closed library. */
 async function review(context, item, key) {
-  const { config, model, track, cases } = context;
+  const { config, model, track, cases, openSources } = context;
   const total = { raw: null, usage: { input: 0, output: 0, reasoning: 0 }, usd: 0, pass_usd: 0, seconds: 0, calls: 0, provider_attempts: 0, finish: null, generations: [], served: null, transcript: [] };
   const turns = track === 'fixed' ? 1 : config.tracks.retrieval.max_turns;
-  const library = track === 'fixed' ? null : openLibrary(cases, item, config.tracks.retrieval);
+  const library = track === 'fixed' ? null : openSources(cases, item, config.tracks.retrieval);
   const messages = buildMessages(item, track, turns);
   const versions = { model: model.id, modelVersion: model.catalog_sha256?.slice(0, 12) ?? 'unpinned' };
   const shown = [];
@@ -123,7 +123,7 @@ async function review(context, item, key) {
     if (!parsed.success) return end({ status: 'malformed', errors: ['not a valid step'] });
     const s = parsed.data;
     if (s.action === 'answer') return end(checkResponse(JSON.stringify(s.review), { ...item, sources: library.seen(), shown: [item.sources.map((x) => x.id), shown] }, versions));
-    const result = s.action === 'search' ? library.search(s.query ?? '') : library.open(s.source ?? '', s.from);
+    const result = await (s.action === 'search' ? library.search(s.query ?? '') : library.open(s.source ?? '', s.from));
     shown.push(result);
     total.transcript.push({ turn, action: s.action, query: s.query, source: s.source, from: s.from, result_sha256: sha256(JSON.stringify(result)) });
     messages.push({ role: 'assistant', content: done.text }, { role: 'user', content: JSON.stringify({ result, turns_left: turns - turn }) });
@@ -135,8 +135,11 @@ async function review(context, item, key) {
  * Reads cases only. References are never opened here.
  * @param {'live'|'simulate'} mode
  * @param {'fixed'|'retrieval'} track results of the two are never mixed
+ * @param literature opens PubMed in place of the closed library (retrieval track only)
  */
-export async function run({ config, cases, split, track = 'fixed', provider, store, mode, modelIds = null, now = () => performance.now() }) {
+export async function run({ config, cases, split, track = 'fixed', provider, store, mode, modelIds = null, literature = null, now = () => performance.now() }) {
+  if (literature && track !== 'retrieval') throw new Refused('track', 'a literature search belongs to the retrieval track');
+  const openSources = literature ?? openLibrary;
   const models = config.models.filter((m) => !modelIds || modelIds.includes(m.id));
   if (!models.length || (modelIds && models.length !== modelIds.length)) throw new Refused('unknown-model', 'a requested model is not in config.json');
   const items = active(cases, split);
@@ -158,7 +161,7 @@ export async function run({ config, cases, split, track = 'fixed', provider, sto
     const dir = path.join(root, 'runs', id);
     fs.mkdirSync(path.join(dir, 'results'), { recursive: true, mode: 0o700 });
     write(path.join(dir, 'manifest.json'), {
-      version: 2, id, mode, track, split, started_at: new Date().toISOString(), provider: config.provider.name, routing: { only: config.provider.only, fallback: false },
+      version: 2, id, mode, track, library: track === 'fixed' ? null : literature ? 'pubmed' : 'closed', split, started_at: new Date().toISOString(), provider: config.provider.name, routing: { only: config.provider.only, fallback: false },
       config_sha256: config.sha256, prompt_sha256: config.prompt_sha256, case_set: set, cases: items.map((c) => ({ id: c.id, sha256: caseHash(c) })),
       models: checked.resolved, repeats, temperature: config.temperature, reasoning_effort: config.reasoning_effort, seed: null, max_output_tokens: config.limits.per_request.output, allowance_before: checked.allowance,
     });
@@ -166,10 +169,10 @@ export async function run({ config, cases, split, track = 'fixed', provider, sto
     const summary = { id, dir, done: 0, skipped: 0, failed: 0, stopped: null };
     let errorsInRow = 0;
     outer: for (const model of models) for (const item of items) for (let repeat = 1; repeat <= repeats; repeat++) {
-      const key = requestId(config, track, item, model.id, repeat);
+      const key = requestId(config, literature ? `${track}-pubmed` : track, item, model.id, repeat);
       if (mode === 'live' && budget.calls().has(key)) { summary.skipped++; continue; } // resume, never repeat
       let result;
-      try { result = await review({ config, provider, budget, model, track, cases, now }, item, mode === 'live' ? key : `${id}-${key}`); }
+      try { result = await review({ config, provider, budget, model, track, cases, openSources, now }, item, mode === 'live' ? key : `${id}-${key}`); }
       catch (error) {
         if (!(error instanceof Refused) || !error.code.startsWith('budget-')) throw error;
         budget.reopen(mode === 'live' ? key : `${id}-${key}`);

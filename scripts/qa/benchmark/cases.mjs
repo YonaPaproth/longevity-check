@@ -78,7 +78,7 @@ const specSchema = z.strictObject({
 });
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-const plain = (xml) => xml.replace(/<[^>]+>/g, ' ')
+export const plain = (xml) => xml.replace(/<[^>]+>/g, ' ')
   .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
   .replace(/&(amp|lt|gt|quot|apos|nbsp);/g, (_, n) => ENTITIES[n]).replace(/\s+/g, ' ').trim();
 

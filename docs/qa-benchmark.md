@@ -46,11 +46,16 @@ Before a live run, in this order:
 5. **Approval.** The owner fills in `authorization` with their GitHub login,
    the date and the value of `pnpm qa:benchmark hash`. Any later change to
    configuration, prompt or schema voids it.
+   To keep a private copy with a new pin and its own authorization, pass
+   `--config FILE`; the provider rule and all limits are checked the same way.
 6. **Run.** `pnpm qa:benchmark run --live --split development --set DIR --model ID`,
    first with one model, then the others, then `--split heldout`.
 
 Behind a proxy, set `NODE_USE_ENV_PROXY=1`. No coding agent or harness has to be
 installed: the runner calls the Gateway's HTTP API directly.
+
+The retrieval track can also search PubMed (`--track retrieval --pubmed`). This and
+the review of published statements are described in [qa-claims.md](qa-claims.md).
 
 ## Models
 

@@ -7,6 +7,7 @@ import { resolveRoot } from '../../lib/repo-root.mjs';
 import { assertBlind, buildCases, caseHash, isApproved, readApprovals, readCases, readManifest, readReferences, SPLITS, syntheticSpec, syntheticText, writeCases } from './cases.mjs';
 import { loadConfig, Refused } from './config.mjs';
 import { pairReport, pairSummary } from './pairs.mjs';
+import { pubmedLibrary } from './literature.mjs';
 import { alwaysPass, resolveModels, vercelGateway } from './providers.mjs';
 import { exportPacket, importAnswers, plan, readRuns, run } from './run.mjs';
 import { score } from './score.mjs';
@@ -26,12 +27,13 @@ Offline
   hash                                          configuration hash that an approval has to name
 Network
   pin                                           reads the public model catalog, no key, prints fingerprints
-  run --live --split S --set DIR [--track T] [--model ID]
+  run --live --split S --set DIR [--track T] [--model ID] [--pubmed]
                                                 needs an approved configuration and a Token Pass-scoped key
 
 Without --set the public synthetic examples are used. --split: development (default), heldout or prospective.
---track: fixed (default, source text supplied) or retrieval (closed library). Their results are never scored together.
-Common: --store DIR (default reports/qa-benchmark). Exit codes: 0 ok, 1 refused or stopped, 2 usage error.`;
+--track: fixed (default, source text supplied) or retrieval (closed library, or PubMed with --pubmed).
+Their results are never scored together.
+Common: --store DIR (default reports/qa-benchmark), --config FILE (default config.json). Exit codes: 0 ok, 1 refused or stopped, 2 usage error.`;
 
 class UsageError extends Error {}
 const text = { type: 'string' };
@@ -78,8 +80,8 @@ export async function main(argv, { env = process.env, fetchImpl = fetch, print =
   let parsed;
   try {
     parsed = parseArgs({ args: argv[0] === '--' ? argv.slice(1) : argv, allowPositionals: true, options: {
-      root: text, store: text, set: text, spec: text, split: { ...text, default: 'development' }, mode: { ...text, default: 'live' },
-      run: { ...text, multiple: true }, model: { ...text, multiple: true }, rulings: text, track: { ...text, default: 'fixed' }, out: text, answers: text, label: text, live: flag, public: flag, 'include-pending': flag,
+      root: text, store: text, config: text, set: text, spec: text, split: { ...text, default: 'development' }, mode: { ...text, default: 'live' },
+      run: { ...text, multiple: true }, model: { ...text, multiple: true }, rulings: text, track: { ...text, default: 'fixed' }, out: text, answers: text, label: text, live: flag, pubmed: flag, public: flag, 'include-pending': flag,
     } });
   } catch (error) { throw new UsageError(error.message); }
   const { values: v, positionals: [command = 'plan', ...rest] } = parsed;
@@ -89,7 +91,8 @@ export async function main(argv, { env = process.env, fetchImpl = fetch, print =
   if (!['live', 'simulate'].includes(v.mode)) throw new UsageError('--mode must be live or simulate');
   const need = (name) => { if (!v[name]) throw new UsageError(`${command} needs --${name}`); return v[name]; };
   const root = resolveRoot(v.root ? ['--root', v.root] : []);
-  const config = loadConfig();
+  // Another set of models, pins or limits. It has its own hash, so it needs its own approval.
+  const config = v.config ? loadConfig(JSON.parse(fs.readFileSync(path.resolve(v.config), 'utf8'))) : loadConfig();
   const json = (value) => print(JSON.stringify(value, null, 2));
   const synthetic = () => buildCases(syntheticSpec(), syntheticText);
   const cases = () => (v.set ? readCases(privateDir(root, v.set)) : synthetic().map((b) => b.item));
@@ -124,7 +127,7 @@ export async function main(argv, { env = process.env, fetchImpl = fetch, print =
     case 'run': {
       if (!v.live) throw new UsageError('run sends data to a provider and needs --live; use plan or simulate to stay offline');
       need('set');
-      const result = await run({ config, cases: cases(), split: v.split, track: v.track, provider: gateway(), store: store(), mode: 'live', modelIds: v.model ?? null });
+      const result = await run({ config, cases: cases(), split: v.split, track: v.track, provider: gateway(), store: store(), mode: 'live', modelIds: v.model ?? null, literature: v.pubmed ? pubmedLibrary({ dir: path.join(store(), 'literature'), fetchImpl }) : null });
       json(result);
       if (result.stopped) throw new Refused('stopped', result.stopped);
       return undefined;
