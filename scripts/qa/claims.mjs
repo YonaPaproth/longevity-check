@@ -234,7 +234,7 @@ async function main(argv, print = console.log) {
     for (const [k, built] of Object.entries(made)) writeCases(path.join(dir, k), built, { name: `${v.name}-${k}` });
     fs.writeFileSync(path.join(dir, 'draw.json'), `${JSON.stringify({ salt, commit: commit(), ids, exclude }, null, 1)}\n`, { mode: 0o600 });
     const hash = (k) => sha256(fs.readFileSync(path.join(dir, k)));
-    return print(JSON.stringify({ version: 1, id: v.name, drawn_at: day, commit: commit(), frame, size: ids.length, draw_sha256: hash('draw.json'), fixed_manifest_sha256: hash('fixed/manifest.json'), search_manifest_sha256: hash('search/manifest.json'), full_text: made.fixed.filter((b) => b.item.sources[0].access === 'full-text').length, looked_at_by: [], references: 'none; two people write them before any model runs' }, null, 1));
+    return print(JSON.stringify({ version: 1, id: v.name, drawn_at: day, commit: commit(), frame, size: ids.length, draw_sha256: hash('draw.json'), fixed_manifest_sha256: hash('fixed/manifest.json'), search_manifest_sha256: hash('search/manifest.json'), full_text: made.fixed.filter((b) => b.item.sources[0].access === 'full-text').length, looked_at_by: [], references: 'none yet; how they are written is in docs/qa-claims.md' }, null, 1));
   }
   if (command === 'worklist' && v.set && v.run && v.seed) {
     const cases = readCases(privateDir(root, v.set)), verdicts = new Map(cases.map((c) => [keyOf(c), {}]));
