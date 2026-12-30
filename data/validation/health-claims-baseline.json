@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1407,
+    "total": 1398,
     "high": 588,
-    "medium": 819
+    "medium": 810
   },
   "entries": [
     {
@@ -263,14 +263,6 @@
       "file": "src/content/research-review/2026-07-11.mdx",
       "match": "Diabetes",
       "excerpt": "- **Resveratrol** mit der stärksten Arbeit im Set: einer **Umbrella-Review plus Meta-Analyse** bei Typ-2-Diabetes"
-    },
-    {
-      "fingerprint": "04f04aed5819a3fa",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"Meta-Analyse (17 RCTs): Melatonin verkürzte Einschlafzeit signifikant (-7,2 min) und verbesserte die Schlafqualität. Effekte bescheiden, aber konsistent.\""
     },
     {
       "fingerprint": "0513e72af56aaa8b",
@@ -1999,14 +1991,6 @@
       "file": "src/content/en/ingredients/berberine.mdx",
       "match": "diabetes",
       "excerpt": "**Takeaway:** No effect in PCOS is claimed here. The type 2 diabetes statements are not directly affected by this review, but they should be checked regularly for registration and…"
-    },
-    {
-      "fingerprint": "2797714f73588d5d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glycin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Follow-up RCT: GlyNAC was associated with improvements in 8 of 9 measured hallmarks of aging, including oxidative stress, inflammation, mitochondrial function, body comp…"
     },
     {
       "fingerprint": "27b1c8a71e29156a",
@@ -3825,14 +3809,6 @@
       "excerpt": "summary: \"L-Tryptophan ist die Vorstufe von Serotonin und Melatonin. Für Schlaf- und Stimmungsfragen biologisch plausibel, aber die direkte Wirkung als Supplement bleibt begrenzt.\""
     },
     {
-      "fingerprint": "50ee62df799bdbaa",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Schlaflatenz –22 min vs. Placebo, Angst-Score reduziert.\""
-    },
-    {
       "fingerprint": "510e4da5f1d101f3",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3847,14 +3823,6 @@
       "file": "src/content/ingredients/vitamin-e.mdx",
       "match": "sicher",
       "excerpt": "- Bei Nahrungsmengen: **sicher**"
-    },
-    {
-      "fingerprint": "517ece7f332f8c2d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "evidenceSummary: \"Vergleichsweise gut untersuchte Wirkung auf Schlafqualität (RCT). Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, …"
     },
     {
       "fingerprint": "5226acd2c0551a5c",
@@ -4473,14 +4441,6 @@
       "excerpt": "## Ist Melatonin sicher?"
     },
     {
-      "fingerprint": "61e5858c8866e87e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "verbessert",
-      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Schlaflatenz um ca. 22 Minuten verkürzt, Schlafdauer verlängert. Effekte repliziert in einer weiter…"
-    },
-    {
       "fingerprint": "61e69911bc5b2d03",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4495,14 +4455,6 @@
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "Depression",
       "excerpt": "Die stärkste Evidenz dieser Woche kommt von **Safran**: In *Nutritional Neuroscience* erschien eine **GRADE-bewertete systematische Review und Meta-Analyse von 34 randomisierten k…"
-    },
-    {
-      "fingerprint": "622709278983b33e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "verbessert",
-      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Schlaflatenz –22 min vs. Placebo, Angst-Score reduziert.\""
     },
     {
       "fingerprint": "622e162a2fe9b9f1",
@@ -4839,14 +4791,6 @@
       "file": "src/content/products/life-extension-blueberry-extrakt.mdx",
       "match": "Konzentration",
       "excerpt": "summary: \"Standardisierter Heidelbeerextrakt mit hoher Anthocyan-Konzentration, fokussiert auf Augen- und Gefäßgesundheit.\""
-    },
-    {
-      "fingerprint": "6ab5a2f4cf9fee9d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/zink.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Umfassender Review: Zinkmangel beeinträchtigt T-Zell-Funktion, war mit höheren Werten verbunden oxidativen Stress und Entzündungsmarker. Supplementierung normalisiert Im…"
     },
     {
       "fingerprint": "6ad1137853a9cca5",
@@ -5513,14 +5457,6 @@
       "excerpt": "Die meisten Supplement-Nutzer nehmen mehrere Produkte — eins für Magnesium, eins für Omega-3, ein weiteres für Vitamin D. Aber viele Supplements enthalten mehr als einen Wirkstoff…"
     },
     {
-      "fingerprint": "7ba922fa6a2222eb",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Vergleichsweise gut untersuchte Wirkung auf Schlafqualität (RCT). Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, …"
-    },
-    {
       "fingerprint": "7bd33cb33d9e6171",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6015,14 +5951,6 @@
       "file": "src/content/products/thorne-alpha-lipoic-acid-300.mdx",
       "match": "sicher",
       "excerpt": "verdictNote: \"Für Athlet:innen oder Nutzer:innen, die ALA hochdosiert und doping-sicher suchen, eine solide Kombination aus Preis und Qualität.\""
-    },
-    {
-      "fingerprint": "88945f4c66eba80b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glycin.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Well-documented effect on sleep quality (RCT). As GlyNAC combined with NAC, smaller RCTs show significant improvements in glutathione status, oxidative stress, a…"
     },
     {
       "fingerprint": "8908b755043238e2",
@@ -6753,6 +6681,14 @@
       "excerpt": "That makes it interesting for MikroScore because it pulls resveratrol out of the vague anti-aging bucket and into a concrete clinical context. Even if generalizability is limited,…"
     },
     {
+      "fingerprint": "98dcbbd15ce64878",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verbessert",
+      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Einschlafzeit nach 10 Wochen etwa 5 Minuten kürzer als mit Placebo, Schlafdauer verlängert. Effekte…"
+    },
+    {
       "fingerprint": "98f2aaa9c6636b5a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6999,22 +6935,6 @@
       "file": "src/content/ingredients/l-citrullin.mdx",
       "match": "Longevity",
       "excerpt": "L-Citrullin ist ein interessanter Wirkstoff mit plausiblem Mechanismus und soliden Kurzzeitstudiendaten. Für Sportler, die hochintensive Belastungen absolvieren und ihre Ausdauer …"
-    },
-    {
-      "fingerprint": "9e06f3efd5101951",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/zink.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Comprehensive review: zinc deficiency impairs T-cell function, increases oxidative stress and inflammatory markers. Supplementation normalises immune function in deficie…"
-    },
-    {
-      "fingerprint": "9e0903cc67498034",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"RCT (n=11): 3 g Glycin vor dem Schlafen war mit Veränderungen verbundene Schlafqualität, Tagesmüdigkeit und kognitive Funktion am nächsten Morgen.\""
     },
     {
       "fingerprint": "9e13c6833d743492",
@@ -7543,6 +7463,14 @@
       "file": "src/content/en/ingredients/pqq.mdx",
       "match": "neurodegenerative",
       "excerpt": "**Healthy vs. Diseased Populations:** Nearly all existing PQQ studies involve healthy volunteers. Efficacy in patients with confirmed mitochondrial disease, neurodegenerative cond…"
+    },
+    {
+      "fingerprint": "a9df0ed68219f249",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verbessert",
+      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Einschlafzeit etwa 5 Minuten kürzer als mit Placebo (29,0 vs. 33,9 min; p = …"
     },
     {
       "fingerprint": "a9ef7e7c16093818",
@@ -10049,6 +9977,14 @@
       "excerpt": "The ingredient is not \"proven\" for cognitive enhancement, longevity, or broad stress resilience, and EU regulators have declined to authorize such claims. If you choose to use it,…"
     },
     {
+      "fingerprint": "e2b89a064afc0589",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verlängert",
+      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Einschlafzeit nach 10 Wochen etwa 5 Minuten kürzer als mit Placebo, Schlafdauer verlängert. Effekte…"
+    },
+    {
       "fingerprint": "e30234ef4269e197",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10463,14 +10399,6 @@
       "file": "src/content/en/ingredients/astaxanthin.mdx",
       "match": "stress",
       "excerpt": "finding: \"Review: Astaxanthin crosses the blood-brain barrier and protects neurons from oxidative stress. In vitro antioxidant capacity is 6,000× higher than vitamin C (ORAC assay…"
-    },
-    {
-      "fingerprint": "ed5fa5444f54ccb9",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "verlängert",
-      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Schlaflatenz um ca. 22 Minuten verkürzt, Schlafdauer verlängert. Effekte repliziert in einer weiter…"
     },
     {
       "fingerprint": "ed9188dd6370dc76",
