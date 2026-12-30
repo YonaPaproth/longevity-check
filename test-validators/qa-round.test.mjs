@@ -221,6 +221,10 @@ test('a real quote is not enough: the reading of all five aspects has to be comp
   assert.match(errors(answer({ findings: [defect({ aspects: ['statistics', 'intervention'] })] })), /intervention is called a match/);
   assert.match(errors(answer({ findings: [defect({ source_quote: 'was much better than placebo' })] })), /not in the named passage/);
   assert.match(errors(answer({ findings: [defect({ passage: 'P2' })] })), /not in the named passage/);
+  const absent = (o) => errors(answer({ reading: reading(1, { ...DIFFERS, endpoint: entry('endpoint', 'not_in_source', { statement_quote: 'sleep quality', ...o }) }) }));
+  const near = { source: 'pmid:1', passage: 'P2', source_quote: 'placebo for 8 weeks' };
+  assert.equal(absent({}), ''); assert.equal(absent(near), '', '"not_in_source" may show what the source says instead');
+  assert.match(absent({ ...near, passage: 'P1' }), /not in the named passage/); assert.match(absent({ ...near, passage: null }), /does not fit the source quote/);
   assert.match(errors(answer({ outcome: 'pass', findings: [], reading: reading(1, { endpoint: entry('endpoint', 'not_in_source', { statement_quote: 'sleep quality' }) }) })), /could not be checked/);
   assert.match(errors(answer({ outcome: 'pass' })), /outcome does not fit/);
   const invented = checkReview(answer({ reading: reading(1, { ...DIFFERS, population: entry('population', 'match', { statement_quote: 'in 40 adults', source: 'pmid:1', passage: 'P2', source_quote: 'Forty healthy adults received' }) }) }), item);
@@ -263,6 +267,15 @@ test('two findings are the same error only if two of three signs agree; severity
   assert.equal(row.findings.length, 2);
   assert.deepEqual(row.findings[1].missed_by, ['m2'], 'equal outcomes hide a finding that one reviewer missed');
   assert.deepEqual(agreement([row]), [{ a: 'm1', b: 'm2', statements: 1, same_outcome: 1, both: 1, only_a: 1, only_b: 0, same_severity: 0 }]);
+});
+
+test('a German and an English quote with the same numbers are one error, even if the source is quoted elsewhere', () => {
+  const two = { ...item, statement: { de: 'Substanz A: Dauer –22,5 min vs. Placebo, n=40.', en: 'Substance A: duration –22.5 min vs. placebo, n=40.' } };
+  const de = defect({ statement_quote: 'Dauer –22,5 min vs. Placebo' }), at = (o) => defect({ passage: 'P2', source_quote: 'Forty healthy adults received', ...o });
+  assert.ok(sameError(two, de, at({ statement_quote: 'duration –22.5 min' })));
+  assert.ok(!sameError(two, de, at({ statement_quote: 'n=40' })), 'another number is another error');
+  assert.ok(!sameError(two, de, at({ statement_quote: 'duration –22.5 min', category: 'limitations' })), 'one sign is not enough');
+  assert.ok(!sameError(two, defect({ statement_quote: 'Substanz A' }), at({ statement_quote: 'Substance A' })), 'no number, no match');
 });
 
 test('what was not measured is null and never zero', () => {
