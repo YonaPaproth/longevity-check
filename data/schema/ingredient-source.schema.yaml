@@ -74,6 +74,20 @@ meta:
       5 = No relevant studies, or evidence is limited to testimonials and case reports.
       Labels and definitions: src/lib/evidence-levels.ts
 
+  evidence_scope:
+    type: object
+    description: "Optional limit of the evidence level (people, form of use). Shown next to the level wherever it appears."
+    properties:
+      de: { type: string, required: true }
+      en: { type: string, required: true }
+
+  evidence_basis:
+    type: string
+    enum: [essential-nutrient]
+    description: |
+      Optional class shown instead of the level. The RCT-based level definitions then do not apply.
+      essential-nutrient = The body needs this nutrient. The class covers only this essential function, not trials of supplements. It does not say whether a supplement helps people with adequate intake.
+
   safety_rating:
     type: string
     enum: [safe, likely-safe, caution, insufficient-data]

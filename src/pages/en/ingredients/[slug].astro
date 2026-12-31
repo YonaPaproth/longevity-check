@@ -1,5 +1,5 @@
 ---
-import { evidenceGap } from '../../../lib/evidence-levels';
+import { evidenceGap, evidenceLabel } from '../../../lib/evidence-levels';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EvidenceBadge from '../../../components/EvidenceBadge.astro';
 import EvidenceAssuranceNote from '../../../components/EvidenceAssuranceNote.astro';
@@ -66,7 +66,7 @@ const medicalWebPageSchema = {
   dateModified: d.updatedAt ?? d.publishedAt,
   inLanguage: 'en',
   additionalProperty: [
-    { '@type': 'PropertyValue', name: 'evidenceLevel', value: d.evidenceLevel },
+    { '@type': 'PropertyValue', name: 'evidenceLevel', value: d.evidenceLevel, ...((d.evidence_basis || d.evidence_scope) && { description: evidenceLabel(d.evidenceLevel, 'en', { scope: d.evidence_scope, basis: d.evidence_basis }) }) },
     { '@type': 'PropertyValue', name: 'efsaClaimStatus', value: d.efsa_health_claims_allowed ? 'allowed' : 'not-allowed' },
     { '@type': 'PropertyValue', name: 'safetyRating', value: d.safety_rating, ...(d.safety_scope && { description: d.safety_scope }) },
     { '@type': 'PropertyValue', name: 'category', value: d.category },
@@ -85,7 +85,7 @@ const medicalWebPageSchema = {
 
 const evidenceSentences = d.evidenceSummary.split(/\.\s+/);
 const evidenceSupports = evidenceSentences.slice(0, 2).join('. ').trimEnd().replace(/\.?$/, '.');
-const notSupported = evidenceGap(d.evidenceLevel, 'en');
+const notSupported = evidenceGap(d.evidenceLevel, 'en', { scope: d.evidence_scope, basis: d.evidence_basis });
 const safetyText = d.safety_scope ? `${safetyLabel[d.safety_rating]} (${d.safety_scope})` : safetyLabel[d.safety_rating];
 const efsaSnippet = d.efsa_notes
   ? (d.efsa_notes.length > 100 ? d.efsa_notes.slice(0, 97) + '…' : d.efsa_notes)
@@ -128,7 +128,7 @@ const efsaStatus = d.efsa_health_claims_allowed
     <!-- Header -->
     <div class="mb-8">
       <div class="flex flex-wrap gap-2 mb-3">
-        <EvidenceBadge locale="en" level={d.evidenceLevel} />
+        <EvidenceBadge locale="en" level={d.evidenceLevel} scope={d.evidence_scope} basis={d.evidence_basis} />
         <span class:list={['rounded-full px-2.5 py-1 text-xs font-medium', safetyStyle[d.safety_rating]]}>
           Safety: {safetyText}
         </span>
@@ -148,7 +148,7 @@ const efsaStatus = d.efsa_health_claims_allowed
     <div class="bg-white border border-slate-200 rounded-xl p-5 mb-6 shadow-sm">
       <div class="flex items-center gap-2 mb-2">
         <span class="text-xs font-semibold uppercase tracking-wide text-slate-400">Summary</span>
-        <EvidenceBadge locale="en" level={d.evidenceLevel} />
+        <EvidenceBadge locale="en" level={d.evidenceLevel} scope={d.evidence_scope} basis={d.evidence_basis} />
       </div>
       <p class="text-base font-medium text-slate-800 leading-relaxed">{d.summary}</p>
     </div>

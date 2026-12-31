@@ -44,7 +44,7 @@ export async function GET({ params: { locale } }: { params: { locale: string } }
       ...record(d, en ? 'ingredients' : 'wirkstoffe'),
       category: d.category, aliases: d.aliases,
       external_ids: d.external_ids,
-      evidenceLevel: Number(d.evidenceLevel), evidenceSummary: d.evidenceSummary,
+      evidenceLevel: Number(d.evidenceLevel), evidenceScope: d.evidence_scope ?? null, evidenceBasis: d.evidence_basis ?? null, evidenceSummary: d.evidenceSummary,
       safetyRating: d.safety_rating, safetyScope: d.safety_scope ?? null, typicalDoseMg: d.typical_dose_mg ?? null,
       efsaClaimsAllowed: d.efsa_health_claims_allowed, efsaNotes: d.efsa_notes ?? null,
       studies: resolveStudies(registry, d.keyStudyIds, d.key_studies),

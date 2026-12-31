@@ -1,5 +1,5 @@
 ---
-import { EVIDENCE_LEVELS, type EvidenceLevel } from '../../lib/evidence-levels';
+import { EVIDENCE_BASES, EVIDENCE_LEVELS, type EvidenceLevel } from '../../lib/evidence-levels';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 
@@ -50,7 +50,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
             </div>
           </div>
         ))}
+        <div class="flex gap-4 bg-white border border-slate-200 rounded-xl p-4">
+          <span class="rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold shrink-0 border bg-sky-100 text-sky-800 border-sky-200">E</span>
+          <div>
+            <p class="font-semibold text-slate-800 text-sm">{EVIDENCE_BASES['essential-nutrient'].en.label} (separate class, no level)</p>
+            <p class="text-sm text-slate-500">{EVIDENCE_BASES['essential-nutrient'].en.definition}</p>
+          </div>
+        </div>
       </div>
+      <p class="text-sm text-slate-600 mt-4">So far we have moved selenium and molybdenum to this class. Other vitamins and minerals still carry a level; we have not yet checked them for this. If a level applies only to certain people or uses, the page says so in brackets next to it.</p>
     </section>
 
     <!-- Product Rating -->

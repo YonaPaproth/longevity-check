@@ -1,5 +1,5 @@
 ---
-import { evidenceLabel } from '../../../lib/evidence-levels';
+import { evidenceLabel, type EvidenceLimits } from '../../../lib/evidence-levels';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { allCategories, getCategoryBySlugAll } from '../../../data/health-categories';
@@ -46,9 +46,9 @@ const matchedIngredients = allIngredients
     return aLevel - bLevel; // 1 = best evidence first
   });
 
-const evidenceBadge = (level: number) => ({
-  text: evidenceLabel(level, 'de'),
-  color: ['bg-teal-100 text-teal-800', 'bg-emerald-100 text-emerald-800', 'bg-amber-100 text-amber-800', 'bg-orange-100 text-orange-800'][level - 1] ?? 'bg-red-100 text-red-800',
+const evidenceBadge = (level: number, limits: EvidenceLimits) => ({
+  text: evidenceLabel(level, 'de', limits),
+  color: limits.basis ? 'bg-sky-100 text-sky-800' : ['bg-teal-100 text-teal-800', 'bg-emerald-100 text-emerald-800', 'bg-amber-100 text-amber-800', 'bg-orange-100 text-orange-800'][level - 1] ?? 'bg-red-100 text-red-800',
 });
 ---
 
@@ -81,7 +81,7 @@ const evidenceBadge = (level: number) => ({
     <div class="grid gap-3">
       {matchedIngredients.map(ing => {
         const level = Number(ing.data.evidenceLevel ?? 3);
-        const badge = evidenceBadge(level);
+        const badge = evidenceBadge(level, { scope: ing.data.evidence_scope, basis: ing.data.evidence_basis });
         return (
           <a
             href={`/wirkstoffe/${ing.data.slug}`}

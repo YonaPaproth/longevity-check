@@ -147,7 +147,7 @@ const safetyStyle: Record<string, string> = {
         <a href={`/en/ingredients/${ing.slug}`} class="group flex flex-wrap sm:flex-nowrap items-center justify-between gap-y-3 bg-white border border-slate-200 rounded-xl px-5 py-4 hover:border-teal-300 hover:shadow-sm transition-all">
           <div class="flex items-center gap-4">
             <div class="flex flex-col items-center gap-1">
-              <EvidenceBadge locale="en" level={ing.evidenceLevel} />
+              <EvidenceBadge locale="en" level={ing.evidenceLevel} scope={ing.evidence_scope} basis={ing.evidence_basis} />
               {evidenceTierMap.get(ing.slug) && (
                 <span class={`text-[10px] font-medium px-1.5 py-0.5 rounded-full whitespace-nowrap ${tierInfo(evidenceTierMap.get(ing.slug)!)?.badge}`}>
                   {tierInfo(evidenceTierMap.get(ing.slug)!)?.en}

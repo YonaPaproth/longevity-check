@@ -49,6 +49,8 @@ const groups = [...grouped.entries()]
       ingredientTitle: ingredient?.title ?? ingredientSlug,
       category: ingredient?.category ?? 'other',
       evidenceLevel: ingredient?.evidenceLevel,
+      evidence_scope: ingredient?.evidence_scope,
+      evidence_basis: ingredient?.evidence_basis,
       top,
       topScore: compositeScore(top.data.ratings),
       count: products.length,
@@ -165,7 +167,7 @@ const usedCategories = [...new Set(groups.map(g => g.category))];
                 )}
               </div>
               <div class="shrink-0">
-                {group.evidenceLevel && <EvidenceBadge level={group.evidenceLevel} />}
+                {group.evidenceLevel && <EvidenceBadge level={group.evidenceLevel} scope={group.evidence_scope} basis={group.evidence_basis} />}
               </div>
             </div>
 

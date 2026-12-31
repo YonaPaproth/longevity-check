@@ -1,13 +1,15 @@
 ---
-import { evidenceLabel } from '../lib/evidence-levels';
+import { evidenceLabel, type EvidenceBasis } from '../lib/evidence-levels';
 
 interface Props {
   level: '1' | '2' | '3' | '4' | '5';
   showLabel?: boolean;
   locale?: 'de' | 'en';
+  scope?: string;
+  basis?: EvidenceBasis;
 }
 
-const { level, showLabel = true, locale = 'de' } = Astro.props;
+const { level, showLabel = true, locale = 'de', scope, basis } = Astro.props;
 
 const config = {
   '1': { dots: 5, color: 'bg-emerald-500', text: 'text-emerald-800 bg-emerald-100' },
@@ -17,15 +19,15 @@ const config = {
   '5': { dots: 1, color: 'bg-red-500', text: 'text-red-800 bg-red-100' },
 } as const;
 
-const label = evidenceLabel(level, locale);
-const { dots, color, text } = config[level];
+const label = evidenceLabel(level, locale, { scope, basis });
+const { dots, color, text } = basis ? { dots: 0, color: '', text: 'text-sky-800 bg-sky-100' } : config[level];
 ---
 
 <span class:list={['inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium', text]}>
-  <span class="flex gap-0.5">
+  {dots > 0 && <span class="flex gap-0.5">
     {Array.from({ length: 5 }).map((_, i) => (
       <span class:list={['w-2 h-2 rounded-full', i < dots ? color : 'bg-slate-300']} />
     ))}
-  </span>
-  {showLabel && label}
+  </span>}
+  {(showLabel || basis) && label}
 </span>

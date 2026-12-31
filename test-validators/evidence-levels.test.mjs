@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { repo } from './helpers.mjs';
-import { EVIDENCE_LEVELS, evidenceGap } from '../src/lib/evidence-levels.ts';
+import { EVIDENCE_BASES, EVIDENCE_LEVELS, evidenceGap, evidenceLabel } from '../src/lib/evidence-levels.ts';
 
 const read = (file) => readFileSync(path.join(repo, file), 'utf8');
 
@@ -21,4 +21,15 @@ test('evidence levels: level 3 does not claim that human trials are absent', () 
   assert.match(EVIDENCE_LEVELS['3'].de.definition, /kleine RCTs/);
   assert.doesNotMatch(evidenceGap('3', 'en'), /absent/);
   assert.doesNotMatch(evidenceGap('3', 'de'), /fehlen/);
+});
+
+test('evidence levels: a class or scope replaces or limits the level text', () => {
+  const basis = 'essential-nutrient';
+  for (const file of ['data/schema/ingredient-source.schema.yaml', 'data/schema/entity.schema.json', 'data/sources/schema.md', 'public/llms-full.txt'])
+    assert.ok(read(file).includes(EVIDENCE_BASES[basis].en.definition), file);
+  assert.equal(evidenceLabel('1', 'en', { basis }), 'Essential Nutrient');
+  assert.doesNotMatch(evidenceGap('1', 'en', { basis }), /RCT|Long-term/);
+  assert.equal(evidenceLabel('3', 'en', { scope: 'oral use' }), 'Limited Evidence (oral use)');
+  assert.match(evidenceGap('3', 'en', { scope: 'oral use' }), /^Only this is rated here: oral use\. For this there are only/);
+  assert.equal(evidenceLabel('essential-nutrient', 'de'), 'Essenzieller Nährstoff');
 });

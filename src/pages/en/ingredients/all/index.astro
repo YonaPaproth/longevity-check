@@ -1,5 +1,5 @@
 ---
-import { evidenceLabel } from '../../../../lib/evidence-levels';
+import { evidenceKey, evidenceLabel } from '../../../../lib/evidence-levels';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import EvidenceBadge from '../../../../components/EvidenceBadge.astro';
 import EvidenceResearchIllustration from '../../../../components/illustrations/EvidenceResearchIllustration.astro';
@@ -24,7 +24,7 @@ const safetyLabels: Record<string, string> = {
 };
 
 const categories = [...new Set(ingredients.map(i => i.data.category))].sort();
-const evidenceLevels = [...new Set(ingredients.map(i => i.data.evidenceLevel))].sort();
+const evidenceLevels = [...new Set(ingredients.map(i => evidenceKey(i.data)))].sort();
 ---
 
 <BaseLayout
@@ -110,14 +110,14 @@ const evidenceLevels = [...new Set(ingredients.map(i => i.data.evidenceLevel))].
         <a
           href={`/en/ingredients/${ing.data.slug}`}
           data-category={ing.data.category}
-          data-evidence={ing.data.evidenceLevel}
+          data-evidence={evidenceKey(ing.data)}
           data-title={ing.data.title.toLowerCase()}
           data-aliases={(ing.data.aliases ?? []).join(' ').toLowerCase()}
           class="ingredient-card bg-white rounded-xl border border-slate-200 p-6 hover:border-teal-400 hover:shadow-sm transition-all no-underline group"
         >
           <div class="flex justify-between items-start mb-3">
             <h2 class="font-semibold text-slate-800 group-hover:text-teal-700 pr-2">{ing.data.title}</h2>
-            <EvidenceBadge locale="en" level={ing.data.evidenceLevel} />
+            <EvidenceBadge locale="en" level={ing.data.evidenceLevel} scope={ing.data.evidence_scope} basis={ing.data.evidence_basis} />
           </div>
           <p class="text-sm text-slate-500 mb-4 leading-relaxed">{ing.data.summary}</p>
           <div class="flex gap-2 text-xs flex-wrap">

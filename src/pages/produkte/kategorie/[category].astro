@@ -139,7 +139,7 @@ const formLabel: Record<string, string> = {
                 <p class="text-sm text-slate-500 leading-6">{entry.data.summary}</p>
               </div>
               <div class="flex items-center gap-4 shrink-0">
-                {entry.data.evidenceLevel && <EvidenceBadge level={entry.data.evidenceLevel} />}
+                {entry.data.evidenceLevel && <EvidenceBadge level={entry.data.evidenceLevel} scope={entry.data.evidence_scope} basis={entry.data.evidence_basis} />}
                 <span class="text-sm font-medium text-slate-500 min-w-[90px] text-right">{pluralize(productCount, 'Produkt', 'Produkte')}</span>
               </div>
             </a>
