@@ -10,8 +10,9 @@ import { SAFETY_CAPS, autoVerdict } from '../src/utils/scoring.ts';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const at = (...p) => path.join(root, ...p);
 
-test('safety cap: an EU rule always ends in "not recommended"', () => {
-  for (const score of [2, 6, 9.9]) assert.equal(autoVerdict(score, 9, 'eu-rule'), 'nicht-empfehlenswert');
+test('safety cap: an EU rule or an unconfirmed EU authorisation always ends in "not recommended"', () => {
+  for (const rule of ['eu-rule', 'eu-unconfirmed'])
+    for (const score of [2, 6, 9.9]) assert.equal(autoVerdict(score, 9, rule), 'nicht-empfehlenswert');
 });
 
 test('safety cap: an upper level allows "acceptable" at most and never raises a verdict', () => {
@@ -44,4 +45,12 @@ test('safety cap: source, both pages and graph entity agree for every capped pro
     assert.deepEqual([en.verdict, entity.verdict], [de.verdict, de.verdict], id);
   }
   assert.ok(capped > 0);
+});
+
+test('safety cap: NMN products stay capped until their EU authorisation is confirmed', () => {
+  const all = readdirSync(at('data/sources/products')).filter((f) => f.endsWith('.yaml'))
+    .map((f) => matter(readFileSync(at('data/sources/products', f), 'utf8')).data)
+    .filter((p) => (p.meta.containedIngredients ?? []).some((i) => i.slug === 'nmn'));
+  assert.ok(all.length >= 10);
+  for (const p of all) assert.ok(p.safetyCap?.rule.startsWith('eu-'), `${p.id}: confirm the EU authorisation and at most 300 mg a day before removing the cap`);
 });
