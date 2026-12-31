@@ -15,7 +15,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 2000
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -28,23 +28,23 @@ key_studies:
     targets: [gelenke, schmerz]
     finding:
       de: >-
-        Kleine Studie mit Veränderungen bei Schmerz und Funktion im Gelenk-Kontext.
+        Pilot-RCT mit 50 Personen mit Gelenkverschleiß am Knie: 6 g MSM pro Tag über 12 Wochen verringerten Schmerzen und Funktionseinschränkungen signifikant gegenüber Placebo (WOMAC-Fragebogen). Bei Steifigkeit und Gesamtwert gab es keine nennenswerte Veränderung.
       en: >-
-        Small RCT showing improvements in joint pain and function in osteoarthritis patients; modest effect sizes.
+        Pilot RCT in 50 people with knee osteoarthritis: 6 g MSM a day for 12 weeks reduced pain and functional impairment significantly compared with placebo (WOMAC questionnaire). Stiffness and the total score did not change notably.
   - ref: pmid-23013531
-    targets: [entzuendung, muskel]
+    targets: [muskel]
     finding:
       de: >-
-        Hinweise auf Effekte bei Entzündung und Erholung, aber kleine Studienbasis.
+        Pilotstudie mit nur 8 Männern, die 1,5 g oder 3 g MSM pro Tag über 30 Tage nahmen, ohne Placebogruppe: Muskelkater und Müdigkeit nahmen nur tendenziell ab, nicht signifikant.
       en: >-
-        Evidence for modest reduction in muscle soreness and inflammatory markers post-exercise; limited sample size.
+        Pilot study in only 8 men who took 1.5 g or 3 g MSM a day for 30 days, without a placebo group: muscle soreness and fatigue tended to fall, but not significantly.
   - ref: pmid-28300758
-    targets: [schlaf, verdauung]
+    targets: [entzuendung, gelenke]
     finding:
       de: >-
-        Review: MSM ist gut verträglich, aber die klinische Evidenz bleibt begrenzt.
+        Übersichtsarbeit: MSM wird bis 4 g pro Tag meist gut vertragen, mit wenigen und leichten Nebenwirkungen. Die Autoren berichten Verbesserungen bei Entzündung und Gelenkschmerzen; die nötige Dosis ist noch offen.
       en: >-
-        Comprehensive review concluding MSM is well-tolerated with rare adverse effects; clinical evidence base remains modest.
+        Review: MSM is mostly well tolerated up to 4 g a day, with few and mild side effects. The authors report improvements in inflammation and joint pain; the dose needed is still open.
 
 locales:
   de:
@@ -79,13 +79,13 @@ locales:
 
       ## The Core Evidence: Joint Health
 
-      The most consistent research focus involves joint-related outcomes, particularly osteoarthritis symptoms. The 2006 Kim et al. RCT randomized participants with knee osteoarthritis to MSM or placebo and found modest improvements in joint pain and function measured via WOMAC scores (Western Ontario and McMaster Universities Arthritis Index). Effect sizes were small to moderate, and the sample was relatively small, limiting generalizability. Critically, the study was only 12 weeks in duration, so durability of any benefits remains uncertain.
+      The most consistent research focus involves joint-related outcomes, particularly osteoarthritis symptoms. In the 2006 pilot RCT by Kim et al. (PMID 16309928), 50 people with knee osteoarthritis took 6 g MSM a day or placebo for 12 weeks. Pain and functional impairment (WOMAC) fell significantly compared with placebo, while stiffness and the total score did not change notably. The authors state that benefits and long-term safety cannot be confirmed from this pilot trial.
 
       Several other trials have examined MSM in joint contexts with heterogeneous results. Some show benefit; others show no clear advantage over placebo when expectancy effects are properly controlled. The variability in study design, dosing regimens (typically 500 mg to 3,000 mg daily), study duration, and outcome measures makes systematic meta-analysis difficult. A 2019 systematic review concluded that while MSM shows promise for osteoarthritis symptom relief, the evidence base remains relatively small and of modest methodological quality—most studies lack rigorous randomization procedures, blinding verification, or intention-to-treat analysis.
 
       ## Inflammation and Recovery Claims
 
-      The 2012 Kalman et al. study explored MSM in exercise recovery and inflammatory markers. Participants taking MSM showed some reduction in muscle soreness and inflammatory cytokines (TNF-α, IL-6) compared to placebo, but effect sizes were modest and statistical power was limited by sample size. The study was conducted in trained athletes, so applicability to sedentary or general populations is uncertain and should not be assumed.
+      The 2012 pilot study by Kalman et al. (PMID 23013531) explored MSM in exercise recovery. Only 8 men took part; they received 1.5 g or 3 g a day for 30 days, and there was no placebo group. Muscle soreness and fatigue tended to fall, but not significantly. Such a small study without a placebo group cannot show a benefit.
 
       Claims about MSM's anti-inflammatory properties often cite its sulfur content and theoretical benefits for connective tissue, but direct human evidence demonstrating clinically meaningful reductions in systemic inflammation is limited. In vitro studies suggest MSM can inhibit certain inflammatory pathways (NF-κB signaling), but this does not reliably translate to meaningful in vivo effects at typical supplemental doses in humans. The gap between test-tube biology and real-world efficacy remains substantial and is frequently glossed over in marketing.
 
@@ -109,13 +109,13 @@ locales:
 
       ## Dosing and Practical Considerations
 
-      Clinical studies typically used 500–3,000 mg daily, divided into multiple doses. MSM dissolves readily in water and is rapidly absorbed, so there is no strong scientific rationale for particular timing relative to meals. It can be taken with meals or on an empty stomach, though gastric tolerance may be slightly better with food. Onset of potential benefits, if they materialize, typically requires weeks to months of consistent use—this is not a compound for acute symptom relief or rapid improvements.
+      The two trials described above used 1.5 to 6 g a day. MSM dissolves readily in water and is rapidly absorbed, so there is no strong scientific rationale for particular timing relative to meals. It can be taken with meals or on an empty stomach, though gastric tolerance may be slightly better with food. Onset of potential benefits, if they materialize, typically requires weeks to months of consistent use—this is not a compound for acute symptom relief or rapid improvements.
 
       ## Who Might Plausibly Benefit?
 
       MSM is most defensibly beneficial for individuals with chronic knee osteoarthritis or similar joint complaints who are seeking a low-risk, non-prescription complementary option. It would be reasonable as part of a comprehensive strategy alongside evidence-based therapies (physical therapy, weight management, appropriate pain management, and potentially collagen peptides or glucosamine sulfate). It is less clearly beneficial for young, healthy individuals seeking preventive supplementation without existing joint problems.
 
-      Athletes interested in recovery support might see marginal benefits on the order of 5–10% improvement in soreness, but evidence for this use case is weaker than for joint health, and the magnitude of effect is unlikely to justify consistent cost and adherence unless already committed to comprehensive recovery optimization including sleep and nutrition optimization.
+      For athletes interested in recovery support, a benefit has not been shown. The evidence is weaker than for joint health.
 
       ## Final Assessment
 
@@ -147,7 +147,7 @@ relations:
     target: studie-23013531
     direction: outgoing
     confidence: 0.9
-    source: "pmid:22348453"
+    source: "pmid:23013531"
   - relation: basiert_auf_studie
     target: studie-28300758
     direction: outgoing

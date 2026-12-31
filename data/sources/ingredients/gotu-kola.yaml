@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,26 +26,25 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-28878245
-    targets: [depression, kognition, schlaf]
+    targets: [kognition, stress]
     finding:
       de: >-
-        Einige Hinweise auf kognitive und stimmungsbezogene Effekte, aber keine sehr starke Datenlage.
+        Meta-Analyse aus 2017 (11 RCTs, davon 5 mit Centella allein): Kein signifikanter Unterschied zu Placebo in allen geprüften Bereichen der Kognition. Eine Stunde nach der Einnahme waren die Personen wacher und weniger gereizt. Belastbare Belege für das Gedächtnis fehlen.
       en: >-
-        Some evidence for cognitive and mood effects, but the overall evidence base remains limited.
+        Meta-analysis from 2017 (11 RCTs, 5 of them with Centella alone): no significant difference from placebo in any cognitive domain tested. One hour after intake, people were more alert and less angry. There is no strong evidence for memory.
   - ref: pmid-24278045
     targets: [haut]
     finding:
       de: >-
-        Traditionelle und experimentelle Daten zu Haut- und Gewebethemen sind plausibel.
+        Übersichtsarbeit zu Centella in der Kosmetik: Sie beschreibt Anwendungen bei kleinen Wunden, Narben und Hautalterung und eine mögliche Förderung der Kollagenbildung. Für eine Einnahme als Nahrungsergänzung belegt das keinen Nutzen.
       en: >-
-        Traditional and experimental data on skin and tissue concerns are plausible.
+        Review of Centella in cosmetics: it describes uses for small wounds, scars and skin ageing and a possible increase in collagen formation. It does not establish a benefit of taking it as a supplement.
   - ref: pmid-19924039
-    targets: [schlaf]
     finding:
       de: >-
-        Breite präklinische Aktivität, Human-Evidenz bleibt begrenzt.
+        Übersichtsarbeit zur Pflanzenchemie: Sie beschreibt die Triterpene von Centella, ihre Entstehung in der Pflanze und bekannte biologische Aktivitäten. Aussagen zum Nutzen beim Menschen lassen sich daraus nicht ableiten.
       en: >-
-        Broad preclinical activity, but human evidence remains limited.
+        Review of plant chemistry: it describes the triterpenes of Centella, how the plant makes them and their known biological activities. It does not allow conclusions about a benefit in humans.
 
 locales:
   de:
@@ -94,7 +93,7 @@ locales:
 
       Recent interest in Gotu Kola has centered on potential cognitive benefits, particularly memory and attention. This interest stems partly from its traditional use as a mental tonic and partly from preliminary experimental and clinical data.
 
-      Several animal studies show that Centella asiatica extracts enhance cognition and protect neurons in models of cognitive decline. A small 2017 human trial by Puttarak et al. examined Centella asiatica in healthy volunteers and found some improvements in attention and mood-related measures, though effect sizes were modest and the sample was small. Other trials report improvements in memory or processing speed, but most are limited by small sample sizes, lack of placebo controls, or confounded interventions.
+      Several animal studies show that Centella asiatica extracts enhance cognition and protect neurons in models of cognitive decline. A 2017 meta-analysis by Puttarak et al. (PMID 28878245) covered 11 RCTs, 5 of them with Centella alone. It found no significant difference from placebo in any cognitive domain. One hour after intake, people were more alert and less angry. Other trials report improvements in memory or processing speed, but most are limited by small sample sizes, lack of placebo controls, or confounded interventions.
 
       The mechanistic plausibility is there—triterpenes may reduce neuroinflammation and support synaptic function—but human data are preliminary. The evidence is sufficient to warrant further research but not sufficient to make strong clinical claims.
 
@@ -133,14 +132,14 @@ relations:
     target: studie-28878245
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28685790"
+    source: "pmid:28878245"
   - relation: basiert_auf_studie
     target: studie-24278045
     direction: outgoing
     confidence: 0.9
-    source: "pmid:24006008"
+    source: "pmid:24278045"
   - relation: basiert_auf_studie
     target: studie-19924039
     direction: outgoing
     confidence: 0.9
-    source: "pmid:11297858"
+    source: "pmid:19924039"

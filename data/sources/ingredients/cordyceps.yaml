@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1000
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,27 +25,27 @@ efsa_notes:
     In the EU, there are no approved health claims for Cordyceps regarding endurance, energy, or performance.
 
 key_studies:
-  - ref: pmid-38873567
-    targets: [energie, oxidativer-stress]
-    finding:
-      de: >-
-        Einige Hinweise auf Leistungs- oder Fatigue-Effekte, aber keine starke, konsistente Evidenz.
-      en: >-
-        Some evidence for performance or fatigue effects, but no strong, consistent evidence across studies.
-  - ref: pmid-40608959
+  - ref: pmid-27408987
     targets: [energie]
     finding:
       de: >-
-        Kleine Studien deuten auf subjektive Vorteile hin.
+        RCT mit 28 jungen Erwachsenen: Nach 1 Woche mit 4 g einer Pilzmischung mit Cordyceps militaris pro Tag gab es keinen signifikanten Vorteil gegenüber Placebo. Nach 3 Wochen (nur 10 Personen) stieg die maximale Sauerstoffaufnahme. Geprüft wurde eine Mischung, nicht Cordyceps allein.
       en: >-
-        Small studies suggest subjective improvements in fatigue and vitality, though designs were often uncontrolled.
-  - ref: pmid-42057671
-    targets: [energie, immunsystem, muskel]
+        RCT in 28 young adults: after 1 week of 4 g a day of a mushroom blend containing Cordyceps militaris there was no significant advantage over placebo. After 3 weeks (only 10 people), maximal oxygen uptake rose. The blend was not Cordyceps alone.
+  - ref: pmid-20804368
+    targets: [energie]
     finding:
       de: >-
-        Breite präklinische Aktivität, Human-Daten deutlich begrenzter.
+        Kleiner RCT mit 20 gesunden Personen von 50 bis 75 Jahren: Nach 12 Wochen mit 1 g Cs-4 pro Tag stiegen zwei Belastungsschwellen auf dem Fahrrad (metabolische und ventilatorische Schwelle) um 8,5 bis 10,5 %, mit Placebo nicht. Die maximale Sauerstoffaufnahme änderte sich nicht.
       en: >-
-        Broad preclinical activity in cell and animal models, but human data considerably more limited and less conclusive.
+        Small RCT in 20 healthy people aged 50 to 75: after 12 weeks of 1 g Cs-4 a day, two exercise thresholds on the bicycle (metabolic and ventilatory) rose by 8.5 to 10.5%, but not with placebo. Maximal oxygen uptake did not change.
+  - ref: pmid-42057671
+    targets: [immunsystem]
+    finding:
+      de: >-
+        Review zu Inhaltsstoffen und Mechanismen von Cordyceps bei Atemwegserkrankungen (194 Arbeiten). Beschrieben werden Wirkungen auf oxidativen Stress, Entzündung und Immunantwort. Energie und sportliche Leistung waren nicht das Thema.
+      en: >-
+        Review of the ingredients and mechanisms of Cordyceps in respiratory diseases (194 publications). It describes effects on oxidative stress, inflammation and immune response. Energy and exercise performance were not its subject.
 
 locales:
   de:
@@ -88,9 +88,9 @@ locales:
 
       The most commonly cited human evidence comes from small, mostly Asian trials:
 
-      **Hirsch KR et al. (2017)** conducted a meta-analysis and concluded there are "some hints" of performance or fatigue benefits, but the evidence is neither strong nor consistent. Methodological variability (different dosages, durations, study populations) and small sample sizes plague the literature. Published trials often show modest improvements in time to exhaustion or VO₂ max in trained athletes, but effect sizes are modest and not reliably replicated across populations.
+      **Hirsch KR et al. (2017, PMID 27408987)** tested 4 g a day of a mushroom blend containing *Cordyceps militaris* in 28 young adults in a double-blind RCT. After one week there was no significant advantage over placebo. Ten people continued for three weeks; their maximal oxygen uptake rose, while it hardly changed with placebo. The group was very small and the blend was not Cordyceps alone.
 
-      **Chen S et al. (2010)** noted that small studies tend to show subjective improvements in vitality and reduced fatigue perception. However, subjective measures are prone to placebo effects, and most studies lack rigorous blinding or control designs. The frequency of benefit exaggeration in older Asian supplement literature is also a contextual concern.
+      **Chen S et al. (2010, PMID 20804368)** gave 20 healthy people aged 50 to 75 either 1 g a day of the extract Cs-4 or placebo for 12 weeks, double-blind. Two exercise thresholds rose by 8.5 to 10.5% with Cs-4 but not with placebo. Maximal oxygen uptake did not change in either group. The authors call it a pilot study.
 
       **Paterson RRM (2008)** concluded that while Cordyceps shows "broad preclinical activity" in cell and animal models, human data are "considerably more limited." The pharmacology is complex and not fully understood, making it difficult to predict real-world clinical benefit from bench findings.
 
@@ -138,15 +138,15 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-38873567
+    target: studie-27408987
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28025511"
+    source: "pmid:27408987"
   - relation: basiert_auf_studie
-    target: studie-40608959
+    target: studie-20804368
     direction: outgoing
     confidence: 0.9
-    source: "pmid:20412130"
+    source: "pmid:20804368"
   - relation: basiert_auf_studie
     target: studie-42057671
     direction: outgoing

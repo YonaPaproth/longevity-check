@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1331,
-    "high": 571,
-    "medium": 760
+    "total": 1328,
+    "high": 570,
+    "medium": 758
   },
   "entries": [
     {
@@ -879,14 +879,6 @@
       "file": "src/content/en/ingredients/vitamin-a.mdx",
       "match": "Longevity",
       "excerpt": "**Longevity and healthy aging**: There is no robust evidence that extra vitamin A supplementation extends lifespan or improves age-related outcomes in well-nourished adults."
-    },
-    {
-      "fingerprint": "11059c97e69d6414",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"RCT (n=46 ältere Erwachsene): 500 mg Magnesium/Tag über 8 Wochen verbesserte Schlafqualität, -dauer und Insomnie-Scores signifikant gegenüber Placebo.\""
     },
     {
       "fingerprint": "112576617cb72c1c",
@@ -2369,14 +2361,6 @@
       "excerpt": "summary: \"Alpha-GPC ist eine cholinerge Verbindung mit guter Gehirn-Plausibilität. Die Daten für Fokus und Kognition sind interessant, aber nicht überragend robust.\""
     },
     {
-      "fingerprint": "3273728416bf076d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"Magnesiumergänzung verbesserte Stressparameter und Schlafqualität; Mangel und Stress verstärken sich gegenseitig in einem negativen Kreislauf.\""
-    },
-    {
       "fingerprint": "32f856341e195a55",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3769,6 +3753,14 @@
       "excerpt": "- **Resveratrol** with the strongest paper in the set: an **umbrella review plus meta-analysis** in type 2 diabetes"
     },
     {
+      "fingerprint": "55bee9814542e78d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/magnesium.mdx",
+      "match": "Schlafqualität",
+      "excerpt": "finding: \"Review: Stress kann den Magnesiumverlust erhöhen, und ein Mangel kann anfälliger für Stress machen (Teufelskreis). Die Zusammenfassung berichtet keine Ergebnisse zur Sch…"
+    },
+    {
       "fingerprint": "55ec95c57bfd0c57",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4567,22 +4559,6 @@
       "file": "src/pages/wirkstoffe/index.astro",
       "match": "Stimmung",
       "excerpt": "'depression': 'Stimmung',"
-    },
-    {
-      "fingerprint": "6bff67865f9a335a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/magnesium.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Magnesium supplementation improved stress parameters and sleep quality; deficiency and stress reinforce each other in a negative cycle.\""
-    },
-    {
-      "fingerprint": "6bff67865f9a335a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/magnesium.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Magnesium supplementation improved stress parameters and sleep quality; deficiency and stress reinforce each other in a negative cycle.\""
     },
     {
       "fingerprint": "6c1088bc2747b0f9",
@@ -5841,6 +5817,14 @@
       "excerpt": "Die Einstufung **wahrscheinlich sicher** gilt nur für einzelne Gaben in den untersuchten Mengen bei gesunden Erwachsenen. In einer Studie erhielten 17 junge Erwachsene einmal 150 …"
     },
     {
+      "fingerprint": "8d1a02a2f80b8b5d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/magnesium.mdx",
+      "match": "Stress",
+      "excerpt": "finding: \"Review: Stress kann den Magnesiumverlust erhöhen, und ein Mangel kann anfälliger für Stress machen (Teufelskreis). Die Zusammenfassung berichtet keine Ergebnisse zur Sch…"
+    },
+    {
       "fingerprint": "8d276ce917cd1390",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6137,6 +6121,22 @@
       "excerpt": "Bei Magnesium ist die Signalqualität diese Woche ebenfalls ordentlich. Besonders relevant ist die **systematische Übersichtsarbeit mit Meta-Analyse** zu glykämischen und kardiomet…"
     },
     {
+      "fingerprint": "9421a834705bba80",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/magnesium.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"Review: stress can increase magnesium loss, and a deficiency can make people more susceptible to stress (vicious circle). The abstract reports no results on sleep qualit…"
+    },
+    {
+      "fingerprint": "9421a834705bba80",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/magnesium.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"Review: stress can increase magnesium loss, and a deficiency can make people more susceptible to stress (vicious circle). The abstract reports no results on sleep qualit…"
+    },
+    {
       "fingerprint": "9462b4383002dca4",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6167,14 +6167,6 @@
       "file": "src/content/ingredients/tongkat-ali.mdx",
       "match": "Stimmung",
       "excerpt": "finding: \"Kleine Studie mit Effekten auf Stressparameter und Stimmung.\""
-    },
-    {
-      "fingerprint": "94a9699cff776c5b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Magnesiumergänzung verbesserte Stressparameter und Schlafqualität; Mangel und Stress verstärken sich gegenseitig in einem negativen Kreislauf.\""
     },
     {
       "fingerprint": "9544026ef8fe11bc",
@@ -8561,14 +8553,6 @@
       "excerpt": "summary: \"Ashwagandha wird zu Stress- und Cortisol-Themen untersucht. Die beobachteten Effekte sind begrenzt, populationsabhängig und keine Grundlage für Totalversprechen.\""
     },
     {
-      "fingerprint": "cbb9c74ca257007c",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Behandlung",
-      "excerpt": "Eine Metaanalyse von 34 RCTs (Zhang et al. 2016, n=2.028) zeigte: Magnesiumsupplementierung senkte den systolischen Blutdruck im Durchschnitt um **ca. 3–4 mmHg** und den diastolis…"
-    },
-    {
       "fingerprint": "cbd49fd1ec20f8e8",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9375,14 +9359,6 @@
       "file": "src/pages/en/nutrient-check.astro",
       "match": "stress",
       "excerpt": "hoch:    'Your diet provides little of the key magnesium sources, and exercise or stress increase your needs further. Magnesium deficiency often manifests as muscle cramps, poor s…"
-    },
-    {
-      "fingerprint": "e0bd619bae493d1a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "Ein RCT (Abbasi 2012, n=46 ältere Erwachsene) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserte Schlafqualität, Schlafdauer und Insomnie-Scores signifikant gegenüber Plac…"
     },
     {
       "fingerprint": "e0fb7d77520b7672",
