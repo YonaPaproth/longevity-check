@@ -487,7 +487,7 @@ def rating_scores(ratings):
 # Highest verdict a product with a safety rule may get. Written out here on purpose, not read from
 # src/utils/scoring.ts: the tests compare both, so a change on one side alone fails.
 VERDICTS = ('nicht-empfehlenswert', 'akzeptabel', 'empfehlenswert')
-SAFETY_LIMIT = {'eu-rule': 'nicht-empfehlenswert', 'upper-level': 'akzeptabel'}
+SAFETY_LIMIT = {'eu-rule': 'nicht-empfehlenswert', 'eu-unconfirmed': 'nicht-empfehlenswert', 'upper-level': 'akzeptabel'}
 
 
 def safety_rule(product):

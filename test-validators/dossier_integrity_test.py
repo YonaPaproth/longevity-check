@@ -356,7 +356,8 @@ class ProductScoring(Fixture):
         path = 'data/sources/products/fantasium-a.yaml'
         with open(os.path.join(self.root, path), encoding='utf8') as fh:
             product = yaml.safe_load(fh)
-        for rule, expected in (('upper-level', ('akzeptabel', 'akzeptabel')), ('eu-rule', ('nicht-empfehlenswert', 'nicht-empfehlenswert'))):
+        for rule, expected in (('upper-level', ('akzeptabel', 'akzeptabel')), ('eu-rule', ('nicht-empfehlenswert', 'nicht-empfehlenswert')),
+                               ('eu-unconfirmed', ('nicht-empfehlenswert', 'nicht-empfehlenswert'))):
             self.write(path, {**product, 'safetyCap': {'rule': rule}})
             f = self.found(self.run_audit()[1], 'H1')[0]
             self.assertEqual((f['verdict_now'], f['hypothetical_verdict_at_cap'], f['safety_rule']), (*expected, rule))
@@ -367,7 +368,7 @@ class ProductScoring(Fixture):
 
     def test_safety_rule_never_raises_a_verdict(self):
         low = {k: 2 for k, _ in audit.SCORE_WEIGHTS}
-        for rule in (None, 'upper-level', 'eu-rule'):
+        for rule in (None, 'upper-level', 'eu-rule', 'eu-unconfirmed'):
             self.assertEqual(audit.computed_verdict(low, rule=rule), 'nicht-empfehlenswert')
 
     def test_unit_error_also_in_combinations(self):

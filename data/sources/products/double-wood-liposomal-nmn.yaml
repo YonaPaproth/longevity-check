@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: akzeptabel
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Zertifikate stammen von unabhängigen US-Laboren, die auf Mikroben und Potenz testen."
       en: "Certificates from independent US labs covering microbial contamination and potency."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "Zugelassen ist in der EU ab dem 4. Januar 2027 nur NMN von EffePharm (Marke Uthever), höchstens 300 mg pro Tag. Andere Anbieter brauchen die Zustimmung von EffePharm oder eine eigene Zulassung (Verordnung (EU) 2026/2732). Woher das NMN in diesem Produkt stammt, wissen wir nicht. Die Produktseite des Herstellers konnten wir am 31. Dezember 2026 nicht abrufen. Das heißt nicht, dass das Produkt unsicher oder illegal ist. Bestätigt der Hersteller die Zulassung, bewerten wir neu."
+    en: "From 4 January 2027, only NMN from EffePharm (brand name Uthever) is authorised in the EU, at no more than 300 mg a day. Other suppliers need EffePharm's agreement or their own authorisation (Regulation (EU) 2026/2732). We do not know where the NMN in this product comes from. We could not open the manufacturer's product page on 31 December 2026. This does not mean that the product is unsafe or illegal. If the manufacturer confirms the authorisation, we will review the verdict."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Liposomales NMN mit 250 mg pro Kapsel, verifizierte COA und lösemittelfreie Phospholipide für bessere Stabilität."
-    verdictNote: "Liposomales NMN mit Laboranalysen. Ob es unter die EU-Zulassung ab dem 4. Januar 2027 fällt, ist nicht bestätigt. Höchstens 1 Kapsel pro Tag."
+    verdictNote: "Bis zur Bestätigung nicht empfehlenswert: Ob dieses NMN unter die EU-Zulassung ab dem 4. Januar 2027 fällt, ist nicht bestätigt. Höchstens 1 Kapsel pro Tag."
     body:
       description: "Double Wood kombiniert 250 mg NMN mit einer Phospholipidmatrix aus Sonnenblumenlecithin. Jede Charge ist per LC-MS auf Reinheit geprüft und das COA kann über QR-Code geladen werden."
       pros:
@@ -70,7 +79,7 @@ locales:
       usage: "1 Kapsel morgens nüchtern oder zu einer leichten Mahlzeit. Nicht mehr als 1 Kapsel pro Tag: 2 Kapseln (500 mg) liegen über der EU-Höchstmenge von 300 mg pro Tag."
   en:
     summary: "Liposomal NMN, 250 mg per capsule, verified COA and solvent-free phospholipids for improved stability."
-    verdictNote: "Liposomal NMN with lab analyses. It is not confirmed whether it is covered by the EU authorisation from 4 January 2027. No more than 1 capsule a day."
+    verdictNote: "Not recommended until confirmed: it is not confirmed whether this NMN is covered by the EU authorisation from 4 January 2027. No more than 1 capsule a day."
     body:
       description: "Double Wood combines 250 mg NMN with a phospholipid matrix from sunflower lecithin. Each batch is verified for purity by LC-MS and the COA can be accessed via QR code."
       pros:
