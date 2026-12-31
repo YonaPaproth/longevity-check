@@ -1,0 +1,21 @@
+{
+  "entity": "studie-14756912",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "immunsystem",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:14756912",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "untersucht",
+      "target": "entzuendung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:14756912",
+      "evidence_level": "human_trial"
+    }
+  ]
+}

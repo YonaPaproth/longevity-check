@@ -28,23 +28,23 @@ key_studies:
     targets: [energie, oxidativer-stress]
     finding:
       de: >-
-        Mechanistische und präklinische Daten legen Mitochondrien-Bezug nahe.
+        Studie an Mäusen: Junge Tiere ohne PQQ im Futter hatten 20 bis 30 % weniger Mitochondrien in der Leber. Beim Menschen ist das nicht gezeigt.
       en: >-
-        Mechanistic and preclinical data suggest a mitochondrial link.
+        Study in mice: young animals without PQQ in their feed had 20 to 30% fewer mitochondria in the liver. This has not been shown in humans.
   - ref: pmid-26226960
-    targets: [energie, entzuendung]
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Kleine Humanstudien zeigen Signale bei Müdigkeit und Entzündungsmarkern, aber keine starke Beweislast.
+        RCT mit 29 Gesunden, 20 mg pro Tag über 12 Wochen: Triglyzeride unverändert. LDL-Cholesterin sank nur knapp (136 auf 127 mg/dl), deutlicher in der Untergruppe mit hohen Werten.
       en: >-
-        Small human studies show signals for fatigue and inflammatory markers, but lack robust evidence.
-  - ref: pmid-19321502
-    targets: [verdauung]
+        RCT in 29 healthy people, 20 mg a day for 12 weeks: triglycerides unchanged. LDL cholesterol fell only marginally (136 to 127 mg/dL), more clearly in the subgroup with high values.
+  - ref: pmid-24231099
+    targets: [entzuendung]
     finding:
       de: >-
-        Review: biologisch spannend, aber nicht ausreichend validiert für große Supplement-Versprechen.
+        Kleine Crossover-Studie mit 10 Personen: Nach drei Tagen PQQ waren die Entzündungswerte CRP und IL-6 niedriger. Blutfette und Blutzucker änderten sich nicht.
       en: >-
-        Review: biologically intriguing, but not sufficiently validated to support major supplement claims.
+        Small crossover study in 10 people: after three days of PQQ, the inflammation markers CRP and IL-6 were lower. Blood lipids and glucose did not change.
 
 locales:
   de:
@@ -97,9 +97,9 @@ locales:
 
       This is where the narrative breaks down significantly:
 
-      **2012 Nakano Study:** The most frequently cited human trial examined PQQ supplementation at 20 mg/day in a relatively small population. The study reported improvements in cognitive function and reductions in inflammatory markers, but sample sizes were modest (approximately 20 per group in some analyses), follow-up was short (12 weeks), and the study was conducted in Japan with potential publication bias favoring positive results. The lack of replication in other populations limits confidence.
+      **Cholesterol (Nakano et al. 2015, PMID 26226960):** In a placebo-controlled trial, 29 healthy Japanese adults took 20 mg a day or placebo for 12 weeks. Triglycerides did not change. LDL cholesterol fell only marginally (136 to 127 mg/dL); in the subgroup with high baseline values the fall was significant.
 
-      **Fatigue & Energy Claims:** Some supplementation trials report subjective improvements in fatigue or energy-related outcomes, but these findings are not consistently replicated across independent studies. Reported improvements may reflect placebo effects, regression to the mean in users already selecting for these outcomes, or confounding lifestyle factors.
+      **Inflammation markers (Harris et al. 2013, PMID 24231099):** Ten people took PQQ in a drink. After about three days, CRP and IL-6 were lower. Blood lipids and glucose did not change. With so few people and such a short time, this is only a first hint.
 
       **Absence of Chronic Disease Data:** Unlike compounds such as resveratrol or NAD+ precursors, there are essentially no human trials examining PQQ's effects on cardiovascular endpoints, cognitive decline, lifespan, or disease incidence. Mechanistic promise does not translate automatically to clinical benefit or longevity outcomes.
 
@@ -169,9 +169,9 @@ relations:
     target: studie-16424117
     direction: outgoing
     confidence: 0.9
-    source: "pmid:16614413"
+    source: "pmid:16424117"
   - relation: basiert_auf_studie
     target: studie-26226960
     direction: outgoing
     confidence: 0.9
-    source: "pmid:22805162"
+    source: "pmid:26226960"
