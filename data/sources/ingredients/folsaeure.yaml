@@ -28,19 +28,19 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-1677062
-    targets: [kognition, fertilitat]
+    targets: [fertilitat]
     finding:
       de: >-
-        Landmark-RCT: 4 mg Folsäure/Tag reduzierte Wiederholungsrisiko für Neuralrohrdefekte um 72 %. Basis für globale Supplementierungsempfehlungen in der Schwangerschaft.
+        RCT (1.817 Frauen, die bereits eine Schwangerschaft mit Neuralrohrdefekt hatten): Mit Folsäure rund um die Empfängnis trat der Defekt seltener erneut auf (6 gegenüber 21 Fälle; RR 0,28; 95%-KI 0,12–0,71).
       en: >-
-        Landmark RCT: 4 mg folic acid/day reduced the risk of neural tube defect recurrence by 72%. Foundation for global supplementation recommendations during pregnancy.
+        RCT (1,817 women with a previous pregnancy affected by a neural tube defect): with folic acid around conception, the defect recurred less often (6 versus 21 cases; RR 0.28; 95% CI 0.12–0.71).
   - ref: pmid-22332098
-    targets: [verdauung]
+    targets: [alterung]
     finding:
       de: >-
-        Review: Folat ist direkter Methyl-Donor im One-Carbon-Metabolismus. Mangel stört DNA-Methylierungsmuster und war mit höheren Werten verbunden Homocystein. Epigenetische Relevanz gut dokumentiert.
+        Review: Folat liefert Methylgruppen, mit denen der Körper DNA methyliert. Wie stark die Folatzufuhr die DNA-Methylierung beim Menschen beeinflusst, wird noch untersucht.
       en: >-
-        Review: Folate is a direct methyl donor in one-carbon metabolism. Deficiency disrupts DNA methylation patterns and is associated with elevated homocysteine. Epigenetic relevance is well documented.
+        Review: folate supplies methyl groups that the body uses to methylate DNA. How strongly folate intake affects DNA methylation in humans is still being studied.
   - ref: pmid-27528407
     targets: [herz-kreislauf]
     finding:
@@ -48,20 +48,13 @@ key_studies:
         Meta-Analyse von 30 RCTs (n=82.334): Mit Folsäure traten etwas weniger Schlaganfälle auf (RR 0,90; 95%-KI 0,84–0,96). Bei koronarer Herzkrankheit gab es keinen signifikanten Unterschied (RR 1,04). Der Unterschied war bei niedrigen Folatwerten zu Beginn deutlicher.
       en: >-
         Meta-analysis of 30 RCTs (n=82,334): slightly fewer strokes occurred with folic acid (RR 0.90; 95% CI 0.84–0.96). There was no significant difference for coronary heart disease (RR 1.04). The difference was more pronounced in people with low folate levels at baseline.
-  - ref: pmid-42478874
-    targets: [kognition, herz-kreislauf]
-    finding:
-      de: >-
-        Review: MTHFR-C677T-Polymorphismus (ca. 10 % der Bevölkerung homozygot) reduziert Folsäureaktivierung um 70 %. Betroffene profitieren stärker von L-Methylfolat als von synthetischer Folsäure.
-      en: >-
-        Review: The MTHFR C677T polymorphism (approximately 10% of the population homozygous) reduces folic acid activation by 70%. Carriers benefit more from L-methylfolate than from synthetic folic acid.
 
 locales:
   de:
     summary: >-
       Folsäure ist essenziell für DNA-Synthese, Zellteilung und Homocystein-Stoffwechsel. In der Schwangerschaft ist sie besonders relevant. L-Methylfolat wird teils für spezielle Konstellationen…
     evidenceSummary: >-
-      Vergleichsweise gute Datenlage: Folsäuremangel in der Schwangerschaft verursacht Neuralrohrdefekte (präventiv vergleichsweise gut untersucht). EFSA-Claims zugelassen. Homocystein-Senkung konsistent; in einer Meta-Analyse gab es etwas weniger Schlaganfälle, aber nicht weniger koronare Herzkrankheit. MTHFR-Polymorphismus klinisch relevant.
+      Vergleichsweise gute Datenlage: Folsäuremangel in der Schwangerschaft verursacht Neuralrohrdefekte (präventiv vergleichsweise gut untersucht). EFSA-Claims zugelassen. Homocystein-Senkung konsistent; in einer Meta-Analyse gab es etwas weniger Schlaganfälle, aber nicht weniger koronare Herzkrankheit.
     body: |
       ## Was ist Folsäure?
       
@@ -104,11 +97,9 @@ locales:
       
       ## Folsäure vs. L-Methylfolat: wer braucht was?
       
-      **Synthetische Folsäure** muss im Körper erst durch das Enzym MTHFR aktiviert werden. Träger des **MTHFR-C677T-Polymorphismus** (ca. 10–15 % der deutschen Bevölkerung homozygot) haben hier eine reduzierte Enzymaktivität von bis zu 70 % und akkumulieren möglicherweise unmetabolisierte Folsäure.
+      Der Körper wandelt synthetische Folsäure in die aktive Form 5-MTHF um. Beim **MTHFR-C677T-Polymorphismus** arbeitet ein daran beteiligtes Enzym langsamer.
       
-      **L-Methylfolat (5-MTHF)** ist die bereits aktive Form – umgeht das MTHFR-Problem vollständig. Teurer, aber für MTHFR-Träger klinisch überlegen.
-      
-      Test: MTHFR-Genotypisierung ist über Bluttest möglich.
+      **L-Methylfolat (5-MTHF)** ist bereits die aktive Form. Dass es Trägern dieser Variante gesundheitlich mehr nützt als Folsäure, ist mit den hier verlinkten Studien nicht belegt. Die große Studie zu Neuralrohrdefekten wurde mit Folsäure durchgeführt (MRC 1991). Bei Kinderwunsch und in der Schwangerschaft deshalb nur nach ärztlichem Rat auf L-Methylfolat wechseln.
       
       ## Ist Folsäure sicher?
       
@@ -116,15 +107,15 @@ locales:
 
   en:
     summary: >-
-      Essential B-vitamin for DNA synthesis, cell division, and homocysteine metabolism. Strong evidence for neural tube defect prevention in pregnancy. L-methylfolate benefits MTHFR carriers.
+      Essential B-vitamin for DNA synthesis, cell division, and homocysteine metabolism. Strong evidence for neural tube defect prevention in pregnancy.
     evidenceSummary: >-
-      Relatively strong evidence base: folic acid deficiency in pregnancy causes neural tube defects (prevention well studied). EFSA health claims approved. Folic acid lowers homocysteine; one meta-analysis found slightly fewer strokes, but no less coronary heart disease. MTHFR polymorphism clinically relevant for responders.
+      Relatively strong evidence base: folic acid deficiency in pregnancy causes neural tube defects (prevention well studied). EFSA health claims approved. Folic acid lowers homocysteine; one meta-analysis found slightly fewer strokes, but no less coronary heart disease.
     body: |
       ## What Is Folic Acid?
 
       Folic acid (Vitamin B9) is a water-soluble B-vitamin that functions as a **methyl donor** in the **one-carbon metabolism**—a central biochemical network coordinating DNA synthesis, DNA repair, DNA methylation, and homocysteine breakdown. It is one of the most extensively studied micronutrients in medicine, with particularly strong evidence in reproductive health and epigenetic regulation.
 
-      Natural folate occurs in whole foods (legumes, leafy greens, liver, asparagus). Synthetic **folic acid** in supplements and fortified foods must first be converted in the body to the active form **5-methyltetrahydrofolate (5-MTHF)**. This conversion step matters: some people carry genetic variants that slow or impair this process, explaining why L-methylfolate supplementation can outperform standard folic acid for certain individuals.
+      Natural folate occurs in whole foods (legumes, leafy greens, liver, asparagus). Synthetic **folic acid** in supplements and fortified foods must first be converted in the body to the active form **5-methyltetrahydrofolate (5-MTHF)**.
 
       ## Pregnancy: The Clearest Evidence
 
@@ -167,17 +158,9 @@ locales:
 
       ## Folic Acid vs. L-Methylfolate: Who Needs What?
 
-      The enzyme **methylenetetrahydrofolate reductase (MTHFR)** catalyzes the final activation step of folic acid to 5-MTHF. A common genetic variant, **MTHFR C677T**, occurs in approximately 30% of Caucasians (10% homozygous); frequency varies by ancestry. Homozygous carriers have roughly 70% reduced enzyme activity, which can result in:
+      The body converts synthetic folic acid into the active form 5-MTHF. With the **MTHFR C677T** variant, one of the enzymes involved works more slowly.
 
-      - Slower conversion of synthetic folic acid to its active form
-      - Accumulation of unmetabolized folic acid (potentially immunoactive)
-      - Relative 5-MTHF insufficiency despite adequate intake
-
-      **For most people (MTHFR wild-type or heterozygous):** Standard folic acid supplementation (200–400 µg/day) is effective and sufficient.
-
-      **For MTHFR C677T homozygotes:** L-methylfolate (5-MTHF), available as methylfolate glucosamine salt or other forms, bypasses the enzymatic bottleneck entirely. Clinical studies and observational data suggest MTHFR carriers tolerate and respond better to L-methylfolate than to folic acid, particularly if they report neurological or methylation-sensitive symptoms (mood, cognitive changes).
-
-      Testing: MTHFR genotyping via blood test is available (though not routinely covered by insurance in many countries). Given the low cost of L-methylfolate relative to the potential benefit for carriers, some practitioners recommend empirical trial in people with unclear folate response or a family history of MTHFR-related symptoms.
+      **L-methylfolate (5-MTHF)** is already the active form. The studies linked here do not show that it benefits carriers of this variant more than folic acid does. The large trial on neural tube defects used folic acid (MRC 1991). When planning a pregnancy or during pregnancy, therefore switch to L-methylfolate only on medical advice.
 
       ## Safety Profile
 
@@ -227,10 +210,6 @@ relations:
     target: leberwerte
     direction: outgoing
     confidence: 0.6
-  - relation: kontraindiziert_bei
-    target: kontra-schwangerschaft
-    direction: outgoing
-    confidence: 0.7
   - relation: hat_regulatorischen_status
     target: efsa-zugelassen
     direction: outgoing
@@ -254,8 +233,3 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:27528407"
-  - relation: basiert_auf_studie
-    target: studie-42478874
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:42478874"

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1800
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -29,45 +29,51 @@ key_studies:
     targets: [entzuendung, kognition, muskel]
     finding:
       de: >-
-        RCT (n=24): GlyNAC bei älteren Erwachsenen stellte Glutathion-Spiegel auf jugendliche Werte wieder her und war mit Veränderungen verbundene Mitochondrienfunktion, Entzündungsmarker, Muskelkraft und Kognition.
+        Offene Pilotstudie ohne Placebogruppe (8 ältere Erwachsene, 24 Wochen): Glutathionmangel, oxidativer Stress, Mitochondrienfunktion, Entzündungswerte, Kraft und Kognition besserten sich. 12 Wochen nach dem Absetzen ließen die Verbesserungen nach. Ohne Placebogruppe lässt sich die Wirkung nicht sicher belegen.
       en: >-
-        RCT (n=24): GlyNAC in older adults restored glutathione levels to youthful values and was associated with improvements in mitochondrial function, inflammatory markers, muscle strength, and cognition.
-  - ref: pmid-35268089
-    targets: [alterung, verdauung]
+        Open-label pilot study without a placebo group (8 older adults, 24 weeks): glutathione deficiency, oxidative stress, mitochondrial function, inflammation markers, strength and cognition improved. The improvements declined 12 weeks after stopping. Without a placebo group, the effect cannot be established with certainty.
+  - ref: pmid-35975308
+    targets: [energie, oxidativer-stress, entzuendung]
     finding:
       de: >-
-        Tierstudie: GlyNAC wird im Zusammenhang mit Alterungsforschung diskutierte die Lebensspanne bei Mäusen um 24 % und war mit Veränderungen verbundene multiple Hallmarks of Alterung.
+        RCT (24 ältere Erwachsene, je 12 mit GlyNAC oder Placebo, 16 Wochen): Mit GlyNAC, nicht mit Placebo, besserten sich unter anderem Glutathionmangel, oxidativer Stress, Mitochondrienfunktion, Insulinresistenz und körperliche Funktion. Die Gruppe ist klein.
       en: >-
-        Animal study: GlyNAC extended lifespan in mice by 24% and was associated with improvements in multiple hallmarks of aging.
+        RCT (24 older adults, 12 each on GlyNAC or placebo, 16 weeks): with GlyNAC, but not with placebo, glutathione deficiency, oxidative stress, mitochondrial function, insulin resistance and physical function improved, among others. The group is small.
+  - ref: pmid-35268089
+    targets: [alterung]
+    finding:
+      de: >-
+        Tierstudie: Mäuse mit GlyNAC lebten 24 % länger als Mäuse ohne. Auf Menschen lässt sich das nicht übertragen.
+      en: >-
+        Animal study: mice given GlyNAC lived 24% longer than control mice. This cannot be applied to humans.
 
 locales:
   de:
     summary: >-
       GlyNAC ist die Kombination aus Glycin und N-Acetylcystein (NAC) zur Unterstützung der Glutathion-Synthese. Erste klinische Daten zu Healthy-Alterung-Kontexten sind interessant, aber noch begrenzt.
     evidenceSummary: >-
-      Mehrere RCTs zeigen, dass GlyNAC altersbedingte Glutathion-Defizite ausgleicht und dabei Muskelkraft, Körperzusammensetzung, Kognition und Entzündungsmarker war mit Veränderungen verbunden.
+      Zwei kleine Studien einer Forschungsgruppe berichten bei älteren Menschen günstige Ergebnisse, nur eine davon mit Placebogruppe. In einer unabhängigen Studie mit 114 Personen stieg das Glutathion nicht stärker als mit Placebo.
     body: |
       ## Was ist GlyNAC?
       
       GlyNAC ist keine einzelne Substanz, sondern die **Kombination aus Glycin und N-Acetylcystein (NAC)**. Beide sind Vorläufer des körpereigenen Antioxidans **Glutathion** – dem wichtigsten intrazellulären Schutzmolekül.
       
-      Das Problem: Mit zunehmendem Alter sinkt die Glutathion-Produktion stark ab. NAC allein war mit höheren Werten verbunden den Cystein-Anteil, aber Glycin – die zweite Aminosäure – fehlt oft. GlyNAC liefert beide Bausteine zusammen und ist damit effektiver als Einzel-Supplementierung.
+      Die Idee dahinter: Bei älteren Menschen wurden niedrigere Glutathionwerte gemessen. NAC liefert den Baustein Cystein, Glycin den zweiten Baustein. Ob die Kombination mehr bringt als einer der Stoffe allein, haben die hier verlinkten Studien nicht geprüft.
       
       ## Was sagen die Studien wirklich?
       
-      ### Das Positive
-      - **Stärkste klinische Evidenz** aller gesundes-Alten-Supplements in dieser Kategorie
-      - Gleichzeitige Verbesserung von: Glutathion, Mitochondrienfunktion, Entzündung, Muskelkraft, Kognition, Körperzusammensetzung – in einem einzigen RCT
-      - Günstig: Glycin und NAC sind billig und weit verfügbar
-      - Lebensverlängerung bei Mäusen um 24 %
+      - **Pilotstudie ohne Placebogruppe** (8 ältere Erwachsene, 24 Wochen): Glutathion, Mitochondrienfunktion, Entzündungswerte, Kraft und Kognition besserten sich und ließen nach dem Absetzen wieder nach ([Kumar 2021](https://doi.org/10.1002/ctm2.372))
+      - **Placebokontrollierte Studie** (24 ältere Erwachsene, je 12 pro Gruppe, 16 Wochen): ähnliche Verbesserungen mit GlyNAC, nicht mit Placebo ([Kumar 2023](https://doi.org/10.1093/gerona/glac135))
+      - **Unabhängige Studie** (114 gesunde ältere Erwachsene, 2 Wochen, bis 7,2 g pro Tag): Das Glutathion stieg insgesamt nicht stärker als mit Placebo. Nur in einer nachträglich gebildeten Untergruppe zeigte sich ein Anstieg ([Lizzo 2022](https://doi.org/10.3389/fragi.2022.852569))
+      - **Mäuse** lebten mit GlyNAC 24 % länger ([Kumar 2022](https://doi.org/10.3390/nu14051114)). Auf Menschen lässt sich das nicht übertragen.
       
-      ### Das Problem
-      - Humanstudien noch relativ klein (n=24 in Haupt-RCT)
-      - Hauptforscher (Kumar) hat potenziellen Interessenkonflikt (eigene Publikationen)
-      - Langzeit-Sicherheit bei hohen NAC-Dosen nicht abschließend geklärt
-      - Einzeln habt ihr Glycin und NAC – Kombi-Produkte sind noch selten
+      ### Einschränkungen
+      - Die günstigen Ergebnisse am Menschen stammen aus zwei kleinen Studien derselben Forschungsgruppe
+      - Die unabhängige Studie dauerte nur 2 Wochen und ihr Hauptziel war das Glutathion, nicht Kraft oder Kognition
+      - Eine allgemeine Dosis lässt sich nicht ableiten; die Studien dosierten unterschiedlich
+      - Zur Sicherheit über Jahre fehlen Daten
       
-      > **Fazit:** GlyNAC ist eines der überzeugendsten gesundes-Alten-Supplements mit echter klinischer Humanstudien-Evidenz. Preis-Leistung sehr gut, wenn man Glycin und NAC separat kauft.
+      > **Fazit:** GlyNAC ist interessant, aber noch nicht überzeugend belegt. Größere unabhängige Studien fehlen.
       
       ## Ist GlyNAC sicher?
       
@@ -77,29 +83,28 @@ locales:
     summary: >-
       GlyNAC combines glycine and N-acetylcysteine (NAC) to support glutathione synthesis. Early clinical data in healthy aging contexts are promising but still limited.
     evidenceSummary: >-
-      Multiple RCTs demonstrate that GlyNAC corrects age-related glutathione deficiency while improving muscle strength, body composition, cognition, and inflammatory markers.
+      Two small studies by one research group report favourable results in older adults, only one of them with a placebo group. In an independent trial with 114 people, glutathione did not rise more than with placebo.
     body: |
       ## What is GlyNAC?
 
       GlyNAC is not a single substance but rather a **combination of glycine and N-acetylcysteine (NAC)**. Both are precursors to the body's own antioxidant **glutathione** — the most important intracellular protective molecule.
 
-      The problem: Glutathione production declines sharply with age. NAC alone supports the cysteine component, but glycine — the second amino acid — is often deficient. GlyNAC supplies both building blocks together and is therefore more effective than supplementing each individually.
+      The idea behind it: lower glutathione levels were measured in older adults. NAC supplies the building block cysteine, glycine the second one. The studies linked here did not test whether the combination works better than either substance alone.
 
       ## What do the studies actually show?
 
-      ### The positive
-      - **Strongest clinical evidence** among healthy aging supplements in this category
-      - Simultaneous improvements in: glutathione, mitochondrial function, inflammation, muscle strength, cognition, body composition — all demonstrated in a single RCT
-      - Affordable: glycine and NAC are inexpensive and widely available
-      - 24% lifespan extension in mice
+      - **Pilot study without a placebo group** (8 older adults, 24 weeks): glutathione, mitochondrial function, inflammation markers, strength and cognition improved, and declined again after stopping ([Kumar 2021](https://doi.org/10.1002/ctm2.372))
+      - **Placebo-controlled trial** (24 older adults, 12 per group, 16 weeks): similar improvements with GlyNAC, but not with placebo ([Kumar 2023](https://doi.org/10.1093/gerona/glac135))
+      - **Independent trial** (114 healthy older adults, 2 weeks, up to 7.2 g per day): overall, glutathione did not rise more than with placebo. Only a subgroup formed afterwards showed a rise ([Lizzo 2022](https://doi.org/10.3389/fragi.2022.852569))
+      - **Mice** lived 24% longer with GlyNAC ([Kumar 2022](https://doi.org/10.3390/nu14051114)). This cannot be applied to humans.
 
-      ### The limitations
-      - Human studies still relatively small (n=24 in main RCT)
-      - Lead researcher (Kumar) has potential conflicts of interest (substantial publication record in the field)
-      - Long-term safety at high NAC doses not definitively established
-      - Individual glycine and NAC are common, but combination products remain rare
+      ### Limitations
+      - The favourable results in humans come from two small studies by the same research group
+      - The independent trial lasted only 2 weeks, and its primary endpoint was glutathione, not strength or cognition
+      - No general dose can be derived; the trials used different doses
+      - There are no data on safety over several years
 
-      > **Bottom line:** GlyNAC is one of the most convincing healthy aging supplements with genuine clinical human-trial evidence. Price-to-performance excellent if you purchase glycine and NAC separately.
+      > **Bottom line:** GlyNAC is interesting but not yet convincingly supported. Larger independent trials are missing.
 
       ## Is GlyNAC safe?
 
@@ -109,46 +114,9 @@ locales:
 
       Glutathione (GSH) is synthesized in two enzymatic steps: γ-glutamylcysteine synthetase combines glutamate and cysteine, then glutathione synthetase adds glycine. Age-related glutathione decline occurs due to decreased activity of these enzymes and reduced amino acid availability. NAC provides bioavailable cysteine (not found in high quantities in food), while glycine is also often limiting in older adults' diets. Together, they restore the substrate for glutathione synthesis.
 
-      ### Evidence timeline
-
-      **2021 Kumar et al. landmark study (n=24, 24 weeks):** Older adults (mean age 73) received GlyNAC (2.4g glycine + 0.8g NAC daily) or placebo. Results:
-      - Plasma glutathione increased to levels seen in young healthy adults (~900 vs 560 µmol/L)
-      - Intracellular glutathione improved in peripheral blood mononuclear cells
-      - Mitochondrial hydrogen peroxide production decreased (less oxidative stress)
-      - Inflammatory markers (TNFα, IL-6) declined
-      - Muscle strength (grip strength) improved
-      - Cognition scores improved on standard testing
-      - Physical function (gait speed, leg strength) improved
-
-      **2022 Kumar follow-up (energy metabolism):** In the same cohort, GlyNAC improved fatty acid oxidation in mitochondria — a key marker of metabolic health. Body composition shifted toward less fat mass.
-
-      **2022 Murine lifespan study:** Mice given GlyNAC (dosed by body weight equivalent) lived 24% longer than controls, with reduced markers of aging, improved metabolic markers, and preserved immune function.
-
-      ### Why this matters for aging
-
-      Glutathione is called the "master antioxidant" because it exists in every cell and neutralizes free radicals, supports detoxification, and stabilizes mitochondrial function. Declining glutathione is associated with nearly every age-related disease: neurodegeneration, cardiovascular disease, muscle wasting, metabolic dysfunction, and cancer. The fact that a simple, affordable supplement can restore glutathione to youthful levels in humans — while simultaneously improving muscle, cognition, and metabolic function — is genuinely noteworthy.
-
-      ### Important caveats
-
-      The studies come from a single research group. While peer-reviewed and published in reputable journals, independent replication would strengthen confidence. The sample sizes are modest (n=24 in the human trials). Follow-up duration is relatively short (24 weeks). We don't yet know optimal dosing, whether benefits persist over years, or whether subgroups (people with liver disease, kidney disease, specific medications) face unknown risks.
-
-      NAC at doses >3g daily can inhibit copper absorption and has rare reports of rash or other side effects. Long-term high-dose NAC safety in aging populations has not been formally studied in multi-year trials.
-
       ### Practical considerations
 
-      **Dosing:** The studies used 2.4g glycine + 0.8g NAC daily (total 3.2g). This is achievable by buying glycine and NAC separately — significantly cheaper than branded "GlyNAC" products, though those also exist.
-
-      **Timing:** NAC is better absorbed on an empty stomach; glycine can be taken anytime.
-
-      **Who might benefit most:** Older adults (70+) showing signs of muscle weakness, cognitive decline, or metabolic dysfunction. Less clear for younger, healthy individuals.
-
-      **Who should be cautious:** Anyone with cystic fibrosis, severe kidney disease, or asthma should discuss NAC with their doctor. NAC can theoretically affect blood clotting medications (rare but documented).
-
-      ## The verdict for longevity
-
-      GlyNAC stands out because it bridges the gap between mechanistic plausibility and actual human data. We understand why glutathione matters for aging. We see that it declines with age. And we now have evidence that restoring it improves markers across multiple aging dimensions — not just one biomarker, but strength, cognition, mitochondrial function, and inflammation simultaneously.
-
-      Is it a longevity game-changer? Too early to say. But for older adults seeking affordable, evidence-based strategies to slow aging, GlyNAC deserves serious consideration — especially as part of a broader healthy aging toolkit (exercise, sleep, nutrition, stress management).
+      Anyone with cystic fibrosis, severe kidney disease or asthma, or taking blood-thinning medication, should discuss NAC with their doctor first.
 
 relations:
   - relation: hat_interaktion_mit
@@ -193,10 +161,15 @@ relations:
     confidence: 0.9
     source: "pmid:33783984"
   - relation: basiert_auf_studie
+    target: studie-35975308
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:35975308"
+  - relation: basiert_auf_studie
     target: studie-35268089
     direction: outgoing
     confidence: 0.9
-    source: "pmid:35504071"
+    source: "pmid:35268089"
   - relation: hat_interaktion_mit
     target: nac
     direction: incoming
