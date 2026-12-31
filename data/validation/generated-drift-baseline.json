@@ -3,8 +3,8 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 133,
-    "new": 89
+    "modified": 128,
+    "new": 88
   },
   "entries": [
     {
@@ -14,7 +14,7 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|data/index.json|f5fd7ac921312f25",
+      "fingerprint": "modified|data/index.json|ba45192a5f23321d",
       "kind": "modified",
       "file": "data/index.json",
       "changedLines": 71
@@ -78,12 +78,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/molybdaen.json",
       "changedLines": 14
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/nac.json|70887707f8074bb5",
-      "kind": "modified",
-      "file": "data/relations/by-entity/nac.json",
-      "changedLines": 15
     },
     {
       "fingerprint": "modified|data/relations/by-entity/phosphatidylserin.json|10600da05e222038",
@@ -374,21 +368,9 @@
       "changedLines": 8
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-33587619.json|ccbdae002be1ccf5",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-33587619.json",
-      "changedLines": 16
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-34419735.json|d86bf4aa2951748f",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-34419735.json",
-      "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-35975308.json|c3e0629ef499ced2",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-35975308.json",
       "changedLines": 16
     },
     {
@@ -446,28 +428,28 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|14ae4ca130bfb302",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|8a63375aa218df69",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 296
+      "changedLines": 284
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|6c63bff3df9029ad",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|2c957199f2364d05",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 668
+      "changedLines": 626
     },
     {
-      "fingerprint": "modified|data/study-index.csv|c9cdf1b0c452060e",
+      "fingerprint": "modified|data/study-index.csv|f578135da2c01903",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 54
+      "changedLines": 52
     },
     {
-      "fingerprint": "modified|data/study-index.json|f62ec764f9dff91e",
+      "fingerprint": "modified|data/study-index.json|069b5fe7d025f17d",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 109
+      "changedLines": 106
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -528,12 +510,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/molybdaen.mdx",
       "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/nac.mdx|4ad934d16f27bcc5",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "changedLines": 17
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/phosphatidylserin.mdx|f514efbc5d6f82a7",
@@ -696,12 +672,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/molybdaen.mdx",
       "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/nac.mdx|efef07688ef3b0ad",
-      "kind": "modified",
-      "file": "src/content/ingredients/nac.mdx",
-      "changedLines": 17
     },
     {
       "fingerprint": "modified|src/content/ingredients/phosphatidylserin.mdx|6827745093a6ce76",
@@ -1277,12 +1247,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-23176389.json|3f1fb58cdf3ee775",
       "kind": "new",
       "file": "data/relations/by-entity/studie-23176389.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-24787454.json|d9e69fff797dd99d",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-24787454.json",
       "changedLines": 0
     },
     {
