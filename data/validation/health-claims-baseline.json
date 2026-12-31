@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1398,
-    "high": 588,
-    "medium": 810
+    "total": 1389,
+    "high": 586,
+    "medium": 803
   },
   "entries": [
     {
@@ -1327,14 +1327,6 @@
       "file": "src/content/ingredients/coq10.mdx",
       "match": "Herzinsuffizienz",
       "excerpt": "finding: \"RCT (n=420): CoQ10 300 mg/Tag über 2 Jahre reduzierte schwere kardiovaskuläre Ereignisse (14% vs. 25% im Placebo, p=0,003) und Gesamtmortalität bei chronischer Herzinsuf…"
-    },
-    {
-      "fingerprint": "18acb40081b02f10",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "longevity",
-      "excerpt": "NAC has a solid foundation as a glutathione precursor with decades of established clinical use. The GlyNAC research is the most exciting development in the longevity context, but …"
     },
     {
       "fingerprint": "18b159c03db2aacf",
@@ -2737,14 +2729,6 @@
       "excerpt": "- **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled; results vary widely between studies (…"
     },
     {
-      "fingerprint": "38787ed54967333d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Longevity",
-      "excerpt": "NAC hat eine solide Grundlage als Glutathion-Vorläufer mit etablierter klinischer Nutzung. Die GlyNAC-Forschung ist der spannendste Ansatz im Longevity-Kontext, aber noch früh und…"
-    },
-    {
       "fingerprint": "3a396379810c467c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3713,14 +3697,6 @@
       "excerpt": "A growing number of longevity physicians (mainly in the US) prescribe rapamycin off-label at low doses (typically 3–6 mg once weekly). This practice is based on animal evidence an…"
     },
     {
-      "fingerprint": "4df6812675025774",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"RCT (n=24, Ältere): GlyNAC (Glycin+NAC) war mit Veränderungen verbundene Glutathion, oxidativen Stress, Mitochondrienfunktion und Körperzusammensetzung signifikant.\""
-    },
-    {
       "fingerprint": "4e039815052065e3",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4345,14 +4321,6 @@
       "excerpt": "### Klar belegter Haupteffekt: Stressreduktion"
     },
     {
-      "fingerprint": "60e66c68cfb928ca",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"RCT (n=24, older adults): GlyNAC (glycine + NAC) significantly improved glutathione levels, oxidative stress markers, mitochondrial function, and body composition.\""
-    },
-    {
       "fingerprint": "611972ad528550b8",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4807,14 +4775,6 @@
       "file": "src/content/en/ingredients/eisen.mdx",
       "match": "stress",
       "excerpt": "- **Oxidative stress:** Free (non-transferrin-bound) iron catalyses reactive oxygen species via the Fenton reaction — oxidative damage to DNA, lipids, and proteins"
-    },
-    {
-      "fingerprint": "6b29566c83be3899",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Well-studied clinically as an antidote and mucolytic. GlyNAC (glycine + NAC) RCTs in older adults show improvements in oxidative stress, mitochondrial function, …"
     },
     {
       "fingerprint": "6b53288842d292d2",
@@ -5527,14 +5487,6 @@
       "file": "src/content/en/products/jarrow-ideal-bowel-support.mdx",
       "match": "Ideal",
       "excerpt": "Ideal Bowel Support delivers 10 billion CFU of Lactobacillus plantarum 299v per capsule. The strain comes from Swedish biotech company Probi and is encapsulated in acid-resistant …"
-    },
-    {
-      "fingerprint": "7d3303c85a193d0c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "- **Kumar et al. (2021, n=24 older adults):** GlyNAC supplementation (NAC 600 mg + glycine 600 mg, twice daily) for 16 weeks normalized glutathione to young-adult levels, improved…"
     },
     {
       "fingerprint": "7d4f173acdd10e1b",
@@ -8489,14 +8441,6 @@
       "excerpt": "explanation: \"Ashwagandha (KSM-66) has multiple RCTs on stress reduction and testosterone levels. Evidence is solid, but effect sizes are moderate.\""
     },
     {
-      "fingerprint": "c018b25ad3855874",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Klinisch vergleichsweise gut untersucht als Antidot und Schleimhautlöser. In RCTs mit älteren Menschen (kombiniert mit Glycin als GlyNAC) zeigen sich Verbesserun…"
-    },
-    {
       "fingerprint": "c01fc46e6163a8da",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -8967,14 +8911,6 @@
       "file": "src/content/en/ingredients/l-tryptophan.mdx",
       "match": "stress",
       "excerpt": "For individuals seeking targeted serotonergic or melatonergic support, 5-HTP or melatonin are typically more reliable choices. L-tryptophan remains a reasonable option for those w…"
-    },
-    {
-      "fingerprint": "ca6d05b28759064b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Comprehensive review: NAC consistently raised glutathione levels and reduced oxidative stress markers. Well-established clinical use in respiratory diseases as a mucolyt…"
     },
     {
       "fingerprint": "ca87d7c9d7ef8c27",
@@ -10399,14 +10335,6 @@
       "file": "src/content/en/ingredients/astaxanthin.mdx",
       "match": "stress",
       "excerpt": "finding: \"Review: Astaxanthin crosses the blood-brain barrier and protects neurons from oxidative stress. In vitro antioxidant capacity is 6,000× higher than vitamin C (ORAC assay…"
-    },
-    {
-      "fingerprint": "ed9188dd6370dc76",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Umfassender Review: NAC war mit höheren Werten verbunden konsistent Glutathion-Spiegel und reduziert oxidativen Stress. Vergleichsweise gut untersuchte klinische Anwendu…"
     },
     {
       "fingerprint": "edb7b1b476651edf",
