@@ -94,8 +94,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="space-y-3">
         {[
           { v: 'Recommended', score: '≥ 7.0 / 10', desc: 'Good evidence, fair price, honest label, and ideally third-party certified.', color: 'bg-teal-100 text-teal-800' },
-          { v: 'Acceptable', score: '5.0 – 6.9 / 10', desc: 'Decent product with some weaknesses — may still be a reasonable choice.', color: 'bg-amber-100 text-amber-800' },
-          { v: 'Not recommended', score: '< 5.0 / 10', desc: 'Significant shortcomings in at least one key dimension.', color: 'bg-red-100 text-red-800' },
+          { v: 'Acceptable', score: '5.5 – 6.9 / 10', desc: 'Decent product with some weaknesses — may still be a reasonable choice.', color: 'bg-amber-100 text-amber-800' },
+          { v: 'Not recommended', score: '< 5.5 / 10', desc: 'Significant shortcomings in at least one key dimension.', color: 'bg-red-100 text-red-800' },
         ].map(({ v, score, desc, color }) => (
           <div class="bg-white border border-slate-200 rounded-xl p-4 flex gap-4">
             <span class:list={['rounded-full px-3 py-1 text-xs font-semibold shrink-0 h-fit', color]}>{v}</span>
@@ -143,6 +143,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           We flag EFSA approval status on every ingredient dossier so you can distinguish between legally claimable effects and effects that are merely research findings.
         </p>
       </div>
+    </section>
+
+    <!-- Evidence Assurance -->
+    <section class="mb-12">
+      <h2 class="text-xl font-semibold text-slate-800 mb-4">How we check our own statements</h2>
+      <p class="text-sm text-slate-600">
+        The ratings above describe research and products. Whether our text reflects the cited studies correctly is a separate question. <a href="/en/evidence-review" class="text-teal-700 underline">How we find and check evidence</a> explains the process and how far it has got.
+      </p>
     </section>
 
     <!-- Update frequency -->

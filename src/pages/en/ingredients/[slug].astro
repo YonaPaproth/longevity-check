@@ -2,6 +2,7 @@
 import { evidenceGap } from '../../../lib/evidence-levels';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EvidenceBadge from '../../../components/EvidenceBadge.astro';
+import EvidenceAssuranceNote from '../../../components/EvidenceAssuranceNote.astro';
 import VerdictBadge from '../../../components/VerdictBadge.astro';
 import EvidenceResearchIllustration from '../../../components/illustrations/EvidenceResearchIllustration.astro';
 import { getCollection, render } from 'astro:content';
@@ -313,6 +314,8 @@ const efsaStatus = d.efsa_health_claims_allowed
         </a>
       </div>
     )}
+
+    <EvidenceAssuranceNote locale="en" context="ingredient" />
 
     <!-- Editorial disclaimer -->
     <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 mt-10 text-xs text-amber-800 leading-5">
