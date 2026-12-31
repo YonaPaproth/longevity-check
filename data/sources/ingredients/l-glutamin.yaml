@@ -16,50 +16,54 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 5000
   publishedAt: "2026-07-11"
-  updatedAt: "2026-07-11"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
-    Keine zugelassenen EFSA Health Claims für L-Glutamin als Supplement. Als nicht-essentielle Aminosäure in der EU frei erhältlich. In der klinischen Medizin (parenterale Ernährung, Intensivmedizin) gut etabliert; für den Konsumentenmarkt gelten diese klinischen Indikationen jedoch nicht.
+    Die EFSA prüfte 2009 Angaben zu Immunsystem und Darmschleimhaut und sah keinen Ursache-Wirkungs-Zusammenhang belegt. Glutamin in der künstlichen Ernährung von Schwerkranken gehört zur Intensivmedizin und lässt sich nicht auf Nahrungsergänzungsmittel übertragen.
   en: >-
-    No approved EFSA health claims for L-glutamine as a dietary supplement. Freely available in the EU as a non-essential amino acid. Well established in clinical medicine (parenteral nutrition, critical care), but these clinical indications do not apply to the consumer supplement context.
+    In 2009, EFSA assessed claims on the immune system and the gut lining and found that a cause and effect relationship had not been established. Glutamine in the clinical nutrition of severely ill patients is a medical treatment and cannot be transferred to food supplements.
 
 key_studies:
   - ref: pmid-2080048
-    targets: [immunsystem, stress, verdauung]
+    targets: [verdauung]
     finding:
       de: >-
-        Review: L-Glutamin wird unter körperlichem Stress (Sepsis, Trauma, intensives Training) zur "konditionell essentiellen" Aminosäure — körpereigene Produktion reicht dann nicht mehr aus, und Supplementierung kann Darmbarriere und Immunfunktion unterstützen.
+        Review von 1990: Schwerkranke können mehr Glutamin benötigen, als der Körper selbst bildet. Die Autoren nennen es deshalb „bedingt essenziell“ und sehen einen möglichen Nutzen in deren künstlicher Ernährung. Spätere Studien haben das nicht durchgehend bestätigt.
       en: >-
-        Review: L-glutamine becomes a conditionally essential amino acid under physiological stress (sepsis, trauma, intense training) — endogenous production becomes insufficient, and supplementation may support gut barrier integrity and immune function.
-  - ref: pmid-38257115
-    targets: [immunsystem]
+        Review from 1990: in severe illness, the need for glutamine may exceed what the body can make. The authors therefore call it "conditionally essential" and see a possible benefit in the artificial feeding of seriously ill patients. Later trials have not consistently confirmed this.
+  - ref: pmid-23196117
     finding:
       de: >-
-        Systematischer Review (14 RCTs): L-Glutamin-Supplementierung bei Intensivpatienten reduzierte Infektionskomplikationen und Krankenhausaufenthaltsdauer, aber nicht die Gesamtmortalität. Klinische Wirkung am stärksten bei parenteraler Gabe.
+        Meta-Analyse (40 RCTs, Infusion bei Schwerkranken): Mit Glutamin gab es weniger Infektionen (RR 0,83) und einen um 2,35 Tage kürzeren Klinikaufenthalt. Die Sterblichkeit war nicht signifikant niedriger (RR 0,89; 95%-KI 0,77–1,04). Eine einzelne Studie prägte das Ergebnis stark, und Publikationsbias ließ sich nicht ausschließen.
       en: >-
-        Systematic review (14 RCTs): L-glutamine supplementation in critically ill patients reduced infectious complications and hospital length of stay, but not overall mortality. Clinical effect strongest with parenteral administration.
-  - ref: pmid-41924221
+        Meta-analysis (40 RCTs, infusion in severely ill patients): with glutamine there were fewer infections (RR 0.83) and hospital stays were 2.35 days shorter. Mortality was not significantly lower (RR 0.89; 95% CI 0.77–1.04). One trial strongly influenced the results, and publication bias could not be ruled out.
+  - ref: pmid-11834123
     targets: [muskel]
     finding:
       de: >-
-        RCT bei Sportlern: Orale L-Glutamin-Supplementierung (0,3 g/kg/Tag, 8 Wochen) hatte keinen signifikanten Effekt auf Muskelerholung oder Kraftleistung nach intensivem Krafttraining.
+        Crossover-Studie (6 trainierte Männer): Eine einzelne Dosis Glutamin (0,3 g/kg) eine Stunde vor dem Training erhöhte die Zahl der Wiederholungen beim Bein- und Bankdrücken nicht.
       en: >-
-        RCT in athletes: Oral L-glutamine (0.3 g/kg/day, 8 weeks) had no significant effect on muscle recovery or strength performance after intense resistance training.
-  - ref: pmid-32338020
-    targets: [immunsystem, verdauung]
+        Crossover trial (6 trained men): a single dose of glutamine (0.3 g/kg) one hour before training did not increase the number of leg press or bench press repetitions.
+  - ref: pmid-12352035
     finding:
       de: >-
-        Meta-Analyse (14 RCTs): L-Glutamin bei Intensivpatienten reduzierte Infektionsrate und Mortalität in einer heterogenen Patientenpopulation. Effekte bei normaler Darmfunktion und oraler Einnahme schwächer.
+        Systematischer Review (14 RCTs, Operierte und Schwerkranke): Die Sterblichkeit war insgesamt nicht signifikant niedriger (RR 0,78; 95%-KI 0,58–1,04). Vorteile zeigten sich eher bei Infusion als bei Gabe über den Darm; die Unterschiede zwischen den Untergruppen waren nicht signifikant.
       en: >-
-        Meta-analysis (14 RCTs): L-glutamine in ICU patients reduced infection rate and mortality in a heterogeneous patient population. Effects were weaker with normal gut function and oral administration.
+        Systematic review (14 RCTs, surgical and critically ill patients): overall, mortality was not significantly lower (RR 0.78; 95% CI 0.58–1.04). Benefits were seen with infusion rather than with enteral feeding, but the subgroup differences were not statistically significant.
+  - ref: pmid-23594003
+    finding:
+      de: >-
+        RCT (REDOXS, 1.223 beatmete Intensivpatienten mit Multiorganversagen): Mit Glutamin über Vene und Darm starben innerhalb von 28 Tagen 32,4 % statt 27,2 % (P=0,05, knapp nicht signifikant). In der Klinik und nach 6 Monaten war die Sterblichkeit signifikant höher. Organversagen und Infektionen waren nicht seltener.
+      en: >-
+        RCT (REDOXS, 1,223 ventilated intensive care patients with multiorgan failure): with glutamine by vein and by feeding tube, 32.4% died within 28 days versus 27.2% without (P=0.05, just short of significance). In-hospital and 6-month mortality were significantly higher. Organ failure and infections were not less frequent.
 
 locales:
   de:
     summary: >-
-      L-Glutamin ist die häufigste freie Aminosäure im Körper. Stark klinisch belegt für Intensivpatienten; bei Gesunden ist die Evidenz für orale Supplementierung begrenzter.
+      L-Glutamin ist die häufigste freie Aminosäure im Körper. Bei Intensivpatienten sind die Ergebnisse widersprüchlich, bei Gesunden ist ein Nutzen von Präparaten nicht belegt.
     evidenceSummary: >-
-      Klinisch gut belegt bei Intensivpatienten (parenterale Gabe) — Infektionsrate, Krankenhausaufenthalt, Darmbarriere. Für Sportler und Gesunde zeigen orale Supplementierungsstudien wenig bis keinen Mehrwert gegenüber einer normalen Proteinzufuhr. Die "konditionelle Essentialität" macht L-Glutamin vor allem unter extremem Stress relevant.
+      Bei Schwerkranken gab es mit Glutamin-Infusionen in älteren Studien weniger Infektionen. In der großen REDOXS-Studie starben mit Glutamin dagegen mehr Patienten mit Multiorganversagen. Beides ist Klinikmedizin und sagt nichts über Pulver für Gesunde aus. Für die Einnahme beim Sport liegt hier nur eine sehr kleine Studie ohne Effekt vor.
     body: |
       ## Was ist L-Glutamin?
 
@@ -72,55 +76,40 @@ locales:
       - **Regulator der Darmbarriere** (Tight Junction-Integrität)
       - **Wichtig für Säure-Basen-Regulation** in der Niere
 
-      ## Wo ist die Evidenz wirklich stark?
+      ## Was zeigen die Studien?
 
-      ### Klinische Medizin: Intensivpatienten und Trauma
+      ### Klinik: künstliche Ernährung bei Schwerkranken
 
-      Die mit Abstand stärkste Evidenz kommt aus der Intensivmedizin. Mehrere Meta-Analysen von RCTs belegen, dass parenterale (intravenöse) L-Glutamin-Supplementierung bei schwerkranken Patienten:
+      Diese Studien betreffen Glutamin in der **Intensivmedizin**, meist als Infusion. Sie sind keine Grundlage für Nahrungsergänzungsmittel.
 
-      - Infektionskomplikationen reduziert
-      - Krankenhausaufenthaltsdauer verkürzt
-      - Bakterielle Translokation durch den Darm verringert
+      - **Ältere Studien:** Eine Meta-Analyse von 40 Studien fand mit Glutamin-Infusionen weniger Infektionen und kürzere Klinikaufenthalte, aber keine signifikant niedrigere Sterblichkeit. Eine einzelne Studie prägte das Ergebnis stark, und Publikationsbias ließ sich nicht ausschließen ([Bollhalder 2013](https://doi.org/10.1016/j.clnu.2012.11.003)).
+      - **REDOXS-Studie:** Bei 1.223 beatmeten Patienten mit Multiorganversagen brachte Glutamin keinen Vorteil. In der Klinik und nach 6 Monaten war die Sterblichkeit signifikant höher ([Heyland 2013](https://doi.org/10.1056/NEJMoa1212722)).
 
-      Das gilt vor allem für Patienten mit schweren Verbrennungen, nach großen Operationen und bei Sepsis-Risiko. Die ESPEN-Leitlinien (Europäische Gesellschaft für klinische Ernährung) empfehlen Glutamin-Supplementierung für bestimmte kritisch kranke Patientengruppen.
+      Ob Schwerkranke Glutamin erhalten, entscheidet deshalb das Klinikteam. **Sie sollten es nicht auf eigene Faust einnehmen.**
 
-      **Wichtige Einschränkung:** Die Effekte beziehen sich auf **parenterale Gabe**. Orale Absorption ist gut, aber die Darmzellen selbst metabolisieren einen Großteil des aufgenommenen Glutamins, bevor es den Rest des Körpers erreicht.
+      ### Sport: kein Effekt in einer sehr kleinen Studie
 
-      ### Sport und Muskelregeneration: Enttäuschendes Bild
+      In einer Crossover-Studie mit 6 trainierten Männern erhöhte eine Einzeldosis Glutamin (0,3 g/kg) die Zahl der Wiederholungen beim Krafttraining nicht. Die Studie ist zu klein und zu kurz, um Aussagen über Muskelaufbau, Muskelkater oder das Immunsystem zu erlauben.
 
-      Trotz des massiven Marketings im Sportbereich ist die Evidenz für orale L-Glutamin-Supplementierung bei gesunden Sportlern schwach. Gut kontrollierte RCTs finden keine signifikante Wirkung auf:
+      ### Darm und Erholung: hier nicht belegt
 
-      - Muskelkraft oder Hypertrophie
-      - DOMS (Muskelkater nach Training)
-      - Muskelglykogen-Wiederauffüllung
-      - Immunfunktion beim Leistungssportler (Übertrainingssyndrom)
+      Glutamin wird auch für die Darmbarriere, bei Darmerkrankungen und nach Operationen beworben. Die EFSA sah 2009 weder für die Darmschleimhaut noch für das Immunsystem einen Ursache-Wirkungs-Zusammenhang belegt ([EFSA 2009](https://doi.org/10.2903/j.efsa.2009.1235)). Eine geprüfte Studie zu diesen Zwecken haben wir nicht verlinkt. Dass Darmzellen Glutamin als Energiequelle nutzen, zeigt noch keinen Nutzen eines Präparats.
 
-      Das liegt wahrscheinlich daran, dass der Darm und die Leber oral zugeführtes Glutamin weitgehend selbst verwerten, bevor es in Muskeln oder das Immunsystem gelangt.
+      ## Dosierung und Sicherheit
 
-      ## Wann könnte orale Supplementierung dennoch sinnvoll sein?
+      Übliche Pulver liefern etwa 5 g pro Portion. Das ist eine Angabe zu Produkten, keine Empfehlung aus Studien. Die Klinikstudien nutzten Infusionen oder Sondennahrung und sagen nichts über eine sinnvolle Menge für Gesunde.
 
-      - **Erhöhte Darmpermeabilität** ("leaky gut"): Einige kleinere Studien zeigen Effekte auf Tight Junctions und Darmbarrierefunktion
-      - **Intensiver Ausdauersport / Übertraining**: Plasma-Glutaminspiegel können bei extremem Training sinken — ob orale Supplementierung das effektiv kompensiert, ist aber nicht eindeutig belegt
-      - **Post-chirurgisch / Rekonvaleszenz**: In klinisch begleitetem Setting
-      - **Intestinale Erkrankungen (z.B. Morbus Crohn)**: Frühe Daten vorhanden, aber Evidenz noch nicht robust genug für Standardempfehlung
-
-      ## Dosierung
-
-      - **Klinische Studien:** 0,2–0,5 g/kg Körpergewicht/Tag
-      - **Typische Supplement-Dosierung:** 5 g/Tag (oraler Bereich)
-      - **Einnahme:** Nach dem Training oder zwischen den Mahlzeiten; auf leeren Magen gut resorbiert
-
-      L-Glutamin gilt als sehr gut verträglich und sicher. Mengen bis 40 g/Tag wurden in klinischen Studien ohne relevante Nebenwirkungen eingesetzt.
+      Die hier verlinkten Studien reichen nicht aus, um die langfristige Sicherheit höherer Mengen bei Gesunden zu beurteilen. Wer schwer krank ist oder eine Leber- oder Nierenerkrankung hat, sollte Glutamin nur nach ärztlicher Rücksprache einnehmen.
 
       ## Fazit
 
-      L-Glutamin ist eine wichtige Aminosäure mit gut belegter klinischer Relevanz in der Intensivmedizin. Für gesunde, gut ernährte Sportler ist der Nutzen oraler Supplementierung jedoch wissenschaftlich wenig überzeugend. Der Wirkstoff ist am ehesten relevant bei erhöhtem physiologischem Stress, Darmbarriere-Problemen oder in klinischen Kontexten.
+      L-Glutamin ist eine wichtige Aminosäure, die der Körper selbst bildet. Bei Schwerkranken sind die Ergebnisse widersprüchlich, in einer großen Studie war die Sterblichkeit höher. Ein Nutzen von Glutaminpulver für gesunde, gut ernährte Menschen ist nicht belegt.
 
   en:
     summary: >-
-      L-glutamine is the most abundant free amino acid in the body. Clinically well-supported in critical care; evidence for oral supplementation in healthy individuals is more limited.
+      L-glutamine is the most abundant free amino acid in the body. Results in critical care conflict, and a benefit of oral supplements in healthy people is not established.
     evidenceSummary: >-
-      Strongly supported in critical illness (parenteral route): reduced infections, shorter hospital stays, improved gut barrier. For athletes and healthy people, oral supplementation studies show little to no meaningful benefit above adequate protein intake. Conditional essentiality makes it most relevant under extreme physiological stress.
+      In severely ill patients, older trials of glutamine infusions found fewer infections. In the large REDOXS trial, however, more patients with multiorgan failure died with glutamine. Both concern hospital medicine and say nothing about powders for healthy people. For oral use in sport, only one very small trial is linked here, and it found no effect.
     body: |
       ## What Is L-Glutamine?
 
@@ -133,82 +122,82 @@ locales:
       - **Regulator of gut barrier integrity** (tight junction support)
       - **Important for acid-base regulation** in the kidneys
 
-      ## Where Is the Evidence Actually Strong?
+      ## What Do the Studies Show?
 
-      ### Clinical Medicine: Critical Care and Trauma
+      ### Hospital Care: Clinical Nutrition in Severe Illness
 
-      The strongest evidence by far comes from intensive care medicine. Multiple RCT meta-analyses show that parenteral (intravenous) L-glutamine supplementation in critically ill patients:
+      These studies concern glutamine as a **medical treatment**, mostly by infusion. They are no basis for food supplements.
 
-      - Reduces infectious complications
-      - Shortens hospital length of stay
-      - Decreases bacterial translocation through the gut
+      - **Older trials:** A meta-analysis of 40 trials found fewer infections and shorter hospital stays with glutamine infusions, but no significantly lower mortality. One trial strongly influenced the results, and publication bias could not be ruled out ([Bollhalder 2013](https://doi.org/10.1016/j.clnu.2012.11.003)).
+      - **REDOXS trial:** In 1,223 ventilated patients with multiorgan failure, glutamine brought no benefit. In-hospital and 6-month mortality were significantly higher ([Heyland 2013](https://doi.org/10.1056/NEJMoa1212722)).
 
-      This applies especially to patients with severe burns, major surgery, and sepsis risk. ESPEN guidelines (European Society for Clinical Nutrition) recommend glutamine supplementation for selected critically ill patient groups.
+      The use of glutamine in severe illness is therefore a decision for the treating team. **Severely ill people should not take it on their own initiative.**
 
-      **Key caveat:** These effects concern **parenteral administration**. Oral absorption is good, but the gut itself metabolizes a large share of ingested glutamine before it reaches the rest of the body.
+      ### Sport: No Effect in One Very Small Trial
 
-      ### Sport and Muscle Recovery: A Disappointing Picture
+      In a crossover trial with 6 trained men, a single dose of glutamine (0.3 g/kg) did not increase the number of weightlifting repetitions. The trial is too small and too short to say anything about muscle growth, soreness or the immune system.
 
-      Despite heavy marketing in the sports world, evidence for oral L-glutamine supplementation in healthy athletes is weak. Well-controlled RCTs find no significant effect on:
+      ### Gut and Recovery: Not Established Here
 
-      - Muscle strength or hypertrophy
-      - DOMS (delayed-onset muscle soreness)
-      - Muscle glycogen restoration
-      - Immune function in elite athletes (overtraining syndrome)
+      Glutamine is also promoted for the gut barrier, intestinal disease and recovery after surgery. In 2009, EFSA found that a cause and effect relationship had not been established for the gut lining or the immune system ([EFSA 2009](https://doi.org/10.2903/j.efsa.2009.1235)). We link no checked study of oral supplements for these uses. That gut cells use glutamine as fuel does not show that a supplement helps.
 
-      This is likely because the gut and liver largely consume orally ingested glutamine before it reaches muscles or the immune system.
+      ## Dosage and Safety
 
-      ## When Might Oral Supplementation Still Make Sense?
+      Common powders provide about 5 g per serving. That describes products; it is not a recommendation from studies. The hospital trials used infusions or tube feeding and do not show a sensible amount for healthy people.
 
-      - **Increased gut permeability:** Some smaller studies suggest effects on tight junctions and gut barrier function
-      - **Intense endurance sport / overtraining:** Plasma glutamine can decrease during extreme training, but whether oral supplementation effectively compensates this is not clearly established
-      - **Post-surgical or recovery contexts:** In clinically supervised settings
-      - **Intestinal conditions (e.g. Crohn's disease):** Early data exist, but not yet robust enough for standard recommendation
-
-      ## Dosage
-
-      - **Clinical studies:** 0.2–0.5 g/kg body weight/day
-      - **Typical supplement dosage:** 5 g/day (oral range)
-      - **Timing:** Post-training or between meals; well absorbed on an empty stomach
-
-      L-glutamine is considered very well tolerated and safe. Amounts up to 40 g/day have been used in clinical studies without relevant adverse effects.
+      The studies linked here are not enough to judge the long-term safety of higher amounts in healthy people. Anyone who is severely ill or has liver or kidney disease should take glutamine only after asking a doctor.
 
       ## Summary
 
-      L-glutamine is a physiologically important amino acid with well-documented clinical relevance in critical care. For healthy, well-nourished athletes and the general population, the evidence for oral supplementation is scientifically modest. The ingredient is most relevant under elevated physiological stress, compromised gut barrier function, or in supervised clinical contexts.
+      L-glutamine is an important amino acid that the body makes itself. In severely ill patients the results conflict, and in one large trial mortality was higher. A benefit of glutamine powder for healthy, well-nourished people is not established.
 
 relations:
   - relation: wird_eingesetzt_fuer
     target: immunsystem
     direction: outgoing
     confidence: 0.65
-    evidence_strength: moderat
-    note: "Immunfunktion vor allem bei physiologischem Stress belegt; bei Gesunden schwächer"
+    evidence_strength: niedrig
+    note: "Klinikstudien zu Infektionen bei Schwerkranken sind widersprüchlich; kein Beleg für orale Präparate bei Gesunden"
   - relation: wird_eingesetzt_fuer
     target: verdauung
     direction: outgoing
     confidence: 0.7
-    evidence_strength: moderat
-    note: "Primäres Brennstoffsubstrat für Enterozyten; Darmbarriere-Effekte in kleineren Studien"
+    evidence_strength: niedrig
+    note: "Energiequelle der Darmzellen; keine geprüfte Studie zu oralen Präparaten verlinkt"
   - relation: wird_eingesetzt_fuer
     target: muskel
     direction: outgoing
     confidence: 0.4
     evidence_strength: niedrig
-    note: "Marketing-Claim; RCT-Evidenz für orale Einnahme bei Gesunden schwach"
-  - relation: wird_eingesetzt_fuer
-    target: entzuendung
-    direction: outgoing
-    confidence: 0.55
-    evidence_strength: moderat
-    note: "Anti-inflammatorische Effekte bei Intensivpatienten belegt; bei Gesunden unklar"
+    note: "Werbeaussage; eine Studie mit 6 Männern fand keinen Effekt"
   - relation: wirkt_ueber
     target: antioxidative-abwehr
     direction: outgoing
     confidence: 0.7
     note: "Glutathion-Vorläufer zusammen mit Glycin und Cystein"
-  - relation: hat_regulatorischen_status
-    target: efsa-nicht-zugelassen
+  - relation: basiert_auf_studie
+    target: studie-23196117
     direction: outgoing
-    confidence: 1
+    confidence: 0.9
+    source: "pmid:23196117"
+  - relation: basiert_auf_studie
+    target: studie-11834123
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:11834123"
+  - relation: basiert_auf_studie
+    target: studie-12352035
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:12352035"
+  - relation: basiert_auf_studie
+    target: studie-2080048
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:2080048"
+  - relation: basiert_auf_studie
+    target: studie-23594003
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23594003"
 ---

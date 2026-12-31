@@ -15,18 +15,6 @@
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "stress",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "oxidativer-stress",
       "direction": "outgoing",
       "confidence": 0.7
@@ -50,12 +38,6 @@
       "confidence": 0.7
     },
     {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
       "relation": "kontraindiziert_bei",
       "target": "kontra-schilddruesenerkrankung",
       "direction": "outgoing",
@@ -77,33 +59,27 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-28326808",
+      "target": "studie-25734564",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:28326808"
+      "source": "pmid:25734564",
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-25793781",
+      "target": "studie-38243784",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:25793781"
+      "source": "pmid:38243784",
+      "evidence_level": "meta_analysis"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-23746916",
+      "target": "studie-22626835",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:23746916",
-      "evidence_level": "expert_review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "prostata",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "evidence_strength": "moderat",
-      "note": "Prospektive Studien zeigen inverse Assoziation zwischen Selenstatus und BPH-Risiko"
+      "source": "pmid:22626835",
+      "evidence_level": "human_rct"
     }
   ]
 }

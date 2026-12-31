@@ -3,22 +3,6 @@
   "relations": [
     {
       "relation": "untersucht",
-      "target": "immunsystem",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:2080048",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "untersucht",
-      "target": "stress",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:2080048",
-      "evidence_level": "human_observational"
-    },
-    {
-      "relation": "untersucht",
       "target": "verdauung",
       "direction": "outgoing",
       "confidence": 0.9,
