@@ -15,7 +15,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0.025
   publishedAt: "2026-05-16"
-  updatedAt: "2026-12-30"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -115,9 +115,10 @@ locales:
       | Prävention / Erhalt im Winter | 1.000–2.000 IU/Tag (25–50 µg) | Bei fehlender Sonnenexposition |
       | Mangelkorrektur | 2.000–4.000 IU/Tag | Nach Blutbild anpassen |
       | DGE-Referenzwert | 800 IU/Tag (20 µg) | Wenn keine ausreichende Sonnenexposition |
-      | EFSA Upper Level | 4.000 IU/Tag | Langzeitsicherheitsgrenze für Erwachsene |
+      | EFSA-Obergrenze ([2023](https://doi.org/10.2903/j.efsa.2023.8145)) | 4.000 IU/Tag (100 µg) | Erwachsene, auch in Schwangerschaft und Stillzeit; alle Quellen zusammen |
+      | BfR-Höchstmenge für Nahrungsergänzungsmittel ([2024](https://doi.org/10.17590/20240222-141429-0)) | 800 IU (20 µg) pro Tagesdosis | Jugendliche und Erwachsene |
       
-      Vitamin D ist fettlöslich – Einnahme zur Mahlzeit verbessert die Resorption um ca. 30%. Toxizität (Hypercalcämie) tritt erst bei anhaltend über 10.000 IU/Tag auf; bei üblichen Supplement-Dosen kein realistisches Risiko.
+      Vitamin D ist fettlöslich und wird deshalb am besten zu einer Mahlzeit eingenommen. In Studien mit 10.000 IU (250 µg) pro Tag schieden Teilnehmende dauerhaft zu viel Calcium über den Urin aus, ein frühes Zeichen für zu viel Vitamin D. Daraus hat die EFSA mit Sicherheitsabstand die Obergrenze von 4.000 IU abgeleitet. Höhere Dosen nur unter ärztlicher Kontrolle.
       
       **Kombination mit K2:** Wird oft empfohlen, um Calcium in Knochen statt in Gefäßwände zu lenken. Die direkte RCT-Evidenz für diese Kombination beim gesunden Menschen ist begrenzt; das Sicherheitsprofil ist gut. Bei ausgeprägtem Vitamin-D-Mangel ist K2 keine zwingende Ergänzung.
       
@@ -195,9 +196,10 @@ locales:
       | Prevention / maintenance in winter | 1,000–2,000 IU/day (25–50 µg) | If sun exposure is limited |
       | Correcting deficiency | 2,000–4,000 IU/day | Adjust based on blood levels |
       | EU Reference Intake | 600–800 IU/day (15–20 µg) | Without adequate sun exposure |
-      | EFSA Upper Level | 4,000 IU/day | Long-term safety limit for adults |
+      | EFSA upper level ([2023](https://doi.org/10.2903/j.efsa.2023.8145)) | 4,000 IU/day (100 µg) | Adults, including pregnancy and breastfeeding; all sources combined |
+      | BfR maximum for food supplements ([2024](https://doi.org/10.17590/20240222-141429-0), in German) | 800 IU (20 µg) per daily dose | Adolescents and adults |
       
-      Vitamin D is fat-soluble — taking it with a meal improves absorption by ~30%. Toxicity (hypercalcaemia) occurs only with sustained intake above 10,000 IU/day; at usual supplement doses, this is not a realistic concern.
+      Vitamin D is fat-soluble, so it is best taken with a meal. In trials with 10,000 IU (250 µg) per day, participants persistently excreted too much calcium in the urine, an early sign of too much vitamin D. From this EFSA derived the upper level of 4,000 IU with a safety margin. Take higher doses only under medical supervision.
       
       **Combination with K2:** Often recommended to direct calcium into bone rather than vessel walls. Direct RCT evidence for this combination in healthy individuals is limited; the safety profile is good. For severe vitamin D deficiency, K2 is not a strict requirement.
       
