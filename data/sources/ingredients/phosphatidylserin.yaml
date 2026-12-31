@@ -87,7 +87,7 @@ locales:
 
       ## Rinder-PS und Soja-PS
 
-      Ältere Studien nutzten zum Teil PS aus Rinderhirn, heutige Präparate PS aus Soja oder Sonnenblumen. Die EFSA behandelte beide 2010 als verschiedene Stoffe. Ergebnisse mit Rinder-PS lassen sich deshalb nicht einfach übertragen.
+      Ältere Studien nutzten zum Teil PS aus Rinderhirn, heutige Präparate PS aus Soja oder Sonnenblumen. Die EFSA nannte 2010 PS aus Rinderhirn und PS aus Soja verschiedene Stoffe; zu Sonnenblumen-PS äußerte sie sich nicht. Ergebnisse mit Rinder-PS lassen sich deshalb nicht einfach übertragen.
 
       ## Ist Phosphatidylserin sicher?
 
@@ -132,7 +132,7 @@ locales:
 
       ## Bovine and Soy-Derived PS
 
-      Some older trials used PS from cow brain; today's products use PS from soy or sunflower. In its 2010 opinion, EFSA treated bovine and soy-derived PS as different substances, so results from bovine PS cannot simply be transferred.
+      Some older trials used PS from cow brain; today's products use PS from soy or sunflower. In its 2010 opinion, EFSA called bovine and soy-derived PS different substances; it did not address sunflower PS. Results from bovine PS cannot simply be transferred.
 
       ## Safety and Tolerability
 
@@ -160,10 +160,6 @@ relations:
     target: kontra-blutgerinnungsstoerung
     direction: outgoing
     confidence: 0.7
-  - relation: hat_regulatorischen_status
-    target: efsa-nicht-zugelassen
-    direction: outgoing
-    confidence: 1
   - relation: basiert_auf_studie
     target: studie-20523044
     direction: outgoing
