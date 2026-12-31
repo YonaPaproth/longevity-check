@@ -23,7 +23,7 @@ const head = (version) => ({
   usage: z.strictObject({ input: z.int().nonnegative(), output: z.int().nonnegative(), usd: z.number().nonnegative().nullable() }).nullable(),
 });
 export const reviewAnswer = z.strictObject({
-  id: text(40), outcome: z.enum(['pass', 'fail', 'unverifiable']),
+  id: text(40), right_study: z.strictObject({ answer: z.enum(['yes', 'doubtful', 'no']), reason: z.string().trim().max(600) }), outcome: z.enum(['pass', 'fail', 'unverifiable']),
   reading: z.array(z.strictObject({ aspect, relation: z.enum(['match', 'differs', 'not_in_source', 'not_in_statement']), statement_quote: text(400).nullable(), ...nowhere, note: z.string().max(600) })).length(ASPECTS.length),
   findings: z.array(z.strictObject({
     category: z.enum(['metadata', 'relevance', 'accuracy', 'limitations', 'translation', 'policy']), severity, aspects: z.array(aspect),
@@ -83,6 +83,8 @@ export function checkReview(raw, item) {
     }
     if (r.relation === 'differs' && !a.findings.some((f) => f.aspects.includes(r.aspect))) errors.push(`${r.aspect}: differs, but no finding names it`);
   }
+  if (a.right_study.answer !== 'yes' && !a.right_study.reason) errors.push('a doubt about the study needs a reason');
+  if (a.right_study.answer === 'no' && !a.findings.some((f) => ['metadata', 'relevance'].includes(f.category))) errors.push('the wrong study, but no metadata or relevance finding');
   const relation = new Map(a.reading.map((r) => [r.aspect, r.relation]));
   for (const [i, f] of a.findings.entries()) {
     if (!inStatement(item, f.statement_quote)) errors.push(`finding ${i + 1}: statement quote is not in the statement`);
