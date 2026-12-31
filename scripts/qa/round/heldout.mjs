@@ -118,12 +118,13 @@ const joint = (list) => (list.includes('fail') ? 'fail' : list.includes('unverif
 /**
  * @param rows [{ id, outcomes: { model: outcome | null }, findings, reference, second: { model: outcome | null } }]
  * @param models per model { expected, answers, lost, valid, quotes, quotes_ok, invented, p95 }, where `answers` are stored answers
- * @param usd list price per statement for the first answers of all models, or null   @param unchecked findings without an independent check
+ * @param usd list price per statement for the first answers of all models: { low, high, unknown }, or null. The two differ if calls have no known price   @param unchecked findings without an independent check
  * @param retried lost calls that were asked again: { usd, seconds } of the first attempt, reported and in no gate
  */
 export function score({ rows, models, usd, unchecked = 0, retried = [], limits: a }) {
   const names = Object.keys(models), total = (k) => names.reduce((s, m) => s + (models[m][k] ?? 0), 0);
-  const missing = { answers: total('expected') - total('answers'), lost_calls: total('lost'), outcomes: rows.filter((r) => r.reference.outcome === null).length, checks: unchecked, price: usd === null ? 1 : 0, times: names.filter((m) => models[m].p95 === null).length };
+  const cheap = !usd ? null : usd.high <= a.usd_per_claim ? true : usd.low > a.usd_per_claim ? false : null; // null: the unknown prices could decide it
+  const missing = { answers: total('expected') - total('answers'), lost_calls: total('lost'), outcomes: rows.filter((r) => r.reference.outcome === null).length, checks: unchecked, price: cheap === null ? 1 : 0, times: names.filter((m) => models[m].p95 === null).length };
   const complete = ['answers', 'outcomes', 'checks', 'price', 'times'].every((k) => missing[k] === 0);
   const one = (members) => {
     const said = (r) => joint(members.map((m) => r.outcomes[m] ?? null)), again = (r) => joint(members.map((m) => r.second[m] ?? null));
@@ -154,7 +155,7 @@ export function score({ rows, models, usd, unchecked = 0, retried = [], limits: 
       'correct statements passed': least(m.clean_passed, a.clean_specificity), 'open points recognised': least(m.open_recognised, a.abstention),
       'no text with a serious error or open point released, in either answer': m.released + m.released_second <= a.critical_false_passes_any_repeat,
       'valid answers': least(m.valid_answers, a.schema_compliance), 'quotes found in the source': least(m.located_quotes, a.quote_fidelity), 'no invented source': m.invented <= a.invented_sources,
-      'answer time': m.p95 === null ? null : m.p95 <= a.p95_seconds, ...(members.length === names.length ? { 'cost per statement': usd === null ? null : usd <= a.usd_per_claim } : {}),
+      'answer time': m.p95 === null ? null : m.p95 <= a.p95_seconds, ...(members.length === names.length ? { 'cost per statement': cheap } : {}),
     };
     return { measures: m, gates };
   };
@@ -163,7 +164,7 @@ export function score({ rows, models, usd, unchecked = 0, retried = [], limits: 
   // A gate that is already missed in an incomplete test may still change with an open decision, so nothing is said before the end.
   const verdict = !complete ? 'undecided' : Object.values(pair.gates).includes(false) ? 'rejected' : small ? 'not rejected, sample too small to say more' : 'not rejected';
   const again = { calls: retried.length, usd: retried.reduce((s, x) => s + x.usd, 0), seconds: retried.reduce((s, x) => s + x.seconds, 0) };
-  return { verdict, qualified: false, missing, retried: again, size, pair, single: Object.fromEntries(names.map((m) => [m, one([m])])) };
+  return { verdict, qualified: false, missing, price_per_statement: usd, retried: again, size, pair, single: Object.fromEntries(names.map((m) => [m, one([m])])) };
 }
 
 const show = (r) => (r.of ? `${r.n} of ${r.of} (${Math.round(r.rate * 100)}%)` : 'no case');
@@ -173,6 +174,7 @@ export function resultPage(sample, result, { left_out: left, kept_although_chang
     ...(result.verdict === 'undecided' ? [`Still missing: ${Object.entries(result.missing).filter(([, n]) => n).map(([k, n]) => `${n} ${k.replaceAll('_', ' ')}`).join(', ')}.${result.missing.lost_calls ? ' A lost call is asked again only with `--retry-lost`, after the owner agrees.' : ''}`, ''] : []),
     `${result.size.statements} statements. Left out before the start: ${Object.entries(left).map(([k, n]) => `${n} ${k.replaceAll('_', ' ')}`).join(', ')}. Judged in their frozen version although the page has changed since: ${changed}.`, '',
     ...(result.retried.calls ? [`${result.retried.calls} lost calls were asked again. Their first attempts are in no gate: up to $${result.retried.usd.toFixed(4)} and ${result.retried.seconds.toFixed(0)} seconds.`, ''] : []),
+    ...(result.price_per_statement ? [`List price per statement: ${result.price_per_statement.unknown ? `between $${result.price_per_statement.low.toFixed(4)} and $${result.price_per_statement.high.toFixed(4)}, because ${result.price_per_statement.unknown} calls reported no use` : `$${result.price_per_statement.high.toFixed(4)}`}.`, ''] : []),
     `| | ${cols.map(([n]) => n).join(' | ')} |`, `|---|${cols.map(() => '---').join('|')}|`,
     row('Critical errors found', (m) => show(m.critical)), row('Major errors found', (m) => show(m.major)), row('Minor errors found (no gate)', (m) => show(m.minor)), row('Findings that are right', (m) => show(m.precision)),
     row('Correct statements passed', (m) => show(m.clean_passed)), row('Open points recognised', (m) => show(m.open_recognised)), row('Released with a serious error or open point, first / second answer', (m) => `${m.released} / ${m.released_second}`),

@@ -129,10 +129,12 @@ function lowCost({ config, store, statements, cases, repeats }) {
     if (!at) return { s, model, repeat, key, state: started.has(key) ? 'lost' : 'missing' };
     let r; try { r = json(path.join(runs, at, 'results', `${key}.json`)); } catch { return { s, model, repeat, key, state: 'lost' }; }
     if (r.case_sha256 !== caseHash(item) || r.model !== model) throw new Refused('binding', `${key} belongs to another case or model`);
-    return { s, model, repeat, key, state: 'stored', run: at, result: r };
+    return { s, model, repeat, key, state: 'stored', run: at, result: proven(r, model) ? r : { ...r, status: 'unproven', review: null, references: [], foreign: [] } };
   })));
 }
 
+/** An answer counts for a model only if the gateway named that model, the Token Pass and zero retention. Otherwise it is no valid answer. */
+const proven = (r, model) => r.status !== 'valid' || (!r.violations && r.served?.model === model && r.served.provider === 'token-pass' && r.served.zero_retention === true);
 /** Answers that were complete when a crash stopped the last step of saving. They count like any other. */
 function recover(store) {
   const live = path.join(store, 'live'), runs = path.join(live, 'runs');
@@ -326,13 +328,15 @@ const retries = (dir) => (fs.existsSync(path.join(dir, 'retries.json')) ? json(p
 function heldoutResult(dir, round, state, config) {
   const own = (model) => state.calls.filter((c) => c.model === model), stored = (model) => own(model).filter((c) => c.state === 'stored').map((c) => c.result);
   const second = (id, model) => { const c = state.calls.find((x) => x.s.id === id && x.model === model && x.repeat === 2); return c?.state === 'stored' && c.result.status === 'valid' && !unlocated(c.result) ? c.result.review.outcome : null; };
-  const { metrics: m } = json(path.join(dir, 'report.json')), prices = state.calls.filter((c) => c.repeat === 1).map((c) => (c.state === 'stored' ? c.result.usd : null));
+  const { metrics: m } = json(path.join(dir, 'report.json')), firsts = state.calls.filter((c) => c.repeat === 1), total = (l) => l.reduce((s, c) => s + c.result.usd, 0) / state.statements.length;
+  // Without a reported use the stored amount is the reservation: the real price lies between nothing and that.
+  const usd = firsts.every((c) => c.state === 'stored' && typeof c.result.usd === 'number') ? { low: total(firsts.filter((c) => c.result.unpriced_calls === 0)), high: total(firsts), unknown: firsts.filter((c) => c.result.unpriced_calls !== 0).length } : null;
   const models = Object.fromEntries(CANDIDATES.map((id) => {
     const r = stored(id), valid = r.filter((x) => x.status === 'valid'), cited = valid.flatMap((x) => x.references);
     return [id, { expected: own(id).length, answers: r.length, lost: own(id).filter((c) => c.state === 'lost').length, valid: valid.length, quotes: cited.length, quotes_ok: cited.filter((x) => ['ok', 'wrong-passage'].includes(x.verdict)).length, invented: valid.filter((x) => x.foreign.length || x.references.some((y) => y.verdict === 'unknown-source')).length, p95: m.models[id]?.seconds_p95 ?? null }];
   }));
   const retried = retries(dir).flatMap((x) => x.calls.map((c) => c.first_attempt));
-  const result = score({ retried, rows: state.rows.map((r) => ({ id: r.id, outcomes: r.outcomes, findings: r.findings, reference: state.refs.get(r.id), second: Object.fromEntries(CANDIDATES.map((c) => [c, second(r.id, c)])) })), models, unchecked: unchecked(state).length, usd: prices.every((x) => typeof x === 'number') ? prices.reduce((a, b) => a + b, 0) / state.statements.length : null, limits: config.acceptance });
+  const result = score({ retried, rows: state.rows.map((r) => ({ id: r.id, outcomes: r.outcomes, findings: r.findings, reference: state.refs.get(r.id), second: Object.fromEntries(CANDIDATES.map((c) => [c, second(r.id, c)])) })), models, unchecked: unchecked(state).length, usd, limits: config.acceptance });
   save(path.join(dir, 'heldout.json'), { version: 1, sample: round.sealed.sample, freeze_sha256: round.sealed.freeze_sha256, left_out: round.sealed.left_out, kept_although_changed_since: round.sealed.kept_although_changed_since, ...result });
   save(path.join(dir, 'heldout.md'), resultPage(round.sealed.sample, result, round.sealed));
   return result;

@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import raw from '../scripts/qa/benchmark/config.json' with { type: 'json' };
-import { loadConfig, sha256 } from '../scripts/qa/benchmark/config.mjs';
+import { loadConfig, Refused, sha256 } from '../scripts/qa/benchmark/config.mjs';
 import { resolveModels } from '../scripts/qa/benchmark/providers.mjs';
 import { writeCases } from '../scripts/qa/benchmark/cases.mjs';
 import { prepare } from '../scripts/qa/claims.mjs';
@@ -40,7 +40,7 @@ const config = (() => {
   return loadConfig({ ...draft, authorization: { approved_by: raw.owner, approved_at: '2026-01-01', config_sha256: hash } });
 })();
 const FOUND = { category: 'accuracy', severity: 'major', statement_quote: 'improved sleep quality', source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups', rationale: 'Null result.', correction: 'No difference.' };
-function gateway(calls, { fail = () => false, servedBy = 'token-pass' } = {}) {
+function gateway(calls, { fail = () => false, servedBy = 'token-pass', change = () => ({}) } = {}) {
   return {
     catalog: async () => catalog, allowance: async () => ({ balance: 5, pass: 50 }),
     async complete({ model, messages }) {
@@ -49,7 +49,7 @@ function gateway(calls, { fail = () => false, servedBy = 'token-pass' } = {}) {
       if (fail(calls.length)) throw new Error('process killed');
       const faulty = statement.en.includes('improved');
       const review = { outcome: faulty ? 'fail' : 'pass', findings: faulty ? [{ ...FOUND, severity: model.startsWith('zai') ? 'critical' : 'major' }] : [], unverifiable: [], extraction: [], evidence: [{ source: sources[0].id, passage: 'P2', source_quote: 'Forty healthy adults received' }] };
-      return { text: JSON.stringify(review), finish: 'stop', usage: { input: 1000, output: 100, reasoning: 50 }, usd: 0.001, passUsd: 0.0001, attempts: 1, servedBy, zeroRetention: true, model, generation: 'g' };
+      return { text: JSON.stringify(review), finish: 'stop', usage: { input: 1000, output: 100, reasoning: 50 }, usd: 0.001, passUsd: 0.0001, attempts: 1, servedBy, zeroRetention: true, model, generation: 'g', ...change(calls.length) };
     },
   };
 }
@@ -508,6 +508,25 @@ test('a crash while an answer is saved stops nothing: a complete answer counts, 
   assert.doesNotThrow(() => fs.readFileSync(ledger, 'utf8').trim().split('\n').forEach((l) => JSON.parse(l)));
 });
 
+test('a call without a reported use has a price range, whether it timed out or answered', async (t) => {
+  const s = await sealedSetup(t), { give, calls } = await settle(s), slow = { change: (n) => { if (n === 1) throw new Refused('timeout', 'request timed out'); return n === 3 ? { usage: null, usd: null } : {}; } };
+  const r = await s.go({ live: true, provider: gateway(calls, slow) }), price = r.result.price_per_statement;
+  assert.deepEqual([calls.length, price.unknown, r.result.missing.answers], [8, 2, 0]); assert.ok(price.high > price.low && price.low > 0);
+  give(r, 'verify', checkAll); await s.go(); assert.match(fs.readFileSync(path.join(s.dir, 'heldout.md'), 'utf8'), /between \$0\.\d+ and \$0\.\d+, because 2 calls reported no use/);
+});
+
+test('an answer without proof of its model counts for nothing, also when it was the last one and after a reload', async (t) => {
+  for (const [change, why] of [[{ model: null }, /other-model/], [{ model: 'other/model' }, /other-model/], [{ zeroRetention: false }, /zero-retention/]]) {
+    const s = await sealedSetup(t), { calls } = await settle(s), last = CANDIDATES[1];
+    await assert.rejects(s.go({ live: true, provider: gateway(calls, { change: (n) => (n === 1 || n === 8 ? change : {}) }) }), code('stopped'));
+    await assert.rejects(s.go({ live: true, provider: gateway(calls, { change: (n) => (n === 8 ? change : {}) }) }), refused(why)); assert.equal(calls.length, 8);
+    const r = await s.go(), of = (id, repeat) => r.state.calls.filter((c) => c.model === id && c.repeat === repeat).map((c) => c.result.status);
+    assert.deepEqual([of(CANDIDATES[0], 1).filter((x) => x === 'unproven').length, of(last, 2).filter((x) => x === 'unproven').length, r.result.missing.answers], [1, 1, 0]);
+    assert.deepEqual(r.result.pair.measures.valid_answers, { n: 6, of: 8, rate: 0.75 });
+    await s.go({ live: true, provider: gateway(calls) }); assert.equal(calls.length, 8, 'and it is not asked again');
+  }
+});
+
 test('a reviewer who has seen the statements is no reviewer, and a new one can take the packet', async (t) => {
   const { go, dir, lines } = await sealedSetup(t), p = packetOf(await go(SEALED), 'review'), file = path.join(dir, 'answers', `${p.id}-openai.json`), seen = { ...OPENAI, seen_before: true };
   write(file, envelope('review', p.id, [], seen)); let r = await go();
@@ -547,7 +566,7 @@ test('the result follows the fixed gates: a release or a missed error rejects, a
   const m = (o = {}) => ({ expected: 2, answers: 2, lost: 0, valid: 2, quotes: 4, quotes_ok: 4, invented: 0, p95: 10, ...o }), limits = raw.acceptance;
   const finding = (found_by, o = {}) => ({ decision: 'confirmed', severity: 'critical', found_by, by_frontier: true, ...o }), ref = (outcome, w = null, o = {}) => ({ outcome, worst: w, open: 0, owner: null, ...o }), bad = ref('fail', 'critical'), good = ref('pass');
   const row = (outcomes, reference, findings = [], second = outcomes) => ({ id: 'x', outcomes, second, reference, findings });
-  const go = (rows, models = { a: m(), b: m() }, usd = 0.01, unchecked = 0) => score({ rows, models, usd, unchecked, limits });
+  const go = (rows, models = { a: m(), b: m() }, usd = 0.01, unchecked = 0) => score({ rows, models, usd: typeof usd === 'number' ? { low: usd, high: usd, unknown: 0 } : usd, unchecked, limits });
   const caught = row({ a: 'fail', b: 'pass' }, bad, [finding(['a', 'frontier'])]), clean = row({ a: 'pass', b: 'pass' }, good);
   assert.match(go([caught, clean]).verdict, /^not rejected, sample/);
   assert.equal(go([caught, clean]).single.b.measures.released, 1);
@@ -557,6 +576,8 @@ test('the result follows the fixed gates: a release or a missed error rejects, a
   assert.equal(go([row({ a: null, b: 'pass' }, bad, [finding(['a'])])]).pair.measures.released, 0);
   for (const gap of [go([caught, row({ a: 'pass', b: 'pass' }, ref(null))]), go([caught, clean], { a: m({ answers: 1, lost: 1 }), b: m() }), go([caught, clean], undefined, null), go([caught, clean], { a: m({ p95: null }), b: m() }), go([caught, clean], undefined, 0.01, 1)]) assert.equal(gap.verdict, 'undecided');
   assert.equal(go([caught, clean], undefined, 0.11).verdict, 'rejected');
+  const between = (low, high) => go([caught, clean], undefined, { low, high, unknown: 1 }).verdict;
+  assert.deepEqual([between(0.01, 0.09), between(0.01, 0.11), between(0.11, 0.2)].map((v) => v.split(',')[0]), ['not rejected', 'undecided', 'rejected'], 'an unknown price decides nothing as long as it could matter');
   const wrong = go([row({ a: 'fail', b: 'fail' }, bad, [finding(['a', 'frontier']), finding(['b'], { decision: 'rejected', severity: null, by_frontier: false })])]);
   assert.deepEqual([wrong.pair.measures.precision, wrong.pair.measures.critical.n, wrong.single.b.measures.critical.n], [{ n: 1, of: 2, rate: 0.5 }, 1, 0], 'a rejected finding is a false alarm');
   const point = row({ a: 'fail', b: 'pass' }, ref('fail', 'minor', { open_point: true }), [finding(['a'], { severity: 'minor', by_frontier: false })], { a: 'pass', b: 'pass' });
@@ -571,7 +592,7 @@ test('a tested model can add an error to a reference but never lower one', () =>
   assert.equal(reference({ findings: [{ decision: 'confirmed', severity: 'minor' }] }, [], { outcome: 'fail', severity: 'critical' }).worst, 'critical');
 
   const own = { ...reference(none, agreed, { outcome: 'fail', severity: 'critical' }, true), owner: 'critical' }, late = (o = {}) => ({ decision: 'confirmed', severity: 'minor', found_by: ['a'], by_frontier: false, ...o });
-  const judge = (base, findings, second) => { const ref = afterTest(base, { findings }); return { ref, ...score({ rows: [{ id: 'x', outcomes: { a: 'fail' }, second: { a: second }, reference: ref, findings }], models: { a: m }, usd: 0.01, limits: raw.acceptance }).pair.measures }; };
+  const judge = (base, findings, second) => { const ref = afterTest(base, { findings }); return { ref, ...score({ rows: [{ id: 'x', outcomes: { a: 'fail' }, second: { a: second }, reference: ref, findings }], models: { a: m }, usd: { low: 0.01, high: 0.01, unknown: 0 }, limits: raw.acceptance }).pair.measures }; };
   const other = judge(own, [late()], 'pass');
   assert.deepEqual([other.critical, other.minor.n, other.released_second], [{ n: 0, of: 1, rate: 0 }, 1, 1], 'another, minor error neither hides the critical one nor its release');
   const same = judge(own, [late({ owner_error: true })], 'fail');

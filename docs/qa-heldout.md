@@ -69,7 +69,8 @@ Nothing is redrawn or replaced. Each result names how many statements were left.
 - A rejected finding is never in the group of an error. A finding of a tested model that resembles a rejected one needs its own decision.
 - The pair found an error if either model did. The pair releases a statement only if both say "pass".
 - An answer that is malformed or quotes words that are not in the source finds nothing and releases nothing. It counts as not
-  passed, and its findings are not used at all. The same holds for a call that the provider answered with an error or not in time. A missing answer leaves the
+  passed, and its findings are not used at all. The same holds for a call that the provider answered with an error or not in time, and for an answer
+  without proof that the named model gave it through the Token Pass with zero retention. None of them is asked again. A missing answer leaves the
   result undecided.
 - The first answer of each model is scored. The second one counts for releases, valid answers, quotes and time only.
 - An error that only the owner saw counts as missed. If a tested model reports that very error, the owner marks its finding with
@@ -79,7 +80,9 @@ Nothing is redrawn or replaced. Each result names how many statements were left.
   "unverifiable".
 - A finding that a person rejected is a false alarm, whatever severity the model gave it.
 - The price is the list price of the first answers of both models, divided by the number of statements.
-- One unknown price or answer time leaves the result undecided.
+- A call that reported no use, for example after a timeout, has no known price. It lies between zero and the amount reserved for it.
+  The gate is met only if the highest possible price meets it, and missed only if the lowest possible one misses it. Otherwise the
+  result is undecided. One unknown answer time leaves the result undecided.
 
 ## Gates
 
@@ -129,6 +132,8 @@ pnpm qa:round NAME --live --retry-lost "WHO, WHEN, WHY"   # only after a crash
 
 - The reviewers and the person may know the public pages or articles. A reviewer states whether it has seen a statement; code
   cannot prove it.
+- If the catalog entry of a tested model changes after the sample was opened and before the run, the command refuses to run. Going on
+  then needs its own reviewed change.
 - Two reviewers can miss the same error. Such an error is missing from the reference and helps every tested model.
 - One statement of 36 is 3 percentage points. With few critical errors, finding all of them proves little.
 - Safety sections, product pages and running text are not part of the sample.
