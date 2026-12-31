@@ -14,46 +14,53 @@ meta:
   category: other
   evidenceLevel: "2"
   safety_rating: likely-safe
-  efsa_health_claims_allowed: true
+  efsa_health_claims_allowed: false
   typical_dose_mg: 300
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
-    EFSA hat 2010 einen Health Claim für Phosphatidylserin zugelassen: 'Phosphatidylserin trägt zur Aufrechterhaltung normaler kognitiver Funktion bei' (100 mg/Tag). Einer der wenigen zugelassenen kognitiven Claims überhaupt. Produkt muss Soja- oder Sonnenblumen-PS enthalten.
+    Für Phosphatidylserin gibt es in der EU keinen zugelassenen Health Claim. Die EFSA prüfte 2010 Angaben zu Gedächtnis, kognitiver Funktion und Stress und sah keinen Ursache-Wirkungs-Zusammenhang belegt, weil der Stoff nicht ausreichend charakterisiert war.
   en: >-
-    In 2010, EFSA approved a health claim for phosphatidylserine: "Phosphatidylserine contributes to the maintenance of normal cognitive function" (100 mg/day). One of very few approved cognitive claims. Product must contain soy- or sunflower-derived PS.
+    There is no authorised health claim for phosphatidylserine in the EU. In 2010, EFSA assessed claims on memory, cognitive function and stress and found that a cause and effect relationship could not be established, because the substance was not sufficiently characterised.
 
 key_studies:
+  - ref: pmid-21103034
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT (n=78, 50 bis 69 Jahre, leichte Gedächtnisprobleme): Nach 6 Monaten mit 100 oder 300 mg Soja-PS pro Tag verbesserten sich die Testwerte in allen Gruppen ähnlich, auch unter Placebo. Nur in einer Untergruppe mit niedrigen Ausgangswerten schnitt PS beim verzögerten Wortabruf besser ab. Die Studie kam vom Hersteller.
+      en: >-
+        RCT (n=78, aged 50 to 69, mild memory problems): after 6 months of 100 or 300 mg soy PS a day, test scores rose similarly in all groups, placebo included. Only in a subgroup with low baseline scores did PS do better on delayed word recall. The study came from the manufacturer.
   - ref: pmid-20523044
     targets: [kognition]
     finding:
       de: >-
-        RCT (n=78, Ältere mit Gedächtnisbeschwerden): 300 mg Soja-PS/Tag über 6 Monate war mit Veränderungen verbundene Gedächtnisfunktion signifikant, besonders Gesichtserkennung und -namen.
+        RCT (n=157, ältere Menschen mit Gedächtnisbeschwerden, 15 Wochen): PS mit gebundener DHA schnitt beim unmittelbaren Wortabruf besser ab als Placebo. Das Präparat ist kein reines PS, und die Autoren nennen die Studie explorativ.
       en: >-
-        RCT (n=78, elderly with memory complaints): 300 mg soy-PS/day for 6 months was associated with significant improvements in memory function, particularly face recognition and name recall.
+        RCT (n=157, older people with memory complaints, 15 weeks): PS with attached DHA did better than placebo on immediate word recall. The product is not pure PS, and the authors call the study exploratory.
   - ref: pmid-25933483
-    targets: [herz-kreislauf, kognition, stress]
+    targets: [kognition]
     finding:
       de: >-
-        Review: PS macht 15 % der Gehirn-Phospholipide aus. Unterstützt Neurotransmitterfreisetzung, Acetylcholinproduktion, Cortisol-Clearing und neuronale Plastizität.
+        Review: PS ist für gesunde Nervenzellmembranen und Myelin nötig. Die Autoren bewerten 300 bis 800 mg pro Tag für Gedächtnis und Aufmerksamkeit positiv.
       en: >-
-        Review: PS comprises ~15% of brain phospholipids. Supports neurotransmitter release, acetylcholine production, cortisol clearance, and neuronal plasticity.
-  - ref: pmid-19861941
-    targets: [depression, kognition, stress]
+        Review: PS is required for healthy nerve cell membranes and myelin. The authors take a positive view of 300 to 800 mg a day for memory and attention.
+  - ref: pmid-15512856
+    targets: [stress]
     finding:
       de: >-
-        RCT: PS dämpfte Cortisolanstieg bei Belastungstest und war mit Veränderungen verbundene Stimmung und kognitive Leistung unter Stress.
+        RCT (n=80, 3 Wochen, Gemisch aus Phosphatidsäure und PS): Unter 400 mg pro Tag fiel der Cortisolanstieg in einem Stresstest geringer aus als unter Placebo. Bei 600 und 800 mg zeigte sich das nicht.
       en: >-
-        RCT: PS attenuated cortisol elevation during stress testing and was associated with improvements in mood and cognitive performance under stress.
+        RCT (n=80, 3 weeks, complex of phosphatidic acid and PS): with 400 mg a day, the cortisol rise in a stress test was smaller than with placebo. This was not seen with 600 or 800 mg.
 
 locales:
   de:
     summary: >-
-      Phosphatidylserin ist ein Membranphospholipid. In der EU existiert ein zugelassener Claim zur Aufrechterhaltung normaler kognitiver Funktion unter definierten Bedingungen.
+      Phosphatidylserin ist ein Membranphospholipid. Studien zu Gedächtnis und Stress sind klein und uneinheitlich, ein zugelassener EU-Claim existiert nicht.
     evidenceSummary: >-
-      Mehrere RCTs zeigen Verbesserungen bei Gedächtnis und kognitiver Funktion, besonders bei älteren Erwachsenen. EFSA hat einen Health Claim zugelassen. Ursprüngliche bovine PS-Quelle durch sicherere Soja-PS ersetzt. Effekte bei Jüngeren kleiner.
+      Einzelne RCTs fanden bei älteren Menschen mit Gedächtnisbeschwerden Vorteile in Teilen der Tests oder in Untergruppen, andere fanden keinen Unterschied zu Placebo. Die EFSA sah 2010 keinen Ursache-Wirkungs-Zusammenhang belegt.
     body: |
       ## Was ist Phosphatidylserin?
       
@@ -65,17 +72,15 @@ locales:
       - Regulierung des **Cortisol-Clearings** nach Stressreaktionen
       - Beteiligung an neuronaler Signalübertragung und Apoptose-Regulierung
       
-      ## Die besondere Stellung im EU-Recht
+      ## Kein zugelassener EU-Claim
       
-      Phosphatidylserin ist **eines der ganz wenigen Nahrungsergänzungsmittel**, für die die EFSA einen Health Claim für kognitive Funktion zugelassen hat. Das ist außergewöhnlich: Die EFSA ist bekannt für ihren strengen Maßstab – die überwiegende Mehrheit der beantragten Cognitive Claims wurde abgelehnt.
-      
-      Der zugelassene Claim: *„Phosphatidylserin trägt zur Aufrechterhaltung normaler kognitiver Funktion bei"* – bei mindestens 100 mg/Tag.
+      Die EFSA prüfte 2010 Angaben zu Gedächtnis, kognitiver Funktion und Stress. Ihr Ergebnis: Ein Ursache-Wirkungs-Zusammenhang ist nicht belegt, weil der Stoff nicht ausreichend charakterisiert war ([EFSA 2010](https://doi.org/10.2903/j.efsa.2010.1749)). Eine frühere Fassung dieser Seite nannte irrtümlich einen zugelassenen Claim.
       
       ## Was sagen die Studien wirklich?
       
       ### Vergleichsweise gut untersucht
-      - **Gedächtnis bei Älteren**: RCTs zeigen konsistente Verbesserungen bei Kurzzeitgedächtnis und Lernfähigkeit, besonders bei beginnendem kognitivem Abbau
-      - **Cortisolreduktion**: Dämpft HPA-Achsen-Aktivierung nach Stressbelastung
+      - **Gedächtnis bei Älteren**: Die Ergebnisse sind uneinheitlich. In einer Studie mit 78 Personen stiegen die Werte unter Placebo ähnlich wie unter PS; nur eine Untergruppe mit niedrigen Ausgangswerten schnitt besser ab
+      - **Cortisolreduktion**: In einer Studie mit 80 Personen fiel der Cortisolanstieg unter 400 mg eines Gemischs mit Phosphatidsäure geringer aus, bei höheren Mengen nicht
       - **Acetylcholin**: Präklinisch vergleichsweise gut untersuchte Förderung der Synthese
       
       ### Begrenzt belegt
@@ -96,13 +101,13 @@ locales:
       
       ## Für wen ist es besonders relevant?
       
-      Personen über 50 mit subjektiven Gedächtnisbeschwerden (häufig vergessen, Namen, Gesichter), die eine evidenzbasierte Option suchen. Der EFSA-zugelassene Claim gibt hier solide Rückendeckung.
+      Personen über 50 mit subjektiven Gedächtnisbeschwerden (etwa vergessene Namen oder Gesichter) sind die am besten untersuchte Gruppe. Ein Nutzen ist nicht gesichert. Neue oder zunehmende Gedächtnisprobleme gehören ärztlich abgeklärt.
 
   en:
     summary: >-
-      Phosphatidylserine is a membrane phospholipid with an EFSA-approved health claim for maintaining normal cognitive function at 100 mg/day.
+      Phosphatidylserine is a membrane phospholipid. Trials on memory and stress are small and inconsistent, and there is no authorised EU health claim.
     evidenceSummary: >-
-      Multiple RCTs demonstrate improvements in memory and cognitive function, especially in older adults. EFSA has approved a health claim. Original bovine-derived PS has been replaced with safer soy-based sources. Effects in younger individuals are smaller.
+      Some RCTs in older people with memory complaints found benefits in parts of the tests or in subgroups; others found no difference from placebo. In 2010, EFSA found that a cause and effect relationship could not be established.
     body: |
       ## What is Phosphatidylserine?
 
@@ -115,21 +120,17 @@ locales:
       - **Signal transduction**: Participates in neurotransmitter binding and neuronal communication
       - **Apoptosis regulation**: Modulates programmed cell death pathways to prevent unnecessary neuronal loss
 
-      These mechanistic properties make PS one of the few supplement ingredients with a plausible neurobiological basis for memory and cognitive support.
+      These properties make an effect on memory plausible. They do not show that supplements improve it.
 
-      ## Its Exceptional Status in EU Regulation
+      ## No Authorised EU Claim
 
-      Phosphatidylserine is **one of remarkably few nutritional supplements** for which EFSA has approved a health claim for cognitive function. This approval is noteworthy, as EFSA is renowned for its stringent standards – the vast majority of submitted cognitive claims are rejected.
-
-      The approved claim reads: *"Phosphatidylserine contributes to the maintenance of normal cognitive function"* – required at a minimum of 100 mg/day.
-
-      This regulatory recognition reflects a comparatively robust evidence base. The approval process required multiple randomized controlled trials demonstrating reproducible effects on memory and cognitive performance in at-risk populations.
+      In 2010, EFSA assessed claims on memory, cognitive function and stress. It concluded that a cause and effect relationship could not be established, because the substance was not sufficiently characterised ([EFSA 2010](https://doi.org/10.2903/j.efsa.2010.1749)). An earlier version of this page wrongly stated that a claim had been authorised.
 
       ## What the Research Actually Shows
 
-      ### Well-established benefits
-      - **Memory in older adults**: RCTs consistently show improvements in short-term memory and learning capacity, particularly in individuals with age-related memory complaints. The Vakhapova trial (n=157, ages 60–90) found the strongest effects in participants with higher baseline memory deficits – suggesting PS works better when cognitive decline is already noticeable. The Kato-Kataoka study (n=78) documented improvements in face recognition and name recall, two memory domains that decline predictably with age.
-      - **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortisol spikes and was associated with better mood and cognitive performance during challenging mental tasks. This is particularly relevant in chronic stress scenarios where elevated cortisol contributes to hippocampal atrophy.
+      ### Studied, with mixed results
+      - **Memory in older adults**: Results are mixed. In the Kato-Kataoka study (n=78), scores rose similarly with PS and placebo; only a subgroup with low baseline scores did better on delayed word recall. The Vakhapova trial (n=157) found better immediate word recall with PS bound to DHA, mainly in participants with better baseline performance. The two subgroup results point in opposite directions.
+      - **Cortisol modulation**: In a trial with 80 participants (Hellhammer 2004), 400 mg a day of a complex of phosphatidic acid and PS blunted the cortisol rise in a stress test. Higher doses did not. Whether this helps with chronic stress in daily life is not known.
       - **Acetylcholine pathway**: Preclinical evidence shows PS promotes acetylcholine synthesis and release. Since acetylcholine is rate-limiting for learning and memory consolidation, this mechanism is neurobiologically sound, though human trials mostly measure behavioral outcomes rather than acetylcholine levels directly.
 
       ### Limited or weaker evidence
@@ -146,7 +147,7 @@ locales:
 
       From the early 2000s onward, all high-quality RCTs switched to **soy-derived PS** (often marketed as Sharp-PS) or sunflower-derived sources. These plant-based alternatives are considered significantly safer. The trade-off: soy-based PS shows somewhat smaller effect sizes in some trials compared to historical bovine studies, though well-designed modern trials still document meaningful improvements.
 
-      For regulatory purposes, EFSA-approved products must contain either soy or sunflower-derived PS, making bovine sources essentially obsolete in the supplement market.
+      In its 2010 opinion, EFSA treated bovine and soy-derived PS as different substances, so results from the older bovine trials cannot simply be transferred.
 
       ## Safety and Tolerability
 
@@ -158,12 +159,12 @@ locales:
 
       **Pregnancy and lactation**: Safety data are limited; not recommended without medical supervision.
 
-      ## Who Benefits Most?
+      ## Who Is It Studied In?
 
-      PS supplementation is most evidence-based in:
-      - **People over 50–60 with subjective cognitive complaints**: Difficulty recalling names, frequent misplacement of objects, or perceived memory decline. The EFSA-approved claim provides regulatory support for this use.
-      - **Individuals under chronic stress**: Those with consistently elevated cortisol due to work or life stress may benefit from PS's cortisol-modulating effects, though stress reduction itself remains the primary intervention.
-      - **Older adults seeking cognitive support without prescription medication**: For those who cannot or prefer not to use prescription cognitive enhancers, PS offers an evidence-based supplement alternative.
+      PS has mainly been studied or is mainly marketed for:
+      - **People over 50–60 with subjective cognitive complaints**: This is the best-studied group, but a benefit is not established. New or worsening memory problems need a medical check.
+      - **Individuals under chronic stress**: Small trials looked at the cortisol response to a stress test, not at everyday stress.
+      - **Older adults seeking cognitive support without prescription medication**: PS is not a replacement for medical care.
 
       Conversely, PS supplementation is **less likely to help**:
       - Young, cognitively normal individuals seeking "brain optimization"
@@ -196,7 +197,7 @@ relations:
     direction: outgoing
     confidence: 0.7
   - relation: hat_regulatorischen_status
-    target: efsa-zugelassen
+    target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
@@ -209,3 +210,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:25933483"
+  - relation: basiert_auf_studie
+    target: studie-21103034
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:21103034"
+  - relation: basiert_auf_studie
+    target: studie-15512856
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:15512856"

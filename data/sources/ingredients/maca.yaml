@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,13 +25,20 @@ efsa_notes:
     The EU has not authorized any health claims for maca regarding libido, hormones, or energy.
 
 key_studies:
-  - ref: pmid-18654924
-    targets: [fertilitat, stress]
+  - ref: pmid-20691074
+    targets: [fertilitat]
     finding:
       de: >-
-        Mögliche Vorteile bei subjektivem Wohlbefinden, aber keine starke Datenbasis.
+        Systematischer Review (4 RCTs, 131 Personen): begrenzte Hinweise auf ein besseres sexuelles Verlangen oder eine bessere Sexualfunktion; eine der Studien fand keinen Unterschied. Zahl, Größe und Qualität der Studien reichen für ein klares Urteil nicht aus.
       en: >-
-        Possible benefits for subjective well-being in menopausal women, but limited by small evidence base.
+        Systematic review (4 RCTs, 131 people): limited evidence of better sexual desire or function; one of the trials found no difference. The number, size and quality of the trials are too limited for a firm conclusion.
+  - ref: pmid-18784609
+    targets: [stress]
+    finding:
+      de: >-
+        RCT im Crossover (14 Frauen nach der Menopause, 3,5 g/Tag, je 6 Wochen): Unter Maca waren Beschwerdewerte für Psyche und Sexualfunktion niedriger als unter Placebo. Die gemessenen Hormonwerte änderten sich nicht.
+      en: >-
+        Crossover RCT (14 postmenopausal women, 3.5 g/day, 6 weeks each): symptom scores for mood and sexual function were lower with maca than with placebo. The hormones measured did not change.
 
 locales:
   de:
@@ -68,13 +75,13 @@ locales:
 
       ## Evidence for Sexual Function
 
-      The strongest evidence for maca relates to sexual desire and erectile function, primarily in small human trials. A 2002 study by Gonzales and colleagues found that men taking maca showed improvements in sexual desire compared to placebo, without measurable changes in testosterone or other major hormones—an unexpected finding that suggests effects may be psychological or depend on downstream mechanisms not captured by basic hormone assays. More recent systematic reviews note these improvements consistently, but also acknowledge that most trials are small (typically 20–60 participants), short in duration (8–12 weeks), and sometimes poorly designed by modern standards.
+      The strongest evidence for maca relates to sexual desire and erectile function, primarily in small human trials. A 2002 study by Gonzales and colleagues found that men taking maca showed improvements in sexual desire compared to placebo, without measurable changes in testosterone or other major hormones—an unexpected finding that suggests effects may be psychological or depend on downstream mechanisms not captured by basic hormone assays. A 2010 systematic review (4 trials, 131 people in total) found limited evidence for better sexual function: three trials were positive and one, in cyclists, was not. The trials lasted 2 to 12 weeks, and the review calls their number, size and quality too limited for firm conclusions.
 
       Evidence is less clear for women. Some studies report benefits for sexual function or satisfaction in menopausal or postmenopausal women, but the number of high-quality trials remains limited.
 
       ## Menopausal Symptoms and Mood
 
-      A 2008 study by Brooks and colleagues examined maca in menopausal women and found modest improvements in self-reported well-being and mood, though the sample was small and the clinical significance uncertain. Sexual dysfunction associated with menopause showed some improvement in certain trials, though effect sizes were generally small. Whether these benefits persist beyond the trial period or scale to broader quality-of-life improvements remains unknown.
+      A 2008 crossover trial by Brooks and colleagues gave 14 postmenopausal women 3.5 g of maca a day for 6 weeks. Scores for psychological symptoms and sexual dysfunction were lower than with placebo, while hormone levels did not change. With 14 participants, the result is preliminary. Sexual dysfunction associated with menopause showed some improvement in certain trials, though effect sizes were generally small. Whether these benefits persist beyond the trial period or scale to broader quality-of-life improvements remains unknown.
 
       ## Hormone and Fertility Effects
 
@@ -109,3 +116,13 @@ relations:
     target: fertilitat
     direction: outgoing
     confidence: 0.5
+  - relation: basiert_auf_studie
+    target: studie-20691074
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20691074"
+  - relation: basiert_auf_studie
+    target: studie-18784609
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18784609"

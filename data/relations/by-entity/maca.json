@@ -21,25 +21,19 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-20370918",
+      "target": "studie-20691074",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:20370918"
+      "source": "pmid:20691074",
+      "evidence_level": "systematic_review"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-12472620",
+      "target": "studie-18784609",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:12472620"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-18654924",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:18654924",
-      "evidence_level": "expert_review"
+      "source": "pmid:18784609",
+      "evidence_level": "human_rct"
     }
   ]
 }

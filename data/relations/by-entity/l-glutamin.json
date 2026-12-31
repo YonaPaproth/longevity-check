@@ -45,6 +45,30 @@
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
       "confidence": 1
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-23196117",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23196117",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-11834123",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:11834123",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-12352035",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:12352035",
+      "evidence_level": "systematic_review"
     }
   ]
 }

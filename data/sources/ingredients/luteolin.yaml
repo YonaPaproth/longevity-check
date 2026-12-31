@@ -15,7 +15,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 100
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -28,16 +28,9 @@ key_studies:
     targets: [entzuendung]
     finding:
       de: >-
-        Review: Luteolin ist mechanistisch spannend, vor allem neuroinflammatorisch.
+        Review: Luteolin und Tetramethoxyluteolin hemmen in Versuchen Entzündungsvorgänge von Mastzellen und Mikroglia. Die Autoren leiten daraus mögliche Anwendungen ab; ein Nutzen beim Menschen ist damit nicht gezeigt.
       en: >-
-        Review: Luteolin is mechanistically interesting, particularly for its neuroinflammatory modulation pathways.
-  - ref: pmid-20005244
-    targets: [alterung, verdauung]
-    finding:
-      de: >-
-        Flavonoide wie Luteolin sind konzeptionell interessant, aber noch kein belastbares Alterungsforschung-Tool.
-      en: >-
-        Flavonoids like luteolin are conceptually interesting, but not yet a reliable tool in aging research.
+        Review: in experiments, luteolin and tetramethoxyluteolin inhibit inflammatory processes of mast cells and microglia. The authors derive possible uses from this; it does not show a benefit in humans.
 
 locales:
   de:
@@ -123,4 +116,4 @@ relations:
     target: studie-30451113
     direction: outgoing
     confidence: 0.9
-    source: "pmid:25670000"
+    source: "pmid:30451113"

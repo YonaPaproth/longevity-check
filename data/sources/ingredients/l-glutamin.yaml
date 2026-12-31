@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 5000
   publishedAt: "2026-07-11"
-  updatedAt: "2026-07-11"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -29,30 +29,30 @@ key_studies:
     targets: [immunsystem, stress, verdauung]
     finding:
       de: >-
-        Review: L-Glutamin wird unter körperlichem Stress (Sepsis, Trauma, intensives Training) zur "konditionell essentiellen" Aminosäure — körpereigene Produktion reicht dann nicht mehr aus, und Supplementierung kann Darmbarriere und Immunfunktion unterstützen.
+        Review: Schwerkranke können mehr Glutamin benötigen, als der Körper selbst bildet. Die Autoren nennen es deshalb „bedingt essenziell“ und sehen einen möglichen Nutzen in deren künstlicher Ernährung.
       en: >-
-        Review: L-glutamine becomes a conditionally essential amino acid under physiological stress (sepsis, trauma, intense training) — endogenous production becomes insufficient, and supplementation may support gut barrier integrity and immune function.
-  - ref: pmid-38257115
+        Review: in severe illness, the need for glutamine may exceed what the body can make. The authors therefore call it "conditionally essential" and see a possible benefit in the artificial feeding of seriously ill patients.
+  - ref: pmid-23196117
     targets: [immunsystem]
     finding:
       de: >-
-        Systematischer Review (14 RCTs): L-Glutamin-Supplementierung bei Intensivpatienten reduzierte Infektionskomplikationen und Krankenhausaufenthaltsdauer, aber nicht die Gesamtmortalität. Klinische Wirkung am stärksten bei parenteraler Gabe.
+        Meta-Analyse (40 RCTs, Infusion bei Schwerkranken): Mit Glutamin gab es weniger Infektionen (RR 0,83) und einen um 2,35 Tage kürzeren Klinikaufenthalt. Die Sterblichkeit war nicht signifikant niedriger (RR 0,89; 95%-KI 0,77–1,04).
       en: >-
-        Systematic review (14 RCTs): L-glutamine supplementation in critically ill patients reduced infectious complications and hospital length of stay, but not overall mortality. Clinical effect strongest with parenteral administration.
-  - ref: pmid-41924221
+        Meta-analysis (40 RCTs, infusion in severely ill patients): with glutamine there were fewer infections (RR 0.83) and hospital stays were 2.35 days shorter. Mortality was not significantly lower (RR 0.89; 95% CI 0.77–1.04).
+  - ref: pmid-11834123
     targets: [muskel]
     finding:
       de: >-
-        RCT bei Sportlern: Orale L-Glutamin-Supplementierung (0,3 g/kg/Tag, 8 Wochen) hatte keinen signifikanten Effekt auf Muskelerholung oder Kraftleistung nach intensivem Krafttraining.
+        Crossover-Studie (6 trainierte Männer): Eine einzelne Dosis Glutamin (0,3 g/kg) eine Stunde vor dem Training erhöhte die Zahl der Wiederholungen beim Bein- und Bankdrücken nicht.
       en: >-
-        RCT in athletes: Oral L-glutamine (0.3 g/kg/day, 8 weeks) had no significant effect on muscle recovery or strength performance after intense resistance training.
-  - ref: pmid-32338020
-    targets: [immunsystem, verdauung]
+        Crossover trial (6 trained men): a single dose of glutamine (0.3 g/kg) one hour before training did not increase the number of leg press or bench press repetitions.
+  - ref: pmid-12352035
+    targets: [immunsystem]
     finding:
       de: >-
-        Meta-Analyse (14 RCTs): L-Glutamin bei Intensivpatienten reduzierte Infektionsrate und Mortalität in einer heterogenen Patientenpopulation. Effekte bei normaler Darmfunktion und oraler Einnahme schwächer.
+        Systematischer Review (14 RCTs, Operierte und Schwerkranke): Die Sterblichkeit war insgesamt nicht signifikant niedriger (RR 0,78; 95%-KI 0,58–1,04). Vorteile zeigten sich eher bei Infusion als bei Gabe über den Darm.
       en: >-
-        Meta-analysis (14 RCTs): L-glutamine in ICU patients reduced infection rate and mortality in a heterogeneous patient population. Effects were weaker with normal gut function and oral administration.
+        Systematic review (14 RCTs, surgical and critically ill patients): overall, mortality was not significantly lower (RR 0.78; 95% CI 0.58–1.04). Benefits were seen with infusion rather than with enteral feeding.
 
 locales:
   de:
@@ -211,4 +211,19 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-23196117
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23196117"
+  - relation: basiert_auf_studie
+    target: studie-11834123
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:11834123"
+  - relation: basiert_auf_studie
+    target: studie-12352035
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:12352035"
 ---

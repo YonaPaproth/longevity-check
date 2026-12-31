@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,19 +26,26 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-18515024
-    targets: [schlaf, verdauung]
+    targets: [stress]
     finding:
       de: >-
-        Review: Schisandra passt adaptogen-theoretisch gut, klinische Daten bleiben jedoch begrenzt.
+        Übersicht zur russischen Forschung: beschreibt viele, überwiegend ältere Tierversuche und klinische Untersuchungen aus der Sowjetunion und deutet sie positiv. Die Autoren arbeiten für einen Hersteller von Pflanzenpräparaten.
       en: >-
-        Review: Schisandra fits well within adaptogen theory, but clinical data remains limited.
-  - ref: pmid-20109491
-    targets: [schlaf]
+        Overview of Russian research: describes many mostly older animal experiments and clinical investigations from the Soviet Union and interprets them positively. The authors work for a manufacturer of herbal products.
+  - ref: pmid-27713248
+    targets: [stress]
     finding:
       de: >-
-        Schisandra ist Teil des Adaptogen-Konzepts; robuste Outcome-Evidenz bleibt dennoch begrenzt.
+        Review zu Adaptogenen als Gruppe: Studien an Tieren und Nervenzellen deuten auf Schutz bei Stress hin, einige klinische Studien auf weniger Müdigkeit. Die Autoren arbeiten für einen Hersteller; die Zusammenfassung nennt keine Ergebnisse für Schisandra allein.
       en: >-
-        Schisandra is part of the adaptogen concept; however, robust outcome evidence remains limited.
+        Review of adaptogens as a group: studies in animals and nerve cells suggest protection under stress, and some clinical trials suggest less fatigue. The authors work for a manufacturer; the abstract gives no results for schisandra alone.
+  - ref: pmid-28424569
+    targets: [leber]
+    finding:
+      de: >-
+        Review zu Inhaltsstoffen und Pharmakologie der Schisandra-Frucht: fasst vor allem Labor- und Tierdaten zusammen und beschreibt ein Potenzial. Die Zusammenfassung nennt keine konkreten Ergebnisse klinischer Studien.
+      en: >-
+        Review of the constituents and pharmacology of schisandra fruit: mainly summarises laboratory and animal data and describes a potential. The abstract gives no specific clinical trial results.
 
 locales:
   de:
@@ -75,9 +82,9 @@ locales:
 
       The human clinical evidence for schisandra is mixed and modest. Most studies examining schisandra's effects on stress, cognition, and physical performance are small, have methodological limitations, or are several decades old.
 
-      **Stress and Cognitive Function:** A 2010 systematic review by Panossian et al. (PMID 20109491) examined schisandra's role in the broader adaptogen concept but noted that robust outcome evidence remains limited. Some small Russian and Chinese studies have reported modest improvements in mental fatigue, attention, and stress-related symptoms, but effect sizes are typically small and confidence intervals are often wide. One small double-blind study suggested schisandra may improve mental performance under stress, but the sample size (n=36) and methodological rigor limit confidence.
+      **Stress and Cognitive Function:** A 2010 review by Panossian and Wikman (PMID 27713248) covers adaptogens as a group and takes a positive view of their effect on fatigue under stress. It is not a systematic review, and both authors work for a manufacturer. Some small Russian and Chinese studies have reported modest improvements in mental fatigue, attention, and stress-related symptoms, but effect sizes are typically small and confidence intervals are often wide.
 
-      **Liver Function:** A 2017 review by Szopa et al. (PMID 28724448) concluded that while schisandra shows liver-protective effects in preclinical models and traditional use is consistent, clinical evidence from supplement trials in humans is not strong. Hepatoprotective claims lack rigorous double-blind controlled trials in people. Small studies in patients with hepatitis or elevated liver enzymes have reported benefit, but these are typically from Asian populations and may not generalize. The evidence is insufficient to claim schisandra repairs liver damage or prevents liver disease in otherwise healthy people.
+      **Liver Function:** A 2017 review by Szopa et al. (PMID 28424569) summarises the constituents and mostly preclinical pharmacology of the fruit. It does not establish a liver benefit in humans. Hepatoprotective claims lack rigorous double-blind controlled trials in people. Small studies in patients with hepatitis or elevated liver enzymes have reported benefit, but these are typically from Asian populations and may not generalize. The evidence is insufficient to claim schisandra repairs liver damage or prevents liver disease in otherwise healthy people.
 
       **Exercise Performance:** Schisandra is sometimes marketed for physical endurance and recovery. A small number of studies in athletes have reported marginal improvements in time-to-exhaustion or subjective fatigue measures, but again, sample sizes are small (typically n=20-50) and effects are inconsistent. No large, modern, well-controlled trial in competitive athletes or trained populations has established schisandra as an ergogenic aid.
 
@@ -125,3 +132,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:18515024"
+  - relation: basiert_auf_studie
+    target: studie-27713248
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27713248"
+  - relation: basiert_auf_studie
+    target: studie-28424569
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28424569"
