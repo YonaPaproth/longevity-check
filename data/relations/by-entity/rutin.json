@@ -49,11 +49,19 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-11285671",
+      "target": "studie-11566638",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:11285671",
+      "source": "pmid:11566638",
       "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-33141449",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:33141449",
+      "evidence_level": "meta_analysis"
     }
   ]
 }

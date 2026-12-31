@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,27 +25,34 @@ efsa_notes:
     In the EU, there are no generally approved health claims for hesperidin regarding circulation, veins, or vascular protection as a single ingredient in supplements.
 
 key_studies:
-  - ref: pmid-34848522
-    targets: [herz-kreislauf, blutdruck]
+  - ref: pmid-21346065
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Kleine Humanstudie mit Verbesserungen der Endothelfunktion.
+        Kleiner Crossover-RCT mit 24 Personen mit metabolischem Syndrom: 500 mg Hesperidin pro Tag über 3 Wochen verbesserten die flussvermittelte Gefäßerweiterung gegenüber Placebo (10,3 % gegenüber 7,8 %). Das ist ein Messwert, kein Beleg für weniger Herzinfarkte oder Schlaganfälle.
       en: >-
-        Small human study demonstrating improvements in endothelial function.
-  - ref: pmid-32245095
-    targets: [schlaf]
+        Small crossover RCT in 24 people with metabolic syndrome: 500 mg hesperidin a day for 3 weeks improved flow-mediated dilation compared with placebo (10.3% versus 7.8%). This is a surrogate marker, not evidence of fewer heart attacks or strokes.
+  - ref: pmid-30991044
+    targets: [entzuendung]
     finding:
       de: >-
-        Breite präklinische Aktivität, Humanrelevanz begrenzt.
+        Meta-Analyse, 6 RCTs mit 296 Personen: VCAM-1 sank, CRP insgesamt nicht signifikant. IL-6, E-Selektin und ICAM-1 änderten sich nicht signifikant.
       en: >-
-        Broad preclinical activity but human clinical relevance remains limited.
+        Meta-analysis, 6 RCTs with 296 people: VCAM-1 fell, CRP did not change significantly overall. IL-6, E-selectin and ICAM-1 did not change significantly.
+  - ref: pmid-38462779
+    targets: [blutdruck, herz-kreislauf]
+    finding:
+      de: >-
+        Meta-Analyse von 9 klinischen Studien: LDL-Cholesterin, Gesamtcholesterin und Triglyzeride sanken, der Blutdruck nicht signifikant. Eine frühere Meta-Analyse von 2019 fand auch bei den Blutfetten keinen Effekt.
+      en: >-
+        Meta-analysis of 9 clinical studies: LDL cholesterol, total cholesterol and triglycerides fell, blood pressure did not change significantly. An earlier meta-analysis from 2019 found no effect on blood lipids either.
 
 locales:
   de:
     summary: >-
-      Hesperidin ist ein Citrus-Flavonoid mit interessanten Gefäß- und Entzündungsdaten. Die Evidenz ist ordentlich, aber nicht wirklich Mainstream-stark.
+      Hesperidin ist ein Citrus-Flavonoid mit interessanten Gefäß- und Entzündungsdaten. Die Humanstudien sind meist klein und uneinheitlich.
     evidenceSummary: >-
-      Hesperidin ist präklinisch und in kleinen Humanstudien interessant, vor allem für endotheliale Funktion, Entzündungsmarker und venöse Themen. Die Gesamtevidenz bleibt jedoch moderat und nicht stark genug für breite gesundes Altern-Versprechen.
+      Hesperidin ist präklinisch und in kleinen Humanstudien interessant, vor allem für endotheliale Funktion, Entzündungsmarker und venöse Themen. Die Ergebnisse sind uneinheitlich und nicht stark genug für breite gesundes Altern-Versprechen.
     body: |
       ## Was ist Hesperidin?
       
@@ -71,13 +78,13 @@ locales:
 
       ## Cardiovascular and Endothelial Effects
 
-      The most studied domain for hesperidin is cardiovascular health, particularly endothelial function. Rizza et al. (2011) conducted a small human crossover study in which oral hesperidin supplementation improved flow-mediated dilation (FMD), a surrogate marker of endothelial function. While the sample size was limited and the magnitude of effect modest, this finding provided early clinical support for the preclinical hypothesis. The improvement in FMD suggests potential benefit for vascular elasticity and blood flow, though it does not demonstrate reduction in hard clinical endpoints such as myocardial infarction or stroke.
+      The most studied domain for hesperidin is cardiovascular health. Rizza et al. (2011, PMID 21346065) conducted a small crossover RCT in 24 people with metabolic syndrome. Taking 500 mg a day for 3 weeks improved flow-mediated dilation (FMD), a surrogate marker of endothelial function, compared with placebo (10.3% versus 7.8%). This does not demonstrate fewer heart attacks or strokes.
 
-      Several reviews, including a 2013 assessment by Testai and colleagues, have summarized the cardiovascular literature and concluded that while hesperidin is biologically plausible, the clinical evidence base remains comparatively weak. Most available human studies are small, short-term (typically 4–12 weeks), and often examine surrogate markers (endothelial function, arterial stiffness indices) rather than clinical outcomes. Furthermore, many studies use citrus-derived extracts containing multiple flavonoids, making it difficult to isolate hesperidin's independent contribution. Meta-analyses of citrus flavonoids generally show modest improvements in blood pressure and endothelial function, but the effects are not consistent across all trials and are generally small in magnitude.
+      Meta-analyses disagree on blood lipids. One from 2019 (Mohammadi et al., PMID 30632207; 10 RCTs) found no effect on blood lipids or blood pressure. One from 2024 (Shylaja et al., PMID 38462779; 9 studies) found lower LDL cholesterol, total cholesterol and triglycerides, but no significant change in blood pressure. One from 2025 (Heidari et al., PMID 39038797) found lower blood lipids and lower systolic, but not diastolic, blood pressure. These are surrogate markers, not clinical outcomes.
 
       ## Anti-inflammatory Effects
 
-      Inflammatory markers including C-reactive protein (CRP), interleukin-6 (IL-6), and TNF-α have been measured in several hesperidin studies. Some trials have observed reductions in these markers following supplementation, suggesting a potential anti-inflammatory effect. However, the consistency of this finding varies across studies, and effect sizes are often small. Whether reductions in circulating inflammatory markers translate to clinically meaningful improvements in inflammatory disease outcomes remains unclear, as the inflammatory response is complex and multifactorial.
+      A 2019 meta-analysis (Lorzadeh et al., PMID 30991044; 6 RCTs, 296 people) found lower VCAM-1, but no significant overall change in CRP, and no significant change in IL-6, E-selectin or ICAM-1. Whether changes in such markers lead to better health outcomes remains unclear.
 
       ## Venous and Lymphatic Health
 
@@ -93,7 +100,7 @@ locales:
 
       ## Evidence Assessment and Limitations
 
-      Li et al. (2020) and other recent reviews confirm that hesperidin possesses broad preclinical activity—antioxidant, anti-inflammatory, and vascular-protective effects are well-documented in cell and animal models. However, human clinical relevance remains limited. The translation from preclinical promise to clinical benefit is incomplete: most human trials are small (n=20–100), short-term (4–12 weeks), often underpowered, and frequently measure surrogate endpoints rather than clinical outcomes. Publication bias may favor positive findings. Heterogeneity in study populations, dosages, and hesperidin formulations makes meta-analysis challenging. Large-scale, long-term randomized controlled trials are needed to establish whether hesperidin supplementation reduces the risk of cardiovascular events, improves chronic venous insufficiency symptoms, or provides other clinically meaningful benefits.
+      Antioxidant, anti-inflammatory and vascular effects of hesperidin are described mainly in cell and animal models. Human clinical relevance remains limited. The translation from preclinical promise to clinical benefit is incomplete: most human trials are small (n=20–100), short-term (4–12 weeks), often underpowered, and frequently measure surrogate endpoints rather than clinical outcomes. Publication bias may favor positive findings. Heterogeneity in study populations, dosages, and hesperidin formulations makes meta-analysis challenging. Large-scale, long-term randomized controlled trials are needed to establish whether hesperidin supplementation reduces the risk of cardiovascular events, improves chronic venous insufficiency symptoms, or provides other clinically meaningful benefits.
 
       ## Regulatory Status
 
@@ -113,7 +120,17 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-34848522
+    target: studie-21346065
     direction: outgoing
     confidence: 0.9
-    source: "pmid:34848522"
+    source: "pmid:21346065"
+  - relation: basiert_auf_studie
+    target: studie-30991044
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:30991044"
+  - relation: basiert_auf_studie
+    target: studie-38462779
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38462779"

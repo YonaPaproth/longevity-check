@@ -1,0 +1,21 @@
+{
+  "entity": "studie-29935544",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "entzuendung",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:29935544",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "gelenke",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:29935544",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

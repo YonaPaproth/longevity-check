@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 250
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,26 +26,30 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-28344465
-    targets: [schlaf]
     finding:
       de: >-
-        Review: Rutin ist präklinisch breit interessant, aber klinische Evidenz bleibt überschaubar.
+        Review zu pharmakologischen Eigenschaften von Rutin. Er belegt keinen Nutzen als Nahrungsergänzung beim Menschen.
       en: >-
-        Review: Rutin shows broad preclinical interest but clinical evidence remains limited.
+        Review of the pharmacological properties of rutin. It does not establish a benefit as a supplement in humans.
   - ref: pmid-14527825
-    targets: [schmerz]
+    targets: [entzuendung]
     finding:
       de: >-
-        Hinweise auf gefäßbezogene Effekte, jedoch keine starke moderne Humanbasis.
+        Tierversuch, keine Humanstudie: In Entzündungsmodellen half Rutin nur bei chronischer Entzündung, vor allem bei Adjuvans-Arthritis.
       en: >-
-        Hints at vascular effects but no strong modern human evidence base.
-  - ref: pmid-11285671
-    targets: [schlaf]
+        Animal experiment, not a human study: in inflammation models, rutin was effective only in chronic inflammation, mainly adjuvant arthritis.
+  - ref: pmid-11566638
     finding:
       de: >-
-        Flavonoide sind interessant, aber konkrete Supplementempfehlungen bleiben schwierig.
+        Allgemeiner Review zu Flavonoiden: Er beschreibt wahrscheinliche Mechanismen und mögliche Anwendungen. Eine Empfehlung für Rutin-Präparate lässt sich daraus nicht ableiten.
       en: >-
-        Flavonoids are interesting, but concrete supplement recommendations remain difficult.
+        General review of flavonoids: it describes probable mechanisms and potential applications. It does not support a recommendation for rutin supplements.
+  - ref: pmid-33141449
+    finding:
+      de: >-
+        Cochrane-Review zu Venenmitteln bei chronischer Venenschwäche, 28 der 56 ausgewerteten Studien zu Rutosiden: Schwellungen gingen wahrscheinlich leicht zurück, die Lebensqualität änderte sich wahrscheinlich kaum, Nebenwirkungen waren etwas häufiger. Die Ergebnisse gelten für die Gruppe, nicht für reines Rutin.
+      en: >-
+        Cochrane review of vein medicines in chronic venous insufficiency, 28 of the 56 analysed studies on rutosides: swelling probably fell slightly, quality of life probably changed little, and side effects were slightly more frequent. The results apply to the group, not to plain rutin.
 
 locales:
   de:
@@ -88,7 +92,7 @@ locales:
 
       The human evidence base for rutin is modest and does not support strong health claims.
 
-      **Venous Insufficiency:** A handful of older, small randomized trials (mostly from the 1970s–2000s) examined rutin in chronic venous insufficiency and varicose vein symptoms. While some showed marginal improvements in leg edema or symptom scores, the methodological quality was often poor by modern standards. Sample sizes were small, blinding was sometimes unclear, and control treatments were heterogeneous. No large, well-designed modern trial has re-examined this hypothesis.
+      **Venous Insufficiency:** A 2020 Cochrane review (Martinez-Zapata et al., PMID 33141449) assessed several vein medicines together; 28 of the 56 analysed trials tested rutosides. As a group, these medicines probably reduce swelling slightly, make little or no difference to quality of life and slightly increase side effects. The results apply to the group and not to plain rutin supplements.
 
       **Capillary Fragility:** Limited data suggest rutin may reduce bleeding symptoms in certain niche conditions (e.g., hemophilic patients). These studies are small and not replicated in broader populations.
 
@@ -151,9 +155,19 @@ relations:
     target: studie-28344465
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28694736"
+    source: "pmid:28344465"
   - relation: basiert_auf_studie
     target: studie-14527825
     direction: outgoing
     confidence: 0.9
     source: "pmid:14527825"
+  - relation: basiert_auf_studie
+    target: studie-11566638
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:11566638"
+  - relation: basiert_auf_studie
+    target: studie-33141449
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:33141449"

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 400
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -29,23 +29,44 @@ key_studies:
     targets: [gelenke]
     finding:
       de: >-
-        Meta-Analyse mit Hinweisen auf symptomatische Vorteile im Gelenk-Kontext.
+        Meta-Analyse von 11 RCTs bei Gelenkverschleiß: Gegenüber Placebo besserte sich die Funktion, nicht aber der Schmerz, beides auf Basis von nur 2 Studien. Mit entzündungshemmenden Schmerzmitteln (NSAR) war SAMe vergleichbar.
       en: >-
-        Meta-analysis provides evidence for symptomatic benefits in joint-related contexts.
-  - ref: pmid-12062105
-    targets: [depression, leber, gelenke]
+        Meta-analysis of 11 RCTs in osteoarthritis: compared with placebo, function improved but pain did not, both based on only 2 studies. SAMe was comparable to anti-inflammatory painkillers (NSAIDs).
+  - ref: pmid-19821403
+    targets: [gelenke, schmerz]
     finding:
       de: >-
-        Review: klinisch interessanter Stoff mit echter Substanz, aber nicht ohne Interaktions- und Sicherheitsfragen.
+        Cochrane-Review, 4 Studien mit 656 Personen mit Knie- oder Hüftarthrose: kein signifikanter Unterschied zu Placebo bei Schmerz und Funktion. Die Studienqualität war schlecht. Die Autoren raten von einer routinemäßigen Anwendung ab.
       en: >-
-        Review: clinically interesting compound with genuine substance, but with notable considerations regarding interactions and safety.
+        Cochrane review, 4 trials with 656 people with knee or hip osteoarthritis: no significant difference from placebo in pain or function. Study quality was poor. The authors advise against routine use.
+  - ref: pmid-12420702
+    targets: [depression]
+    finding:
+      de: >-
+        Übersichtsarbeit von 2002: Kleine Studien deuteten auf Vorteile gegenüber Placebo hin. Bei Menschen mit bipolarer Störung wurden Fälle von Manie berichtet. Die Autoren sehen weiteren Forschungsbedarf.
+      en: >-
+        Review from 2002: small trials suggested benefits over placebo. Cases of mania were reported in people with bipolar disorder. The authors call for more research.
+  - ref: pmid-27727432
+    targets: [depression]
+    finding:
+      de: >-
+        Cochrane-Review, 8 Studien mit 934 Erwachsenen mit depressiven Störungen: Allein eingenommen zeigte SAMe keinen gesicherten Unterschied zu Placebo (2 Studien, sehr niedrige Qualität). Die Autoren ziehen keine festen Schlüsse.
+      en: >-
+        Cochrane review, 8 trials with 934 adults with depressive disorders: taken alone, there was no strong evidence of a difference from placebo (2 trials, very low quality). The authors draw no firm conclusions.
+  - ref: pmid-38423354
+    targets: [depression]
+    finding:
+      de: >-
+        Meta-Analyse von 23 Studien mit 2.183 Personen: SAMe allein schnitt besser ab als Placebo (11 Studien, uneinheitliche Ergebnisse). Zusätzlich zu Antidepressiva zeigte sich kein signifikanter Vorteil.
+      en: >-
+        Meta-analysis of 23 trials with 2,183 people: SAMe alone did better than placebo (11 trials, inconsistent results). Added to antidepressants, it showed no significant advantage.
 
 locales:
   de:
     summary: >-
-      SAMe ist interessant für Stimmung, Leber und Methylierung. Es hat klinische Substanz, wird aber deutlich arzneinäher eingeordnet als viele andere Supplements.
+      SAMe wird bei depressiven Störungen, Gelenkverschleiß und Lebererkrankungen untersucht. Die Ergebnisse sind uneinheitlich. Es ähnelt eher einem Arzneimittel als einem Supplement.
     evidenceSummary: >-
-      SAMe ist ein zentraler Methylgruppendonor mit brauchbarer Evidenz für bestimmte Anwendungen, vor allem im Bereich depressiver Symptome und teilweise im Gelenk-Kontext. Die Daten sind deutlich besser als bei vielen Bubble-Stoffen, aber das Profil ist eher therapeutisch als lifestyle-orientiert.
+      SAMe ist ein zentraler Methylgruppendonor. Bei depressiven Störungen sind die Ergebnisse uneinheitlich: Ein Cochrane-Review von 2016 fand keinen gesicherten Unterschied zu Placebo, eine größere Meta-Analyse von 2024 dagegen einen Vorteil. Bei Gelenkverschleiß rät ein Cochrane-Review von der routinemäßigen Anwendung ab.
     body: |
       ## Was ist SAMe?
       
@@ -53,17 +74,17 @@ locales:
       
       ## Warum ist es anders als viele andere Supplements?
       
-      Weil SAMe eher **therapeutisch** wird diskutiert als nach klassischem Wellness-Supplement.
+      SAMe wird vor allem **therapeutisch** untersucht, zum Beispiel bei depressiven Störungen und Gelenkverschleiß, und nicht als Wellness-Supplement.
       
       ## Fazit
       
-      SAMe ist **ernsthafter als viele Hype-Stoffe**, aber auch nichts, was man ganz locker und gedankenlos supplementieren sollte.
+      SAMe ist **kein Mittel zum Ausprobieren auf eigene Faust**. Bei depressiven Störungen gehört die Betreuung in ärztliche Hände. Bei bipolarer Störung kann es eine Manie auslösen. Kläre die Einnahme ärztlich.
 
   en:
     summary: >-
-      SAMe supports mood, liver function, and methylation as a central methyl donor. It has clinical evidence but is regarded as more therapeutic than typical supplements.
+      SAMe is studied in depressive disorders, osteoarthritis and liver disease, with inconsistent results. It is closer to a medicine than to a typical supplement.
     evidenceSummary: >-
-      SAMe is a central methyl donor with solid evidence for specific applications, particularly for depressive symptoms and to some extent for joint-related conditions. The research is notably stronger than many trendy supplements, but its profile is primarily therapeutic rather than lifestyle-oriented.
+      SAMe is a central methyl donor. Results in depression are inconsistent: a 2016 Cochrane review found no strong evidence of a difference from placebo, while a larger 2024 meta-analysis found an advantage. In osteoarthritis, a Cochrane review advises against routine use.
     body: |
       ## What is SAMe?
 
@@ -79,17 +100,17 @@ locales:
 
       ## Evidence for Depression
 
-      The strongest clinical evidence for SAMe comes from depression research. Multiple randomized controlled trials, predominantly from Italy and Germany, have demonstrated efficacy for depressive symptoms. A meta-analysis by Papakostas et al. (2010) in *The American Journal of Clinical Nutrition* found that SAMe outperformed placebo and performed comparably to some tricyclic antidepressants in head-to-head trials.
+      Results in depression are inconsistent. A 2002 review (Mischoulon & Fava, PMID 12420702) described benefits over placebo in small trials. A 2016 Cochrane review (Galizia et al., PMID 27727432; 8 trials, 934 adults) found no strong evidence of a difference between SAMe alone and placebo and drew no firm conclusions. A 2024 meta-analysis (Limveeraprajak et al., PMID 38423354; 23 trials) found SAMe alone better than placebo, with inconsistent results between trials.
 
-      Response rates typically ranged from 40–50% in SAMe treatment arms versus 25–30% in placebo arms—a meaningful but not dramatic advantage. Onset of action may be faster than SSRIs (some studies report improvement within 7–10 days). SAMe has been used as add-on therapy in treatment-resistant depression, with some evidence of benefit when combined with conventional antidepressants.
+      As an add-on for people who had not responded to antidepressants, a 6-week RCT with 73 people (Papakostas et al. 2010, PMID 20595412) found response in 36.1% with SAMe and 17.6% with placebo. In the 2024 meta-analysis, adding SAMe to antidepressants showed no significant advantage overall.
 
       The mechanism likely involves both methylation-dependent neurotransmitter synthesis and potential direct effects on monoamine systems. However, SAMe carries a notable risk: it can trigger or worsen manic symptoms in people with bipolar disorder, making it contraindicated in bipolar depression unless supervised by a psychiatrist.
 
       ## Evidence for Joints and Osteoarthritis
 
-      A systematic review by Soeken et al. (2002) examined SAMe for osteoarthritis and found modest symptomatic benefit comparable to NSAIDs in several trials. Improvement in pain and function was observed, particularly in hand and knee osteoarthritis. However, the number of high-quality trials is limited, and effect sizes are modest—typically a 10–30% reduction in pain scores.
+      A meta-analysis by Soeken et al. (2002, PMID 12019049; 11 RCTs) found better function than with placebo, but no significant difference in pain; both results rest on only 2 studies. SAMe was comparable to NSAIDs. A 2009 Cochrane review (Rutjes et al., PMID 19821403; 4 trials, 656 people) found no significant difference from placebo in pain or function, rated the study quality as poor and advised against routine use.
 
-      Proposed mechanisms include anti-inflammatory effects, stimulation of cartilage matrix synthesis, and reduction of cartilage degradation through matrix metalloproteinase inhibition. However, direct evidence for cartilage regeneration in humans is lacking. SAMe for joint health remains in the "possibly effective" category with reasonable mechanistic plausibility but modest clinical proof.
+      Proposed mechanisms include anti-inflammatory effects, stimulation of cartilage matrix synthesis, and reduction of cartilage degradation through matrix metalloproteinase inhibition. However, direct evidence for cartilage regeneration in humans is lacking. A benefit for joints is not established.
 
       ## Evidence for Liver Function
 
@@ -113,9 +134,9 @@ locales:
 
       ## Bottom Line
 
-      SAMe is a legitimate therapeutic option for depression, supported by reasonable clinical evidence and a long history of use in European medicine. It is not a casual wellness supplement; it has drug-like properties, respectable efficacy for mood, and real safety considerations. Evidence for joints is modest, and evidence for liver is mechanistically plausible but clinically underdeveloped.
+      SAMe is studied for depressive disorders, but the reviews disagree. It is not a casual wellness supplement: it has drug-like properties and real safety considerations. A benefit for joints is not established, and evidence for the liver is limited. It does not replace treatment for depression.
 
-      If you are considering SAMe for depression, consult a psychiatrist or physician. It is not appropriate for bipolar disorder. For other indications, the risk-benefit calculation is less clear and depends on individual circumstances. SAMe represents a middle ground between supplements and pharmaceuticals—more evidence than most, but fewer guarantees than prescription drugs.
+      If you are considering SAMe for depression, consult a psychiatrist or physician. It is not appropriate for bipolar disorder. For other indications, the risk-benefit calculation is less clear and depends on individual circumstances.
 
 relations:
   - relation: hat_interaktion_mit
@@ -142,4 +163,24 @@ relations:
     target: studie-12019049
     direction: outgoing
     confidence: 0.9
-    source: "pmid:12472441"
+    source: "pmid:12019049"
+  - relation: basiert_auf_studie
+    target: studie-19821403
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:19821403"
+  - relation: basiert_auf_studie
+    target: studie-12420702
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:12420702"
+  - relation: basiert_auf_studie
+    target: studie-27727432
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27727432"
+  - relation: basiert_auf_studie
+    target: studie-38423354
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38423354"

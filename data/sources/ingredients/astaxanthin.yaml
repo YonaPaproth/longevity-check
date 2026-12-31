@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 8
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,33 +26,40 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-40359479
-    targets: [kognition, oxidativer-stress, stress]
+    targets: [kognition, oxidativer-stress]
     finding:
       de: >-
-        Review: Astaxanthin überquert die Blut-Hirn-Schranke und schützt Neuronen vor oxidativem Stress. Antioxidative Kapazität 6.000× höher als Vitamin C in vitro.
+        Review zu Aufnahme im Körper und möglichen Schutzeffekten für Nervenzellen. Neue Darreichungsformen sollen den Übertritt durch die Blut-Hirn-Schranke verbessern. Ein klinischer Nutzen für das Gehirn ist damit nicht belegt.
       en: >-
-        Review: Astaxanthin crosses the blood-brain barrier and protects neurons from oxidative stress. In vitro antioxidant capacity is 6,000× higher than vitamin C (ORAC assay).
+        Review of pharmacokinetics and possible neuroprotective effects. New formulations are meant to improve passage through the blood-brain barrier. This does not establish a clinical benefit for the brain.
   - ref: pmid-22349894
     targets: [blutdruck, entzuendung, herz-kreislauf]
     finding:
       de: >-
-        Review: Astaxanthin hemmt LDL-Oxidation, reduziert Entzündungsmarker. Kleine RCTs zeigen Verbesserung des Lipidprofils und Blutdrucks.
+        Review: In kleinen Humanstudien verringerte Astaxanthin die LDL-Oxidation und einzelne Entzündungsmarker. Ein RCT mit 61 Personen mit erhöhten Triglyzeriden zeigte niedrigere Triglyzeride und höheres HDL-Cholesterin. Ein niedrigerer Blutdruck zeigte sich nur bei Ratten. In einem RCT mit 35 gesunden Erwachsenen änderte sich der Blutdruck nicht signifikant.
       en: >-
-        Review: Astaxanthin inhibits LDL oxidation and reduces inflammatory markers. Small RCTs show improvements in lipid profile and blood pressure.
-  - ref: pmid-42467594
-    targets: [oxidativer-stress, verdauung]
+        Review: In small human studies, astaxanthin reduced LDL oxidation and individual inflammatory markers. One RCT in 61 people with raised triglycerides showed lower triglycerides and higher HDL cholesterol. Lower blood pressure was seen only in rats. In an RCT with 35 healthy adults, blood pressure did not change significantly.
+  - ref: pmid-32755613
+    targets: [blutdruck, entzuendung, herz-kreislauf]
     finding:
       de: >-
-        Doppelblinder Crossover-RCT bei Frauen: Astaxanthin-Supplementierung senkte den respiratorischen Austauschquotienten (RER) signifikant beim submaximalen Radfahren — Hinweis auf stärkere Fettoxidation. Frauenspezifisches Design in einem oft männlich-dominierten Forschungsbereich.
+        Meta-Analyse von 14 Arbeiten: Kein signifikanter Zusammenhang mit Blutdruck, Triglyzeriden, LDL-Cholesterin, Blutzucker oder Gewicht. HDL-Cholesterin stieg leicht (+1,5 mg/dl). CRP sank nur bei mindestens 12 Wochen Einnahme oder bei mehr als 12 mg pro Tag.
       en: >-
-        Double-blind crossover RCT in females: Astaxanthin supplementation significantly lowered the respiratory exchange ratio (RER) during submaximal cycling — indicating greater fat oxidation. Female-specific design in a male-dominated research area. Methodologically clean but limited to a surrogate endpoint.
+        Meta-analysis of 14 articles: no significant association with blood pressure, triglycerides, LDL cholesterol, blood sugar or weight. HDL cholesterol rose slightly (+1.5 mg/dl). CRP fell only with at least 12 weeks of use or with more than 12 mg a day.
+  - ref: pmid-42467594
+    targets: [energie]
+    finding:
+      de: >-
+        Doppelblinder Crossover-RCT mit 20 aktiven Frauen: Nach 2 Wochen mit 12 mg pro Tag war der respiratorische Quotient (RER) beim Radfahren insgesamt niedriger als mit Placebo. Das deutet auf mehr Fettverbrennung hin. Herzfrequenz, Laktat und empfundene Anstrengung unterschieden sich nicht.
+      en: >-
+        Double-blind crossover RCT in 20 active women: after 2 weeks at 12 mg a day, the respiratory exchange ratio (RER) during cycling was lower overall than with placebo. This suggests more fat burning. Heart rate, lactate and perceived exertion did not differ.
 
 locales:
   de:
     summary: >-
       Astaxanthin ist ein Carotinoid mit antioxidativen Eigenschaften, das oft im Zusammenhang mit Mitochondrien diskutiert wird. Kleine RCTs untersuchen Effekte bei Haut, Augen und Belastung.
     evidenceSummary: >-
-      Kleine RCTs zeigen antioxidative und entzündungshemmende Effekte. Belege für Hautschutz (UV-Schäden), Augengesundheit (Sehermüdung) und sportliche Erholung vorhanden. gesundes Altern-Endpunkte beim Menschen nicht untersucht.
+      Kleine RCTs untersuchen vor allem Haut, Augen und Marker für oxidativen Stress. Bei Hautfeuchtigkeit und Elastizität zeigen sie Vorteile, bei Blutdruck und LDL-Cholesterin nicht. Lebensdauer und Alterserkrankungen wurden beim Menschen nicht untersucht.
     body: |
       ## Was ist Astaxanthin?
       
@@ -66,14 +73,14 @@ locales:
       
       ## Was sagen die Studien wirklich?
       
-      ### Mit solider Evidenz
-      - **Haut**: Mehrere kleine RCTs zeigen Reduktion von UV-Schäden, verbesserte Elastizität und Feuchtigkeit (3–6 mg/Tag)
+      ### Mit Hinweisen aus kleinen Humanstudien
+      - **Haut**: Eine Meta-Analyse kleiner RCTs zeigt mehr Feuchtigkeit und Elastizität. Die Faltentiefe änderte sich nicht signifikant
       - **Augen**: Verbesserung der Sehermüdung und Akkommodation in japanischen RCTs
-      - **Entzündungsmarker**: CRP und IL-6 sinken in einigen RCTs
+      - **Entzündungsmarker**: Eine Meta-Analyse fand niedrigere CRP-Werte nur bei mindestens 12 Wochen Einnahme oder mehr als 12 mg pro Tag. In einem RCT stieg IL-6 bei 8 mg pro Tag sogar an
       
       ### Vielversprechend aber begrenzt
       - Sportliche Ausdauer und Erholungszeit (Ergebnisse gemischt)
-      - Herzgesundheit: Lipidprofil-Verbesserungen in kleinen Studien
+      - Blutfette und Blutdruck: HDL-Cholesterin stieg in einer Meta-Analyse leicht, LDL-Cholesterin, Triglyzeride und Blutdruck änderten sich nicht signifikant
       - Neuroprotektive Effekte: Vorwiegend präklinisch
       
       ### Nicht belegt
@@ -81,7 +88,7 @@ locales:
       - Superiorer Schutz vor Krebs oder Herzerkrankungen im Vergleich zu Diät
       - Effekte ohne begleitende Fett-Einnahme (Carotinoid, fettlöslich)
       
-      > **Fazit:** Astaxanthin ist ein interessantes Antioxidans mit plausiblem Mechanismus und soliden Effekten bei Haut und Augen. Als gesundes-Alten-Kernsubstanz ist die Evidenz noch zu dünn.
+      > **Fazit:** Astaxanthin ist ein interessantes Antioxidans mit plausiblem Mechanismus und ersten Hinweisen bei Haut und Augen. Als gesundes-Alten-Kernsubstanz ist die Evidenz noch zu dünn.
       
       ## Ist Astaxanthin sicher?
       
@@ -93,9 +100,9 @@ locales:
 
   en:
     summary: >-
-      Astaxanthin is a membrane-spanning carotenoid antioxidant. Small RCTs show consistent benefits for skin protection and visual fatigue; cardiovascular and longevity data remain limited.
+      Astaxanthin is a membrane-spanning carotenoid antioxidant. Small RCTs suggest benefits for skin moisture and elasticity and for visual fatigue; a cardiovascular benefit is not established.
     evidenceSummary: >-
-      Small RCTs demonstrate antioxidant and anti-inflammatory effects. Evidence is strongest for skin protection (UV damage, elasticity, moisture) and visual fatigue reduction. Athletic recovery data are mixed. Hard aging endpoints in humans have not been studied.
+      Small RCTs mainly study skin, eyes and markers of oxidative stress. They show benefits for skin moisture and elasticity, but not for blood pressure or LDL cholesterol. Athletic recovery data are mixed. Hard aging endpoints in humans have not been studied.
     body: |
       ## What is Astaxanthin?
 
@@ -109,13 +116,13 @@ locales:
 
       That said, astaxanthin's **mitochondria-targeted** antioxidant activity is biochemically distinctive. It localizes in mitochondrial membranes where oxidative stress is generated, which gives it a mechanistic rationale for cytoprotection that is more plausible than most generic antioxidants. This is why it remains of scientific interest despite the surrounding marketing noise.
 
-      A 2014 review (Ambati et al., PMID 40359479) confirmed blood-brain barrier penetration and neuroprotective activity in preclinical models, though human trials in neurological conditions remain sparse.
+      A 2025 review (Mohd Shafie et al., PMID 40359479) describes possible neuroprotective effects and new formulations that are meant to improve passage through the blood-brain barrier. It does not establish a clinical benefit in neurological conditions.
 
       ## What the Research Actually Shows
 
       ### Skin Health (Strongest Human Evidence)
 
-      This is where the human trial data are most consistent. A 2012 RCT by Tominaga et al. (PMID 22428137) randomized 49 women to 6 mg astaxanthin daily for 6 weeks. Compared to placebo, the astaxanthin group showed statistically significant improvements in skin moisture, elasticity, and roughness. UV-induced skin damage — both oxidative damage and the subsequent inflammatory response — is the most consistently targeted outcome in astaxanthin skin research. Doses of 3–6 mg/day appear effective across multiple small trials from independent research groups.
+      Tominaga et al. (2012, PMID 22428137) reported two studies: an open-label study in 30 women who took 6 mg a day and also applied astaxanthin to the skin, and a 6-week double-blind RCT in 36 men taking 6 mg a day. In the RCT, crow's feet wrinkles, elasticity and water loss through the skin improved; moisture showed only a tendency. A 2021 meta-analysis (Zhou et al., PMID 34578794) found improved moisture and elasticity with oral astaxanthin, but no significant change in wrinkle depth. The trials were small.
 
       ### Eye Health
 
@@ -123,19 +130,19 @@ locales:
 
       ### Inflammatory Markers
 
-      Several controlled trials have reported significant reductions in CRP and IL-6 with astaxanthin supplementation, typically at 8–12 mg/day. These changes are mechanistically coherent given the membrane-anchored antioxidant mechanism and have been replicated across different study populations and designs.
+      The results are mixed. In a 2020 meta-analysis (Xia et al., PMID 32755613), CRP fell only with at least 12 weeks of use or with more than 12 mg a day. In an 8-week RCT in young women (Park et al. 2010, PMID 20205737), CRP was lower with 2 mg a day, while IL-6 rose with 8 mg a day.
 
-      ### Cardiovascular Effects (Promising, Insufficient)
+      ### Cardiovascular Effects (Not Established)
 
-      A 2011 review by Fassett & Coombes (PMID 21207795) summarized the cardiovascular evidence: astaxanthin inhibits LDL oxidation, and small RCTs show reductions in triglycerides and modest improvements in HDL cholesterol and blood pressure. However, the trials are small (typically n&lt;100), short-term, and often industry-sponsored. No large independent RCT has been conducted. The signal is biologically plausible but clinically unconfirmed.
+      A 2012 review by Fassett & Coombes (PMID 22349894) describes lower LDL oxidation in a small open-label study, and lower triglycerides and higher HDL cholesterol in one RCT in people with raised triglycerides. Lower blood pressure was seen only in rats; an RCT in healthy adults found no significant change. The 2020 meta-analysis (PMID 32755613) found a small rise in HDL cholesterol, but no significant change in triglycerides, LDL cholesterol or blood pressure.
 
       ### Athletic Recovery (Mixed Results)
 
-      A 2010 RCT by Park et al. (PMID 20637008) showed that astaxanthin attenuated exercise-induced immunosuppression and reduced oxidative stress biomarkers in sedentary men undergoing intensive training. Other trials examining endurance performance, muscle damage markers, or VO₂ max have returned mixed results — some positive, others null. The overall picture for athletic use is inconclusive.
+      Trials of endurance performance, muscle damage markers or VO₂ max have returned mixed results. In a crossover RCT in 20 active women (Barker et al. 2026, PMID 42467594), the respiratory exchange ratio fell, but heart rate, lactate and perceived exertion did not differ. The overall picture for athletic use is inconclusive.
 
       ### Neuroprotection (Preclinical Only)
 
-      Preclinical data are intriguing: astaxanthin has shown protective effects in animal models of Alzheimer's disease, Parkinson's disease, and cerebral ischemia. Blood-brain barrier penetration is confirmed. However, human clinical trials in neurodegenerative conditions are essentially absent. Mechanistic rationale exists; human evidence does not.
+      Preclinical data are intriguing: astaxanthin has shown protective effects in animal models of Alzheimer's disease, Parkinson's disease, and cerebral ischemia. However, human clinical trials in neurodegenerative conditions are essentially absent. Mechanistic rationale exists; human evidence does not.
 
       ## What Astaxanthin Does NOT Do
 
@@ -161,7 +168,7 @@ locales:
 
       ## Bottom Line
 
-      Astaxanthin is a biologically credible antioxidant with a mechanistically distinctive membrane-spanning mode of action. Its strongest human evidence is in **skin protection** (UV damage, elasticity, moisture) and **visual fatigue reduction**. Cardiovascular and athletic recovery data are encouraging but inconsistent. As a longevity-core supplement affecting hard aging endpoints, the evidence base remains too thin for a central role in a supplement stack. It is best positioned for those with specific goals around skin health, eye strain, or post-exercise recovery — provided it is consistently taken with dietary fat.
+      Astaxanthin is a biologically credible antioxidant with a mechanistically distinctive membrane-spanning mode of action. The human evidence points mainly to **skin moisture and elasticity** and **visual fatigue**, from small trials. A cardiovascular benefit is not established, and results for exercise are inconsistent. As a longevity-core supplement affecting hard aging endpoints, the evidence base remains too thin for a central role in a supplement stack. It is best positioned for those with specific goals around skin or eye strain — provided it is consistently taken with dietary fat.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -229,7 +236,12 @@ relations:
     target: studie-22349894
     direction: outgoing
     confidence: 0.9
-    source: "pmid:21207795"
+    source: "pmid:22349894"
+  - relation: basiert_auf_studie
+    target: studie-32755613
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:32755613"
   - relation: basiert_auf_studie
     target: studie-42467594
     direction: outgoing

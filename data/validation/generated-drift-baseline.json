@@ -3,21 +3,15 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 85,
-    "new": 73
+    "modified": 59,
+    "new": 63
   },
   "entries": [
     {
-      "fingerprint": "modified|data/index.json|281086afba78373c",
+      "fingerprint": "modified|data/index.json|0e2354ce6292dbdb",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 61
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/baicalin.json|61c8e0a2aac8fb1f",
-      "kind": "modified",
-      "file": "data/relations/by-entity/baicalin.json",
-      "changedLines": 21
+      "changedLines": 55
     },
     {
       "fingerprint": "modified|data/relations/by-entity/egcg.json|f961c69f77ca9507",
@@ -38,12 +32,6 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/hesperidin.json|540d2ec6869c016b",
-      "kind": "modified",
-      "file": "data/relations/by-entity/hesperidin.json",
-      "changedLines": 14
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/hydroxytyrosol.json|85aa0cf551fbb939",
       "kind": "modified",
       "file": "data/relations/by-entity/hydroxytyrosol.json",
@@ -62,51 +50,15 @@
       "changedLines": 14
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/rutin.json|df1ce97a05ca7dbe",
-      "kind": "modified",
-      "file": "data/relations/by-entity/rutin.json",
-      "changedLines": 8
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/safran.json|c2a54e9d4f7941a6",
       "kind": "modified",
       "file": "data/relations/by-entity/safran.json",
       "changedLines": 8
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/same.json|4463bf24b0082d1a",
-      "kind": "modified",
-      "file": "data/relations/by-entity/same.json",
-      "changedLines": 14
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/shilajit.json|cd527a466317986f",
-      "kind": "modified",
-      "file": "data/relations/by-entity/shilajit.json",
-      "changedLines": 14
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-11285671.json|243a2558ef9df513",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-11285671.json",
-      "changedLines": 8
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-11953940.json|e6ac2fb55d07f973",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-11953940.json",
-      "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-12062105.json|c90adf95593fa28f",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-12062105.json",
-      "changedLines": 24
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-12204876.json|032cf87d7738981d",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-12204876.json",
       "changedLines": 8
     },
     {
@@ -120,12 +72,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/studie-19321502.json",
       "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-20236064.json|3d86461787fbc433",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-20236064.json",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-20435159.json|eb61c9a4717815bf",
@@ -150,12 +96,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/studie-21715508.json",
       "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-22516723.json|94c894403cc328e5",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-22516723.json",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-22552758.json|e418103f7d3b7bd7",
@@ -188,22 +128,10 @@
       "changedLines": 8
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-26395129.json|5536e57361f94d82",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-26395129.json",
-      "changedLines": 16
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-26781281.json|5b667431393df074",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-26781281.json",
       "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-27094574.json|71d483bbe548923e",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-27094574.json",
-      "changedLines": 8
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-27144639.json|ed661dff94e84db3",
@@ -228,12 +156,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/studie-32221179.json",
       "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-32245095.json|7492952d208e9cd0",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-32245095.json",
-      "changedLines": 8
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-34419735.json|d86bf4aa2951748f",
@@ -278,46 +200,34 @@
       "changedLines": 15
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/vitamin-k1.json|b201a8e5037ab2b1",
-      "kind": "modified",
-      "file": "data/relations/by-entity/vitamin-k1.json",
-      "changedLines": 15
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/vitamin-k2.json|05fc0f73dc057e00",
       "kind": "modified",
       "file": "data/relations/by-entity/vitamin-k2.json",
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|fa9a05022e8c6934",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|572a8a1a065e7457",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 164
+      "changedLines": 92
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|1444c26f8644a62c",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|0567d61273c4861b",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 440
+      "changedLines": 332
     },
     {
-      "fingerprint": "modified|data/study-index.csv|767ce7c0af8b1768",
+      "fingerprint": "modified|data/study-index.csv|edfe406aa6082624",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 34
+      "changedLines": 22
     },
     {
-      "fingerprint": "modified|data/study-index.json|c38d2f169ba940df",
+      "fingerprint": "modified|data/study-index.json|1463cbd1afe316ab",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 70
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/baicalin.mdx",
-      "changedLines": 16
+      "changedLines": 46
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/egcg.mdx|809ccb306c479009",
@@ -338,12 +248,6 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/hesperidin.mdx|292d636855241750",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/hesperidin.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/hydroxytyrosol.mdx|d83854e3fd8ef749",
       "kind": "modified",
       "file": "src/content/en/ingredients/hydroxytyrosol.mdx",
@@ -362,28 +266,10 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/rutin.mdx|a0e526c71469ab93",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/rutin.mdx",
-      "changedLines": 4
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/safran.mdx|4625ae7307db6bd6",
       "kind": "modified",
       "file": "src/content/en/ingredients/safran.mdx",
       "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/same.mdx|f9109efd4062fb0b",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/same.mdx",
-      "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/shilajit.mdx|43e515324cf98cf6",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/shilajit.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/taurin.mdx|23b378f82dc174ae",
@@ -404,22 +290,10 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/vitamin-k1.mdx|0245e0aca7e1a01c",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/vitamin-k1.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/vitamin-k2.mdx|da9c0f9b38d249c8",
       "kind": "modified",
       "file": "src/content/en/ingredients/vitamin-k2.mdx",
       "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/baicalin.mdx|91c8dbd5837a0c73",
-      "kind": "modified",
-      "file": "src/content/ingredients/baicalin.mdx",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|src/content/ingredients/egcg.mdx|0a4bf495acc4864e",
@@ -440,12 +314,6 @@
       "changedLines": 4
     },
     {
-      "fingerprint": "modified|src/content/ingredients/hesperidin.mdx|385cd9cb18fe5443",
-      "kind": "modified",
-      "file": "src/content/ingredients/hesperidin.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/ingredients/hydroxytyrosol.mdx|d83854e3fd8ef749",
       "kind": "modified",
       "file": "src/content/ingredients/hydroxytyrosol.mdx",
@@ -464,28 +332,10 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|src/content/ingredients/rutin.mdx|a0e526c71469ab93",
-      "kind": "modified",
-      "file": "src/content/ingredients/rutin.mdx",
-      "changedLines": 4
-    },
-    {
       "fingerprint": "modified|src/content/ingredients/safran.mdx|4625ae7307db6bd6",
       "kind": "modified",
       "file": "src/content/ingredients/safran.mdx",
       "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/same.mdx|21c34a7c46cdc164",
-      "kind": "modified",
-      "file": "src/content/ingredients/same.mdx",
-      "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/shilajit.mdx|830bb51bd6fb68f9",
-      "kind": "modified",
-      "file": "src/content/ingredients/shilajit.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/ingredients/taurin.mdx|23b378f82dc174ae",
@@ -506,39 +356,15 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|src/content/ingredients/vitamin-k1.mdx|792a089f1be9fcdd",
-      "kind": "modified",
-      "file": "src/content/ingredients/vitamin-k1.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/ingredients/vitamin-k2.mdx|da9c0f9b38d249c8",
       "kind": "modified",
       "file": "src/content/ingredients/vitamin-k2.mdx",
       "changedLines": 2
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-11285671.json|3116e179b3ca18cc",
-      "kind": "new",
-      "file": "data/entities/studies/studie-11285671.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-11953940.json|af54ef4e27f0571f",
       "kind": "new",
       "file": "data/entities/studies/studie-11953940.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-12062105.json|e3294cd4ae9ebf9e",
-      "kind": "new",
-      "file": "data/entities/studies/studie-12062105.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-12204876.json|86f92f1b4dae8854",
-      "kind": "new",
-      "file": "data/entities/studies/studie-12204876.json",
       "changedLines": 0
     },
     {
@@ -551,12 +377,6 @@
       "fingerprint": "new|data/entities/studies/studie-19321502.json|377d0b20b1ac3c8e",
       "kind": "new",
       "file": "data/entities/studies/studie-19321502.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-20236064.json|62e86282dcc69f52",
-      "kind": "new",
-      "file": "data/entities/studies/studie-20236064.json",
       "changedLines": 0
     },
     {
@@ -590,12 +410,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-27094574.json|2edcac7510527458",
-      "kind": "new",
-      "file": "data/entities/studies/studie-27094574.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-27144639.json|a3846125d35dd80d",
       "kind": "new",
       "file": "data/entities/studies/studie-27144639.json",
@@ -605,12 +419,6 @@
       "fingerprint": "new|data/entities/studies/studie-29684494.json|165f72ef9ee56452",
       "kind": "new",
       "file": "data/entities/studies/studie-29684494.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-32245095.json|278b7eb04d9ebfca",
-      "kind": "new",
-      "file": "data/entities/studies/studie-32245095.json",
       "changedLines": 0
     },
     {
@@ -860,21 +668,9 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-12019049.json|2f6f4940eaf26b37",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-12019049.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-12020172.json|e65dc9c3cbf78c93",
       "kind": "new",
       "file": "data/relations/by-entity/studie-12020172.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-14527825.json|73b7220a7339835f",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-14527825.json",
       "changedLines": 0
     },
     {
@@ -932,12 +728,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-28344465.json|bf1d5338f219a45e",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-28344465.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-28756183.json|02366c9706c10a7d",
       "kind": "new",
       "file": "data/relations/by-entity/studie-28756183.json",
@@ -947,12 +737,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-32635492.json|f1d5862512988a0f",
       "kind": "new",
       "file": "data/relations/by-entity/studie-32635492.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-34848522.json|b943de1493ecf8c8",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-34848522.json",
       "changedLines": 0
     }
   ]

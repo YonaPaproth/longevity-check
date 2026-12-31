@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0.1
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,19 +26,24 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-22516723
-    targets: [knochen, verdauung]
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Review zu Funktionen von Vitamin K in Blutgerinnung und Knochenstoffwechsel. Die essenzielle Rolle ist vergleichsweise gut untersucht.
+        Review zu Vitamin K und Gefäßverkalkung: Die Humandaten sind uneinheitlich. In Beobachtungsstudien hing die Zufuhr von Vitamin K2, nicht aber von K1, mit weniger Verkalkung zusammen.
       en: >-
-        Review of vitamin K functions in blood clotting and bone metabolism. Its essential role is comparatively well-studied.
-  - ref: pmid-20236064
-    targets: [herz-kreislauf, knochen]
+        Review of vitamin K and vascular calcification: human data are inconsistent. In observational studies, intake of vitamin K2, but not of K1, was associated with less calcification.
+  - ref: pmid-22489217
     finding:
       de: >-
-        Schwankende Vitamin-K-Zufuhr kann die Steuerung von Vitamin-K-Antagonisten erschweren. Relevanz vor allem für Warfarin/Phenprocoumon-Nutzer.
+        Übersicht zu Gehalten in Lebensmitteln und zur Zufuhr: Grünes Blattgemüse liefert rund 60 % des Vitamin K1. Die Zufuhr schwankt stark. Für eine genaue Bedarfsempfehlung fehlten die Daten, deshalb gibt es in den USA nur Schätzwerte (90 µg für Frauen, 120 µg für Männer).
       en: >-
-        Fluctuating vitamin K intake can complicate the management of vitamin K antagonists. Relevant especially for warfarin and phenprocoumon users.
+        Overview of food content and intakes: leafy green vegetables provide about 60% of vitamin K1. Intakes vary widely. Data for a precise requirement were lacking, so the US values are estimates only (90 µg for women, 120 µg for men).
+  - ref: pmid-26962786
+    finding:
+      de: >-
+        Systematischer Review, 11 Studien mit Menschen, die Vitamin-K-Antagonisten nehmen: Die Ergebnisse zum Einfluss der Ernährung sind widersprüchlich. Auf Vitamin K zu verzichten, ist nach Ansicht der Autoren nicht sinnvoll. Wichtiger sei, die Zufuhr gleichmäßig zu halten.
+      en: >-
+        Systematic review, 11 studies in people taking vitamin K antagonists: results on the influence of diet are conflicting. In the authors’ view, restricting vitamin K is not useful. Keeping the intake steady matters more.
 
 locales:
   de:
@@ -70,7 +75,7 @@ locales:
       
       Wichtig ist aber:
       - Bei **Vitamin-K-Antagonisten** (z. B. Marcumar/Warfarin) ist die Zufuhr relevant
-      - Problematisch ist oft nicht eine moderate Zufuhr, sondern stark schwankende Zufuhr
+      - Die Studien zum Einfluss der Ernährung sind widersprüchlich. Halte die Zufuhr möglichst gleichmäßig und nimm Vitamin K nur nach ärztlicher Rücksprache ein
       
       ## Fazit
       
@@ -112,7 +117,7 @@ locales:
 
       **Vitamin K antagonists interaction**: If you take anticoagulants like warfarin (Coumadin), phenprocoumon (Marcumar), or acenocoumarol, vitamin K status is clinically significant. These drugs work by inhibiting vitamin K-dependent carboxylation, thereby reducing clotting factor production. High vitamin K intake interferes with anticoagulation; conversely, too little vitamin K can increase bleeding risk.
 
-      **The fluctuation problem**: Research shows that *inconsistent* vitamin K intake is particularly problematic for anticoagulated patients. Stable, moderate intake—whether high or low—is much easier to manage than erratic intake that swings between very low and very high. If you're on a vitamin K antagonist, consistency matters more than absolute amount.
+      **Keep intake steady**: A 2016 systematic review (Violi et al., PMID 26962786) found conflicting results on how much dietary vitamin K affects anticoagulation. The authors do not support restricting vitamin K in the diet and suggest keeping the intake steady. The review did not cover supplements taken on their own. If you take a vitamin K antagonist, do not start or stop a vitamin K supplement without asking your doctor.
 
       **Other medications**: Some antibiotics may reduce intestinal K2 production, and certain anticonvulsants can impair vitamin K metabolism. If you take medications affecting intestinal health or liver function, discuss vitamin K status with your healthcare provider.
 
@@ -162,3 +167,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:22516723"
+  - relation: basiert_auf_studie
+    target: studie-22489217
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22489217"
+  - relation: basiert_auf_studie
+    target: studie-26962786
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:26962786"
