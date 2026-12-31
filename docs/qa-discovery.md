@@ -76,6 +76,13 @@ minutes, unresolved items. An unknown value is `null`, never zero.
 - A stored answer is found by what the model received. The same text is never requested again, on any day or in any batch.
 - A run stops if the paid balance falls, after three errors in a row, or if the pinned model changed.
 
+## PubMed numbers in running text
+
+`node scripts/qa/discover/text-links.mjs` reads every page and compares each PubMed number in the text with the PubMed record.
+Other checks only read the study lists. It marks a number that has no article record in PubMed (unknown, or a book chapter), a paper that never names the ingredient,
+and a cited author who is not an author of the paper. A mark is a lead, and **no mark is not a pass**: the subject is compared
+on ingredient pages only, and a fitting paper can still fail to support the sentence. The list stays below `reports/`.
+
 ## The used sample
 
 `--regression` accepts only a sample with the freeze status `used`. It shows whether a new question finds what an old one

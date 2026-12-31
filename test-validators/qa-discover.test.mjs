@@ -11,6 +11,7 @@ import { resolveModels } from '../scripts/qa/benchmark/providers.mjs';
 import { check, messages, shownUnit } from '../scripts/qa/discover/answer.mjs';
 import { priority } from '../scripts/qa/discover/backlog.mjs';
 import { discover, FINDERS, limitsFor, packets, regressionUnits, requestKey } from '../scripts/qa/discover/cli.mjs';
+import { inlineLinks, linkMarks, textLinks } from '../scripts/qa/discover/text-links.mjs';
 import { blocks, buildUnits, chunk, claim, LIMITS, topicOf } from '../scripts/qa/discover/units.mjs';
 
 const refused = (code) => (error) => { assert.ok(error instanceof Refused, error.stack); assert.equal(error.code, code, error.message); return true; };
@@ -187,4 +188,17 @@ test('a sample that is not used up cannot be opened', (t) => {
 test('priorities put safety, references and doses first, and money limits stay as they were', () => {
   assert.equal(priority('critical', 'product'), 'P1'); assert.equal(priority('major', 'safety'), 'P1'); assert.equal(priority('major', 'efficacy'), 'P2'); assert.equal(priority('minor', 'safety'), 'P3');
   const l = limitsFor(config.limits); for (const k of ['per_request', 'per_model', 'total']) assert.equal(l[k].usd, config.limits[k].usd);
+});
+
+test('numbers in running text are found, and a wrong paper is marked', async (t) => {
+  assert.deepEqual(inlineLinks('A (PMID: 1234567, 2345678) and [b](https://pubmed.ncbi.nlm.nih.gov/3456789/).').map((l) => l.pmid), ['1234567', '2345678', '3456789']);
+  const paper = { title: 'Demo substance for sleep', passages: PAPER }, terms = ['Demo substance'];
+  assert.deepEqual(linkMarks({ before: 'Meyer et al. (', terms }, paper), []);
+  assert.deepEqual(linkMarks({ before: 'Schmidt & Weber 2020 (', terms }, paper), ['author-missing']);
+  assert.deepEqual(linkMarks({ before: 'Schmidt et al. (PMID 7654321) and a second trial (', terms }, paper), [], 'a name belongs to its own number');
+  assert.deepEqual(linkMarks({ before: '', terms: ['Other substance'] }, paper), ['subject-missing']);
+  assert.deepEqual(linkMarks({ before: '', terms }, null), ['not-found']);
+  const root = tmp(t); write(path.join(root, 'src/content/en/ingredients/other.mdx'), '---\ntitle: Other\n---\nIt works (PMID 1234567).\n');
+  const [row] = await textLinks({ root, document: async () => paper });
+  assert.equal(row.page, 'en/ingredients/other.mdx'); assert.deepEqual(row.marks, ['subject-missing']);
 });
