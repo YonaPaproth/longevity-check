@@ -18,6 +18,7 @@ import { requestId, run } from '../benchmark/run.mjs';
 import { auditSignals, keyOf, prepare, shownStatement } from '../claims.mjs';
 import { agreement, compare, findingKey, metrics, reasons } from './compare.mjs';
 import { MAX_ITERATIONS, task } from './correction.mjs';
+import { likelyOther, STUDY_CHECK, studySignals } from './study.mjs';
 import { buildPackets, checkReview, checkVerification, openAnswers, packetFile, PROMPTS, SCHEMAS, shown } from './frontier.mjs';
 
 /** Candidate configuration of the owner's decision of 2026-12-30. Not qualified: every statement goes to a frontier review. */
@@ -42,7 +43,7 @@ export const claimHash = (statement, pmid) => sha256(JSON.stringify([statement.d
 const hashOf = (s) => claimHash(shownStatement(s), s.study.pmid), pmidOf = (item) => /^pmid:(\d+)$/.exec(item.sources[0].id)?.[1] ?? null;
 export const evidenceHash = (item) => sha256(JSON.stringify(item.sources));
 /** Changes with every prompt, schema, model pin, limit and acceptance threshold. This is what has to be frozen before a held-out run. */
-export const workflowHash = (config) => sha256(JSON.stringify([config.sha256, CANDIDATES, PROMPTS.review.sha256, PROMPTS.verify.sha256, ...Object.values(SCHEMAS).map((s) => z.toJSONSchema(s))]));
+export const workflowHash = (config) => sha256(JSON.stringify([config.sha256, CANDIDATES, STUDY_CHECK, PROMPTS.review.sha256, PROMPTS.verify.sha256, ...Object.values(SCHEMAS).map((s) => z.toJSONSchema(s))]));
 
 /** Publications of sealed samples. Code compares them; nothing about them is printed except how many were left out. */
 function sealedPublications(root, store, at) {
@@ -88,7 +89,8 @@ async function start({ root, dir, name, store, config, scope, document, at, audi
   }).sort((a, b) => (a.id < b.id ? -1 : 1));
   const findings = scope.audit ? json(scope.audit).findings : commit === head ? audit() : null;
   const signals = findings && Object.fromEntries(auditSignals({ findings }, statements.map((s) => ({ id: s.id, study: published.get(s.id).study }))));
-  save(path.join(temp, 'round.json'), { version: 1, name, commit, created_at: now().toISOString(), workflow_sha256: workflowHash(config), config_sha256: config.sha256, prompts: { 'low-cost': config.prompt_sha256, review: PROMPTS.review.sha256, verify: PROMPTS.verify.sha256 }, candidates: CANDIDATES, sealed_left_out: skipped, statements, signals });
+  const study = Object.fromEntries(cases.map((item) => [keyOf(item), pmidOf(item) ? studySignals(published.get(keyOf(item)), item.sources[0]) : []]));
+  save(path.join(temp, 'round.json'), { version: 1, name, commit, created_at: now().toISOString(), workflow_sha256: workflowHash(config), config_sha256: config.sha256, prompts: { 'low-cost': config.prompt_sha256, review: PROMPTS.review.sha256, verify: PROMPTS.verify.sha256 }, candidates: CANDIDATES, sealed_left_out: skipped, statements, signals, study });
   fs.renameSync(temp, dir); // the round exists completely or not at all
 }
 
@@ -151,7 +153,7 @@ function evaluate({ dir, config, round, store, stale }) {
       if (!open.has(s.id)) continue; // the claim changed since: the answer stays on file and no longer counts
       const { errors, warnings, answer } = checkReview(raw, cases.get(s.id));
       if (errors.length) problems.push(...errors.map((e) => `${a.file}, ${raw.id}: ${e}`));
-      add(s, a.label, a.reviewer.provider, 'frontier', bind(s, PROMPTS.review.version, PROMPTS.review.sha256, a.reviewer.model), { status: errors.length ? 'invalid' : 'valid', outcome: errors.length ? null : answer.outcome, reading: errors.length ? null : answer.reading, warnings, findings: errors.length ? [] : answer.findings });
+      add(s, a.label, a.reviewer.provider, 'frontier', bind(s, PROMPTS.review.version, PROMPTS.review.sha256, a.reviewer.model), { status: errors.length ? 'invalid' : 'valid', outcome: errors.length ? null : answer.outcome, reading: errors.length ? null : answer.reading, right_study: errors.length ? null : answer.right_study, warnings, findings: errors.length ? [] : answer.findings });
     }
     accepted.push(a);
   }
@@ -172,9 +174,9 @@ function evaluate({ dir, config, round, store, stale }) {
   const decided = fs.existsSync(path.join(dir, 'decisions.json')) ? decisionFile.parse(json(path.join(dir, 'decisions.json'))) : { decided_by: null, entries: [] }, decisions = new Map();
   for (const e of decided.entries) if (!findings.has(e.finding)) problems.push(`decisions.json: ${e.finding} belongs to no current finding`); else decisions.set(e.finding, { ...e, by: decided.decided_by });
   const rows = statements.map((s) => {
-    const own = reviews.get(s.id), row = compare({ id: s.id, item: cases.get(s.id), reviews: own }, verdicts, decisions), signals = round.signals?.[s.id] ?? [];
+    const own = reviews.get(s.id), row = compare({ id: s.id, item: cases.get(s.id), reviews: own }, verdicts, decisions), signals = round.signals?.[s.id] ?? [], study = { marks: round.study[s.id], doubts: own.filter((r) => r.right_study && r.right_study.answer !== 'yes').map((r) => ({ reviewer: r.reviewer, ...r.right_study })) };
     for (const c of calls) if (c.s === s && c.state !== 'stored') row.outcomes[c.model] = null;
-    return { ...row, access: s.access, signals, reasons: reasons(row, { access: s.access, signals, frontier: own.some((r) => r.tier === 'frontier' && r.status === 'valid') }) };
+    return { ...row, access: s.access, signals, study, reasons: reasons(row, { access: s.access, signals, study, frontier: own.some((r) => r.tier === 'frontier' && r.status === 'valid') }) };
   });
   return { cases, statements, calls, packets, accepted, verdicts, decisions, reviews, findings, rows, problems };
 }
@@ -212,15 +214,17 @@ function writeReport(dir, round, state, stale) {
   });
   save(path.join(dir, 'corrections.json'), { version: 1, round: round.name, note: 'Interface only. No loop is built.', tasks });
 
-  const order = (r) => [r.findings.some((f) => [...Object.values(f.severities), f.checked_severity].includes('critical')) ? 0 : r.signals.length ? 1 : r.findings.length ? 2 : 3, r.id].join('|');
+  const other = (r) => likelyOther(r.study.marks) || r.study.doubts.some((d) => d.answer === 'no');
+  const order = (r) => [other(r) ? 0 : r.findings.some((f) => [...Object.values(f.severities), f.checked_severity].includes('critical')) ? 1 : r.study.marks.length || r.study.doubts.length || r.signals.length ? 2 : r.findings.length ? 3 : 4, r.id].join('|');
   const page = (r) => {
     const item = state.cases.get(r.id);
     return [`## ${r.id}`, '', `**German:** ${item.statement.de}`, '', `**English:** ${item.statement.en}`, '', `**Source:** ${pmidOf(item) ? `https://pubmed.ncbi.nlm.nih.gov/${pmidOf(item)}/` : 'none linked'} (${r.access})`, '', `**Outcomes:** ${Object.entries(r.outcomes).map(([k, v]) => `${k}: ${cell(v)}`).join('; ')}`, '',
+      ...(r.study.marks.length || r.study.doubts.length ? [`**Right study?** ${other(r) ? 'The text probably describes another study. Settle this first; correcting the text to fit the linked paper may be the wrong repair.' : 'One sign asks for a look.'}`, ...r.study.marks.map((m) => `- ${m.code}: ${m.detail}`), ...r.study.doubts.map((d) => `- ${d.reviewer} says ${d.answer}: ${d.reason}`), ''] : []),
       ...r.findings.flatMap((f) => { const x = flat.find((y) => y.key === f.keys[0]); return [`- **"${x.statement_quote}"**: ${x.rationale}`, `  - ${x.source} ${x.passage}: "${x.source_quote}"`, `  - Found by ${listed(f.found_by)}; not by ${listed(f.missed_by)}. Severity: ${Object.entries(f.severities).map(([k, v]) => `${k} ${v}`).join(', ')}${f.checked_severity ? `, check ${f.checked_severity}` : ''}.`, `  - Independent check: ${f.check}. Your decision: ${f.decision}. Keys: ${f.keys.join(', ')}`, ...(x.correction_de || x.correction_en ? [`  - Proposed: ${[x.correction_de, x.correction_en].filter(Boolean).join(' / ')}`] : [])]; }),
       ...r.warnings.map((w) => `- Warning: ${w}`), ...(r.signals.length ? [`- Automatic audit: ${r.signals.join(', ')}`] : []), '', `Why you see this: ${r.reasons.join(', ')}.`, ''].join('\n');
   };
   save(path.join(dir, 'decision-packet.md'), `# Decisions for round ${round.name}\n\nEverything here is a proposal. Agreement between models is no proof. Copy \`decisions.template.json\` to \`decisions.json\`, fill it in and note the minutes.\n\n${rows.filter((r) => r.reasons.length).sort((a, b) => (order(a) < order(b) ? -1 : 1)).map(page).join('\n')}`);
-  save(path.join(dir, 'report.md'), [`# Round ${round.name}`, '', `Shadow mode. Commit ${round.commit}. Workflow ${round.workflow_sha256.slice(0, 12)}.`, '', `- Statements: ${rows.length} current, ${stale.size} invalidated because the claim changed`, `- Evidence: ${m.evidence['full-text']} full text, ${m.evidence.abstract} abstract, ${m.evidence['metadata-only']} without text`, `- Missing low-cost answers: ${missing.length}`, `- Findings: ${m.findings.reported} reported, ${m.findings.check_confirmed} confirmed by a check, ${m.findings.person_confirmed} confirmed by a person`, `- Human time: ${m.human.minutes === null ? 'not recorded' : `${m.human.minutes} min`}`, `- Low-cost models: list price ${usd(m.cost.list_price_usd)}, from the pass ${usd(m.cost.pass_usd)}, paid ${usd(m.cost.paid_usd)}`, `- Per finding confirmed by a person: list price ${usd(m.cost.list_price_per_verified_finding)}`, '',
+  save(path.join(dir, 'report.md'), [`# Round ${round.name}`, '', `Shadow mode. Commit ${round.commit}. Workflow ${round.workflow_sha256.slice(0, 12)}.`, '', `- Statements: ${rows.length} current, ${stale.size} invalidated because the claim changed`, `- Evidence: ${m.evidence['full-text']} full text, ${m.evidence.abstract} abstract, ${m.evidence['metadata-only']} without text`, `- Right study questioned: ${rows.filter((r) => r.study.marks.length || r.study.doubts.length).length}, probably another study: ${rows.filter(other).length}`, `- Missing low-cost answers: ${missing.length}`, `- Findings: ${m.findings.reported} reported, ${m.findings.check_confirmed} confirmed by a check, ${m.findings.person_confirmed} confirmed by a person`, `- Human time: ${m.human.minutes === null ? 'not recorded' : `${m.human.minutes} min`}`, `- Low-cost models: list price ${usd(m.cost.list_price_usd)}, from the pass ${usd(m.cost.pass_usd)}, paid ${usd(m.cost.paid_usd)}`, `- Per finding confirmed by a person: list price ${usd(m.cost.list_price_per_verified_finding)}`, '',
     '| Model | Valid answers | Median / p95 seconds | Tokens in / out |', '|---|---|---|---|', ...Object.entries(m.models).map(([k, v]) => `| ${k} | ${v.valid} of ${v.answers} | ${v.seconds_median?.toFixed(0) ?? 'n/a'} / ${v.seconds_p95?.toFixed(0) ?? 'n/a'} | ${v.tokens.input ?? 'n/a'} / ${v.tokens.output ?? 'n/a'} |`), '',
     '| Pair | Same outcome | Finding by both | Only first | Only second | Same severity |', '|---|---|---|---|---|---|', ...pairs.map((p) => `| ${p.a} and ${p.b} | ${p.same_outcome} of ${p.statements} | ${p.both} | ${p.only_a} | ${p.only_b} | ${p.same_severity} of ${p.both} |`), ''].join('\n'));
   return { missing, metrics: m };

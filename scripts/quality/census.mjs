@@ -63,7 +63,7 @@ export function publishedStatements(root) {
     for (let i = 0; i < Math.max(de?.key_studies?.length ?? 0, en?.key_studies?.length ?? 0); i++) {
       const [a, b] = [de?.key_studies?.[i], en?.key_studies?.[i]];
       if (!a?.finding || !b?.finding || String(a.pmid ?? a.url) !== String(b.pmid ?? b.url)) throw new Error(`${f}: study ${i + 1} differs between the German and the English page`);
-      all.set(`${f.slice(0, -4)}#${i + 1}`, { ingredient: { de: de.title, en: en.title }, de: a.finding, en: b.finding, study: { title: a.title, authors: a.authors, year: a.year, pmid: a.pmid ?? null, doi: a.doi ?? null, url: a.url ?? null } });
+      all.set(`${f.slice(0, -4)}#${i + 1}`, { ingredient: { de: de.title, en: en.title, aliases: [...new Set([...(de.aliases ?? []), ...(en.aliases ?? [])])] }, de: a.finding, en: b.finding, study: { title: a.title, authors: a.authors, year: a.year, pmid: a.pmid ?? null, doi: a.doi ?? null, url: a.url ?? null } });
     }
   }
   return all;
