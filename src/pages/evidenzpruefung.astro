@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AssuranceSteps from '../components/AssuranceSteps.astro';
+import { NEW_ISSUE_URL } from '../lib/repository';
+
+const steps = [
+  {
+    title: 'Evidenz sammeln',
+    status: 'Im Einsatz',
+    inUse: true,
+    text: 'Wir suchen Studien in PubMed, registrierte Studien in ClinicalTrials.gov und amtliche Bewertungen der EFSA und des Bundesinstituts für Risikobewertung (BfR). Wenn wir eine Aussage prüfen, halten wir fest, ob wir den Volltext oder nur die Zusammenfassung (Abstract) lesen konnten.',
+  },
+  {
+    title: 'Automatische Prüfungen',
+    status: 'Bei jeder Änderung im Einsatz',
+    inUse: true,
+    text: 'Software sucht nach defekten Verweisen, nach neuen Abweichungen zwischen unseren Quelldateien und den veröffentlichten Seiten und nach deutschen Formulierungen, die wie ein unzulässiges Gesundheitsversprechen klingen. Ob eine Studie richtig verstanden wurde, kann sie nicht erkennen.',
+  },
+  {
+    title: 'Unabhängige KI-Prüfung',
+    status: 'In Erprobung für Studienzusammenfassungen',
+    inUse: false,
+    text: 'KI-Modelle erhalten unsere Aussage und den Text der Studie, aber nicht die Meinung anderer Prüfer. Wir prüfen auch, ob die Aussage überhaupt mit der richtigen Studie verknüpft ist.',
+  },
+  {
+    title: 'Zweite Prüfung durch ein leistungsfähigeres KI-Modell',
+    status: 'In Erprobung für Studienzusammenfassungen',
+    inUse: false,
+    text: 'Ein leistungsfähigeres Modell prüft die Aussage noch einmal, ohne die früheren Antworten zu sehen. Es vergleicht, wer untersucht wurde, was eingenommen wurde, womit verglichen wurde, was gemessen wurde und was die Zahlen aussagen. Danach prüft ein Modell eines anderen Anbieters jeden gemeldeten Fehler.',
+  },
+  {
+    title: 'Menschliche Entscheidung',
+    status: 'Freigabe im Einsatz, Entscheidung über Prüfbefunde in Erprobung',
+    inUse: false,
+    text: 'Ein Mensch entscheidet, ob ein gemeldeter Fehler wirklich vorliegt. Ein Mensch gibt auch jede Änderung an der Website frei. Eine Freigabe bedeutet nicht, dass dieser Mensch jeden Satz mit der Quelle verglichen hat.',
+  },
+  {
+    title: 'Korrigieren und erneut prüfen',
+    status: 'Versionsverlauf im Einsatz, erneute Prüfung in Erprobung',
+    inUse: false,
+    text: 'Jede Korrektur wird mit Datum gespeichert, und die frühere Fassung bleibt nachvollziehbar. Nach einer Korrektur sucht eine neue Prüfung nach Fehlern, die geblieben oder durch die Korrektur entstanden sind.',
+  },
+];
+---
+
+<BaseLayout
+  title="So finden und prüfen wir Evidenz"
+  description="Wie MikroScore Studien findet, KI einsetzt und Aussagen prüft, wie weit wir damit sind und wo die Grenzen liegen."
+>
+  <div class="max-w-3xl mx-auto px-4 py-12">
+    <p class="text-sm font-medium text-teal-700 mb-2">MikroScore Evidence Assurance: KI-gestützte Evidenzprüfung</p>
+    <h1 class="text-3xl font-bold text-slate-900 mb-4">So finden und prüfen wir Evidenz</h1>
+
+    <div class="prose max-w-none">
+      <p>
+        MikroScore verbindet wissenschaftliche Quellen, automatisierte Qualitätsprüfungen, unabhängige KI-Prüfungen und
+        menschliche Kontrolle. Dieses System zur Evidenz-Qualitätssicherung führen wir schrittweise ein. Wir prüfen, ob
+        unsere Inhalte die zitierte Evidenz korrekt wiedergeben – unabhängig davon, wie aussagekräftig die zugrunde
+        liegende Forschung ist.
+        <strong>Noch nicht alle Aussagen haben den vollständigen Prozess durchlaufen.</strong>
+      </p>
+
+      <h2>Die sechs Schritte</h2>
+      <p>Bei jedem Schritt steht, ob wir ihn schon nutzen oder noch erproben.</p>
+    </div>
+
+    <AssuranceSteps steps={steps} />
+
+    <div class="prose max-w-none">
+      <h2>Wo wir stehen</h2>
+      <p>
+        Bisher haben nur wenige Studienzusammenfassungen die Schritte 3 bis 5 durchlaufen. Die meisten Seiten noch nicht.
+        Den Prüfstand einzelner Seiten zeigen wir noch nicht an, weil wir das nur auf Grundlage vollständiger
+        Aufzeichnungen tun wollen.
+      </p>
+      <p>
+        Unsere eigenen Prüfungen haben Fehler gefunden, darunter Aussagen, die mit der falschen Studie verknüpft waren.
+        Wir korrigieren sie Schritt für Schritt.
+      </p>
+
+      <h2>Wie wir KI einsetzen</h2>
+      <p>
+        KI hilft uns seit dem Start dabei, diese Website aufzubauen. Wir nutzen sie, um Texte zu entwerfen und zu
+        übersetzen, Aussagen mit Studien zu vergleichen und Korrekturen vorzubereiten. Wir haben nicht für jede Seite eine
+        Aufzeichnung darüber, wer sie mit ihren Quellen verglichen hat.
+      </p>
+      <p>
+        KI kann eine Studie falsch lesen oder überzeugend klingen, obwohl sie falschliegt. Wenn mehrere Modelle übereinstimmen,
+        ist das kein Beweis. Auch ein passendes Zitat reicht nicht aus, denn ein richtiges Zitat kann falsch verstanden
+        werden.
+      </p>
+
+      <h2>Wie wir an der Qualität arbeiten</h2>
+      <p>
+        Wir nutzen Ideen aus Lean Six Sigma, einer Methode zur Fehlervermeidung: festlegen, was ein Fehler ist, messen, wie
+        oft er vorkommt, die Ursache finden, sie beheben und prüfen, ob es dabei bleibt. Aus der Systemtechnik übernehmen wir
+        die Idee mehrerer getrennter Prüfungen, damit eine findet, was eine andere übersehen hat. Eine Fehlerquote oder ein
+        „Sigma-Niveau“ geben wir für diese Website nicht an.
+      </p>
+
+      <h2>Was das nicht leisten kann</h2>
+      <ul>
+        <li>Manchmal können wir nur das Abstract einer Studie lesen. Einzelheiten bleiben dann möglicherweise ungeprüft.</li>
+        <li>Wir führen keine formalen systematischen Übersichtsarbeiten durch. Wir können wichtige Studien übersehen haben.</li>
+        <li>Eine Aussage kann zu ihrer Studie passen, obwohl die Studie selbst schwach ist. Deshalb ist die <a href="/methodik">Evidenzstufe</a> eine eigene Bewertung. Sie steigt nicht dadurch, dass eine Aussage geprüft wurde.</li>
+        <li>Wir testen keine Produkte selbst. Produktbewertungen beruhen auf öffentlich zugänglichen Informationen.</li>
+        <li>Auch wenn wir keinen Fehler gefunden haben, kann eine Seite einen enthalten.</li>
+        <li>Evidence Assurance ist der Name unseres eigenen Verfahrens. Es ist kein Zertifikat.</li>
+        <li>MikroScore ist kein Ersatz für medizinischen Rat.</li>
+      </ul>
+
+      <h2>Fehler gefunden?</h2>
+      <p>
+        Bitte sag uns Bescheid. Nutze das Formular „Content correction“ auf
+        <a href={NEW_ISSUE_URL}>GitHub</a> oder schreib an die Adresse in
+        unserem <a href="/impressum">Impressum</a>. Am meisten hilft uns ein Link zur Studie. Auch unser Code und unsere
+        Prüfregeln sind auf GitHub öffentlich.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

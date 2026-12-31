@@ -1,0 +1,23 @@
+---
+/**
+ * Numbered steps of the Evidence Assurance process. Each step states in words whether it is in use,
+ * so the page never presents the target process as finished. Update a status only when practice changes.
+ */
+interface Props {
+  steps: { title: string; text: string; status: string; inUse: boolean }[];
+}
+const { steps } = Astro.props;
+---
+
+<ol class="space-y-3 mb-6" data-assurance-steps>
+  {steps.map(({ title, text, status, inUse }, i) => (
+    <li class="bg-white border border-slate-200 rounded-xl p-4 flex gap-4">
+      <span aria-hidden="true" class="w-7 h-7 shrink-0 rounded-full bg-slate-100 text-slate-700 text-sm font-semibold flex items-center justify-center">{i + 1}</span>
+      <div class="min-w-0">
+        <h3 class="font-semibold text-slate-800">{title}</h3>
+        <p class:list={['inline-block rounded px-2 py-0.5 my-1.5 text-xs font-medium border', inUse ? 'bg-slate-100 text-slate-700 border-slate-200' : 'bg-white text-slate-700 border-slate-400 border-dashed']}>{status}</p>
+        <p class="text-sm text-slate-600 leading-relaxed">{text}</p>
+      </div>
+    </li>
+  ))}
+</ol>
