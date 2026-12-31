@@ -1,0 +1,61 @@
+---
+/** Compact DMAIC cycle: a ring as SVG and, next to it, what each phase means here. */
+interface Props { locale: 'de' | 'en' }
+const { locale } = Astro.props;
+
+const phases = {
+  de: [
+    ['Definieren', 'Define', 'Festlegen, was ein Fehler ist und wie schwer er wiegt.'],
+    ['Messen', 'Measure', 'Fehler in geprüften Stichproben zählen. Für eine Fehlerquote reicht das noch nicht.'],
+    ['Analysieren', 'Analyze', 'Die Ursache suchen, zum Beispiel eine falsch verknüpfte Studie.'],
+    ['Verbessern', 'Improve', 'Den Fehler und seine Ursache beheben.'],
+    ['Steuern', 'Control', 'Mit automatischen Prüfungen und, in Erprobung, erneuten KI-Prüfungen darauf achten, dass der Fehler nicht wiederkommt.'],
+  ],
+  en: [
+    ['Define', '', 'Decide what counts as an error and how serious it is.'],
+    ['Measure', '', 'Count errors in reviewed samples. This is not yet enough for an error rate.'],
+    ['Analyze', '', 'Look for the cause, for example a statement linked to the wrong study.'],
+    ['Improve', '', 'Fix the error and its cause.'],
+    ['Control', '', 'Use automatic checks and, being piloted, repeat AI reviews to keep the error from coming back.'],
+  ],
+}[locale];
+const title = locale === 'de'
+  ? 'DMAIC-Kreislauf: Definieren, Messen, Analysieren, Verbessern, Steuern, danach wieder von vorn.'
+  : 'DMAIC cycle: Define, Measure, Analyze, Improve, Control, then start again.';
+
+const C = 150, R = 106, NODE = 43;
+const at = (degrees: number, radius = R) => [C + radius * Math.cos((degrees * Math.PI) / 180), C + radius * Math.sin((degrees * Math.PI) / 180)].map((v) => v.toFixed(1)).join(' ');
+const nodes = phases.map((_, i) => -90 + i * 72);
+const gap = 27;
+---
+
+<figure class="my-6 grid items-center gap-6 rounded-2xl border border-slate-200 bg-white p-4 sm:grid-cols-[18rem_1fr] sm:p-5" data-dmaic>
+  <svg viewBox="-2 -2 304 290" role="img" aria-label={title} class="mx-auto h-auto w-full max-w-72 text-slate-900">
+    <defs>
+      <marker id="dmaic-arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0L8 4L0 8Z" class="fill-teal-700" />
+      </marker>
+    </defs>
+    {nodes.map((angle) => <path d={`M${at(angle + gap)}A${R} ${R} 0 0 1 ${at(angle + 72 - gap)}`} fill="none" class="stroke-teal-700" stroke-width="2" marker-end="url(#dmaic-arrow)" />)}
+    {nodes.map((angle, i) => {
+      const [x, y] = at(angle).split(' ').map(Number);
+      const [name, english] = phases[i];
+      return (
+        <g text-anchor="middle">
+          <circle cx={x} cy={y} r={NODE} class="fill-teal-50 stroke-teal-700" stroke-width="1.5" />
+          <text x={x} y={english ? y : y + 5} font-size={english ? 13 : 15} font-weight="600" fill="currentColor">{name}</text>
+          {english && <text x={x} y={y + 16} font-size="13" class="fill-slate-600" lang="en">{english}</text>}
+        </g>
+      );
+    })}
+    <text x={C} y={C + 6} text-anchor="middle" font-size="18" font-weight="700" class="fill-teal-700">DMAIC</text>
+  </svg>
+  <dl class="space-y-2 text-sm">
+    {phases.map(([name, , text]) => (
+      <div>
+        <dt class="font-semibold text-slate-900">{name}</dt>
+        <dd class="text-slate-600">{text}</dd>
+      </div>
+    ))}
+  </dl>
+</figure>
