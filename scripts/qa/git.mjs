@@ -53,9 +53,6 @@ export function repository(cwd) {
       const head = line('ls-remote', 'origin', `refs/pull/${number}/head`).split('\t')[0];
       return sha.parse(head);
     },
-    ignored(file) {
-      try { git('check-ignore', '-q', '--', file); return true; } catch { return false; }
-    },
     /** Risk of a change set. Any doubt is high. */
     risk(base, head) {
       const raw = git('diff-tree', '--no-commit-id', '-r', '-z', '--raw', '--no-abbrev', ...NO_DRIVERS, base, head);

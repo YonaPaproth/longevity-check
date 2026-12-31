@@ -1,9 +1,16 @@
 // Deterministic check of a returned review. It can only lower a result (pass to unverifiable, unverifiable to fail),
 // never raise it, and it knows nothing about human approval.
-import { coverageGaps, report } from './review.mjs';
+import { report } from '../review.mjs';
+import { vendor } from '../round/frontier.mjs';
 
-/** Names are compared by their parts, so "Claude-2" is still the author "claude". */
-export const isAuthor = (reviewer, author) => reviewer.toLowerCase().split('-').includes(author);
+/** Same rule as in qa:round: the check has to come from another provider. "Claude-2" and "Anthropic" are both "claude". */
+export const isAuthor = (reviewer, author) => reviewer.split('-').some((part) => vendor(part) === vendor(author));
+
+/** Required claims without evidence that was at least read as an abstract. A metadata record proves no statement. */
+const coverageGaps = (required, evidence) => required.filter((id) => {
+  const entries = evidence.filter((e) => e.claim === id);
+  return !entries.length || entries.some((e) => !['abstract', 'full-text'].includes(e.access));
+});
 
 const refuse = (status, ...errors) => ({ status, outcome: null, errors, warnings: [] });
 
@@ -21,7 +28,7 @@ export function checkSidecar(text, expected, { currentHead = expected.head, repo
   const r = parsed.data;
   if (r.base !== expected.base || r.head !== expected.head) return refuse('stale', `review is for ${r.base}..${r.head}, packet is for ${expected.base}..${expected.head}`);
   if (currentHead !== r.head) return refuse('stale', `the pull request has moved to ${currentHead}`);
-  if (isAuthor(r.reviewer, expected.author)) return refuse('rejected', `reviewer "${r.reviewer}" is the author`);
+  if (isAuthor(r.reviewer, expected.author)) return refuse('rejected', `reviewer "${r.reviewer}" is from the author's provider`);
 
   const errors = [];
   const warnings = [];

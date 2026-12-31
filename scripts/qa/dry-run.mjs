@@ -1,6 +1,8 @@
 import { z } from 'zod';
-import { claimId, coverageGaps, overBudget, report, risk, sha, usage } from './review.mjs';
+import { claimId, report, risk, sha } from './review.mjs';
 
+const count = z.int().nonnegative();
+const usage = z.strictObject({ input: count, output: count, cents: count, seconds: count });
 const packet = z.strictObject({
   issue: z.int().positive(),
   base: sha,
@@ -58,7 +60,7 @@ export function simulation({ owner, enabled = false, limits }) {
         if (Object.values(checks).includes('fail')) return end('failed');
         if (Object.values(checks).includes('skipped')) return end('skipped');
         const keys = Object.keys(spent);
-        if (overBudget(limits, spent, reserve).length) return end('budget-exhausted');
+        if (keys.some(k => reserve[k] > limits[k] - spent[k])) return end('budget-exhausted');
         states.push('independent-review');
         for (const k of keys) spent[k] += actual[k];
         if (actual.seconds > reserve.seconds) return end('timeout');
@@ -67,8 +69,8 @@ export function simulation({ owner, enabled = false, limits }) {
         if (!parsed.success) return end('failed');
         const r = parsed.data;
         if (r.head !== head || r.base !== base) return end('stale');
-        if (r.outcome === 'pass' && (coverageGaps(claims, r.evidence).length
-          || r.evidence.some(e => !claims.includes(e.claim))))
+        if (r.outcome === 'pass' && (claims.some(id => !r.evidence.some(e => e.claim === id))
+          || r.evidence.some(e => !claims.includes(e.claim) || !['abstract', 'full-text'].includes(e.access))))
           return end('unverifiable');
         if (r.reviewer.toLowerCase() === author || r.findings.some(f =>
           !files.includes(f.file) || (f.claim === null ? f.category !== 'policy' : !claims.includes(f.claim))

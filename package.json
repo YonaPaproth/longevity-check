@@ -29,7 +29,7 @@
     "audit:citations": "tsx scripts/audit-citations.mjs",
     "validate:claim-reviews": "tsx scripts/validate-claim-reviews.mjs",
     "fulltext:links": "node scripts/fulltext-links.mjs",
-    "qa": "node scripts/qa/cli.mjs",
+    "qa:pr": "node scripts/qa/pr/cli.mjs",
     "qa:benchmark": "node scripts/qa/benchmark/cli.mjs",
     "qa:claims": "node scripts/qa/claims.mjs",
     "qa:round": "node scripts/qa/round/cli.mjs",

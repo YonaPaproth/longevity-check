@@ -45,7 +45,7 @@ export const evidenceHash = (item) => sha256(JSON.stringify(item.sources));
 export const workflowHash = (config) => sha256(JSON.stringify([config.sha256, CANDIDATES, PROMPTS.review.sha256, PROMPTS.verify.sha256, ...Object.values(SCHEMAS).map((s) => z.toJSONSchema(s))]));
 
 /** Publications of sealed samples. Code compares them; nothing about them is printed except how many were left out. */
-function sealedPublications(root, store, at) {
+export function sealedPublications(root, store, at) {
   const dir = path.join(root, 'data/quality/heldout'), out = new Set();
   for (const f of files(dir, '.json')) {
     const h = json(path.join(dir, f)), draw = path.join(store, `${h.id}-sealed`, 'draw.json');
