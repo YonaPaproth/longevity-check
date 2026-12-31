@@ -30,7 +30,28 @@ export function compositeScore(ratings: Ratings): number {
 // Thresholds: ≥7.0 empfehlenswert | 5.5–6.9 akzeptabel | <5.5 nicht-empfehlenswert
 // Evidence cap (2026-07-24): prevents high-quality products with weak ingredient
 // evidence from being rated "empfehlenswert" (e.g., lithium with evidence score 5).
-export function autoVerdict(score: number, evidenceScore?: number): 'empfehlenswert' | 'akzeptabel' | 'nicht-empfehlenswert' {
+// Safety cap (2026-12-31): a documented EU rule or upper intake level limits the
+// verdict, whatever the score. The cap can only lower a verdict, never raise it.
+export type Verdict = 'empfehlenswert' | 'akzeptabel' | 'nicht-empfehlenswert';
+export const SAFETY_CAPS = {
+  /** An EU safety rule bans or limits what the daily serving contains. Not a finding that a pack is illegal. */
+  'eu-rule': 'nicht-empfehlenswert',
+  /** The full daily serving alone reaches or exceeds an upper intake level (UL). */
+  'upper-level': 'akzeptabel',
+} as const satisfies Record<string, Verdict>;
+export type SafetyRule = keyof typeof SAFETY_CAPS;
+
+const ORDER: Verdict[] = ['nicht-empfehlenswert', 'akzeptabel', 'empfehlenswert'];
+
+export function autoVerdict(score: number, evidenceScore?: number, safetyRule?: SafetyRule): Verdict {
+  const verdict = scoreVerdict(score, evidenceScore);
+  if (safetyRule === undefined) return verdict;
+  const cap = SAFETY_CAPS[safetyRule];
+  if (!cap) throw new Error(`Unknown safety rule: ${safetyRule}`);
+  return ORDER[Math.min(ORDER.indexOf(verdict), ORDER.indexOf(cap))];
+}
+
+function scoreVerdict(score: number, evidenceScore?: number): Verdict {
   if (evidenceScore !== undefined) {
     if (evidenceScore < 3) return 'nicht-empfehlenswert';
     if (evidenceScore <= 5) return score >= 5.5 ? 'akzeptabel' : 'nicht-empfehlenswert';

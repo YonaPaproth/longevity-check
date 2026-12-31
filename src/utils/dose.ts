@@ -16,6 +16,7 @@ export function formatDose(mg: number | null | undefined, locale: 'de' | 'en' = 
  */
 const DOSE_SUBJECT: Record<string, { de: string; en: string }> = {
   'now-foods-folate-800': { de: 'Folat-Äquivalente (DFE)', en: 'folate equivalents (DFE)' },
+  'now-foods-egcg-400': { de: 'EGCg', en: 'EGCg' },
   'vitamin-d3-k2': { de: 'Vitamin D3', en: 'vitamin D3' },
   jod: { de: 'Jod', en: 'iodine' },
 };

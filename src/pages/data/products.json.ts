@@ -22,6 +22,7 @@ export async function GET() {
       certifications: d.certifications,
       transparencyScore: parseFloat(score.toFixed(2)),
       verdict: d.verdict,
+      safetyCap: d.safetyCap ?? null,
       summary: d.summary,
       availableInDE: d.availableInDE,
       publishedAt: d.publishedAt,

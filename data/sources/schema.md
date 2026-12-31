@@ -427,3 +427,21 @@ mapping: nothing is added to `external_ids` or to the reviewed registry by the
 tool. A proposal becomes a mapping only through a separate pull request that
 follows the rules above (pinned revision, independent corroboration, scoped
 regeneration). See `data/reconciliation/README.md`.
+
+## Product safety cap
+
+Optional top-level field in `data/sources/products/<slug>.yaml`. It limits the
+verdict and leaves all scores unchanged. The generator copies it to the DE and
+EN pages; the knowledge graph entity gets `safetyRule`, and the APIs return
+`safetyCap` (or `null`).
+
+```yaml
+safetyCap:
+  rule: upper-level        # eu-rule | upper-level
+  reason:                  # daily dose, limit and what the limit covers
+    de: "..."
+    en: "..."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://..."
+  checkedAt: "2026-12-31"  # day the source was read
+```

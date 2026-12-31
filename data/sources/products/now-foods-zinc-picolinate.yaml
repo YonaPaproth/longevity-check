@@ -51,10 +51,19 @@ ratings:
       de: "NOW testet auf Schwermetalle und Mikroben, externe Prüfsiegel fehlen."
       en: "NOW tests for heavy metals and microbes; no third-party quality seal."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion liefert 50 mg Zink. Das liegt über der Obergrenze von 25 mg pro Tag für Erwachsene, die Zink aus der Nahrung einschließt."
+    en: "The daily serving provides 50 mg of zinc. This is above the upper level of 25 mg a day for adults, which includes zinc from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "50 mg Zinkpicolinat in vegetarischer Kapsel – hoch bioverfügbar und sehr günstig."
-    verdictNote: "Vergleichsweise transparente Standardlösung für typische Zink-Anwendungen."
+    verdictNote: "Transparent deklariertes Zinkpicolinat, aber doppelt so hoch dosiert wie die Obergrenze pro Tag. Nur nach ärztlicher Rücksprache."
     body:
       description: "Jede Kapsel liefert 50 mg elementares Zink als Picolinat. Die Kapseln sind klein und lassen sich auch teilen (Pulver öffnen)."
       pros:
@@ -68,7 +77,7 @@ locales:
       usage: "Nur nach ärztlicher Rücksprache einnehmen. Zu einer Mahlzeit nehmen."
   en:
     summary: "50 mg zinc picolinate in a vegetarian capsule — highly bioavailable and very affordable."
-    verdictNote: "Comparatively transparent standard solution for typical zinc applications."
+    verdictNote: "Transparently labelled zinc picolinate, but dosed at twice the daily upper level. Only on medical advice."
     body:
       description: "Each capsule delivers 50 mg elemental zinc as picolinate. Capsules are small and can also be opened (powder)."
       pros:

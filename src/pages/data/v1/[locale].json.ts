@@ -56,7 +56,7 @@ export async function GET({ params: { locale } }: { params: { locale: string } }
       priceEur: d.priceEur, pricePerDayEur: d.pricePerDayEur,
       lastPriceCheck: d.lastPriceCheck ?? null, priceFreshness: priceFreshness(d.lastPriceCheck, asOf),
       ratings: d.ratings, transparencyScore: Number(compositeScore(d.ratings).toFixed(2)),
-      verdict: d.verdict, reasoning: d.verdictNote,
+      verdict: d.verdict, reasoning: d.verdictNote, safetyCap: d.safetyCap ?? null,
     })),
     claims: claims.map(({ data: d }) => ({
       ...record(d, 'claims'),

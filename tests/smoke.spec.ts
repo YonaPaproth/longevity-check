@@ -104,3 +104,14 @@ test.describe('smoke tests for critical pages', () => {
     expect(bodyText).toContain('<loc>');
   });
 });
+
+test('product pages state the safety rule and show the capped verdict', async ({ page }) => {
+  for (const [url, rule, verdict] of [
+    ['/produkte/thorne-red-yeast-rice-cholesterol', 'eu-rule', 'Nicht empfehlenswert'],
+    ['/en/products/now-foods-zinc-50', 'upper-level', 'Acceptable'],
+  ]) {
+    await page.goto(url);
+    await expect(page.locator(`[data-safety-cap="${rule}"] a`)).toHaveAttribute('href', /^https:/);
+    await expect(page.getByText(verdict, { exact: true }).first()).toBeVisible();
+  }
+});
