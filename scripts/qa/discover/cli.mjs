@@ -20,8 +20,8 @@ import { buildUnits, claim } from './units.mjs';
 export const FINDERS = ['zai/glm-5.4', 'deepseek/deepseek-v4.1-flash-1214'];
 /** What one reviewer session can hold. */
 const PACKET = { bytes: 260_000, claims: 160 };
-/** The money limits of the benchmark stay, and so does its ledger. Only the token limits grow, because a unit holds up to 20 claims instead of one. */
-export const limitsFor = ({ per_request, per_model, total }) => ({ per_request: { ...per_request, output: 20_000 }, per_model: { ...per_model, input: 6_000_000, output: 3_000_000 }, total: { ...total, input: 15_000_000, output: 7_500_000 } });
+/** The money limits of the benchmark stay, and so does its ledger. Only the token and time limits grow, because a unit holds up to 20 claims instead of one. */
+export const limitsFor = ({ per_request, per_model, total }) => ({ per_request: { ...per_request, output: 20_000 }, per_model: { ...per_model, input: 6_000_000, output: 3_000_000, seconds: 43_200 }, total: { ...total, input: 15_000_000, output: 7_500_000, seconds: 86_400 } });
 const json = (f) => JSON.parse(fs.readFileSync(f, 'utf8')), list = (d) => (fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json')).sort() : []);
 const save = (file, value) => { fs.mkdirSync(path.dirname(file), { recursive: true, mode: 0o700 }); fs.writeFileSync(`${file}.tmp`, typeof value === 'string' ? value : `${JSON.stringify(value, null, 1)}\n`, { mode: 0o600 }); fs.renameSync(`${file}.tmp`, file); };
 const git = (root, ...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
