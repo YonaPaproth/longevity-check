@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 2
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -64,6 +64,9 @@ locales:
       ## Sicherheitsprofil
       
       Mangan ist einer dieser Stoffe, bei denen **mehr nicht besser** ist. Zu hohe chronische Exposition kann neurotoxisch sein.
+
+      - **EFSA 2023:** Eine Obergrenze ließ sich wegen fehlender Daten nicht ableiten. Als sicheres Zufuhrniveau nennt die EFSA 8 mg pro Tag für Erwachsene, auch in Schwangerschaft und Stillzeit, aus allen Quellen ([EFSA](https://doi.org/10.2903/j.efsa.2023.8413)).
+      - **BfR:** Für Nahrungsergänzungsmittel höchstens 0,5 mg pro Tagesdosis eines Produkts ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-mangan-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf)).
       
       ## Fazit
       
@@ -91,7 +94,7 @@ locales:
       ## What Remains Uncertain?
 
       - **Supplementation benefit in healthy individuals**: No strong clinical trial evidence shows that giving healthy, adequately nourished adults manganese supplements improves bone density, energy, mood or longevity.
-      - **Optimal intake range**: The gap between AI and the Tolerable Upper Intake Level (UL) is relatively wide (AI ~2 mg; UL ~11 mg), reflecting uncertainty about safety margins in humans.
+      - **Upper limit**: EFSA could not set an upper intake level in 2023 because the data on nerve damage are insufficient. Instead it names a safe level of intake of 8 mg/day for adults, including pregnant and breastfeeding women, from all sources ([EFSA 2023](https://doi.org/10.2903/j.efsa.2023.8413)).
       - **Bioavailability of supplements**: Most manganese supplementation studies use small sample sizes; bioavailability and retention of different supplement forms (gluconate, glycinate, sulfate) are not well characterized in diverse populations.
       - **Age and sex specificity**: Most evidence comes from occupational exposure studies or animal research, not randomized trials in different age groups or sexes.
 
@@ -101,7 +104,7 @@ locales:
 
       Although occupational poisoning typically involves much higher exposure than oral supplements, the Martinez-Finley 2013 review systematically documented neurotoxic pathways: manganese accumulates in basal ganglia and other brain regions; it catalyzes oxidative stress through Fenton-like chemistry; and it disrupts dopaminergic and GABAergic neurotransmission. In animal models, even subacute high doses cause behavioral and neuropathological changes.
 
-      This is why the Tolerable Upper Intake Level exists and is relatively conservative. Single-nutrient supplement bottles offering 15–30 mg per dose substantially exceed food intake and approach—or exceed—the UL. Long-term safety of such doses in apparently healthy humans has not been adequately studied.
+      This is why the limits are low. For food supplements, Germany's BfR recommends no more than 0.5 mg per daily dose of a product ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-mangan-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf), in German). Single-nutrient supplements with 15–30 mg per dose far exceed both this and EFSA's safe level of 8 mg/day. Long-term safety of such doses in apparently healthy humans has not been adequately studied.
 
       ## Who Might Actually Need Manganese Supplementation?
 

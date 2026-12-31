@@ -56,12 +56,6 @@
       "confidence": 0.6
     },
     {
-      "relation": "kontraindiziert_bei",
-      "target": "kontra-schwangerschaft",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
@@ -91,19 +85,11 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-42410840",
+      "target": "studie-27528407",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42410840",
-      "evidence_level": "expert_review"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-42478874",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:42478874",
-      "evidence_level": "expert_review"
+      "source": "pmid:27528407",
+      "evidence_level": "meta_analysis"
     }
   ]
 }

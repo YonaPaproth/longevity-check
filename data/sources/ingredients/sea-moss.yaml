@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1000
   publishedAt: "2026-06-26"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -27,13 +27,13 @@ efsa_notes:
     No approved health claims. Carrageenan (E407) is approved as a food additive but not as a health product.
 
 key_studies:
-  - ref: pmid-31527518
-    targets: [verdauung]
+  - ref: pmid-30840077
+    targets: [schilddruese]
     finding:
       de: >-
-        Analyse: Rotalgen enthalten Jod, Eisen, Zink und Magnesium, aber Gehalte variieren stark je nach Herkunft. Schwermetall-Kontamination ist ein dokumentiertes Risiko.
+        Narrativer Review zu essbaren Algen: Zu den möglichen Risiken gehören zu viel Jod und Arsen. Für einen gesundheitlichen Nutzen fehlen nach Ansicht der Autoren noch Studien am Menschen. Irish Sea Moss wird in der Zusammenfassung nicht gesondert bewertet.
       en: >-
-        Analysis: Red algae contain iodine, iron, zinc and magnesium, but levels vary greatly by origin. Heavy metal contamination is a documented risk.
+        Narrative review of edible seaweeds: possible risks include too much iodine and arsenic. According to the authors, more human studies are needed to show a health benefit. The abstract does not assess Irish sea moss separately.
 
 locales:
   de:
