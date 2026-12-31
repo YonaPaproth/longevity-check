@@ -1,0 +1,20 @@
+{
+  "entity": "studie-27408987",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "cordyceps",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:27408987"
+    },
+    {
+      "relation": "untersucht",
+      "target": "energie",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27408987",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

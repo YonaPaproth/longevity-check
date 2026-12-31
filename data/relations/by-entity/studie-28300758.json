@@ -3,19 +3,19 @@
   "relations": [
     {
       "relation": "untersucht",
-      "target": "schlaf",
+      "target": "entzuendung",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:28300758",
-      "evidence_level": "human_observational"
+      "evidence_level": "expert_review"
     },
     {
       "relation": "untersucht",
-      "target": "verdauung",
+      "target": "gelenke",
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:28300758",
-      "evidence_level": "human_observational"
+      "evidence_level": "expert_review"
     }
   ]
 }

@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 400
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -31,23 +31,30 @@ key_studies:
     targets: [herz-kreislauf, blutzucker, oxidativer-stress]
     finding:
       de: >-
-        Umfassender Review: Grüntee-Catechine zeigen in epidemiologischen Studien inverse Korrelation mit Herz-Kreislauf-Erkrankungen, Stoffwechselauffälligkeiten und einzelnen Krebsarten. Kausalität unklar.
+        Review: In Beobachtungsstudien hängt der Konsum von grünem Tee und Polyphenolen mit weniger Herz-Kreislauf- und Stoffwechselerkrankungen zusammen, aber nicht in allen Bevölkerungsgruppen. Eine Ursache lässt sich daraus nicht ableiten.
       en: >-
-        Comprehensive review: green tea catechins show inverse correlation with cardiovascular disease, metabolic dysfunction, and certain cancers in epidemiological studies. Causality remains unclear.
+        Review: in observational studies, intake of green tea and polyphenols is associated with less cardiovascular and metabolic disease, but not in all populations. This does not establish cause.
   - ref: pmid-21715508
     targets: [herz-kreislauf]
     finding:
       de: >-
-        Meta-Analyse (14 RCTs): Grüntee-Catechine war mit niedrigeren Werten verbundenen LDL-Cholesterin um ~0,19 mmol/L und Gesamtcholesterin signifikant.
+        Meta-Analyse (14 RCTs, n=1.136): Grüner Tee und Extrakte senkten das Gesamtcholesterin um 7,2 mg/dl (0,19 mmol/L) und das LDL-Cholesterin um 2,2 mg/dl (0,06 mmol/L). Das ist statistisch signifikant, aber ein kleiner Effekt. HDL änderte sich nicht.
       en: >-
-        Meta-analysis (14 RCTs): green tea catechins were significantly associated with lower LDL cholesterol (~0.19 mmol/L reduction) and total cholesterol.
-  - ref: pmid-29684494
-    targets: [blutzucker, energie]
+        Meta-analysis (14 RCTs, n=1,136): green tea and extracts lowered total cholesterol by 7.2 mg/dL (0.19 mmol/L) and LDL cholesterol by 2.2 mg/dL (0.06 mmol/L). This is statistically significant but a small effect. HDL did not change.
+  - ref: pmid-21366839
+    targets: [energie]
     finding:
       de: >-
-        EGCG aktiviert UCP1 (thermogenes Protein) und beeinflusst Fettgewebsbraunfärbung. Mechanismus für metabolische Effekte.
+        Meta-Analyse kurzer Studien: Catechine zusammen mit Koffein erhöhten den Energieverbrauch über 24 Stunden um rund 5 %, Koffein allein ebenso. Nur die Mischung steigerte die Fettverbrennung signifikant. EGCG allein wurde nicht geprüft.
       en: >-
-        EGCG activates UCP1 (thermogenic protein) and promotes browning of white adipose tissue. Mechanistic basis for metabolic effects.
+        Meta-analysis of short studies: catechins combined with caffeine raised energy expenditure over 24 hours by about 5%, and so did caffeine alone. Only the mixture significantly increased fat burning. EGCG alone was not tested.
+  - ref: pmid-16968850
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Japanische Beobachtungsstudie (Ohsaki, 40.530 Erwachsene): Wer mehr Grüntee trank, starb seltener insgesamt und an Herz-Kreislauf-Erkrankungen, nicht aber an Krebs. Eine Ursache ist damit nicht belegt.
+      en: >-
+        Japanese observational study (Ohsaki, 40,530 adults): people who drank more green tea had lower overall and cardiovascular mortality, but not lower cancer mortality. This does not establish cause.
 
 locales:
   de:
@@ -67,13 +74,13 @@ locales:
       ## Was sagen die Studien wirklich?
       
       ### Belegt
-      - LDL-Senkung: Meta-Analysen konsistent positiv (–0,15 bis –0,20 mmol/L)
+      - Cholesterin: Eine Meta-Analyse von 14 RCTs fand eine kleine Senkung (Gesamtcholesterin 0,19 mmol/L, LDL 0,06 mmol/L)
       - Entzündungsmarker: CRP, IL-6 sinken in RCTs
       - Blutdruck: Kleine, aber konsistente Reduktionen in mehreren RCTs
       - Fettmasse: Geringfügige Reduktion (kombiniert mit Koffein stärker)
       
       ### Epidemiologisch stark, kausal unklar
-      - Japanische Studien: Hohes Grünteekonsum korreliert mit weniger Herzerkrankungen und bestimmten Krebsarten
+      - Japanische Ohsaki-Studie (PMID 16968850, 40.530 Personen): Wer viel Grüntee trank, starb seltener an Herz-Kreislauf-Erkrankungen. Bei Krebs zeigte sich kein signifikanter Unterschied
       - Problem: Confounding (Grünteetrinker haben oft gesündere Lebensstile)
       
       ### Nicht belegt beim Menschen
@@ -113,13 +120,13 @@ locales:
       ## What do the studies really show?
 
       ### Proven effects
-      - **LDL reduction**: Meta-analyses consistently show decreases of 0.15–0.20 mmol/L
+      - **Cholesterol**: A meta-analysis of 14 RCTs found a small reduction (total cholesterol 0.19 mmol/L, LDL 0.06 mmol/L)
       - **Inflammatory markers**: CRP and IL-6 decline in RCTs
       - **Blood pressure**: Small but consistent reductions in multiple RCTs
       - **Fat mass**: Modest reduction (stronger when combined with caffeine)
 
       ### Epidemiologically strong, causally unclear
-      - **Japanese studies**: High green tea consumption correlates with fewer cardiovascular events and certain cancers
+      - **Japanese Ohsaki study** (PMID 16968850, 40,530 people): people who drank a lot of green tea died less often from cardiovascular disease. For cancer there was no significant difference
       - **The problem**: Confounding—green tea drinkers typically have healthier overall lifestyles
 
       ### Not proven in humans
@@ -273,3 +280,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:21715508"
+  - relation: basiert_auf_studie
+    target: studie-21366839
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:21366839"
+  - relation: basiert_auf_studie
+    target: studie-16968850
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:16968850"

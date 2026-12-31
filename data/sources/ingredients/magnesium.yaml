@@ -38,37 +38,37 @@ key_studies:
     targets: [stress]
     finding:
       de: >-
-        Magnesiumergänzung verbesserte Stressparameter und Schlafqualität; Mangel und Stress verstärken sich gegenseitig in einem negativen Kreislauf.
+        Review: Stress kann den Magnesiumverlust erhöhen, und ein Mangel kann anfälliger für Stress machen (Teufelskreis). Die Zusammenfassung berichtet keine Ergebnisse zur Schlafqualität.
       en: >-
-        Magnesium supplementation improved stress parameters and sleep quality; deficiency and stress reinforce each other in a negative cycle.
+        Review: stress can increase magnesium loss, and a deficiency can make people more susceptible to stress (vicious circle). The abstract reports no results on sleep quality.
   - ref: pmid-15223977
     targets: [blutzucker]
     finding:
       de: >-
-        RCT: Magnesiumsupplementierung (2,5 g MgCl2/Tag für 3 Monate) reduzierte Insulinresistenz bei Personen mit Magnesiummangel signifikant.
+        RCT mit Personen mit Insulinresistenz und niedrigen Magnesiumwerten: 2,5 g Magnesiumchlorid pro Tag über 3 Monate senkten den HOMA-IR von 4,6 auf 2,6. Mit Placebo änderte er sich nicht.
       en: >-
-        RCT: magnesium supplementation (2.5 g MgCl2/day for 3 months) significantly reduced insulin resistance in individuals with magnesium deficiency.
+        RCT in people with insulin resistance and low magnesium levels: 2.5 g magnesium chloride a day for 3 months lowered HOMA-IR from 4.6 to 2.6. It did not change with placebo.
   - ref: pmid-20152124
     targets: [kognition]
     finding:
       de: >-
-        Magnesium-L-Threonat erhöhte Gehirn-Magnesiumspiegel bei Ratten und verbesserte Kurz- und Langzeitgedächtnis. Humanstudien noch klein und begrenzt.
+        Studie an Ratten: Magnesium-L-Threonat erhöhte das Magnesium im Gehirn und verbesserte Lernen, Kurz- und Langzeitgedächtnis. Belege beim Menschen liefert diese Studie nicht.
       en: >-
-        Magnesium L-threonate raised brain magnesium levels in rats and improved short- and long-term memory. Human studies are still small and limited.
+        Study in rats: magnesium L-threonate raised brain magnesium and improved learning and short- and long-term memory. This study provides no evidence in humans.
   - ref: pmid-27402922
     targets: [blutdruck, herz-kreislauf]
     finding:
       de: >-
-        Metaanalyse (34 RCTs, n=2.028): Magnesium senkte systolischen Blutdruck um ca. 3–4 mmHg und diastolischen um ca. 2–3 mmHg. Effekt stärker bei höheren Ausgangswerten und niedrigen Magnesiumspiegeln.
+        Meta-Analyse (34 RCTs, n=2.028): Im Mittel 368 mg Magnesium pro Tag über 3 Monate senkten den Blutdruck systolisch um 2,0 mmHg (95%-KI 0,4–3,6) und diastolisch um 1,8 mmHg (0,7–2,8).
       en: >-
-        Meta-analysis (34 RCTs, n=2,028): magnesium lowered systolic blood pressure by ~3–4 mmHg and diastolic by ~2–3 mmHg. Effect stronger at higher baseline values and lower magnesium levels.
+        Meta-analysis (34 RCTs, n=2,028): a median of 368 mg magnesium a day for 3 months lowered blood pressure by 2.0 mmHg systolic (95% CI 0.4–3.6) and 1.8 mmHg diastolic (0.7–2.8).
   - ref: pmid-23853635
     targets: [schlaf, stress]
     finding:
       de: >-
-        RCT (n=46 ältere Erwachsene): 500 mg Magnesium/Tag über 8 Wochen verbesserte Schlafqualität, -dauer und Insomnie-Scores signifikant gegenüber Placebo.
+        RCT (46 ältere Menschen mit Schlafproblemen): 500 mg Magnesium pro Tag über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Bei der gesamten Schlafdauer gab es keinen signifikanten Unterschied.
       en: >-
-        RCT (n=46 older adults): 500 mg magnesium/day over 8 weeks significantly improved sleep quality, duration, and insomnia scores vs. placebo.
+        RCT (46 older people with insomnia): 500 mg magnesium a day for 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly.
   - ref: pmid-41641401
     targets: [blutzucker, herz-kreislauf]
     finding:
@@ -82,7 +82,7 @@ locales:
     summary: >-
       Magnesium ist an über 300 enzymatischen Reaktionen beteiligt. Niedrige Zufuhr ist in Deutschland häufig. Die Form beeinflusst Bioverfügbarkeit und Verträglichkeit deutlich.
     evidenceSummary: >-
-      Für grundlegende Körperfunktionen (Energie, Muskeln, Nerven) exzellent belegt; EFSA hat zahlreiche Claims zugelassen. Metaanalysen zeigen Blutdrucksenkung um 3–4 mmHg systolisch und Verbesserung der Insulinsensitivität bei Mangel. Kognitive Wirkung von Mg-L-Threonat beim Menschen noch begrenzt belegt.
+      Für grundlegende Körperfunktionen (Energie, Muskeln, Nerven) exzellent belegt; EFSA hat zahlreiche Claims zugelassen. Eine Meta-Analyse zeigt eine Blutdrucksenkung um etwa 2 mmHg systolisch, ein RCT eine bessere Insulinsensitivität bei Mangel. Kognitive Wirkung von Mg-L-Threonat beim Menschen noch begrenzt belegt.
     body: |
       ## Die wichtigste Frage: Welche Form?
       
@@ -110,11 +110,11 @@ locales:
       
       ### Blutdruck
       
-      Eine Metaanalyse von 34 RCTs (Zhang et al. 2016, n=2.028) zeigte: Magnesiumsupplementierung senkte den systolischen Blutdruck im Durchschnitt um **ca. 3–4 mmHg** und den diastolischen um **ca. 2–3 mmHg**. Der Effekt war stärker bei Personen mit niedrigen Ausgangsspiegeln und höherem Blutdruck – klinisch relevant als Ergänzung bei der Hypertonie-Behandlung, kein Ersatz für Medikamente.
+      Eine Meta-Analyse von 34 RCTs (Zhang et al. 2016, PMID 27402922, n=2.028) zeigte: Im Mittel 368 mg Magnesium pro Tag senkten den systolischen Blutdruck um **2,0 mmHg** und den diastolischen um **1,8 mmHg**. Das ist ein kleiner Effekt und kein Ersatz für Medikamente.
       
       ### Schlafqualität
       
-      Ein RCT (Abbasi 2012, n=46 ältere Erwachsene) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserte Schlafqualität, Schlafdauer und Insomnie-Scores signifikant gegenüber Placebo. Subgruppe älterer Personen mit niedrigen Spiegeln profitiert am stärksten.
+      Ein RCT (Abbasi 2012, PMID 23853635, n=46 ältere Menschen mit Schlafproblemen) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Die gesamte Schlafdauer unterschied sich nicht signifikant. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg).
       
       ### Insulinsensitivität bei Mangel
       
@@ -172,7 +172,7 @@ locales:
     summary: >-
       Magnesium is involved in over 300 enzymatic reactions. Low intake is common. The form significantly affects bioavailability and tolerability.
     evidenceSummary: >-
-      For core body functions (energy, muscles, nerves) the evidence is excellent; EFSA has approved numerous claims. Meta-analyses show blood pressure reduction of 3–4 mmHg systolic and improved insulin sensitivity in deficiency. Cognitive effects of Mg-L-threonate are less established in humans.
+      For core body functions (energy, muscles, nerves) the evidence is excellent; EFSA has approved numerous claims. A meta-analysis shows a blood pressure reduction of about 2 mmHg systolic, and an RCT shows improved insulin sensitivity in deficiency. Cognitive effects of Mg-L-threonate are less established in humans.
     body: |
       ## The Key Question: Which Form?
       
@@ -202,11 +202,11 @@ locales:
       
       ### Blood pressure
       
-      A meta-analysis of 34 RCTs (Zhang et al. 2016, n=2,028) showed: magnesium supplementation lowered systolic blood pressure by an average of **~3–4 mmHg** and diastolic by **~2–3 mmHg**. The effect was stronger in people with low baseline levels and higher blood pressure — clinically relevant as an adjunct in hypertension management, not a replacement for medication.
+      A meta-analysis of 34 RCTs (Zhang et al. 2016, PMID 27402922, n=2,028) showed: a median of 368 mg magnesium a day lowered systolic blood pressure by **2.0 mmHg** and diastolic by **1.8 mmHg**. This is a small effect and not a replacement for medication.
       
       ### Sleep quality
       
-      An RCT (Abbasi 2012, n=46 older adults) showed: **500 mg magnesium/day** over 8 weeks significantly improved sleep quality, sleep duration, and insomnia scores vs. placebo. The subgroup of older individuals with low magnesium levels benefited most.
+      An RCT (Abbasi 2012, PMID 23853635, n=46 older people with insomnia) showed: **500 mg magnesium/day** over 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly. The study dose is above the upper level for supplements (250 mg).
       
       ### Insulin sensitivity in deficiency
       
@@ -349,6 +349,12 @@ relations:
     target: efsa-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: wird_eingesetzt_fuer
+    target: schmerz
+    direction: outgoing
+    confidence: 0.5
+    evidence_strength: niedrig
+    note: "Hinweise auf Migraene-Prophylaxe bei Mangel"
   - relation: basiert_auf_studie
     target: studie-33260549
     direction: outgoing
@@ -358,7 +364,7 @@ relations:
     target: studie-15223977
     direction: outgoing
     confidence: 0.9
-    source: "pmid:15189112"
+    source: "pmid:15223977"
   - relation: basiert_auf_studie
     target: studie-20152124
     direction: outgoing
@@ -368,7 +374,7 @@ relations:
     target: studie-27402922
     direction: outgoing
     confidence: 0.9
-    source: "pmid:26837598"
+    source: "pmid:27402922"
   - relation: basiert_auf_studie
     target: studie-23853635
     direction: outgoing
@@ -379,9 +385,3 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:41641401"
-  - relation: wird_eingesetzt_fuer
-    target: schmerz
-    direction: outgoing
-    confidence: 0.5
-    evidence_strength: niedrig
-    note: "Hinweise auf Migraene-Prophylaxe bei Mangel"

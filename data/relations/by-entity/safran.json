@@ -38,6 +38,12 @@
       "confidence": 1
     },
     {
+      "relation": "wird_eingesetzt_fuer",
+      "target": "sexuelle-dysfunktion",
+      "direction": "outgoing",
+      "confidence": 0.6
+    },
+    {
       "relation": "basiert_auf_studie",
       "target": "studie-24299602",
       "direction": "outgoing",
@@ -65,7 +71,7 @@
       "relation": "basiert_auf_studie",
       "target": "studie-34419735",
       "direction": "outgoing",
-      "confidence": 0.8,
+      "confidence": 0.9,
       "source": "pmid:34419735",
       "evidence_level": "expert_review"
     },
@@ -76,12 +82,6 @@
       "confidence": 0.9,
       "source": "pmid:22552758",
       "evidence_level": "human_rct"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "sexuelle-dysfunktion",
-      "direction": "outgoing",
-      "confidence": 0.6
     }
   ]
 }

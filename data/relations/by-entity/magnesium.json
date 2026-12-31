@@ -134,6 +134,14 @@
       "confidence": 1
     },
     {
+      "relation": "wird_eingesetzt_fuer",
+      "target": "schmerz",
+      "direction": "outgoing",
+      "confidence": 0.5,
+      "evidence_strength": "niedrig",
+      "note": "Hinweise auf Migraene-Prophylaxe bei Mangel"
+    },
+    {
       "relation": "basiert_auf_studie",
       "target": "studie-33260549",
       "direction": "outgoing",
@@ -147,7 +155,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:15223977",
-      "evidence_level": "expert_review"
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
@@ -180,14 +188,6 @@
       "confidence": 0.9,
       "source": "pmid:41641401",
       "evidence_level": "meta_analysis"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "schmerz",
-      "direction": "outgoing",
-      "confidence": 0.5,
-      "evidence_strength": "niedrig",
-      "note": "Hinweise auf Migraene-Prophylaxe bei Mangel"
     }
   ]
 }

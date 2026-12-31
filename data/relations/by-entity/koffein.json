@@ -140,6 +140,12 @@
       "confidence": 1
     },
     {
+      "relation": "hat_interaktion_mit",
+      "target": "l-theanin",
+      "direction": "incoming",
+      "confidence": 0.7
+    },
+    {
       "relation": "basiert_auf_studie",
       "target": "studie-20464765",
       "direction": "outgoing",
@@ -149,17 +155,19 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-42371142",
+      "target": "studie-24459154",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42371142",
-      "evidence_level": "expert_review"
+      "source": "pmid:24459154",
+      "evidence_level": "meta_analysis"
     },
     {
-      "relation": "hat_interaktion_mit",
-      "target": "l-theanin",
-      "direction": "incoming",
-      "confidence": 0.7
+      "relation": "basiert_auf_studie",
+      "target": "studie-27612937",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27612937",
+      "evidence_level": "expert_review"
     }
   ]
 }

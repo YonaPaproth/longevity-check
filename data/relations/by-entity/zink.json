@@ -94,6 +94,14 @@
       "confidence": 0.7
     },
     {
+      "relation": "wird_eingesetzt_fuer",
+      "target": "prostata",
+      "direction": "outgoing",
+      "confidence": 0.6,
+      "evidence_strength": "moderat",
+      "note": "Prostatagewebe hat hohe Zinkkonzentration; Supplementierung bei Mangel relevant fuer Prostatagesundheit"
+    },
+    {
       "relation": "basiert_auf_studie",
       "target": "studie-31174269",
       "direction": "outgoing",
@@ -116,14 +124,6 @@
       "confidence": 0.9,
       "source": "pmid:24388876",
       "evidence_level": "systematic_review"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "prostata",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "evidence_strength": "moderat",
-      "note": "Prostatagewebe hat hohe Zinkkonzentration; Supplementierung bei Mangel relevant fuer Prostatagesundheit"
     }
   ]
 }

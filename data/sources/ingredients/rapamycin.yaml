@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 5
   publishedAt: "2026-06-13"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -37,9 +37,16 @@ key_studies:
     targets: [immunsystem]
     finding:
       de: >-
-        RCT (n=218, 65+): Niedrigdosis-Everolimus (mTOR-Inhibitor wie Rapamycin) über 6 Wochen verbesserte die Immunantwort auf Grippeimpfung um ~20 %. Erste Humanstudie, die zeigt, dass mTOR-Hemmung altersbedingte Immunschwäche teilweise umkehren kann.
+        RCT mit älteren Menschen: Der mTOR-Hemmer Everolimus (RAD001), ein Abkömmling von Rapamycin, verstärkte die Immunantwort auf eine Grippeimpfung um etwa 20 %. Die Autoren halten einen Nutzen gegen die Alterung des Immunsystems für möglich; belegt ist er damit nicht.
       en: >-
-        RCT (n=218, age 65+): low-dose everolimus (mTOR inhibitor like rapamycin) for 6 weeks improved influenza vaccine response by ~20%. First human trial showing mTOR inhibition can partially reverse age-related immune decline.
+        RCT in older people: the mTOR inhibitor everolimus (RAD001), a derivative of rapamycin, increased the immune response to an influenza vaccine by about 20%. The authors consider a benefit against ageing of the immune system possible; this trial does not establish it.
+  - ref: pmid-40188830
+    targets: [alterung]
+    finding:
+      de: >-
+        PEARL-Studie: RCT mit 114 ausgewerteten gesunden Erwachsenen, 5 oder 10 mg Rapamycin pro Woche über 48 Wochen. Das Bauchfett (Hauptziel) änderte sich nicht signifikant. Nebenwirkungen waren ähnlich häufig wie mit Placebo. Frauen mit 10 mg gewannen etwas fettfreie Masse.
+      en: >-
+        PEARL trial: RCT with 114 healthy adults analysed, 5 or 10 mg rapamycin a week for 48 weeks. Visceral fat (the primary outcome) did not change significantly. Adverse events were about as frequent as with placebo. Women on 10 mg gained some lean mass.
   - ref: pmid-31316753
     targets: [alterung, schlaf, verdauung]
     finding:
@@ -86,15 +93,15 @@ locales:
 
       ## Was zeigen die Humanstudien?
 
-      ### PEARL Trial (2023)
+      ### PEARL-Studie (2025)
 
-      Der erste dedizierte Longevity-RCT mit Rapamycin am Menschen. 40 gesunde Erwachsene (55–85 Jahre) erhielten **5 mg Rapamycin wöchentlich** oder Placebo über 8 Wochen.
+      Eine einjährige Studie zu Rapamycin und gesundem Altern (Moel et al., PMID 40188830). Ausgewertet wurden 114 gesunde Erwachsene, die 48 Wochen lang **5 oder 10 mg Rapamycin pro Woche** oder Placebo einnahmen.
 
-      Ergebnis: **Gut verträglich, keine schweren Nebenwirkungen, keine messbare Immunsuppression** bei wöchentlicher Dosierung. Die Studie war nicht groß genug für Wirksamkeitsaussagen, aber sie lieferte wichtige Sicherheitsdaten.
+      Ergebnis: Unerwünschte Ereignisse waren ähnlich häufig wie mit Placebo. Das **Bauchfett, das Hauptziel der Studie, änderte sich nicht signifikant**. Frauen mit 10 mg gewannen fettfreie Masse und berichteten weniger Schmerzen. Das verwendete Präparat wurde möglicherweise schlechter aufgenommen als Fertigarzneimittel.
 
       ### Mannick 2014 (Immunseneszenz)
 
-      218 Personen über 65 erhielten niedrig dosierten Everolimus (ein Rapamycin-Analogon). Nach 6 Wochen war die **Immunantwort auf eine Grippeimpfung um ~20 % verbessert** — ein direkter Nachweis, dass mTOR-Hemmung altersbedingte Immunschwäche teilweise umkehren kann.
+      218 Personen über 65 erhielten niedrig dosierten Everolimus (ein Rapamycin-Analogon). Nach 6 Wochen war die **Immunantwort auf eine Grippeimpfung um ~20 % verbessert**. Die Autoren sehen darin einen Hinweis auf einen möglichen Nutzen für das alternde Immunsystem, keinen Nachweis.
 
       ### Off-Label-Bewegung
 
@@ -157,15 +164,15 @@ locales:
 
       ## What do the human studies show?
 
-      ### PEARL Trial (2023)
+      ### PEARL trial (2025)
 
-      The first dedicated longevity RCT with rapamycin in humans. 40 healthy adults (ages 55–85) received **5 mg rapamycin weekly** or placebo for 8 weeks.
+      A one-year trial of rapamycin and healthy ageing (Moel et al., PMID 40188830). It analysed 114 healthy adults who took **5 or 10 mg rapamycin a week** or placebo for 48 weeks.
 
-      Result: **Well tolerated, no serious adverse events, no measurable immunosuppression** at weekly dosing. The study was not powered for efficacy claims, but it provided important safety data.
+      Result: adverse events were about as frequent as with placebo. **Visceral fat, the primary outcome, did not change significantly.** Women on 10 mg gained lean mass and reported less pain. The compounded product used may have been absorbed less well than commercial medicines.
 
       ### Mannick 2014 (Immunosenescence)
 
-      218 adults over 65 received low-dose everolimus (a rapamycin analogue). After 6 weeks, the **immune response to influenza vaccination improved by ~20%** — direct evidence that mTOR inhibition can partially reverse age-related immune decline.
+      218 adults over 65 received low-dose everolimus (a rapamycin analogue). After 6 weeks, the **immune response to influenza vaccination improved by ~20%**. The authors see this as a sign of a possible benefit for the ageing immune system, not as proof.
 
       ### The off-label movement
 
@@ -227,7 +234,7 @@ relations:
   - relation: basiert_auf_studie
     target: studie-19587680
     direction: outgoing
-    confidence: 0.95
+    confidence: 0.9
     source: "pmid:19587680"
   - relation: basiert_auf_studie
     target: studie-25540326
@@ -235,7 +242,12 @@ relations:
     confidence: 0.9
     source: "pmid:25540326"
   - relation: basiert_auf_studie
+    target: studie-40188830
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:40188830"
+  - relation: basiert_auf_studie
     target: studie-31316753
     direction: outgoing
-    confidence: 0.85
-    source: "pmid:32686767"
+    confidence: 0.9
+    source: "pmid:31316753"

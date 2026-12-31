@@ -131,13 +131,6 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-19007524",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:19007524"
-    },
-    {
-      "relation": "basiert_auf_studie",
       "target": "studie-21715508",
       "direction": "outgoing",
       "confidence": 0.9,
@@ -146,10 +139,19 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-29684494",
+      "target": "studie-21366839",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:29684494"
+      "source": "pmid:21366839",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-16968850",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:16968850",
+      "evidence_level": "human_observational"
     }
   ]
 }
