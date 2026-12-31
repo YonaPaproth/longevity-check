@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-31",
-  "total": 454,
-  "with_type": 438,
+  "total": 455,
+  "with_type": 439,
   "with_reviews": 15,
-  "with_ingredients": 379,
+  "with_ingredients": 381,
   "studies": [
     {
       "id": "pmid-41641401",
@@ -1494,7 +1494,7 @@
       "study_type": "Meta-Analysis",
       "evidence_quality": "high",
       "n": "",
-      "coi": "",
+      "coi": "none",
       "effect_size": "",
       "ingredients": [
         "selen"
@@ -3475,7 +3475,7 @@
       "study_type": "Review",
       "evidence_quality": "low",
       "n": "",
-      "coi": "",
+      "coi": "unclear",
       "effect_size": "",
       "ingredients": [
         "schisandra"
@@ -4923,6 +4923,23 @@
       "research_reviews": []
     },
     {
+      "id": "pmid-23594003",
+      "pmid": "23594003",
+      "title": "A randomized trial of glutamine and antioxidants in critically ill patients.",
+      "authors": "Heyland D et al.",
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23594003/",
+      "study_type": "RCT",
+      "evidence_quality": "high",
+      "n": "1223",
+      "coi": "",
+      "effect_size": "",
+      "ingredients": [
+        "l-glutamin"
+      ],
+      "research_reviews": []
+    },
+    {
       "id": "pmid-23615880",
       "pmid": "23615880",
       "title": "Glycine metabolism in animals and humans: implications for nutrition and health",
@@ -5154,7 +5171,7 @@
       "study_type": "RCT",
       "evidence_quality": "high",
       "n": "179",
-      "coi": "",
+      "coi": "industry",
       "effect_size": "",
       "ingredients": [
         "silymarin"
@@ -7505,7 +7522,9 @@
       "n": "",
       "coi": "",
       "effect_size": "",
-      "ingredients": [],
+      "ingredients": [
+        "l-glutamin"
+      ],
       "research_reviews": []
     },
     {

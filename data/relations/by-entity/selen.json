@@ -15,18 +15,6 @@
     },
     {
       "relation": "wird_eingesetzt_fuer",
-      "target": "stress",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
       "target": "oxidativer-stress",
       "direction": "outgoing",
       "confidence": 0.7
@@ -74,14 +62,6 @@
       "confidence": 0.9,
       "source": "pmid:22381456",
       "evidence_level": "human_observational"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "prostata",
-      "direction": "outgoing",
-      "confidence": 0.6,
-      "evidence_strength": "moderat",
-      "note": "Prospektive Studien zeigen inverse Assoziation zwischen Selenstatus und BPH-Risiko"
     },
     {
       "relation": "basiert_auf_studie",

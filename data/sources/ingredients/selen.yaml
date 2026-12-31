@@ -37,16 +37,16 @@ key_studies:
     targets: [immunsystem]
     finding:
       de: >-
-        Systematischer Review: Ein nicht optimaler Selenstatus ist in Europa weit verbreitet, die Zufuhr ist in Osteuropa niedriger als in Westeuropa. Die Autorinnen beraten einen Hersteller von Nahrungsergänzungsmitteln.
+        Systematischer Review (für Europa Studien aus der Suche von Januar 2002 bis November 2014): Ein nicht optimaler Selenstatus war in Europa weit verbreitet, die Zufuhr in Osteuropa niedriger als in Westeuropa. Die Daten sind also älter als zehn Jahre. Ein Anbieter von Nahrungsergänzungsmitteln finanzierte die Arbeit.
       en: >-
-        Systematic review: suboptimal selenium status is widespread in Europe, and intake is lower in Eastern than in Western Europe. The authors are consultants to a supplement manufacturer.
+        Systematic review (for Europe, literature search from January 2002 to November 2014): suboptimal selenium status was widespread in Europe, and intake was lower in Eastern than in Western Europe. The data are therefore more than ten years old. A supplement distributor funded the work.
   - ref: pmid-38243784
     targets: [schilddruese]
     finding:
       de: >-
-        Meta-Analyse (35 Studien) bei Hashimoto-Thyreoiditis: Unter Selen sanken TPO-Antikörper, ohne Schilddrüsenhormone auch der TSH-Wert. fT4, fT3 und Schilddrüsenvolumen änderten sich nicht signifikant. Die Sicherheit der Evidenz war moderat.
+        Meta-Analyse (35 Studien) bei Hashimoto-Thyreoiditis: Unter Selen sanken TPO-Antikörper, ohne Schilddrüsenhormone auch der TSH-Wert. fT4, fT3 und Schilddrüsenvolumen änderten sich nicht signifikant. Die Sicherheit der Evidenz war moderat. Das sind Laborwerte: Bei der Lebensqualität fanden vier von sechs Gruppen keinen signifikanten Unterschied, und ob niedrigere Antikörper Betroffenen nützen, ist offen.
       en: >-
-        Meta-analysis (35 studies) in Hashimoto thyroiditis: TPO antibodies fell with selenium, and TSH fell in people not taking thyroid hormone. fT4, fT3 and thyroid volume did not change significantly. The certainty of evidence was moderate.
+        Meta-analysis (35 studies) in Hashimoto thyroiditis: TPO antibodies fell with selenium, and TSH fell in people not taking thyroid hormone. fT4, fT3 and thyroid volume did not change significantly. The certainty of evidence was moderate. These are laboratory values: for quality of life, four of six cohorts found no significant difference, and whether lower antibodies help patients is open.
   - ref: pmid-22626835
     targets: [herz-kreislauf]
     finding:
@@ -60,7 +60,7 @@ locales:
     summary: >-
       Selen ist essenziell für Glutathionperoxidasen und Schilddrüsenhormone. In Deutschland und Österreich ist die Selenversorgung durch selenarme Böden strukturell niedrig.
     evidenceSummary: >-
-      Vergleichsweise gute Datenlage für essentielle Funktionen: Antioxidantien-Enzyme, Schilddrüse, normale Immunfunktion. EFSA Claims zugelassen. Deutschen Böden sind selenarm – Unterversorgung häufig. Dosierungsfenster eng: Mangel und Überdosierung haben beide ernste Folgen.
+      Selen ist für antioxidative Enzyme, Schilddrüse und normale Immunfunktion nötig; dafür gibt es zugelassene EU-Angaben. Ein zusätzlicher Nutzen von Präparaten bei ausreichender Versorgung ist damit nicht belegt. Zu wenig und zu viel Selen können schaden.
     body: |
       ## Was ist Selen?
       
@@ -70,7 +70,7 @@ locales:
       
       Anders als in vielen anderen Ländern sind die Böden in Deutschland, Österreich und der Schweiz **natürlicherweise selenarm** – eine Folge der Eiszeit und des sauren Regens. Das bedeutet: Wer sich rein mit lokalen pflanzlichen Lebensmitteln ernährt, nimmt strukturell weniger Selen auf.
       
-      Ein systematischer Review von 2015 fand in weiten Teilen Europas einen nicht optimalen Selenstatus. Die deutschen Studien darin sind klein oder betreffen einzelne Gruppen, zum Beispiel ältere Frauen mit im Mittel 92 µg/L im Serum. Einen verlässlichen Wert für ganz Deutschland liefern sie nicht.
+      Ein systematischer Review von 2015 wertete für Europa Veröffentlichungen von 2002 bis 2014 aus und fand in weiten Teilen einen nicht optimalen Selenstatus. Neuere Daten enthält er nicht. Die deutschen Studien darin sind klein oder betreffen einzelne Gruppen, zum Beispiel ältere Frauen mit im Mittel 92 µg/L im Serum. Einen verlässlichen Wert für ganz Deutschland liefern sie nicht.
       
       ## Was sagen die Studien wirklich?
       
@@ -81,11 +81,11 @@ locales:
       - Spermienbildung und -motilität
       
       ### Vergleichsweise gut untersucht
-      - **Hashimoto-Thyreoiditis**: Eine Meta-Analyse von 35 Studien fand niedrigere Anti-TPO-Antikörper. Ein niedrigerer Laborwert ist noch kein Nachweis, dass es Betroffenen besser geht
-      - **KiSel-10-Studie**: In einer schwedischen Studie mit 443 älteren Menschen starben unter Selen plus CoQ10 weniger an Herz-Kreislauf-Ursachen (5,9 % vs. 12,6 %). Das ist eine einzelne Studie mit einer Kombination
+      - **Hashimoto-Thyreoiditis**: Eine Meta-Analyse von 35 Studien fand niedrigere Anti-TPO-Antikörper. Das ist ein Laborwert, kein nachgewiesener Nutzen: Bei der Lebensqualität fanden vier von sechs Gruppen keinen signifikanten Unterschied ([Huwiler 2024](https://doi.org/10.1089/thy.2023.0556))
+      - **KiSel-10-Studie**: In einer schwedischen Studie mit 443 älteren Menschen starben unter Selen plus CoQ10 weniger an Herz-Kreislauf-Ursachen (5,9 % vs. 12,6 %). Das ist eine einzelne Studie mit einer Kombination, der Anteil des Selens ist unbekannt
       
       ### Nicht belegt
-      - Krebsprävention: SELECT-Studie zeigte keinen Nutzen bei gut versorgten US-Amerikanern (möglicherweise bereits optimal versorgt)
+      - Krebsprävention: Die SELECT-Studie mit 35.533 Männern fand mit 200 µg pro Tag nicht weniger Prostatakrebs oder andere Krebsarten ([Lippman 2009](https://doi.org/10.1001/jama.2008.864))
       - Lebensverlängerung beim Menschen
       
       ## Das enge Dosierungsfenster
@@ -99,7 +99,7 @@ locales:
 
       Die EFSA hat ihren Wert 2023 von 300 auf 255 µg gesenkt. Grundlage war Haarausfall bei 330 µg pro Tag in einer großen Studie (SELECT). Beide Werte sind keine Einnahmeempfehlung.
       
-      **Blutspiegel:** Die Aktivität der Glutathionperoxidase erreicht ihr Maximum bei etwa 90–100 µg/L im Plasma oder Serum. Über 120 µg/L war in Beobachtungsstudien das Risiko für Typ-2-Diabetes und einige Krebsarten erhöht ([Review 2015](https://doi.org/10.3390/nu7031494)). Mehr ist also nicht automatisch besser.
+      **Blutspiegel:** Die Aktivität der Glutathionperoxidase erreicht ihr Maximum bei etwa 90–100 µg/L im Plasma oder Serum. Über 120 µg/L war in Beobachtungsstudien das Risiko für Typ-2-Diabetes und einige Krebsarten erhöht ([Review 2015](https://doi.org/10.3390/nu7031494)). Das ist ein Befund aus Beobachtungen, der keine Ursache beweist, und kein allgemeiner Grenzwert für Präparate. Mehr ist aber nicht automatisch besser.
       
       ## Welche Form?
       
@@ -109,7 +109,7 @@ locales:
       
       ## Praktische Empfehlung
       
-      Lass deinen Selenspiegel einmal messen (Selen im Vollblut oder Serum). Bei niedrigen Werten solltest du die Dosis ärztlich klären. Bei normalen Werten: Supplementierung ist unnötig und potenziell schädlich.
+      Lass deinen Selenspiegel einmal messen (Selen im Vollblut oder Serum). Bei niedrigen Werten solltest du die Dosis ärztlich klären. Bei ausreichenden bis hohen Werten ist von zusätzlichem Selen kein Nutzen zu erwarten, es kann sogar schaden. Einen einzelnen Blutwert, der für alle als Grenze gilt, gibt es nicht.
       
       2–3 **Paranüsse täglich** liefern ca. 100–200 µg Selen. Der Gehalt schwankt stark, und die Menge zählt voll zur Obergrenze von 255 µg. Deshalb nicht mit Selenpräparaten kombinieren.
 
@@ -117,7 +117,7 @@ locales:
     summary: >-
       Selenium is essential for glutathione peroxidases and thyroid hormones. In Germany and Austria, selenium supply is structurally low due to selenium-depleted soils.
     evidenceSummary: >-
-      Comparatively solid evidence base for essential functions: antioxidant enzymes, thyroid, normal immune function. EFSA claims authorized. German soils are selenium-poor – undernutrition common. Dosing window is narrow: both deficiency and overdosing have serious consequences.
+      Selenium is needed for antioxidant enzymes, the thyroid and normal immune function, and EU health claims are authorised for these. This does not show an added benefit of supplements in people with adequate status. Too little and too much selenium can both cause harm.
     body: |
       ## What Is Selenium?
 
@@ -129,7 +129,7 @@ locales:
 
       Unlike many regions worldwide, the soils of Germany, Austria, and Switzerland are **naturally selenium-poor** – a legacy of glaciation and decades of acid rain. This is not a minor deficit; it is a structural, geographic reality. For someone eating only locally sourced plant foods, selenium intake is systematically compromised.
 
-      A 2015 systematic review found suboptimal selenium status across much of Europe. The German studies in it are small or cover specific groups, such as older women with a mean of 92 µg/L in serum. They do not give a reliable figure for Germany as a whole.
+      A 2015 systematic review covered European publications from 2002 to 2014 and found suboptimal selenium status across much of Europe. It contains no newer data. The German studies in it are small or cover specific groups, such as older women with a mean of 92 µg/L in serum. They do not give a reliable figure for Germany as a whole.
 
       Risk groups in Central Europe are particularly vulnerable: vegans and vegetarians (no meat or seafood, the richest sources); elderly populations (poorer absorption, dietary variety often decreases with age); and pregnant women (fetal demand for selenium increases dramatically, particularly for brain and immune development).
 
@@ -142,18 +142,18 @@ locales:
       - **Spermatogenesis and motility**: Glutathione peroxidase 4 (GPx4) is concentrated in testicular tissue and is essential for sperm development and mitochondrial integrity. Severe selenium deficiency impairs male fertility.
 
       ### Particularly Well-Studied
-      - **Hashimoto's thyroiditis**: A 2024 meta-analysis of 35 studies found lower anti-TPO antibodies with selenium, and lower TSH in people not taking thyroid hormone. fT4, fT3 and thyroid volume did not change significantly. A lower antibody level does not show that people feel better.
+      - **Hashimoto's thyroiditis**: A 2024 meta-analysis of 35 studies found lower anti-TPO antibodies with selenium, and lower TSH in people not taking thyroid hormone. fT4, fT3 and thyroid volume did not change significantly. These are laboratory values, not a demonstrated clinical benefit: for quality of life, four of six cohorts found no significant difference ([Huwiler 2024](https://doi.org/10.1089/thy.2023.0556)).
       - **Cardiovascular outcomes in the elderly**: In the KiSel-10 study (n=443, aged 70 to 88, Sweden), fewer people died of cardiovascular causes with selenium plus CoQ10 than with placebo over 5.2 years (5.9% vs. 12.6%). This is one trial of a combination, so the contribution of selenium alone is unknown.
 
       ### NOT Supported by Evidence
-      - **Cancer prevention**: The SELECT trial (n=35,533 well-nourished men, average baseline selenium 130 µg/L) found no reduction in prostate, lung, or colorectal cancer with high-dose selenium supplementation. This suggests that in populations already adequately supplied, additional selenium adds no protective benefit. The situation may differ in populations with frank selenium deficiency, but this has not been tested in a definitive RCT.
+      - **Cancer prevention**: The SELECT trial (35,533 relatively healthy men) found no reduction in prostate, lung, or colorectal cancer with 200 µg of selenium a day ([Lippman 2009](https://doi.org/10.1001/jama.2008.864)).
       - **Life extension in humans**: No human longevity studies exist. Animal work in mice suggests potential pathways, but extrapolation to humans is speculative.
 
       ## The Narrow Dosing Window
 
       Selenium exemplifies the principle that "the dose makes the poison." Both too little and too much cause harm.
 
-      **Blood level:** glutathione peroxidase activity reaches its maximum at about 90–100 µg/L in plasma or serum. Above 120 µg/L, the risk of type 2 diabetes and some cancers was higher in observational studies ([review 2015](https://doi.org/10.3390/nu7031494)). More is not automatically better.
+      **Blood level:** glutathione peroxidase activity reaches its maximum at about 90–100 µg/L in plasma or serum. Above 120 µg/L, the risk of type 2 diabetes and some cancers was higher in observational studies ([review 2015](https://doi.org/10.3390/nu7031494)). This is an observational finding that does not prove cause, and not a universal cutoff for supplements. Still, more is not automatically better.
 
       For long-term intake, two values need to be kept apart:
 
@@ -174,9 +174,9 @@ locales:
 
       ## Practical Recommendation
 
-      Have your selenium level measured once (whole blood or serum; plasma is also acceptable). Whole-blood selenium better reflects tissue saturation. If your level is below 90 µg/L and you have symptoms suggestive of deficiency (fatigue, poor wound healing, recurrent infections, hair loss, or thyroid autoimmunity), clarify the dose with a doctor and retest after 8–12 weeks.
+      Have your selenium level measured once (whole blood or serum; plasma is also acceptable). Whole-blood selenium better reflects tissue saturation. If the value is low, clarify the cause and any dose with a doctor.
 
-      If your level is already above 120 µg/L, supplementation is unnecessary and may be harmful, particularly if you also consume Brazil nuts regularly.
+      If your status is already adequate to high, extra selenium is not expected to help and may be harmful ([Rayman 2012](https://doi.org/10.1016/S0140-6736(11)61452-9)). No single blood value is a cutoff that fits everyone.
 
       Two to three **Brazil nuts daily** supply approximately 100–200 µg of selenium naturally – but the content varies dramatically by soil, so the dose is unpredictable. This amount counts fully towards the upper level of 255 µg, so do not combine it with selenium supplements.
 
@@ -189,14 +189,6 @@ relations:
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
     target: immunsystem
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: stress
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: herz-kreislauf
     direction: outgoing
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
@@ -232,12 +224,6 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:22381456"
-  - relation: wird_eingesetzt_fuer
-    target: prostata
-    direction: outgoing
-    confidence: 0.6
-    evidence_strength: moderat
-    note: "Prospektive Studien zeigen inverse Assoziation zwischen Selenstatus und BPH-Risiko"
   - relation: basiert_auf_studie
     target: studie-25734564
     direction: outgoing
