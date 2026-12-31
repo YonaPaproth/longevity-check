@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -40,13 +40,13 @@ key_studies:
         Review: Schilddrüsenfunktion beeinflusst Alterungsprozesse direkt – über Stoffwechsel, Mitochondrienfunktion und Entzündungsregulation. Jodversorgung bleibt lebenslang relevant.
       en: >-
         Review: thyroid function directly influences aging processes – via metabolism, mitochondrial function, and inflammation regulation. Adequate iodine status remains relevant throughout life.
-  - ref: pmid-24891972
+  - ref: pmid-24342882
     targets: [schilddruese]
     finding:
       de: >-
-        Review: Zu hohe Jodzufuhr kann Hashimoto-Thyreoiditis triggern oder verschlimmern. Besonders bei genetischer Prädisposition. Zeigt die Bedeutung der richtigen Dosierung.
+        Review: Mehr als 150 µg Jod am Tag werden meist gut vertragen. Bei Menschen mit Schilddrüsenerkrankungen, älteren Menschen, Ungeborenen und Neugeborenen kann zu viel Jod jedoch eine Unter- oder Überfunktion der Schilddrüse auslösen.
       en: >-
-        Review: excess iodine can trigger or exacerbate Hashimoto's thyroiditis, particularly in genetically predisposed individuals. Demonstrates the importance of appropriate dosing.
+        Review: more than 150 µg of iodine a day is usually well tolerated. In people with existing thyroid disease, older people, fetuses and newborns, however, excess iodine may cause an underactive or overactive thyroid.
 
 locales:
   de:
@@ -65,7 +65,6 @@ locales:
       
       Obwohl Deutschland ein Jodsalz-Programm betreibt, gilt es weiterhin als **Jodmangelgebiet**:
       
-      - Mittlere Jodausscheidung im Urin: ~108 µg/L (Zielwert WHO: >150 µg/L)
       - Ursache: Böden arm an Jod, Meerwasserfische wenig gegessen, vegane/vegetarische Ernährung ohne Meeresfrüchte
       - Besonders betroffen: Schwangere (war mit höheren Werten verbundener Bedarf), Veganer, Menschen die kein jodiertes Salz verwenden
       
@@ -101,7 +100,7 @@ locales:
       |---|---|
       | Mangel | Struma, Hypothyreose, kognitive Störungen |
       | Optimal (150–250 µg/Tag) | Normale Schilddrüsenfunktion |
-      | Exzess (>500 µg/Tag dauerhaft) | Kann Hashimoto triggern, Hyperthyreose |
+      | Exzess (>500 µg/Tag dauerhaft) | Unter- oder Überfunktion der Schilddrüse möglich, vor allem bei Vorerkrankung |
       
       **Hochdosierte Jod-Supplements** (>500 µg/Tag) sind für die meisten Menschen kontraproduktiv und werden häufig in unseriösen „Detox"-Supplements vermarktet.
       
@@ -134,7 +133,6 @@ locales:
 
       Despite operating an iodine salt program, Germany remains classified as an **iodine-deficient region**:
 
-      - Median urinary iodine excretion: ~108 µg/L (WHO target: >150 µg/L)
       - Root causes: iodine-poor soils, low consumption of seafish, vegan/vegetarian diets without seafood
       - High-risk groups: pregnant women (elevated requirements), vegans, people avoiding iodized salt
 
@@ -170,7 +168,7 @@ locales:
       |---|---|
       | Deficiency | Goiter, hypothyroidism, cognitive impairment |
       | Optimal (150–250 µg/day) | Normal thyroid function |
-      | Excess (>500 µg/day chronically) | Can trigger Hashimoto's, hyperthyroidism |
+      | Excess (>500 µg/day chronically) | Underactive or overactive thyroid possible, especially with existing thyroid disease |
 
       **High-dose iodine supplements** (>500 µg/day) are often counterproductive and frequently marketed in dubious "detox" products.
 
@@ -254,6 +252,11 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:22536526"
+  - relation: basiert_auf_studie
+    target: studie-24342882
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:24342882"
   - relation: hat_interaktion_mit
     target: sulforaphan
     direction: incoming

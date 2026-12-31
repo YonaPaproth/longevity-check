@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,13 +26,13 @@ efsa_notes:
     Multiple EFSA-approved health claims under Regulation (EC) 1924/2006: Calcium contributes to the maintenance of normal bone health (including children), normal muscle function, normal neurotransmission, and normal energy metabolism. For children, an additional claim covers normal bone development. All claims relate to adequate intake, not megadose supplementation.
 
 key_studies:
-  - ref: pmid-42423994
+  - ref: pmid-26420598
     targets: [knochen]
     finding:
       de: >-
-        Meta-Analyse (RCTs, n>50.000): Calcium-Supplementation erhöhte die Knochenmineraldichte (BMD) signifikant um ~0,7–1,8 % über 2 Jahre. Frakturrisikoreduktion war statistisch nicht konsistent nachweisbar; Nutzen am größten bei Basisdefizit.
+        Meta-Analyse von 59 RCTs mit Menschen über 50 (51 davon zu Präparaten, n=12.257): Calciumpräparate erhöhten die Knochendichte um 0,7–1,8 %. Der Zuwachs war klein und nahm nach dem ersten Jahr nicht weiter zu. Dass dadurch das Frakturrisiko klinisch bedeutsam sinkt, halten die Autoren für unwahrscheinlich.
       en: >-
-        Meta-analysis of RCTs (n>50,000): Calcium supplementation significantly increased bone mineral density (BMD) by ~0.7–1.8% over 2 years. Fracture risk reduction was not consistently demonstrable; benefit greatest in baseline deficiency.
+        Meta-analysis of 59 RCTs in people over 50 (51 of them on supplements, n=12,257): calcium supplements increased bone mineral density by 0.7–1.8%. The gain was small and did not grow further after the first year. The authors consider a clinically significant reduction in fracture risk unlikely.
   - ref: pmid-26420590
     targets: [knochen]
     finding:
@@ -58,9 +58,9 @@ key_studies:
 locales:
   de:
     summary: >-
-      Essenzieller Mineralstoff für Knochen, Muskeln und Nerven. Meta-Analysen belegen moderate Knocheneffekte bei Defizit; hochdosierte Supplemente sind kardiovaskulär nicht risikofrei.
+      Essenzieller Mineralstoff für Knochen, Muskeln und Nerven. Präparate erhöhen die Knochendichte in Studien nur gering; hochdosierte Supplemente sind kardiovaskulär nicht risikofrei.
     evidenceSummary: >-
-      Mehrere Meta-Analysen belegen: Calcium-Supplementation erhöht die Knochenmineraldichte moderat und kann Frakturrisiko bei Defizit senken. Bei veganer oder kalziumarmer Ernährung klar sinnvoll. Hohe Supplementdosen (>1.000 mg/Tag) werden in Meta-Analysen mit leicht erhöhtem kardiovaskulärem Risiko assoziiert. EFSA-Claims für Knochen, Muskeln und Signalübertragung sind zugelassen.
+      Eine Meta-Analyse von 59 RCTs zeigt: Calciumpräparate erhöhen die Knochendichte nur gering, eine bedeutsame Senkung des Frakturrisikos halten die Autoren für unwahrscheinlich. Bei veganer oder kalziumarmer Ernährung klar sinnvoll. Hohe Supplementdosen (>1.000 mg/Tag) werden in Meta-Analysen mit leicht erhöhtem kardiovaskulärem Risiko assoziiert. EFSA-Claims für Knochen, Muskeln und Signalübertragung sind zugelassen.
     body: |
       ## Was ist Calcium?
       
@@ -122,7 +122,7 @@ locales:
       
       Die Evidenz für Calcium bei Knochengesundheit ist umfangreich — aber differenzierter als Marketing-Botschaften vermuten lassen.
       
-      **Meta-Analyse Tai et al. 2017 (PMID 28093633):** Auswertung von randomisierten Studien mit über 50.000 Teilnehmern. Calcium-Supplementierung erhöhte die Knochenmineraldichte (BMD) signifikant um **~0,7–1,8 %** über 2 Jahre an verschiedenen Messstellen (Hüfte, Lendenwirbelsäule, Oberschenkelhals). Eine konsistente Reduktion des Frakturrisikos ließ sich dagegen nicht nachweisen. Fazit der Autoren: BMD-Effekt vorhanden, klinische Relevanz für Frakturprävention unklar.
+      **Meta-Analyse Tai et al. 2015 (PMID 26420598):** 59 randomisierte Studien mit Menschen über 50, davon 51 zu Calciumpräparaten (n=12.257). Präparate erhöhten die Knochendichte an allen fünf Messstellen um **0,7–1,8 %**. Der Zuwachs war nach zweieinhalb Jahren ähnlich groß wie nach einem Jahr. Fazit der Autoren: Der Effekt ist klein und nimmt nicht weiter zu; eine klinisch bedeutsame Senkung des Frakturrisikos ist unwahrscheinlich.
       
       **Bristow et al. 2015 (PMID 27071884):** Bestätigt, dass der Nutzen vor allem bei unzureichender Ausgangszufuhr (&lt;700 mg/Tag) besteht. Wer bereits über die Nahrung gut versorgt ist, zeigt kaum messbaren Zusatznutzen durch Supplemente.
       
@@ -206,9 +206,9 @@ locales:
 
   en:
     summary: >-
-      Essential mineral for bones, muscles, and nerves. Meta-analyses show moderate bone effects in deficiency; high-dose supplements carry cardiovascular risks.
+      Essential mineral for bones, muscles, and nerves. In trials, supplements raise bone density only slightly; high-dose supplements carry cardiovascular risks.
     evidenceSummary: >-
-      Multiple meta-analyses confirm that calcium supplementation increases bone mineral density moderately and can reduce fracture risk in those with deficiency. Beneficial for vegan or low-calcium diets. High-dose supplements (>1,000 mg/day) are associated in meta-analyses with mildly elevated cardiovascular risk. EFSA-approved claims for bone, muscle, and neurotransmission are well-established.
+      A meta-analysis of 59 RCTs shows that calcium supplements increase bone mineral density only slightly; the authors consider a meaningful reduction in fracture risk unlikely. Beneficial for vegan or low-calcium diets. High-dose supplements (>1,000 mg/day) are associated in meta-analyses with mildly elevated cardiovascular risk. EFSA-approved claims for bone, muscle, and neurotransmission are well-established.
     body: |
       ## What is Calcium?
 
@@ -270,7 +270,7 @@ locales:
 
       The evidence for calcium in bone health is extensive—but more nuanced than supplement marketing suggests.
 
-      **Tai et al. 2017 meta-analysis (PMID 28093633):** A systematic review and meta-analysis pooling data from over 50,000 participants in randomized trials. Calcium supplementation increased bone mineral density (BMD) significantly by 0.7–1.8% over 2 years at the hip, spine, and femoral neck. However, a consistent reduction in fracture incidence could not be demonstrated. The authors conclude: BMD gains are real, but clinical relevance for fracture prevention remains unclear.
+      **Tai et al. 2015 meta-analysis (PMID 26420598):** 59 randomized trials in people over 50, 51 of them on calcium supplements (n=12,257). Supplements increased bone mineral density by **0.7–1.8%** at all five skeletal sites. The gain after two and a half years was similar to the gain after one year. The authors conclude that the effect is small and non-progressive, and that a clinically significant reduction in fracture risk is unlikely.
 
       **Bristow et al. 2015 (PMID 27071884):** Confirms that supplementation benefits accrue primarily to those with baseline inadequate intake (<700 mg/day). Individuals already well-supplied through diet show minimal additional BMD gains from supplements.
 
@@ -430,10 +430,10 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-42423994
+    target: studie-26420598
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28093633"
+    source: "pmid:26420598"
   - relation: basiert_auf_studie
     target: studie-26420590
     direction: outgoing

@@ -3,21 +3,15 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 128,
-    "new": 88
+    "modified": 117,
+    "new": 82
   },
   "entries": [
     {
-      "fingerprint": "modified|data/entities/studies/studie-33587619.json|786103994d360f4c",
-      "kind": "modified",
-      "file": "data/entities/studies/studie-33587619.json",
-      "changedLines": 4
-    },
-    {
-      "fingerprint": "modified|data/index.json|ba45192a5f23321d",
+      "fingerprint": "modified|data/index.json|e32b6318f95814bb",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 71
+      "changedLines": 68
     },
     {
       "fingerprint": "modified|data/relations/by-entity/baicalin.json|61c8e0a2aac8fb1f",
@@ -56,12 +50,6 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/jod.json|71d2b597687c2181",
-      "kind": "modified",
-      "file": "data/relations/by-entity/jod.json",
-      "changedLines": 15
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/luteolin.json|6e7aa947753b0012",
       "kind": "modified",
       "file": "data/relations/by-entity/luteolin.json",
@@ -84,12 +72,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/phosphatidylserin.json",
       "changedLines": 15
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/phosphor.json|18f1677f2bedabcd",
-      "kind": "modified",
-      "file": "data/relations/by-entity/phosphor.json",
-      "changedLines": 14
     },
     {
       "fingerprint": "modified|data/relations/by-entity/pqq.json|c3f2fd503993b0a9",
@@ -260,12 +242,6 @@
       "changedLines": 24
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-22510091.json|55b23b2a07331910",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-22510091.json",
-      "changedLines": 8
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-22516723.json|94c894403cc328e5",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-22516723.json",
@@ -305,12 +281,6 @@
       "fingerprint": "modified|data/relations/by-entity/studie-24299602.json|38c542955e3aaf29",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-24299602.json",
-      "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-24891972.json|db2ed1065717f38f",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-24891972.json",
       "changedLines": 8
     },
     {
@@ -428,28 +398,28 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|8a63375aa218df69",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|d8ce93c49c97ee14",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 284
+      "changedLines": 260
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|2c957199f2364d05",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|27ca782c0736ad30",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 626
+      "changedLines": 584
     },
     {
-      "fingerprint": "modified|data/study-index.csv|f578135da2c01903",
+      "fingerprint": "modified|data/study-index.csv|63d22ee7e3643270",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 52
+      "changedLines": 48
     },
     {
-      "fingerprint": "modified|data/study-index.json|069b5fe7d025f17d",
+      "fingerprint": "modified|data/study-index.json|f86be1866e1920bd",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 106
+      "changedLines": 98
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/baicalin.mdx|87849f581ef79e6a",
@@ -488,12 +458,6 @@
       "changedLines": 6
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/jod.mdx|02680dfe87110f5c",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/jod.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/luteolin.mdx|1a91898eb23e51b8",
       "kind": "modified",
       "file": "src/content/en/ingredients/luteolin.mdx",
@@ -516,12 +480,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/phosphatidylserin.mdx",
       "changedLines": 12
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/phosphor.mdx|e4cb31417319ecd1",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/phosphor.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/pqq.mdx|51c4fb499d136f91",
@@ -557,12 +515,6 @@
       "fingerprint": "modified|src/content/en/ingredients/schisandra.mdx|8581239e6628e96e",
       "kind": "modified",
       "file": "src/content/en/ingredients/schisandra.mdx",
-      "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/sea-moss.mdx|16b4ce0a6ed24187",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/sea-moss.mdx",
       "changedLines": 10
     },
     {
@@ -650,12 +602,6 @@
       "changedLines": 6
     },
     {
-      "fingerprint": "modified|src/content/ingredients/jod.mdx|0e233c821284f63f",
-      "kind": "modified",
-      "file": "src/content/ingredients/jod.mdx",
-      "changedLines": 10
-    },
-    {
       "fingerprint": "modified|src/content/ingredients/luteolin.mdx|c03026f289178c7e",
       "kind": "modified",
       "file": "src/content/ingredients/luteolin.mdx",
@@ -678,12 +624,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/phosphatidylserin.mdx",
       "changedLines": 12
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/phosphor.mdx|f552f0b52d2f5328",
-      "kind": "modified",
-      "file": "src/content/ingredients/phosphor.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/ingredients/pqq.mdx|51c4fb499d136f91",
@@ -719,12 +659,6 @@
       "fingerprint": "modified|src/content/ingredients/schisandra.mdx|8d2b73905efe2ee8",
       "kind": "modified",
       "file": "src/content/ingredients/schisandra.mdx",
-      "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/sea-moss.mdx|2ae4038b0aa3b8dc",
-      "kind": "modified",
-      "file": "src/content/ingredients/sea-moss.mdx",
       "changedLines": 10
     },
     {
@@ -866,12 +800,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-22510091.json|6e75bb63782e83df",
-      "kind": "new",
-      "file": "data/entities/studies/studie-22510091.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-22552758.json|f98d6adda6c5fe9f",
       "kind": "new",
       "file": "data/entities/studies/studie-22552758.json",
@@ -890,12 +818,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-24891972.json|db0297e2ce2bb2e1",
-      "kind": "new",
-      "file": "data/entities/studies/studie-24891972.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-27094574.json|2edcac7510527458",
       "kind": "new",
       "file": "data/entities/studies/studie-27094574.json",
@@ -911,12 +833,6 @@
       "fingerprint": "new|data/entities/studies/studie-29684494.json|165f72ef9ee56452",
       "kind": "new",
       "file": "data/entities/studies/studie-29684494.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-31527518.json|d99da3992d4f14bf",
-      "kind": "new",
-      "file": "data/entities/studies/studie-31527518.json",
       "changedLines": 0
     },
     {
@@ -1202,12 +1118,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-16400058.json|19b6ed702f488f9c",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-16400058.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-16424117.json|a33b6ca3974cf530",
       "kind": "new",
       "file": "data/relations/by-entity/studie-16424117.json",
@@ -1244,12 +1154,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/relations/by-entity/studie-23176389.json|3f1fb58cdf3ee775",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-23176389.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/relations/by-entity/studie-25686270.json|d76b00516a04b520",
       "kind": "new",
       "file": "data/relations/by-entity/studie-25686270.json",
@@ -1283,12 +1187,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-30451113.json|089d7ad3a94f73cf",
       "kind": "new",
       "file": "data/relations/by-entity/studie-30451113.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-31527518.json|c2051aa9b3272bb3",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-31527518.json",
       "changedLines": 0
     },
     {

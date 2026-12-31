@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -41,13 +41,13 @@ key_studies:
         Review: Folat ist direkter Methyl-Donor im One-Carbon-Metabolismus. Mangel stört DNA-Methylierungsmuster und war mit höheren Werten verbunden Homocystein. Epigenetische Relevanz gut dokumentiert.
       en: >-
         Review: Folate is a direct methyl donor in one-carbon metabolism. Deficiency disrupts DNA methylation patterns and is associated with elevated homocysteine. Epigenetic relevance is well documented.
-  - ref: pmid-42410840
+  - ref: pmid-27528407
     targets: [herz-kreislauf]
     finding:
       de: >-
-        Meta-Analyse (30 RCTs): Folsäure war mit niedrigeren Werten verbunden Homocystein signifikant, reduziert aber Herzinfarkte und Schlaganfälle nicht konsistent – außer möglicherweise bei Schlaganfall in folsäurearmen Populationen.
+        Meta-Analyse von 30 RCTs (n=82.334): Mit Folsäure traten etwas weniger Schlaganfälle auf (RR 0,90; 95%-KI 0,84–0,96). Bei koronarer Herzkrankheit gab es keinen signifikanten Unterschied (RR 1,04). Der Unterschied war bei niedrigen Folatwerten zu Beginn deutlicher.
       en: >-
-        Meta-analysis (30 RCTs): Folic acid was consistently associated with lower homocysteine levels, but does not consistently reduce heart attacks and strokes—except possibly for stroke prevention in folate-deficient populations.
+        Meta-analysis of 30 RCTs (n=82,334): slightly fewer strokes occurred with folic acid (RR 0.90; 95% CI 0.84–0.96). There was no significant difference for coronary heart disease (RR 1.04). The difference was more pronounced in people with low folate levels at baseline.
   - ref: pmid-42478874
     targets: [kognition, herz-kreislauf]
     finding:
@@ -61,7 +61,7 @@ locales:
     summary: >-
       Folsäure ist essenziell für DNA-Synthese, Zellteilung und Homocystein-Stoffwechsel. In der Schwangerschaft ist sie besonders relevant. L-Methylfolat wird teils für spezielle Konstellationen…
     evidenceSummary: >-
-      Vergleichsweise gute Datenlage: Folsäuremangel in der Schwangerschaft verursacht Neuralrohrdefekte (präventiv vergleichsweise gut untersucht). EFSA-Claims zugelassen. Homocystein-Senkung konsistent, aber kein gesicherter Kardioprotektionseffekt daraus. MTHFR-Polymorphismus klinisch relevant.
+      Vergleichsweise gute Datenlage: Folsäuremangel in der Schwangerschaft verursacht Neuralrohrdefekte (präventiv vergleichsweise gut untersucht). EFSA-Claims zugelassen. Homocystein-Senkung konsistent; in einer Meta-Analyse gab es etwas weniger Schlaganfälle, aber nicht weniger koronare Herzkrankheit. MTHFR-Polymorphismus klinisch relevant.
     body: |
       ## Was ist Folsäure?
       
@@ -96,7 +96,7 @@ locales:
       - Homocystein-Senkung: konsistent in RCTs
       
       ### Umstritten
-      - Herzschutz durch Homocysteinreduktion: Meta-Analysen inkonsistent – Homocystein scheint eher Marker als Ursache zu sein
+      - Herz und Gefäße: Eine Meta-Analyse von 30 RCTs fand etwas weniger Schlaganfälle (RR 0,90), vor allem bei niedrigen Folatwerten, aber keinen signifikanten Unterschied bei koronarer Herzkrankheit ([Li 2016](https://doi.org/10.1161/JAHA.116.003768))
       - Krebsprävention: komplexes Bild – normaler Bedarf protektiv, Hochdosen bei bestehendem Krebsrisiko möglicherweise kontraproduktiv
       
       ### Nicht belegt
@@ -118,7 +118,7 @@ locales:
     summary: >-
       Essential B-vitamin for DNA synthesis, cell division, and homocysteine metabolism. Strong evidence for neural tube defect prevention in pregnancy. L-methylfolate benefits MTHFR carriers.
     evidenceSummary: >-
-      Relatively strong evidence base: folic acid deficiency in pregnancy causes neural tube defects (prevention well studied). EFSA health claims approved. Homocysteine-lowering effect consistent, but no established cardiovascular protection from this mechanism. MTHFR polymorphism clinically relevant for responders.
+      Relatively strong evidence base: folic acid deficiency in pregnancy causes neural tube defects (prevention well studied). EFSA health claims approved. Folic acid lowers homocysteine; one meta-analysis found slightly fewer strokes, but no less coronary heart disease. MTHFR polymorphism clinically relevant for responders.
     body: |
       ## What Is Folic Acid?
 
@@ -158,7 +158,7 @@ locales:
       - **Normal psychological function**: folate is required for neurotransmitter synthesis and myelin formation
 
       ### Mixed or Ambiguous Evidence
-      - **Cardiovascular protection via homocysteine reduction**: This is the "folate paradox." Meta-analyses show folic acid consistently lowers homocysteine levels, yet cardiovascular event rates (heart attack, stroke) are not consistently reduced. A 2022 meta-analysis of 30 RCTs found no significant benefit for stroke or MI prevention in general populations, except possibly for stroke risk reduction in regions with historically low folate intake or in specific subgroups. This suggests homocysteine is more a biomarker than a causal risk factor—lowering it does not automatically improve outcomes.
+      - **Heart and blood vessels**: A meta-analysis of 30 RCTs with 82,334 participants found slightly fewer strokes with folic acid (RR 0.90), more pronounced in people with low folate levels at baseline, but no significant difference for coronary heart disease ([Li 2016](https://doi.org/10.1161/JAHA.116.003768)).
 
       - **Cancer risk**: The picture is complex. Normal folate status is protective; high-dose supplementation in people with existing adenomas or high cancer risk may potentially increase risk (a counterintuitive phenomenon sometimes called "the folate paradox in cancer"), likely because folate accelerates cell division in already-initiated lesions. For general prevention, maintaining adequate status rather than megadosing is prudent.
 
@@ -250,10 +250,10 @@ relations:
     confidence: 0.9
     source: "pmid:22332098"
   - relation: basiert_auf_studie
-    target: studie-42410840
+    target: studie-27528407
     direction: outgoing
     confidence: 0.9
-    source: "pmid:35042259"
+    source: "pmid:27528407"
   - relation: basiert_auf_studie
     target: studie-42478874
     direction: outgoing
