@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,33 +51,40 @@ ratings:
       de: "Jede Charge wird von unabhängigen US-Laboren HPLC-geprüft und die COAs werden geteilt."
       en: "Every batch is HPLC-verified by independent US labs; COAs are publicly shared."
 
+safetyCap:
+  rule: eu-rule
+  reason:
+    de: "Die Tagesportion enthält nach unseren Daten vom Mai 2026 500 mg NMN. Die Verordnung (EU) 2026/2732 lässt NMN ab dem 4. Januar 2027 nur bis 300 mg pro Tag zu. Nur bis zu dieser Menge hat die EFSA die Sicherheit bestätigt. Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung verkauft werden darf, haben wir nicht geprüft."
+    en: "The daily serving contains 500 mg of NMN according to our data from May 2026. Regulation (EU) 2026/2732 authorises NMN from 4 January 2027 only up to 300 mg a day. EFSA confirmed its safety only up to this amount. The regulation names no transition period for older stock. Our verdict is a safety recommendation. We have not checked whether an individual pack may be sold."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Uthever-NMN mit 500 mg pro Kapsel, COA-geprüft und seit Jahren eine konstante Referenz für hochwertige US-gesundes Altern-Supplements."
-    verdictNote: "Wer hohe NMN-Dosen fahren möchte, bekommt hier eine sehr transparente und potente Referenz."
+    verdictNote: "Aus Sicherheitsgründen nicht empfehlenswert: 500 mg NMN pro Tag liegen über den 300 mg, die in der EU ab dem 4. Januar 2027 höchstens zugelassen sind."
     body:
       description: "ProHealth Longevity gehört zu den ältesten Longevity-Shops in den USA. NMN Pro 500 liefert pro Kapsel 500 mg Uthever-NMN, das auf Stabilität und Reinheit getestet wird und via iHerb oder Direktimport nach Deutschland gelangt."
       pros:
-        - "500 mg pro Kapsel reduzieren die tägliche Pillenzahl"
         - "Uthever-Branding sorgt für nachvollziehbare Rohstoffqualität"
         - "Jede Charge mit 3rd-party COA abrufbar"
         - "BPA-freie Verpackung, an Kühllogistik angepasst"
       cons:
         - "Hoher Preis pro Portion"
-        - "Keine EFSA-Freigabe, daher rechtlich Grauzone beim Einzelimport"
+        - "500 mg pro Kapsel liegen über der EU-Höchstmenge von 300 mg pro Tag, die ab dem 4. Januar 2027 gilt"
       usage: "1 Kapsel morgens nüchtern oder geteilt in je 250 mg morgens und mittags. Im Kühlschrank lagern, sobald geöffnet, um Stabilität zu sichern."
   en:
     summary: "Uthever NMN at 500 mg per capsule, COA-verified — a consistent reference for high-quality longevity supplements."
-    verdictNote: "For high-dose NMN protocols, this is a highly transparent and potent reference option."
+    verdictNote: "Not recommended for safety reasons: 500 mg of NMN a day is above the maximum of 300 mg authorised in the EU from 4 January 2027."
     body:
       description: "ProHealth Longevity is one of the oldest longevity shops in the US. NMN Pro 500 delivers 500 mg Uthever NMN per capsule, tested for stability and purity, available via iHerb or direct import to Germany."
       pros:
-        - "500 mg per capsule reduces the daily pill count"
         - "Uthever branding provides traceable ingredient quality"
         - "Every batch comes with a publicly available third-party COA"
         - "BPA-free packaging, optimized for cold-chain logistics"
       cons:
         - "High price per serving"
-        - "No EFSA approval — legally grey area for individual import"
+        - "500 mg per capsule is above the EU maximum of 300 mg a day that applies from 4 January 2027"
       usage: "1 capsule in the morning on an empty stomach, or split into 2×250 mg (morning and noon). Refrigerate after opening to preserve stability."
 ---
