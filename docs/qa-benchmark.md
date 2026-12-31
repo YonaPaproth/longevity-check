@@ -41,7 +41,7 @@ Before a live run, in this order:
    for `ai-gateway.vercel.sh` with any placeholder in that variable. Never put it
    in a file, a chat or a command line.
 4. **Pins.** `pnpm qa:benchmark pin` reads the public model catalog without a
-   key. The committed fingerprints are from 2026-12-28. If an entry has changed
+   key. The committed fingerprints are from 2026-12-28, GLM 5.4 from 2026-12-30. If an entry has changed
    since, copy the new `catalog_sha256` into `config.json` and review the change.
 5. **Approval.** The owner fills in `authorization` with their GitHub login,
    the date and the value of `pnpm qa:benchmark hash`. Any later change to

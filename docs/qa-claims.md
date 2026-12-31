@@ -84,7 +84,9 @@ earlier reviews were left out. The salt, the list and the texts are private.
   disputed cases and a random part of the agreed ones (owner decision, 2026-12-30).
 - These references are labelled **provisional**. They can reject a workflow. They cannot qualify
   selective escalation, because the reviewers may share errors that no second person has checked.
-- It is used once. If a statement in it is corrected in the meantime, the frozen version counts.
+- It is used once. If a statement in it changes in the meantime, the frozen version counts. Statements that the owner decided to
+  correct before the test are left out instead; a private list names them (owner decision, 2026-12-31).
+- The full rules, the gates and the freeze are in [qa-heldout.md](qa-heldout.md).
 - If someone or something opens it early, that is added to `looked_at_by`, and it no longer counts
   as held-out.
 
