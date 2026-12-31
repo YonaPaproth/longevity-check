@@ -9,6 +9,8 @@ import { worst } from './compare.mjs';
 const hash = z.string().regex(/^[a-f0-9]{64}$/), json = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 /** Both have to answer every packet, in files named PACKET-PROVIDER.json. */
 export const REVIEWERS = ['anthropic', 'openai'];
+/** The label that `pnpm qa:claims seal` gives a sealed sample. */
+export const SPLIT = 'prospective';
 export const RULES = 'docs/qa-heldout.md', ENTRY = 'scripts/qa/round/cli.mjs';
 export const freezeFile = (id) => `data/quality/freeze/${id}.json`;
 export const freezeSchema = z.strictObject({
@@ -37,7 +39,7 @@ const exclusionFile = z.strictObject({ version: z.literal(1), sample: z.string()
 /** The values a freeze has to name. `null` marks a part that is missing. */
 export const freezeValues = ({ root, store, sample, workflow, config, candidates }) => {
   const of = (f) => (fs.existsSync(f) ? sha256(fs.readFileSync(f)) : null);
-  return { workflow_sha256: workflow, config_sha256: config.sha256, code_sha256: codeHash(root), rules_sha256: of(path.join(root, RULES)), exclusions_sha256: of(path.join(store, `${sample}-exclusions.json`)), candidates, repeats: config.tracks.fixed.repeats.heldout };
+  return { workflow_sha256: workflow, config_sha256: config.sha256, code_sha256: codeHash(root), rules_sha256: of(path.join(root, RULES)), exclusions_sha256: of(path.join(store, `${sample}-exclusions.json`)), candidates, repeats: config.tracks.fixed.repeats[SPLIT] };
 };
 
 /**

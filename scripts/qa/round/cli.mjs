@@ -19,7 +19,7 @@ import { requestId, run, worstCase } from '../benchmark/run.mjs';
 import { auditSignals, keyOf, prepare, shownStatement } from '../claims.mjs';
 import { agreement, compare, findingKey, metrics, reasons } from './compare.mjs';
 import { MAX_ITERATIONS, task } from './correction.mjs';
-import { afterTest, checkFreeze, checkLock, freezeValues, pickedForPerson, reference, resultPage, REVIEWERS, score, sealedSource } from './heldout.mjs';
+import { afterTest, checkFreeze, checkLock, freezeValues, pickedForPerson, reference, resultPage, REVIEWERS, score, sealedSource, SPLIT } from './heldout.mjs';
 import { likelyOther, STUDY_CHECK, studySignals } from './study.mjs';
 import { buildPackets, checkReview, checkVerification, declined, openAnswers, packetFile, PROMPTS, SCHEMAS, shown, vendor } from './frontier.mjs';
 
@@ -75,7 +75,7 @@ async function start({ root, dir, name, store, config, scope, document, at, audi
       if (why) left[why]++; else if (!today.has(`${pair(id)}|${claimHash(item.statement, pmidOf(item))}`)) changed++; // the frozen version counts
       return !why;
     });
-    if (!cases.length || cases.some((c) => c.split !== 'heldout')) throw new Refused('sealed', 'the set holds no usable held-out statement');
+    if (!cases.length || cases.some((c) => c.split !== SPLIT)) throw new Refused('sealed', 'the set holds no usable held-out statement');
     skipped = Object.values(left).reduce((a, b) => a + b, 0);
     sealed = { sample: scope.sealed, freeze_sha256: freeze.sha256, approved_on_main: freeze.main, left_out: left, kept_although_changed_since: changed };
     fs.cpSync(set, path.join(temp, 'set'), { recursive: true });
@@ -189,7 +189,7 @@ function evaluate({ dir, config, round, store, stale }) {
     reviews.get(s.id).push({ reviewer, tier, binding, ...r, findings: own });
   };
 
-  const calls = lowCost({ config, store, statements, cases, repeats: round.sealed ? config.tracks.fixed.repeats.heldout : 1 });
+  const calls = lowCost({ config, store, statements, cases, repeats: round.sealed ? config.tracks.fixed.repeats[SPLIT] : 1 });
   for (const { s, model, repeat, state, result: r } of calls) {
     if (state !== 'stored' || repeat > 1) continue; // a second answer only shows how stable the first is
     const pin = config.models.find((m) => m.id === model).catalog_sha256.slice(0, 12), bad = unlocated(r);
@@ -386,7 +386,7 @@ export async function round({ root, name, scope = {}, live = false, retryLost = 
     const cases = state.calls.filter((c) => c.model === model && c.state === 'missing').map((c) => state.cases.get(c.s.id));
     if (!cases.length || stopped) continue; // completed calls are never repeated
     // A sealed test hands over all statements: the run skips stored calls, and its use-once record needs the whole set.
-    ({ stopped } = await run({ config, cases: r.sealed ? state.statements.map((s) => state.cases.get(s.id)) : cases, split: r.sealed ? 'heldout' : 'development', track: 'fixed', provider, store, mode: 'live', modelIds: [model] }));
+    ({ stopped } = await run({ config, cases: r.sealed ? state.statements.map((s) => state.cases.get(s.id)) : cases, split: r.sealed ? SPLIT : 'development', track: 'fixed', provider, store, mode: 'live', modelIds: [model] }));
   }
   if (live) state = load();
   const made = writePackets(dir, state, r);
