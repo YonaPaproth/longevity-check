@@ -9,7 +9,12 @@ import { buildMessages } from './prompt.mjs';
 import { resolveModels } from './providers.mjs';
 import { checkResponse, responseJsonSchema } from './response.mjs';
 
-const write = (file, value) => fs.writeFileSync(file, `${JSON.stringify(value, null, 1)}\n`, { flag: 'wx', mode: 0o600 });
+/** Complete or not there: written beside the target, then renamed. A crash can only leave `FILE.tmp`. Nothing is overwritten. */
+const write = (file, value) => {
+  if (fs.existsSync(file)) throw new Error(`${file} exists`);
+  fs.writeFileSync(`${file}.tmp`, `${JSON.stringify(value, null, 1)}\n`, { flag: 'wx', mode: 0o600, flush: true });
+  fs.renameSync(`${file}.tmp`, file);
+};
 // Content decides: a changed source, claim, prompt, policy or model makes a new request, everything else is reused.
 /** Also the name of the result file, so a reader can find one answer without opening others. */
 export const requestId = (config, track, item, model, repeat) => sha256([config.sha256, track, caseHash(item), model, repeat].join('|')).slice(0, 16);
@@ -86,20 +91,20 @@ async function call({ config, provider, budget, model, attempt, messages, schema
     if (!(error instanceof Refused)) throw error;
     if (NOT_RUN.includes(error.code)) budget.release(attempt);
     else budget.settle(attempt, model.id, { ...reserve, seconds: elapsed() }); // unknown usage is charged in full
-    return { error, seconds: elapsed(), charged: NOT_RUN.includes(error.code) ? 0 : reserve.usd };
+    return { error, seconds: elapsed(), unpriced: true, charged: NOT_RUN.includes(error.code) ? 0 : reserve.usd };
   }
   const usage = done.usage ?? { input: reserve.input, output: reserve.output };
   const actual = { input: usage.input, output: usage.output, seconds: elapsed(), usd: done.usage ? Math.max(price(model, usage), done.usd ?? 0) : reserve.usd };
   budget.settle(attempt, model.id, actual);
   const broken = violations(done, model);
   if (!broken.length && ['input', 'output', 'usd'].some((k) => actual[k] > reserve[k] + 1e-9)) broken.push('reservation-exceeded');
-  return { done, usage, seconds: actual.seconds, charged: actual.usd, stop: broken.join('+') || null };
+  return { done, usage, seconds: actual.seconds, unpriced: !done.usage, charged: actual.usd, stop: broken.join('+') || null };
 }
 
 /** Works through one case. Fixed track: one call. Retrieval track: at most max_turns calls over the closed library. */
 async function review(context, item, key) {
   const { config, model, track, cases, openSources } = context;
-  const total = { raw: null, usage: { input: 0, output: 0, reasoning: 0 }, usd: 0, pass_usd: 0, seconds: 0, calls: 0, provider_attempts: 0, finish: null, generations: [], served: null, transcript: [] };
+  const total = { raw: null, usage: { input: 0, output: 0, reasoning: 0 }, usd: 0, pass_usd: 0, seconds: 0, calls: 0, provider_attempts: 0, finish: null, generations: [], unpriced_calls: 0, served: null, transcript: [] };
   const turns = track === 'fixed' ? 1 : config.tracks.retrieval.max_turns;
   const library = track === 'fixed' ? null : openSources(cases, item, config.tracks.retrieval);
   const messages = buildMessages(item, track, turns);
@@ -109,6 +114,7 @@ async function review(context, item, key) {
   for (let turn = 1; turn <= turns; turn++) {
     const r = await call({ ...context, attempt: turn === 1 ? key : `${key}-${turn}`, messages, schema: library ? stepJsonSchema : responseJsonSchema });
     total.seconds += r.seconds; total.usd += r.charged;
+    if (r.unpriced) total.unpriced_calls++; // `usd` then holds the reservation, an upper limit and no price
     if (r.error) return end({ status: 'provider-error', errors: [r.error.code], error: r.error });
     const { done } = r;
     total.calls++;
@@ -184,7 +190,7 @@ export async function run({ config, cases, split, track = 'fixed', provider, sto
         summary.stopped = `${error.code}: ${error.message}`;
         break outer;
       }
-      write(path.join(dir, 'results', `${key}.json`), { case: item.id, case_sha256: caseHash(item), model: model.id, repeat, ...rest });
+      write(path.join(dir, 'results', `${key}.json`), { case: item.id, case_sha256: caseHash(item), model: model.id, repeat, violations: stop ?? null, ...rest });
       summary[error ? 'failed' : 'done']++;
       errorsInRow = error ? errorsInRow + 1 : 0;
       if (stop) summary.stopped = stop;
