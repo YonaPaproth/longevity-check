@@ -13,6 +13,7 @@ export const de = {
     ingredients:   { label: 'Wirkstoffe',       href: '/wirkstoffe' },
     products:      { label: 'Produkte',          href: '/produkte' },
     methodology:   { label: 'Methodik',          href: '/methodik' },
+    evidenceReview:{ label: 'Evidenzprüfung',    href: '/evidenzpruefung' },
     tools: {
       label: 'Tools',
       items: [
