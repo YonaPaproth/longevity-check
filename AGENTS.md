@@ -419,7 +419,9 @@ src/
 **Safety cap (since 2026-12-31).** The optional `safetyCap` in a product YAML
 limits the verdict and never changes a score (`SAFETY_CAPS` in
 `src/utils/scoring.ts`, fields in `data/sources/schema.md`):
-- `eu-rule`: the daily serving breaks an EU rule → `nicht-empfehlenswert`
+- `eu-rule`: an EU rule bans or limits, for safety reasons, what the daily serving
+  contains → `nicht-empfehlenswert`. This is a safety recommendation, not a finding
+  that an individual pack is illegal; name transition periods
 - `upper-level`: the full daily serving alone reaches or exceeds an upper
   intake level → at most `akzeptabel`
 

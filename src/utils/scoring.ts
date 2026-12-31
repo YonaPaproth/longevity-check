@@ -34,7 +34,7 @@ export function compositeScore(ratings: Ratings): number {
 // verdict, whatever the score. The cap can only lower a verdict, never raise it.
 export type Verdict = 'empfehlenswert' | 'akzeptabel' | 'nicht-empfehlenswert';
 export const SAFETY_CAPS = {
-  /** The daily serving breaks an EU rule, such as a ban. */
+  /** An EU safety rule bans or limits what the daily serving contains. Not a finding that a pack is illegal. */
   'eu-rule': 'nicht-empfehlenswert',
   /** The full daily serving alone reaches or exceeds an upper intake level (UL). */
   'upper-level': 'akzeptabel',
