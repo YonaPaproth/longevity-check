@@ -1,47 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AssuranceFlow from '../../components/AssuranceFlow.astro';
-import AssuranceSteps from '../../components/AssuranceSteps.astro';
+import DmaicCycle from '../../components/DmaicCycle.astro';
 import { NEW_ISSUE_URL } from '../../lib/repository';
-
-const steps = [
-  {
-    title: 'Collect the evidence',
-    status: 'In use',
-    inUse: true,
-    text: 'We look for studies in PubMed, for registered trials in ClinicalTrials.gov, and for official assessments by EFSA and the German Federal Institute for Risk Assessment (BfR). When we review a statement, we record whether we could read the full text or only the summary (abstract).',
-  },
-  {
-    title: 'Automatic checks',
-    status: 'In use for every change',
-    inUse: true,
-    text: 'Software looks for broken references, for new differences between our source files and the published pages, and for German wording that sounds like a forbidden health promise. It cannot tell whether a study was understood correctly.',
-  },
-  {
-    title: 'Independent AI review',
-    status: 'Being tested on study summaries',
-    inUse: false,
-    text: 'AI models receive our statement and the text of the study, but not the opinion of other reviewers. We also check whether the statement is linked to the right study at all.',
-  },
-  {
-    title: 'Second review by a more capable AI model',
-    status: 'Being tested on study summaries',
-    inUse: false,
-    text: 'A more capable model reviews the statement again without seeing the earlier answers. It compares who was studied, what they took, what it was compared with, what was measured and what the numbers say. A model from another provider then checks each reported error.',
-  },
-  {
-    title: 'Human decision',
-    status: 'Release in use, decisions on review findings being tested',
-    inUse: false,
-    text: 'A person decides whether a reported error is real. A person also releases every change to the website. Releasing a change does not mean that this person has compared every sentence with its source.',
-  },
-  {
-    title: 'Correct and check again',
-    status: 'Version history in use, repeat reviews being tested',
-    inUse: false,
-    text: 'Every correction is stored with its date, and the earlier version stays on record. After a correction, a new review looks for errors that remain or that the correction caused.',
-  },
-];
 ---
 
 <BaseLayout
@@ -49,7 +10,7 @@ const steps = [
   description="How MikroScore finds studies, uses AI and checks its statements, how far this has got, and what it cannot do."
   locale="en"
 >
-  <div class="max-w-3xl mx-auto px-4 py-12">
+  <div class="max-w-3xl mx-auto px-4 pt-12">
     <p class="text-sm font-medium text-teal-700 mb-2">MikroScore Evidence Assurance: AI-assisted evidence review</p>
     <h1 class="text-3xl font-bold text-slate-900 mb-4">How we find and check evidence</h1>
 
@@ -61,17 +22,20 @@ const steps = [
         <strong>Not every statement has completed the full process.</strong>
       </p>
 
-      <h2>The six steps</h2>
-      <p>Each step says whether we already use it or are still testing it.</p>
+      <h2>How the system is built</h2>
+      <p>The picture shows the design we are working towards. Parts of it are not in use yet. Each layer says what already applies today.</p>
     </div>
+  </div>
 
-    <AssuranceFlow locale="en" steps={steps} />
-    <AssuranceSteps steps={steps} />
+  <div class="max-w-5xl mx-auto px-4">
+    <AssuranceFlow locale="en" />
+  </div>
 
+  <div class="max-w-3xl mx-auto px-4 pb-12">
     <div class="prose max-w-none">
       <h2>Where we are now</h2>
       <p>
-        So far, only a small number of study summaries have been through steps 3 to 5. Most pages have not. We do not yet
+        So far, only a small number of study summaries have been through the AI review. Most pages have not. We do not yet
         show the review status of individual pages, because we want to do that only from complete records.
       </p>
       <p>
@@ -92,11 +56,11 @@ const steps = [
 
       <h2>How we work on quality</h2>
       <p>
-        We borrow ideas from Lean Six Sigma, a method for reducing errors: define what counts as an error, measure how
-        often it happens, find the cause, fix it, and check that it stays fixed. From systems engineering we take the idea
-        of several separate checks, so that one can catch what another missed. We do not claim an error rate or a "sigma
-        level" for this website.
+        We borrow ideas from Lean Six Sigma, a method for reducing errors. From systems engineering we take the idea of several
+        separate checks, so that one can catch what another missed.
       </p>
+      <DmaicCycle locale="en" />
+      <p>We do not claim an error rate or a "sigma level" for this website.</p>
 
       <h2>What this cannot do</h2>
       <ul>

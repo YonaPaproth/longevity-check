@@ -1,81 +1,106 @@
 ---
 /**
- * Diagram of the Evidence Assurance process: one wide drawing for larger screens, one tall drawing for phones.
- * Outlines follow `inUse` of the step list, so the picture cannot claim more than the text.
+ * Evidence Assurance architecture as semantic HTML: an ordered list of layers, so it reflows on phones and reads in order
+ * without a separate text version. Lines and arrows are decoration; every relation is also stated in words.
  */
-interface Props {
-  locale: 'de' | 'en';
-  steps: { inUse: boolean }[];
-}
-const { locale, steps } = Astro.props;
+import { LABELS, LAYERS, layerStatus, type Status } from '../lib/assurance-architecture';
 
-const text = {
-  de: {
-    steps: [['Evidenz', 'sammeln'], ['Automatische', 'Prüfungen'], ['KI-Prüfung'], ['Zweite', 'KI-Prüfung'], ['Mensch', 'entscheidet'], ['Korrigieren']],
-    keep: ['Text bleibt'],
-    error: 'Fehler bestätigt',
-    ok: 'kein Fehler',
-    again: ['erneut', 'prüfen'],
-    aria: 'Ablauf in sechs Schritten: Evidenz sammeln, automatische Prüfungen, KI-Prüfung, zweite KI-Prüfung, dann entscheidet ein Mensch. Ohne Fehler bleibt der Text. Ein bestätigter Fehler wird korrigiert, und die Prüfungen beginnen von vorn.',
-    caption: 'Nach jeder Korrektur beginnen die Prüfungen von vorn. Durchgezogener Rahmen: im Einsatz. Gestrichelter Rahmen: ganz oder teilweise in Erprobung.',
-  },
-  en: {
-    steps: [['Collect', 'evidence'], ['Automatic', 'checks'], ['AI review'], ['Second', 'AI review'], ['A person', 'decides'], ['Correct']],
-    keep: ['Text stays'],
-    error: 'error confirmed',
-    ok: 'no error',
-    again: ['check', 'again'],
-    aria: 'Process in six steps: collect evidence, automatic checks, AI review, second AI review, then a person decides. Without an error the text stays. A confirmed error is corrected, and the checks start again.',
-    caption: 'After every correction the checks start again. Solid outline: in use. Dashed outline: fully or partly being tested.',
-  },
-}[locale];
+interface Props { locale: 'de' | 'en' }
+const { locale } = Astro.props;
+const layers = LAYERS[locale];
+const label = LABELS[locale];
 
-type Point = [x: number, y: number];
-const layouts = [
-  {
-    id: 'wide', class: 'hidden sm:block', width: 724, height: 292, box: [148, 64],
-    steps: [[2, 2], [194, 2], [386, 2], [574, 2], [574, 114], [194, 114]] as Point[],
-    keep: [574, 226] as Point,
-    arrows: ['M150 34H192', 'M342 34H384', 'M534 34H572', 'M648 66V112', 'M574 146H344', 'M268 114V68', 'M648 178V224'],
-    error: { x: 459, y: 138, anchor: 'middle' }, ok: { x: 638, y: 206, anchor: 'end' }, again: { x: 278, y: 86, anchor: 'start' },
-  },
-  {
-    id: 'tall', class: 'sm:hidden', width: 320, height: 568, box: [148, 64],
-    steps: [[86, 2], [86, 98], [86, 194], [86, 290], [86, 386], [2, 502]] as Point[],
-    keep: [170, 502] as Point,
-    arrows: ['M160 66V96', 'M160 162V192', 'M160 258V288', 'M160 354V384', 'M110 450V500', 'M212 450V500', 'M16 502V130H84'],
-    error: { x: 118, y: 480, anchor: 'start' }, ok: { x: 220, y: 480, anchor: 'start' }, again: { x: 24, y: 300, anchor: 'start' },
-  },
-] as const;
-const baseline = (lines: readonly string[], i: number) => (lines.length === 1 ? 46 : 38 + i * 16);
+const box: Record<Status, string> = {
+  'in-use': 'border-2 border-solid border-teal-700 bg-white',
+  pilot: 'border-2 border-dashed border-slate-500 bg-slate-50',
+};
+const badge = {
+  'in-use': 'bg-teal-700 text-white border-teal-700',
+  pilot: 'bg-white text-slate-700 border-slate-500 border-dashed',
+  mixed: 'bg-teal-50 text-teal-900 border-teal-700',
+};
+const badgeBase = 'inline-block rounded border px-2 py-0.5 text-xs font-medium';
+const columns: Record<string, string> = {
+  foundation: 'sm:grid-cols-2',
+  controls: 'sm:grid-cols-2',
+  review: 'sm:grid-cols-2 lg:grid-cols-4',
+  comparison: 'sm:grid-cols-3',
+  decision: 'lg:grid-cols-[2fr_1fr]',
+  knowledge: 'sm:grid-cols-[1fr_auto_2fr]',
+  feedback: 'sm:grid-cols-2',
+};
 ---
 
-<figure class="my-6" data-assurance-flow>
-  {layouts.map(({ id, width, height, box: [w, h], ...l }) => (
-    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={text.aria} class:list={['w-full h-auto mx-auto text-slate-800', l.class]} style={`max-width:${width}px`} font-size="13" data-layout={id}>
-      <defs>
-        <marker id={`flow-arrow-${id}`} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
-          <path d="M0 0L8 4L0 8Z" class="fill-slate-500" />
-        </marker>
-      </defs>
-      {l.arrows.map((d) => <path d={d} fill="none" class="stroke-slate-500" stroke-width="1.5" marker-end={`url(#flow-arrow-${id})`} />)}
-      {l.steps.map(([x, y], i) => (
-        <g transform={`translate(${x} ${y})`} text-anchor="middle">
-          <rect width={w} height={h} rx="10" class="fill-white stroke-teal-700" stroke-width="1.5" stroke-dasharray={steps[i].inUse ? undefined : '5 4'} />
-          <text x={w / 2} y={text.steps[i].length === 1 ? 26 : 19} font-size="12" font-weight="700" class="fill-teal-700">{i + 1}</text>
-          {text.steps[i].map((line, n) => <text x={w / 2} y={baseline(text.steps[i], n)} font-weight="600" fill="currentColor">{line}</text>)}
-        </g>
-      ))}
-      <g transform={`translate(${l.keep[0]} ${l.keep[1]})`} text-anchor="middle">
-        <rect width={w} height={h} rx="32" class="fill-slate-100 stroke-slate-400" stroke-width="1.5" />
-        <text x={w / 2} y="37" font-weight="600" fill="currentColor">{text.keep[0]}</text>
-      </g>
-      <g font-size="12" class="fill-slate-600">
-        <text x={l.error.x} y={l.error.y} text-anchor={l.error.anchor}>{text.error}</text>
-        <text x={l.ok.x} y={l.ok.y} text-anchor={l.ok.anchor}>{text.ok}</text>
-        {text.again.map((line, n) => <text x={l.again.x} y={l.again.y + n * 15} text-anchor={l.again.anchor}>{line}</text>)}
-      </g>
-    </svg>
-  ))}
-  <figcaption class="mt-3 text-sm text-slate-600">{text.caption}</figcaption>
+<figure class="my-8 wrap-anywhere hyphens-auto [hyphenate-limit-chars:12_5_5]" data-assurance-flow aria-labelledby="assurance-caption">
+  <figcaption id="assurance-caption" class="mb-5 max-w-3xl text-sm text-slate-600">{label.caption}</figcaption>
+
+  <ol class="lg:pr-12">
+    {layers.map((layer, i) => {
+      const status = layerStatus(layer);
+      const last = i === layers.length - 1;
+      return (
+        <li class="relative" data-layer={layer.id}>
+          <!-- Return path: each layer draws its own piece, so the line has no gaps at any height -->
+          {i > 0 && (
+            <span aria-hidden="true" class:list={['hidden lg:block absolute -right-10 w-10 border-dashed border-slate-500 pointer-events-none', i === 1 ? 'top-16 bottom-0 border-t-2 border-r-2 rounded-tr-xl' : last ? 'top-0 bottom-10 border-b-2 border-r-2 rounded-br-xl' : 'inset-y-0 border-r-2']}>
+              {i === 1 && <span class="absolute -left-px -top-[7px] border-y-6 border-r-8 border-y-transparent border-r-slate-500"></span>}
+            </span>
+          )}
+          {i > 0 && (
+            <div aria-hidden="true" class="flex flex-col items-center py-1 lg:pl-60">
+              <span class="h-4 w-0.5 bg-slate-500"></span>
+              <span class="border-x-6 border-t-8 border-x-transparent border-t-slate-500"></span>
+            </div>
+          )}
+          <div class="rounded-2xl border border-slate-200 bg-slate-100/70 p-3 sm:p-4 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-5">
+            <div class="mb-3 lg:mb-0">
+              <h3 class="flex gap-2.5 text-base font-semibold leading-snug text-slate-900">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs text-white">{i + 1}</span>
+                <span class="min-w-0">{layer.title}</span>
+              </h3>
+              <p class:list={[badgeBase, 'mt-2', badge[status]]} data-status={status}>{label.status[status]}</p>
+              {layer.intro && <p class="mt-2 text-sm text-slate-600">{layer.intro}</p>}
+            </div>
+
+            <div class="min-w-0">
+              <ul class:list={['grid gap-3', columns[layer.id]]}>
+                {layer.parts.map((part, n) => (
+                  <li class:list={['min-w-0 rounded-xl p-3', box[part.status], layer.id === 'review' && n === 2 && 'sm:col-span-2']} data-part={part.status}>
+                    {part.note && <p class="mb-1 text-xs font-medium text-slate-600">{part.note}</p>}
+                    <h4 class="text-sm font-semibold text-slate-900">{part.title}</h4>
+                    {status === 'mixed' && <p class:list={[badgeBase, 'mt-1.5', badge[part.status]]}>{label.status[part.status]}</p>}
+                    <p class="mt-1 text-sm leading-relaxed text-slate-700">{part.text}</p>
+                    {part.scope && <p class="mt-2 border-t border-slate-200 pt-2 text-sm leading-relaxed text-slate-600"><span class="font-medium text-slate-800">{label.scope}</span> {part.scope}</p>}
+                    {part.outcomes && (
+                      <ul class="mt-3 grid gap-2 sm:grid-cols-3" data-outcomes>
+                        {part.outcomes.map((outcome) => (
+                          <li class="rounded-lg border border-slate-300 bg-white p-2.5">
+                            <p class="text-sm font-semibold text-slate-900">{outcome.title}</p>
+                            <p class="text-sm text-slate-600">{outcome.text}</p>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                ))}
+                {layer.feeds && (
+                  <li class="contents">
+                    <span aria-hidden="true" class="mx-auto self-center border-x-6 border-t-8 border-x-transparent border-t-teal-700 sm:-rotate-90"></span>
+                    <div class="self-center">
+                      <p class="mb-2 text-sm font-medium text-slate-800">{label.feeds}</p>
+                      <ul class="grid gap-2 sm:grid-cols-3">
+                        {layer.feeds.map((target) => <li class="flex items-center justify-center rounded-lg border border-teal-700 bg-teal-50 px-3 py-2 text-center text-sm font-medium text-teal-900">{target}</li>)}
+                      </ul>
+                    </div>
+                  </li>
+                )}
+              </ul>
+              {layer.next && <p class="mt-3 border-l-4 border-teal-700 pl-3 text-sm font-medium text-slate-800" data-current-path>{layer.next}</p>}
+              {last && <p class="mt-3 text-sm font-medium text-slate-800"><span aria-hidden="true">↺ </span>{label.loop}</p>}
+            </div>
+          </div>
+        </li>
+      );
+    })}
+  </ol>
 </figure>

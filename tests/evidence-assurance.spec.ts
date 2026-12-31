@@ -4,12 +4,12 @@ import { autoVerdict } from '../src/utils/scoring';
 const PAGES = [
   {
     path: '/evidenzpruefung/', other: '/en/evidence-review/', lang: 'de', heading: 'So finden und prüfen wir Evidenz',
-    scope: 'Noch nicht alle Aussagen haben den vollständigen Prozess durchlaufen.', testing: /In Erprobung|in Erprobung/,
+    scope: 'Noch nicht alle Aussagen haben den vollständigen Prozess durchlaufen.', testing: 'In Erprobung',
     from: ['/', '/transparenz/', '/methodik/', '/wirkstoffe/magnesium/', '/produkte/now-foods-melatonin-3mg/'],
   },
   {
     path: '/en/evidence-review/', other: '/evidenzpruefung/', lang: 'en', heading: 'How we find and check evidence',
-    scope: 'Not every statement has completed the full process.', testing: /being tested/i,
+    scope: 'Not every statement has completed the full process.', testing: 'Being piloted',
     from: ['/en/', '/en/transparency/', '/en/methodology/', '/en/ingredients/magnesium/', '/en/products/now-foods-melatonin-3mg/'],
   },
 ];
@@ -22,18 +22,28 @@ for (const { path, other, lang, heading, scope, testing, from } of PAGES) {
     await expect(page.getByText(scope)).toBeVisible();
     await expect(page.locator(`link[rel="alternate"][hreflang="${lang === 'de' ? 'en' : 'de'}"]`)).toHaveAttribute('href', new RegExp(`${other}$`));
 
-    const steps = page.locator('[data-assurance-steps] > li');
-    await expect(steps).toHaveCount(6);
-    // Steps 3 to 6 are not fully in use. Change this only together with the practice it describes.
-    for (const i of [2, 3, 4, 5]) await expect(steps.nth(i)).toContainText(testing);
+    // Change these only together with the practice they describe: the AI review and its comparison are being piloted.
+    const statuses = await page.locator('[data-layer]').evaluateAll((layers) => layers.map((layer) => layer.querySelector('[data-status]')!.getAttribute('data-status')));
+    expect(statuses).toEqual(['in-use', 'in-use', 'pilot', 'pilot', 'mixed', 'in-use', 'mixed']);
+    // The status is shown in words and by the outline, and the page says which path most content takes today.
+    const styles = await page.locator('[data-part]').evaluateAll((parts) => parts.map((part) => [part.getAttribute('data-part'), getComputedStyle(part).borderTopStyle]));
+    expect(styles.length).toBeGreaterThan(10);
+    for (const [status, border] of styles) expect(border).toBe(status === 'pilot' ? 'dashed' : 'solid');
+    await expect(page.locator('[data-layer="review"] [data-status]')).toHaveText(testing);
+    await expect(page.locator('[data-current-path]')).toBeVisible();
+    await expect(page.locator('[data-outcomes] > li')).toHaveCount(3);
+    await expect(page.locator('[data-dmaic] svg[role="img"]')).toHaveAttribute('aria-label', /DMAIC/);
+    await expect(page.locator('[data-dmaic] dt')).toHaveCount(5);
 
-    // One drawing fits the screen size; its dashed outlines match the steps that are not fully in use.
-    const drawing = page.locator('[data-assurance-flow] svg:visible');
-    await expect(drawing).toHaveCount(1);
-    await expect(drawing.locator('rect[stroke-dasharray]')).toHaveCount(4);
-
-    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-    expect(overflow).toBeLessThanOrEqual(0);
+    for (const width of [320, 375, 768, 1024, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      const overflow = await page.evaluate(() => {
+        const cut = [...document.querySelectorAll('[data-assurance-flow] *, [data-dmaic] *')]
+          .filter((element) => { const box = element.getBoundingClientRect(); return box.width > 0 && (box.left < 0 || box.right > window.innerWidth); });
+        return document.documentElement.scrollWidth - document.documentElement.clientWidth + cut.length;
+      });
+      expect(overflow, `width ${width}`).toBe(0);
+    }
   });
 
   test(`${path} is linked from home, transparency, methodology, dossier and product pages`, async ({ page }) => {

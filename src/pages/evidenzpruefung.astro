@@ -1,54 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AssuranceFlow from '../components/AssuranceFlow.astro';
-import AssuranceSteps from '../components/AssuranceSteps.astro';
+import DmaicCycle from '../components/DmaicCycle.astro';
 import { NEW_ISSUE_URL } from '../lib/repository';
-
-const steps = [
-  {
-    title: 'Evidenz sammeln',
-    status: 'Im Einsatz',
-    inUse: true,
-    text: 'Wir suchen Studien in PubMed, registrierte Studien in ClinicalTrials.gov und amtliche Bewertungen der EFSA und des Bundesinstituts für Risikobewertung (BfR). Wenn wir eine Aussage prüfen, halten wir fest, ob wir den Volltext oder nur die Zusammenfassung (Abstract) lesen konnten.',
-  },
-  {
-    title: 'Automatische Prüfungen',
-    status: 'Bei jeder Änderung im Einsatz',
-    inUse: true,
-    text: 'Software sucht nach defekten Verweisen, nach neuen Abweichungen zwischen unseren Quelldateien und den veröffentlichten Seiten und nach deutschen Formulierungen, die wie ein unzulässiges Gesundheitsversprechen klingen. Ob eine Studie richtig verstanden wurde, kann sie nicht erkennen.',
-  },
-  {
-    title: 'Unabhängige KI-Prüfung',
-    status: 'In Erprobung für Studienzusammenfassungen',
-    inUse: false,
-    text: 'KI-Modelle erhalten unsere Aussage und den Text der Studie, aber nicht die Meinung anderer Prüfer. Wir prüfen auch, ob die Aussage überhaupt mit der richtigen Studie verknüpft ist.',
-  },
-  {
-    title: 'Zweite Prüfung durch ein leistungsfähigeres KI-Modell',
-    status: 'In Erprobung für Studienzusammenfassungen',
-    inUse: false,
-    text: 'Ein leistungsfähigeres Modell prüft die Aussage noch einmal, ohne die früheren Antworten zu sehen. Es vergleicht, wer untersucht wurde, was eingenommen wurde, womit verglichen wurde, was gemessen wurde und was die Zahlen aussagen. Danach prüft ein Modell eines anderen Anbieters jeden gemeldeten Fehler.',
-  },
-  {
-    title: 'Menschliche Entscheidung',
-    status: 'Freigabe im Einsatz, Entscheidung über Prüfbefunde in Erprobung',
-    inUse: false,
-    text: 'Ein Mensch entscheidet, ob ein gemeldeter Fehler wirklich vorliegt. Ein Mensch gibt auch jede Änderung an der Website frei. Eine Freigabe bedeutet nicht, dass dieser Mensch jeden Satz mit der Quelle verglichen hat.',
-  },
-  {
-    title: 'Korrigieren und erneut prüfen',
-    status: 'Versionsverlauf im Einsatz, erneute Prüfung in Erprobung',
-    inUse: false,
-    text: 'Jede Korrektur wird mit Datum gespeichert, und die frühere Fassung bleibt nachvollziehbar. Nach einer Korrektur sucht eine neue Prüfung nach Fehlern, die geblieben oder durch die Korrektur entstanden sind.',
-  },
-];
 ---
 
 <BaseLayout
   title="So finden und prüfen wir Evidenz"
   description="Wie MikroScore Studien findet, KI einsetzt und Aussagen prüft, wie weit wir damit sind und wo die Grenzen liegen."
 >
-  <div class="max-w-3xl mx-auto px-4 py-12">
+  <div class="max-w-3xl mx-auto px-4 pt-12">
     <p class="text-sm font-medium text-teal-700 mb-2">MikroScore Evidence Assurance: KI-gestützte Evidenzprüfung</p>
     <h1 class="text-3xl font-bold text-slate-900 mb-4">So finden und prüfen wir Evidenz</h1>
 
@@ -61,17 +22,20 @@ const steps = [
         <strong>Noch nicht alle Aussagen haben den vollständigen Prozess durchlaufen.</strong>
       </p>
 
-      <h2>Die sechs Schritte</h2>
-      <p>Bei jedem Schritt steht, ob wir ihn schon nutzen oder noch erproben.</p>
+      <h2>So ist das System aufgebaut</h2>
+      <p>Das Bild zeigt den Aufbau, auf den wir hinarbeiten. Ein Teil davon ist noch nicht im Einsatz. Bei jeder Ebene steht, was heute schon gilt.</p>
     </div>
+  </div>
 
-    <AssuranceFlow locale="de" steps={steps} />
-    <AssuranceSteps steps={steps} />
+  <div class="max-w-5xl mx-auto px-4">
+    <AssuranceFlow locale="de" />
+  </div>
 
+  <div class="max-w-3xl mx-auto px-4 pb-12">
     <div class="prose max-w-none">
       <h2>Wo wir stehen</h2>
       <p>
-        Bisher haben nur wenige Studienzusammenfassungen die Schritte 3 bis 5 durchlaufen. Die meisten Seiten noch nicht.
+        Bisher haben nur wenige Studienzusammenfassungen die KI-Prüfung durchlaufen, die meisten Seiten noch nicht.
         Den Prüfstand einzelner Seiten zeigen wir noch nicht an, weil wir das nur auf Grundlage vollständiger
         Aufzeichnungen tun wollen.
       </p>
@@ -94,11 +58,11 @@ const steps = [
 
       <h2>Wie wir an der Qualität arbeiten</h2>
       <p>
-        Wir nutzen Ideen aus Lean Six Sigma, einer Methode zur Fehlervermeidung: festlegen, was ein Fehler ist, messen, wie
-        oft er vorkommt, die Ursache finden, sie beheben und prüfen, ob es dabei bleibt. Aus der Systemtechnik übernehmen wir
-        die Idee mehrerer getrennter Prüfungen, damit eine findet, was eine andere übersehen hat. Eine Fehlerquote oder ein
-        „Sigma-Niveau“ geben wir für diese Website nicht an.
+        Wir nutzen Ideen aus Lean Six Sigma, einer Methode zur Fehlervermeidung. Aus der Systemtechnik übernehmen wir die Idee
+        mehrerer getrennter Prüfungen, damit eine findet, was eine andere übersehen hat.
       </p>
+      <DmaicCycle locale="de" />
+      <p>Eine Fehlerquote oder ein „Sigma-Niveau“ geben wir für diese Website nicht an.</p>
 
       <h2>Was das nicht leisten kann</h2>
       <ul>
