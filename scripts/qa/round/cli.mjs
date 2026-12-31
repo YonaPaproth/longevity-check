@@ -19,7 +19,7 @@ import { requestId, run, worstCase } from '../benchmark/run.mjs';
 import { auditSignals, keyOf, prepare, shownStatement } from '../claims.mjs';
 import { agreement, compare, findingKey, metrics, reasons } from './compare.mjs';
 import { MAX_ITERATIONS, task } from './correction.mjs';
-import { checkFreeze, freezeValues, lockReferences, pickedForPerson, reference, resultPage, score, sealedSource } from './heldout.mjs';
+import { afterTest, checkFreeze, checkLock, freezeValues, pickedForPerson, reference, resultPage, REVIEWERS, score, sealedSource } from './heldout.mjs';
 import { likelyOther, STUDY_CHECK, studySignals } from './study.mjs';
 import { buildPackets, checkReview, checkVerification, openAnswers, packetFile, PROMPTS, SCHEMAS, shown, vendor } from './frontier.mjs';
 
@@ -77,7 +77,7 @@ async function start({ root, dir, name, store, config, scope, document, at, audi
     });
     if (!cases.length || cases.some((c) => c.split !== 'heldout')) throw new Refused('sealed', 'the set holds no usable held-out statement');
     skipped = Object.values(left).reduce((a, b) => a + b, 0);
-    sealed = { sample: scope.sealed, freeze_sha256: freeze.sha256, left_out: left, kept_although_changed_since: changed };
+    sealed = { sample: scope.sealed, freeze_sha256: freeze.sha256, approved_on_main: freeze.main, left_out: left, kept_although_changed_since: changed };
     fs.cpSync(set, path.join(temp, 'set'), { recursive: true });
   } else if (scope.set) {
     if (!scope.commit) throw new Refused('scope', '--set needs --commit, the commit its statements were taken from');
@@ -114,8 +114,9 @@ async function start({ root, dir, name, store, config, scope, document, at, audi
 
 const decisionFile = z.strictObject({
   version: z.literal(1), decided_by: z.string().trim().min(1).refine((s) => !/claude|gpt|codex|gemini|glm|deepseek|kimi|opus|sonnet|\bai\b|\bki\b/i.test(s), 'only a named person decides'),
-  entries: z.array(z.strictObject({ finding: z.string().regex(/^f-[a-f0-9]{12}$/), decision: z.enum(['confirmed', 'rejected']), severity: z.enum(['minor', 'major', 'critical']).nullable(), minutes: z.number().positive().nullable(), decided_at: z.iso.datetime(), note: z.string().default(''), same_as: z.string().regex(/^f-[a-f0-9]{12}$/).optional() }).refine((e) => (e.decision === 'confirmed') === (e.severity !== null), 'a severity belongs to a confirmed finding')),
-  // For a statement without a confirmed finding: the reviewers differ, or it was picked for a look. "fail" is an error that nobody reported.
+  entries: z.array(z.strictObject({ finding: z.string().regex(/^f-[a-f0-9]{12}$/), decision: z.enum(['confirmed', 'rejected']), severity: z.enum(['minor', 'major', 'critical']).nullable(), minutes: z.number().positive().nullable(), decided_at: z.iso.datetime(), note: z.string().default(''), same_as: z.string().regex(/^f-[a-f0-9]{12}$/).optional(), owner_error: z.boolean().optional() }).refine((e) => (e.decision === 'confirmed') === (e.severity !== null), 'a severity belongs to a confirmed finding')),
+  // Where the reviewers differ or a statement was picked for a look. "fail" is an error that no reviewer reported. If a tested model
+  // reports that very error later, its finding gets `owner_error: true`.
   outcomes: z.array(z.strictObject({ statement: z.string().min(1), outcome: z.enum(['pass', 'unverifiable', 'fail']), severity: z.enum(['minor', 'major', 'critical']).nullable().default(null), decided_at: z.iso.datetime(), note: z.string().default('') }).refine((o) => (o.outcome === 'fail') === (o.severity !== null), 'a severity belongs to a faulty statement')).default([]),
 });
 
@@ -133,6 +134,20 @@ function lowCost({ config, store, statements, cases, repeats }) {
 }
 
 const unlocated = (r) => (r.status === 'valid' ? r.references.filter((x) => ['not-in-source', 'unknown-source', 'unknown-passage'].includes(x.verdict)).length : 0);
+
+/** A chat may give its JSON inside one code fence. Nothing else is repaired. */
+const submission = (text) => JSON.parse(text.trim().replace(/^```(?:json)?\s*\n/i, '').replace(/\n```$/, ''));
+const readReceipts = (dir) => (fs.existsSync(path.join(dir, 'receipts.json')) ? json(path.join(dir, 'receipts.json')) : []);
+/** Notes each submission by packet and provider before it is read. The first one keeps its place, even if it is unusable. */
+function receive(dir) {
+  const known = readReceipts(dir), seen = new Set(known.map((r) => r.file)), folder = path.join(dir, 'answers'), packets = new Set(files(path.join(dir, 'packets'), '.json').map((f) => json(path.join(dir, 'packets', f)).id));
+  for (const r of known) if (!fs.existsSync(path.join(folder, r.file)) || sha256(fs.readFileSync(path.join(folder, r.file))) !== r.sha256) throw new Refused('submission-changed', `${r.file} was received before and is now missing or different; the first submission counts`);
+  for (const file of files(folder, '.json')) {
+    const [, packet, provider] = new RegExp(`^([a-f0-9]{16})-(${REVIEWERS.join('|')})\\.json$`).exec(file) ?? [];
+    if (packets.has(packet) && !seen.has(file)) known.push({ file, packet, provider, sha256: sha256(fs.readFileSync(path.join(folder, file))) });
+  }
+  if (known.length > seen.size) save(path.join(dir, 'receipts.json'), known);
+}
 
 /** Everything that follows from the files. It has no clock and no randomness: the same files give the same result. */
 function evaluate({ dir, config, round, store, stale }) {
@@ -153,15 +168,19 @@ function evaluate({ dir, config, round, store, stale }) {
     const pin = config.models.find((m) => m.id === model).catalog_sha256.slice(0, 12), bad = unlocated(r);
     add(s, model, model.split('/')[0], 'low-cost', bind(s, 'low-cost', config.prompt_sha256, `${model}@${pin}`), {
       status: r.status !== 'valid' ? 'invalid' : bad ? 'unlocated' : 'valid', outcome: r.review?.outcome ?? null, warnings: bad ? [`${bad} quote(s) not found in the source`] : [],
-      findings: (r.review?.findings ?? []).map((f) => ({ category: f.category, severity: f.severity, aspects: [], statement_quote: f.statement_quote, source: f.source, passage: f.passage, source_quote: f.source_quote, rationale: f.rationale, correction_de: null, correction_en: f.correction })),
+      findings: (round.sealed && bad ? [] : r.review?.findings ?? []).map((f) => ({ category: f.category, severity: f.severity, aspects: [], statement_quote: f.statement_quote, source: f.source, passage: f.passage, source_quote: f.source_quote, rationale: f.rationale, correction_de: null, correction_en: f.correction })),
     });
   }
 
   const packets = files(path.join(dir, 'packets'), '.json').map((f) => json(path.join(dir, 'packets', f))), accepted = [], opened = [];
   for (const p of packets) if (p.prompt_sha256 !== PROMPTS[p.kind].sha256) throw new Refused('binding', `packet ${p.id} has another prompt version`);
+  const receipts = round.sealed ? readReceipts(dir) : [], first = new Map(receipts.map((r) => [r.file, r]));
   for (const f of files(path.join(dir, 'answers'), '.json')) {
-    let raw; try { raw = json(path.join(dir, 'answers', f)); } catch { problems.push(`${f}: not valid JSON`); continue; }
-    const a = openAnswers(raw, packets), label = a.reviewer && `${a.reviewer.provider}/${a.reviewer.model}`;
+    if (round.sealed && !first.has(f)) { problems.push(`${f}: not accepted; the name has to be PACKET-anthropic.json or PACKET-openai.json`); continue; }
+    let raw; try { raw = submission(fs.readFileSync(path.join(dir, 'answers', f), 'utf8')); } catch { problems.push(`${f}: not valid JSON`); continue; }
+    const a = openAnswers(raw, packets), from = first.get(f);
+    if (from && !a.errors.length && (a.packet.id !== from.packet || vendor(a.reviewer.provider) !== from.provider)) a.errors.push('packet or provider is not the one in the file name');
+    const label = a.reviewer && `${a.reviewer.provider}/${a.reviewer.model}`;
     if (a.errors.length) problems.push(...a.errors.map((e) => `${f}: ${e}`));
     else if (opened.some((o) => o.packet.id === a.packet.id && o.label === label)) problems.push(`${f}: ${label} already answered this packet; the first answer counts`);
     else opened.push({ ...a, file: f, label });
@@ -202,8 +221,14 @@ function evaluate({ dir, config, round, store, stale }) {
   });
   for (const id of settled.keys()) if (!open.has(id)) problems.push(`decisions.json: ${id} is no statement of this round`);
   const byId = new Map(statements.map((s) => [s.id, s]));
-  const refs = new Map(rows.map((row) => [row.id, reference(row, reviews.get(row.id).filter((r) => r.tier === 'frontier').map((r) => ({ ...r, vendor: vendor(r.reviewer.split('/')[0]) })), settled.get(row.id), Boolean(round.sealed) && pickedForPerson(cases.get(row.id), byId.get(row.id).claim_sha256, round.sealed.freeze_sha256))]));
-  return { cases, statements, calls, packets, accepted, verdicts, decisions, decided, refs, reviews, findings, rows, problems };
+  // The reference before any tested model: the same calculation without their findings, so nothing they say can move it.
+  const base = new Map(!round.sealed ? [] : rows.map((row) => {
+    const own = reviews.get(row.id).filter((r) => r.tier === 'frontier'), keys = new Set(own.flatMap((r) => r.findings.map((f) => f.key))), only = compare({ id: row.id, item: cases.get(row.id), reviews: own }, verdicts.filter((v) => keys.has(v.finding)), new Map([...decisions].filter(([k]) => keys.has(k))));
+    const { outcome, worst: w, open: n } = reference(only, own.map((r) => ({ ...r, vendor: vendor(r.reviewer.split('/')[0]) })), settled.get(row.id), pickedForPerson(cases.get(row.id), byId.get(row.id).claim_sha256, round.sealed.freeze_sha256));
+    return [row.id, { outcome, worst: w, open: n, owner: settled.get(row.id)?.severity ?? null, groups: only.findings.map((f) => ({ keys: f.keys, decision: f.decision, severity: f.severity })) }];
+  }));
+  const refs = new Map([...base].map(([id, b]) => [id, afterTest(b, rows.find((r) => r.id === id))]));
+  return { receipts, base, cases, statements, calls, packets, accepted, verdicts, decisions, decided, refs, reviews, findings, rows, problems };
 }
 
 /** New packets for what no packet covers yet. An existing packet is never rebuilt, because an answer may be on its way. */
@@ -213,8 +238,8 @@ function writePackets(dir, state, round) {
   made.push(...buildPackets('review', state.statements.map((s) => state.cases.get(s.id)).filter((c) => !reviewed.has(c.id)).map(shown)));
   // Findings go to the check only when all first answers of the statement are in, so nobody is influenced by a partial list.
   // In a sealed test the references come first, so there the check starts after two providers and again after the tested models.
-  const vendors = (s) => new Set(state.reviews.get(s.id).filter((r) => r.tier === 'frontier').map((r) => vendor(r.reviewer.split('/')[0]))).size, calls = (s) => state.calls.filter((c) => c.s === s);
-  const ready = state.statements.filter((s) => (round.sealed ? vendors(s) >= 2 && (calls(s).every((c) => c.state === 'missing') || calls(s).every((c) => c.state !== 'missing'))
+  const both = (s) => { const p = state.packets.find((x) => x.kind === 'review' && x.statements.some((y) => y.id === s.case)); return Boolean(p) && REVIEWERS.every((v) => state.receipts.some((r) => r.packet === p.id && r.provider === v)); }, calls = (s) => state.calls.filter((c) => c.s === s);
+  const ready = state.statements.filter((s) => (round.sealed ? both(s) && (calls(s).every((c) => c.state === 'missing') || calls(s).every((c) => c.state !== 'missing'))
     : state.reviews.get(s.id).some((r) => r.tier === 'frontier' && r.status === 'valid') && calls(s).every((c) => c.state !== 'missing')));
   made.push(...buildPackets('verify', ready.map((s) => ({
     ...shown(state.cases.get(s.id)),
@@ -259,26 +284,33 @@ function writeReport(dir, round, state, stale) {
   return { missing, metrics: m };
 }
 
-/** What a person fixed before the first call of a tested model. */
-const lockable = (state) => ({ version: 1, decisions: Object.fromEntries(state.decided.entries.map((e) => [e.finding, e])), outcomes: Object.fromEntries(state.decided.outcomes.map((o) => [o.statement, o])), reviews: Object.fromEntries(state.accepted.filter((a) => a.kind === 'review').map((a) => [a.file, sha256(JSON.stringify(a.answers))])) });
+const frontierKeys = (state) => [...state.reviews.values()].flatMap((l) => l.filter((r) => r.tier === 'frontier').flatMap((r) => r.findings.map((f) => f.key))).sort();
+/** Everything that makes up the references: the computed baseline, every submission, every decision. */
+const lockable = (state) => ({ version: 1, decided_by: state.decided.decided_by, baseline: Object.fromEntries(state.base), findings: frontierKeys(state), packets: state.packets.map((p) => p.id).sort(), receipts: Object.fromEntries(state.receipts.map((r) => [r.file, r])), decisions: Object.fromEntries(state.decided.entries.map((e) => [e.finding, e])), outcomes: Object.fromEntries(state.decided.outcomes.map((o) => [o.statement, o])) });
+/** Findings that no other provider has looked at yet. An unusable check counts as looked at: the person sees the problem and decides. */
+const unchecked = (state) => { const seen = (f) => state.packets.some((p) => p.kind === 'verify' && p.statements.some((s) => s.findings.some((x) => x.finding === f.key)) && state.receipts.some((r) => r.packet === p.id && r.provider !== vendor(f.provider))); return [...state.findings.values()].filter((f) => !seen(f)); };
+/** What is still missing before a tested model may be asked. */
+function blockers(state) {
+  const reviews = state.packets.filter((p) => p.kind === 'review'), missing = reviews.flatMap((p) => REVIEWERS.filter((v) => !state.receipts.some((r) => r.packet === p.id && r.provider === v))).length, open = [...state.base.values()].filter((x) => x.outcome === null).length, loose = unchecked(state).length;
+  return [...(missing || !reviews.length ? [`${missing} blind reviews are missing`] : []), ...(loose ? [`${loose} findings have no independent check`] : []), ...(open ? [`${open} statements have no reference yet`] : [])];
+}
 
 function heldoutResult(dir, round, state, config) {
   const own = (model) => state.calls.filter((c) => c.model === model), stored = (model) => own(model).filter((c) => c.state === 'stored').map((c) => c.result);
   const second = (id, model) => { const c = state.calls.find((x) => x.s.id === id && x.model === model && x.repeat === 2); return c?.state === 'stored' && c.result.status === 'valid' && !unlocated(c.result) ? c.result.review.outcome : null; };
-  const { metrics: m } = JSON.parse(fs.readFileSync(path.join(dir, 'report.json'), 'utf8'));
+  const { metrics: m } = json(path.join(dir, 'report.json')), prices = state.calls.filter((c) => c.repeat === 1).map((c) => (c.state === 'stored' ? c.result.usd : null));
   const models = Object.fromEntries(CANDIDATES.map((id) => {
     const r = stored(id), valid = r.filter((x) => x.status === 'valid'), cited = valid.flatMap((x) => x.references);
-    return [id, { expected: own(id).length, answers: own(id).filter((c) => c.state !== 'missing').length, valid: valid.length, quotes: cited.length, quotes_ok: cited.filter((x) => ['ok', 'wrong-passage'].includes(x.verdict)).length, invented: valid.filter((x) => x.foreign.length || x.references.some((y) => y.verdict === 'unknown-source')).length, p95: m.models[id]?.seconds_p95 ?? null }];
+    return [id, { expected: own(id).length, answers: r.length, lost: own(id).filter((c) => c.state === 'lost').length, valid: valid.length, quotes: cited.length, quotes_ok: cited.filter((x) => ['ok', 'wrong-passage'].includes(x.verdict)).length, invented: valid.filter((x) => x.foreign.length || x.references.some((y) => y.verdict === 'unknown-source')).length, p95: m.models[id]?.seconds_p95 ?? null }];
   }));
-  const calls = state.statements.length * config.tracks.fixed.repeats.heldout;
-  const result = score({ rows: state.rows.map((r) => ({ id: r.id, outcomes: r.outcomes, findings: r.findings, reference: state.refs.get(r.id), second: Object.fromEntries(CANDIDATES.map((c) => [c, second(r.id, c)])) })), models, usd: m.cost.list_price_usd === null ? null : m.cost.list_price_usd / calls, limits: config.acceptance });
+  const result = score({ rows: state.rows.map((r) => ({ id: r.id, outcomes: r.outcomes, findings: r.findings, reference: state.refs.get(r.id), second: Object.fromEntries(CANDIDATES.map((c) => [c, second(r.id, c)])) })), models, unchecked: unchecked(state).length, usd: prices.every((x) => typeof x === 'number') ? prices.reduce((a, b) => a + b, 0) / state.statements.length : null, limits: config.acceptance });
   save(path.join(dir, 'heldout.json'), { version: 1, sample: round.sealed.sample, freeze_sha256: round.sealed.freeze_sha256, left_out: round.sealed.left_out, kept_although_changed_since: round.sealed.kept_although_changed_since, ...result });
   save(path.join(dir, 'heldout.md'), resultPage(round.sealed.sample, result, round.sealed));
   return result;
 }
 
 /** Starts or resumes a round. Without `live` nothing is sent to a model. */
-export async function round({ root, name, scope = {}, live = false, config, store, base, document, audit, provider, at = (c) => publishedAt(root, c), now = () => new Date(), print = () => {}, merged = (file) => onMain(root, file) }) {
+export async function round({ root, name, scope = {}, live = false, retryLost = false, config, store, base, document, audit, provider, at = (c) => publishedAt(root, c), now = () => new Date(), print = () => {}, merged = () => projectMain(root) }) {
   if (!/^[a-z0-9-]{1,60}$/.test(name ?? '')) throw new Refused('name', 'a round needs a name of a-z, 0-9 and -');
   const dir = path.join(base, name), asked = scope.set || scope.dossiers || scope.statements || scope.sealed;
   const frozen = (sample) => checkFreeze({ root, store, sample, workflow: workflowHash(config), config, candidates: CANDIDATES, merged });
@@ -296,14 +328,22 @@ export async function round({ root, name, scope = {}, live = false, config, stor
   const current = new Set([...at(git(root, 'rev-parse', 'HEAD'))].map(([id, s]) => `${id.split('#')[0]}|${hashOf(s)}`)), stale = new Set(r.sealed ? [] : r.statements.filter((s) => !current.has(`${s.id.split('#')[0]}|${s.claim_sha256}`)).map((s) => s.id));
   const load = () => ({ ...evaluate({ dir, config, round: r, store, stale }), store });
 
+  if (r.sealed) receive(dir);
   let state = load(), stopped = null;
-  const locked = path.join(dir, 'references.lock.json');
+  const locked = path.join(dir, 'references.lock.json'), started = () => state.calls.some((c) => c.state !== 'missing');
   if (r.sealed && live) {
-    const waiting = [...state.refs].filter(([, x]) => x.outcome === null).length;
-    if (!fs.existsSync(locked) && waiting) throw new Refused('references-open', `${waiting} statements have no reference yet; the tested models are asked only after a person has decided`);
-    if (!fs.existsSync(locked)) save(locked, lockable(state));
+    const waiting = blockers(state);
+    if (!fs.existsSync(locked) && waiting.length) throw new Refused('references-open', `the tested models are asked only after the references are settled: ${waiting.join(', ')}`);
+    if (!fs.existsSync(locked) && !started()) save(locked, lockable(state));
   }
-  if (r.sealed) lockReferences(locked, lockable(state), { create: false });
+  if (r.sealed && started() && !fs.existsSync(locked)) throw new Refused('lock-missing', 'a tested model was asked, but the fixed references are gone; restore references.lock.json');
+  if (r.sealed) checkLock(locked, lockable(state));
+  if (retryLost) { // nobody has seen a lost answer, so asking again favours no one; what it may have cost stays in the ledger
+    if (!live) throw new Refused('scope', '--retry-lost needs --live');
+    const budget = new Budget(path.join(store, 'live'), config.limits), release = budget.acquire();
+    try { for (const c of state.calls.filter((x) => x.state === 'lost')) budget.reopen(c.key); } finally { release(); }
+    state = load();
+  }
   if (live) for (const model of CANDIDATES) {
     const cases = state.calls.filter((c) => c.model === model && c.state === 'missing').map((c) => state.cases.get(c.s.id));
     if (!cases.length || stopped) continue; // completed calls are never repeated
@@ -321,24 +361,26 @@ export async function round({ root, name, scope = {}, live = false, config, stor
   if (waiting.length) print(`Waiting for ${waiting.filter((p) => p.kind === 'review').length} review and ${waiting.filter((p) => p.kind === 'verify').length} check packets: ${path.join(dir, 'packets')}. Put answers into ${path.join(dir, 'answers')}.`);
   for (const p of state.problems) print(`Not accepted: ${p}`);
   print(`${m.findings.reported} findings, ${m.findings.person_confirmed} confirmed by a person. Report: ${path.join(dir, 'report.md')}`);
-  if (result) print(`Sealed test on ${r.sealed.sample}: ${[...state.refs.values()].filter((x) => x.outcome === null).length} statements without a reference; result: ${result.verdict}. ${path.join(dir, 'heldout.md')}`);
+  if (result) print(`Sealed test on ${r.sealed.sample}: ${[...state.refs.values()].filter((x) => x.outcome === null).length} statements without a settled outcome; result: ${result.verdict}. ${path.join(dir, 'heldout.md')}`);
   if (stopped) throw new Refused('stopped', stopped);
   return { dir, result, round: r, stale, state, missing, metrics: m, packets: state.packets };
 }
 
-/** The file as people have merged it. Fetched first, so an old copy is no approval. */
-function onMain(root, file) {
-  try { git(root, 'fetch', '--quiet', 'origin', 'main'); return execFileSync('git', ['-C', root, 'show', `FETCH_HEAD:${file}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); }
-  catch { return null; }
+/** The main branch of the project itself, whatever `origin` points to: a fork could hold a freeze that nobody has merged. */
+const PROJECT = 'https://github.com/YonaPaproth/longevity-check.git';
+function projectMain(root) {
+  try { git(root, 'fetch', '--quiet', '--no-tags', PROJECT, 'refs/heads/main'); } catch { throw new Refused('offline', `the main branch of ${PROJECT} cannot be read, so the approval cannot be checked`); }
+  const commit = git(root, 'rev-parse', 'FETCH_HEAD');
+  return { commit, read: (file) => { try { return execFileSync('git', ['-C', root, 'show', `${commit}:${file}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); } catch { return null; } } };
 }
 
-const USAGE = `Usage: pnpm qa:round NAME [--dossiers a,b | --statements a#1,b#2 | --set DIR --commit SHA | --sealed ID] [--audit FILE] [--live] [--config FILE]
+const USAGE = `Usage: pnpm qa:round NAME [--dossiers a,b | --statements a#1,b#2 | --set DIR --commit SHA | --sealed ID] [--audit FILE] [--live [--retry-lost]] [--config FILE]
        pnpm qa:round --freeze-values ID     # what a freeze has to name; opens no sealed file
 Starts round NAME, or resumes it when called without a scope. Offline unless --live is given and config.json is approved.
 Files: reports/qa-rounds/NAME, which Git ignores. Guide: docs/qa-round.md`;
 
 async function main(argv, env = process.env) {
-  const s = { type: 'string' }, { values: v, positionals: [name, ...rest] } = parseArgs({ args: argv[0] === '--' ? argv.slice(1) : argv, allowPositionals: true, options: { root: s, dossiers: s, statements: s, set: s, commit: s, sealed: s, 'freeze-values': s, audit: s, config: s, store: s, live: { type: 'boolean', default: false } } });
+  const s = { type: 'string' }, { values: v, positionals: [name, ...rest] } = parseArgs({ args: argv[0] === '--' ? argv.slice(1) : argv, allowPositionals: true, options: { root: s, dossiers: s, statements: s, set: s, commit: s, sealed: s, 'freeze-values': s, audit: s, config: s, store: s, live: { type: 'boolean', default: false }, 'retry-lost': { type: 'boolean', default: false } } });
   if ((!name && !v['freeze-values']) || rest.length || [v.dossiers || v.statements, v.set, v.sealed].filter(Boolean).length > 1) throw new Error(USAGE);
   const root = resolveRoot(v.root ? ['--root', v.root] : []), config = v.config ? loadConfig(json(path.resolve(v.config))) : loadConfig();
   const store = privateDir(root, v.store ?? 'reports/qa-benchmark'), base = privateDir(root, 'reports/qa-rounds'), split = (x) => x?.split(',').map((y) => y.trim()).filter(Boolean);
@@ -349,7 +391,7 @@ async function main(argv, env = process.env) {
     return json(file).findings;
   };
   const asked = v.dossiers || v.statements || v.set || v.sealed;
-  await round({ root, name, live: v.live, config, store, base, audit, print: console.log, scope: asked ? { dossiers: split(v.dossiers), statements: split(v.statements), set: v.set, commit: v.commit, sealed: v.sealed, audit: v.audit } : {}, document: pubmed({ dir: path.join(store, 'literature') }).document, provider: v.live ? vercelGateway(config.provider, { key: env[config.provider.key_env] }) : null });
+  await round({ root, name, live: v.live, retryLost: v['retry-lost'], config, store, base, audit, print: console.log, scope: asked ? { dossiers: split(v.dossiers), statements: split(v.statements), set: v.set, commit: v.commit, sealed: v.sealed, audit: v.audit } : {}, document: pubmed({ dir: path.join(store, 'literature') }).document, provider: v.live ? vercelGateway(config.provider, { key: env[config.provider.key_env] }) : null });
 }
 if (process.argv[1] && import.meta.filename === fs.realpathSync(process.argv[1])) {
   try { await main(process.argv.slice(2)); } catch (error) { console.error(error instanceof Refused ? `${error.code}: ${error.message}` : error.message); process.exitCode = 1; }

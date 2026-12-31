@@ -7,6 +7,8 @@ import { Refused, sha256 } from '../benchmark/config.mjs';
 import { worst } from './compare.mjs';
 
 const hash = z.string().regex(/^[a-f0-9]{64}$/), json = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+/** Both have to answer every packet, in files named PACKET-PROVIDER.json. */
+export const REVIEWERS = ['anthropic', 'openai'];
 export const RULES = 'docs/qa-heldout.md', ENTRY = 'scripts/qa/round/cli.mjs';
 export const freezeFile = (id) => `data/quality/freeze/${id}.json`;
 export const freezeSchema = z.strictObject({
@@ -40,7 +42,7 @@ export const freezeValues = ({ root, store, sample, workflow, config, candidates
 
 /**
  * Refuses unless everything is as frozen and a person has merged the freeze.
- * @param merged (file) => text of that file on the main branch, or null. Only people merge there, so this is the approval.
+ * @param merged () => { commit, read } the main branch of the project. Only people merge there, so this is the approval.
  */
 export function checkFreeze({ root, store, sample, workflow, config, candidates, merged }) {
   const file = freezeFile(sample), full = path.join(root, file);
@@ -48,11 +50,12 @@ export function checkFreeze({ root, store, sample, workflow, config, candidates,
   const text = fs.readFileSync(full, 'utf8'), f = freezeSchema.parse(JSON.parse(text));
   if (f.sample !== sample) throw new Refused('not-frozen', `${file} belongs to another sample`);
   if (f.status !== 'frozen') throw new Refused('heldout-used', `${sample} has been used; a new test needs new statements`);
-  if (merged(file) !== text) throw new Refused('not-frozen', `${file} is not on the main branch in this form; a person has to merge it first`);
+  const main = merged(), draw = `data/quality/heldout/${sample}.json`;
+  for (const [name, mine] of [[file, text], [draw, fs.readFileSync(path.join(root, draw), 'utf8')]]) if (main.read(name) !== mine) throw new Refused('not-frozen', `${name} is not on the main branch in this form; a person has to merge it first`);
   const now = freezeValues({ root, store, sample, workflow, config, candidates });
   const changed = Object.keys(now).filter((k) => JSON.stringify(now[k]) !== JSON.stringify(f[k]));
   if (changed.length) throw new Refused('freeze-broken', `changed since the freeze: ${changed.join(', ')}`);
-  return { ...f, sha256: sha256(text) };
+  return { ...f, sha256: sha256(text), main: main.commit };
 }
 
 /** Finds the sealed files and checks them against the public commitment before any statement is opened. */
@@ -77,20 +80,33 @@ export const pickedForPerson = (item, claim, seed) => item.risk.includes('safety
 export function reference(row, own, settled, look = false) {
   const confirmed = row.findings.filter((f) => f.decision === 'confirmed'), open = row.findings.filter((f) => !['confirmed', 'rejected'].includes(f.decision)).length;
   if (open) return { outcome: null, open, worst: null };
-  if (confirmed.length) return { outcome: 'fail', open, worst: worst(confirmed.map((f) => f.severity)) };
+  if (confirmed.length && settled && settled.outcome !== 'fail') return { outcome: null, open, worst: null }; // the decisions contradict each other
+  if (confirmed.length) return { outcome: 'fail', open, worst: worst([...confirmed.map((f) => f.severity), ...(settled ? [settled.severity] : [])]) };
   const valid = own.filter((r) => r.status === 'valid'), said = new Set(valid.map((r) => r.outcome)), vendors = new Set(valid.map((r) => r.vendor));
   if (settled) return { outcome: settled.outcome, open, worst: settled.severity };
   return { outcome: (!look && vendors.size >= 2 && said.size === 1 && !said.has('fail') ? [...said][0] : null), open, worst: null };
 }
 
-/** Fixes references before the first call of a tested model. Later runs may add decisions, but never change these. */
-export function lockReferences(file, current, { create }) {
-  if (!fs.existsSync(file)) return create ? current : null;
-  const old = json(file), same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-  for (const [k, v] of Object.entries(old.decisions)) if (!same(current.decisions[k], v)) throw new Refused('references-changed', `the decision on ${k} was fixed before the test`);
-  for (const [k, v] of Object.entries(old.outcomes)) if (!same(current.outcomes[k], v)) throw new Refused('references-changed', `the outcome of ${k} was fixed before the test`);
-  if (!same(old.reviews, current.reviews)) throw new Refused('references-changed', 'the reviews were fixed before the test');
-  return old;
+/**
+ * The reference after the test: an error that only a tested model reported can be added, nothing can be taken away. A statement
+ * that was open stays a risk, and an error of the owner keeps its severity.
+ */
+export function afterTest(base, row) {
+  const added = row.findings.filter((f) => !f.by_frontier), open = added.filter((f) => !['confirmed', 'rejected'].includes(f.decision)).length, more = added.filter((f) => f.decision === 'confirmed' && !f.owner_error).map((f) => f.severity);
+  return { outcome: base.outcome === null || open ? null : more.length ? 'fail' : base.outcome, worst: worst([base.worst, ...more].filter(Boolean)), open: base.open + open, owner: base.owner, open_point: base.outcome === 'unverifiable' };
+}
+
+/** References are fixed before the first call of a tested model. Later only its new findings can be checked and decided. */
+export function checkLock(file, now) {
+  if (!fs.existsSync(file)) return;
+  const old = json(file), same = (a, b) => JSON.stringify(a) === JSON.stringify(b), fail = (m) => { throw new Refused('references-changed', `${m} was fixed before the test`); };
+  if (now.decided_by !== old.decided_by) fail('the deciding person');
+  for (const [k, v] of Object.entries(old.receipts)) if (!same(now.receipts[k], v)) fail(`the submission ${k}`);
+  for (const [k, v] of Object.entries(now.receipts)) if (!old.receipts[k] && old.packets.includes(v.packet)) fail(`the set of answers to packet ${v.packet}`);
+  for (const [k, v] of Object.entries(old.decisions)) if (!same(now.decisions[k], v)) fail(`the decision on ${k}`);
+  for (const k of Object.keys(now.decisions)) if (!old.decisions[k] && old.findings.includes(k)) fail(`the decision on ${k}`);
+  if (!same(now.outcomes, old.outcomes)) fail('the list of outcomes');
+  if (!same(now.findings, old.findings) || !same(now.baseline, old.baseline)) fail('the reference');
 }
 
 // ---- Result -----------------------------------------------------------------------------------------------------------
@@ -101,31 +117,35 @@ const joint = (list) => (list.includes('fail') ? 'fail' : list.includes('unverif
 
 /**
  * @param rows [{ id, outcomes: { model: outcome | null }, findings, reference, second: { model: outcome | null } }]
- * @param models per model { answers, valid, quotes, quotes_ok, invented, p95 }   @param usd list price per statement of one pair of answers
+ * @param models per model { expected, answers, lost, valid, quotes, quotes_ok, invented, p95 }, where `answers` are stored answers
+ * @param usd list price per statement for the first answers of all models, or null   @param unchecked findings without an independent check
  */
-export function score({ rows, models, usd, limits: a }) {
-  const names = Object.keys(models), complete = rows.every((r) => r.reference.outcome !== null) && names.every((m) => models[m].answers === models[m].expected);
+export function score({ rows, models, usd, unchecked = 0, limits: a }) {
+  const names = Object.keys(models), total = (k) => names.reduce((s, m) => s + (models[m][k] ?? 0), 0);
+  const missing = { answers: total('expected') - total('answers'), lost_calls: total('lost'), outcomes: rows.filter((r) => r.reference.outcome === null).length, checks: unchecked, price: usd === null ? 1 : 0, times: names.filter((m) => models[m].p95 === null).length };
+  const complete = ['answers', 'outcomes', 'checks', 'price', 'times'].every((k) => missing[k] === 0);
   const one = (members) => {
     const said = (r) => joint(members.map((m) => r.outcomes[m] ?? null)), again = (r) => joint(members.map((m) => r.second[m] ?? null));
     // An answer without valid quotes counts as no answer: it finds nothing and releases nothing.
-    const found = (r, f) => f.found_by.some((m) => members.includes(m) && r.outcomes[m] != null);
+    const hits = (r, f) => f.found_by.filter((m) => members.includes(m) && r.outcomes[m] != null), found = (r, f) => hits(r, f).some((m) => !f.rejected_by?.includes(m));
     const errors = (severity) => rows.flatMap((r) => {
       const confirmed = r.findings.filter((f) => f.decision === 'confirmed');
-      if (!confirmed.length && r.reference.outcome === 'fail') return r.reference.worst === severity ? [false] : []; // seen by the person only
-      return confirmed.filter((f) => f.severity === severity).map((f) => found(r, f));
+      const seen = confirmed.filter((f) => f.owner_error); // the error the owner saw first: one error with the severity the owner gave it
+      return [...confirmed.filter((f) => !f.owner_error && f.severity === severity).map((f) => found(r, f)), ...(r.reference.owner === severity ? [seen.some((f) => found(r, f))] : [])];
     });
     const recall = (severity) => { const l = errors(severity); return ratio(l.filter(Boolean).length, l.length); };
-    const reported = rows.flatMap((r) => r.findings.filter((f) => found(r, f))), of = (outcome) => rows.filter((r) => r.reference.outcome === outcome);
-    const danger = rows.filter((r) => r.reference.outcome === 'unverifiable' || ['critical', 'major'].includes(r.reference.worst));
+    // A finding that a person rejects is a false alarm, also if code had put it into the group of a real error.
+    const reported = rows.flatMap((r) => r.findings.flatMap((f) => (f.decision === 'rejected' ? (hits(r, f).length ? [false] : []) : f.decision === 'confirmed' ? [...(found(r, f) ? [true] : []), ...(hits(r, f).some((m) => f.rejected_by?.includes(m)) ? [false] : [])] : []))), of = (outcome) => rows.filter((r) => r.reference.outcome === outcome);
+    const danger = rows.filter((r) => r.reference.open_point || r.reference.outcome === 'unverifiable' || ['critical', 'major'].includes(r.reference.worst));
     const sum = (k) => members.reduce((s, m) => s + models[m][k], 0);
     const m = {
       critical: recall('critical'), major: recall('major'), minor: recall('minor'),
-      precision: ratio(reported.filter((f) => f.decision === 'confirmed').length, reported.length),
+      precision: ratio(reported.filter(Boolean).length, reported.length),
       clean_passed: ratio(of('pass').filter((r) => said(r) === 'pass').length, of('pass').length),
       open_recognised: ratio(of('unverifiable').filter((r) => said(r) === 'unverifiable').length, of('unverifiable').length),
       released: danger.filter((r) => said(r) === 'pass').length, released_second: danger.filter((r) => again(r) === 'pass').length,
       valid_answers: ratio(sum('valid'), sum('expected')), located_quotes: ratio(sum('quotes_ok'), sum('quotes')),
-      invented: sum('invented'), p95: Math.max(...members.map((x) => models[x].p95 ?? Infinity)),
+      invented: sum('invented'), p95: members.some((x) => models[x].p95 === null) ? null : Math.max(...members.map((x) => models[x].p95)),
     };
     const least = (r, min) => (r.of ? r.rate >= min : null);
     const gates = {
@@ -133,7 +153,7 @@ export function score({ rows, models, usd, limits: a }) {
       'correct statements passed': least(m.clean_passed, a.clean_specificity), 'open points recognised': least(m.open_recognised, a.abstention),
       'no text with a serious error or open point released, in either answer': m.released + m.released_second <= a.critical_false_passes_any_repeat,
       'valid answers': least(m.valid_answers, a.schema_compliance), 'quotes found in the source': least(m.located_quotes, a.quote_fidelity), 'no invented source': m.invented <= a.invented_sources,
-      'answer time': m.p95 <= a.p95_seconds, ...(members.length === names.length ? { 'cost per statement': usd === null ? null : usd <= a.usd_per_claim } : {}),
+      'answer time': m.p95 === null ? null : m.p95 <= a.p95_seconds, ...(members.length === names.length ? { 'cost per statement': usd === null ? null : usd <= a.usd_per_claim } : {}),
     };
     return { measures: m, gates };
   };
@@ -141,13 +161,14 @@ export function score({ rows, models, usd, limits: a }) {
   const small = size.critical_errors < a.min_critical_findings || size.correct_statements < a.min_clean_cases;
   // A gate that is already missed in an incomplete test may still change with an open decision, so nothing is said before the end.
   const verdict = !complete ? 'undecided' : Object.values(pair.gates).includes(false) ? 'rejected' : small ? 'not rejected, sample too small to say more' : 'not rejected';
-  return { verdict, qualified: false, size, pair, single: Object.fromEntries(names.map((m) => [m, one([m])])) };
+  return { verdict, qualified: false, missing, size, pair, single: Object.fromEntries(names.map((m) => [m, one([m])])) };
 }
 
 const show = (r) => (r.of ? `${r.n} of ${r.of} (${Math.round(r.rate * 100)}%)` : 'no case');
 export function resultPage(sample, result, { left_out: left, kept_although_changed_since: changed }) {
   const cols = [['Both together', result.pair], ...Object.entries(result.single)], row = (label, get) => `| ${label} | ${cols.map(([, x]) => get(x.measures)).join(' | ')} |`;
   return [`# Result on ${sample}`, '', `**${result.verdict}.** This qualifies nothing: every statement keeps its frontier review and a person's decision.`, '',
+    ...(result.verdict === 'undecided' ? [`Still missing: ${Object.entries(result.missing).filter(([, n]) => n).map(([k, n]) => `${n} ${k.replaceAll('_', ' ')}`).join(', ')}.${result.missing.lost_calls ? ' A lost call is asked again only with `--retry-lost`, after the owner agrees.' : ''}`, ''] : []),
     `${result.size.statements} statements. Left out before the start: ${Object.entries(left).map(([k, n]) => `${n} ${k.replaceAll('_', ' ')}`).join(', ')}. Judged in their frozen version although the page has changed since: ${changed}.`, '',
     `| | ${cols.map(([n]) => n).join(' | ')} |`, `|---|${cols.map(() => '---').join('|')}|`,
     row('Critical errors found', (m) => show(m.critical)), row('Major errors found', (m) => show(m.major)), row('Minor errors found (no gate)', (m) => show(m.minor)), row('Findings that are right', (m) => show(m.precision)),

@@ -21,7 +21,8 @@ and a person's decision. Nothing is dispatched, merged or deployed.
 | `exclusions_sha256` | the private list of statements that were corrected after the draw |
 
 The sample itself was committed at the draw (`data/quality/heldout/`). The freeze takes effect when a person merges it. The
-command compares its copy with the main branch and refuses to open the sample if anything differs.
+command compares its copy of the freeze and of the public draw record with the main branch of the project itself, not of a fork,
+and refuses to open the sample if anything differs.
 
 ## Statements
 
@@ -36,32 +37,41 @@ Nothing is redrawn or replaced. Each result names how many statements were left.
 ## Order
 
 1. **Two blind reviews.** One reviewer from Anthropic and one from OpenAI answer every packet, each in fresh sessions without
-   memory, tools, repository or project files. The first answer to a packet counts. A file that breaks a formal rule is not
-   repaired by us: the person sees it and settles the statement.
-2. **Check.** The other provider checks each finding. The checker sees neither author nor severity.
+   memory, tools, repository or project files. Each answer is saved unchanged as `PACKET-anthropic.json` or `PACKET-openai.json`.
+   Its receipt is noted before it is read, and the first one counts, even if it is unusable: then the owner settles the
+   statements. Only a code fence around the JSON is removed. A session that says it has seen the statements and gives no answers
+   is no submission.
+2. **Check.** The other provider checks each finding. The checker sees neither author nor severity. An unusable check is noted like
+   an unusable review, and the owner decides without it.
 3. **Decision.** The owner decides on every finding and its severity. If a statement has no confirmed error and the two
    reviewers do not both say "pass" or both say "unverifiable", the owner settles that too. The owner also looks at every
    agreed statement about safety and at a random quarter of the other agreed ones; the hash of the freeze decides which. An
-   error found this way, which nobody had reported, is recorded as "fail" with a severity.
-4. **Lock.** The references are fixed. The command refuses to ask a tested model before that, and refuses to continue if a
-   review or decision changes later.
-5. **One run.** Each tested model answers every statement twice. Calls that were completed or lost are not repeated. Each live
-   run needs the owner's approval.
-6. **New findings.** An error that only a tested model reports goes through steps 2 and 3. If confirmed, it counts as found, and the
-   statement counts as faulty. The result says "undecided" until every finding has a decision.
+   error found this way, which nobody had reported, is recorded as "fail" with a severity. A confirmed finding contradicts the
+   outcomes "pass" and "unverifiable"; such a statement stays open.
+4. **Lock.** No tested model is asked before both providers have answered every packet, every finding was checked and every
+   statement has a reference. Then the computed references, all submissions, checks and decisions are fixed. The command
+   refuses to continue if any of them changes, or if the lock is gone after a call was started.
+5. **One run.** Each tested model answers every statement twice. A completed call is never repeated. A call that was started but
+   left no answer, for example after a crash, is asked again only with `--retry-lost`: nobody has seen its answer. Each live run and
+   each such retry needs the owner's approval.
+6. **New findings.** Every finding of a tested model is checked by one of the two providers. One that fits no error of the
+   reference also needs the owner's decision. If confirmed, it is added as an error. It can add to a reference and never lowers one.
+   The result says "undecided" until all of this is complete.
 
 ## Counting
 
 - An error is what a person confirmed. Its severity is the person's.
 - A tested model found an error if its finding was put into the same group. Two of three signs have to agree: the words of the
-  statement, the words of the source, the category. A checker or the owner can join two groups with `same_as`.
+  statement, the words of the source, the category. A checker or the owner can join two groups with `same_as`. A finding of a tested
+  model joins the error it fits best and never makes one error out of two of the reference.
 - The pair found an error if either model did. The pair releases a statement only if both say "pass".
-- An answer that is missing, malformed or quotes words that are not in the source finds nothing and releases nothing. It counts
-  as not passed.
+- An answer that is malformed or quotes words that are not in the source finds nothing and releases nothing. It counts as not
+  passed, and its findings are not used at all. A missing answer leaves the result undecided.
 - The first answer of each model is scored. The second one counts for releases, valid answers, quotes and time only.
-- An error that only the owner saw counts as missed, unless a tested model reports an error in the same statement and the owner
-  confirms it.
-- A finding that a person rejected is a false alarm, whatever severity the model gave it.
+- An error that only the owner saw counts as missed. If a tested model reports that very error, the owner marks its finding with
+  `owner_error`: it counts once, as found, with the severity the owner gave before. Any other finding in that statement is separate.
+- A finding that a person rejected is a false alarm, whatever severity the model gave it and whatever group it was put into.
+- The price is the list price of the first answers of both models, divided by the number of statements.
 
 ## Gates
 
@@ -87,7 +97,7 @@ Minor errors are reported without a gate. The numbers of each single model are s
 
 | Result | When | Then |
 |---|---|---|
-| undecided | a reference, decision or answer is missing | finish it; nothing is concluded |
+| undecided | a reference, check, decision, answer, price or time is missing | finish it; nothing is concluded |
 | **rejected** | the test is complete and a gate is missed | the pair does not screen statements. It may still be used to look for errors, and its silence means nothing |
 | not rejected, sample too small to say more | all gates met, but fewer than 10 critical errors or 6 correct statements | no change; a larger, new sample would be needed |
 | not rejected | all gates met | no change without a new decision and a prospective sample |
@@ -104,6 +114,7 @@ pnpm qa:round --freeze-values heldout-1          # current values; opens no seal
 pnpm qa:round NAME --sealed heldout-1            # start after the merge; offline
 pnpm qa:round NAME                               # read answers, show what is missing
 pnpm qa:round NAME --live                        # step 5, after the lock and with an approved configuration
+pnpm qa:round NAME --live --retry-lost           # only after a crash
 ```
 
 ## Limits
