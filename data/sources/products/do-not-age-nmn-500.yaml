@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: akzeptabel
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Hersteller veröffentlicht eigene CoA (Certificate of Analysis). Keine unabhängige Zertifizierung durch Inform-Sport, NSF oder Labdoor."
       en: "Manufacturer publishes own Certificate of Analysis (CoA). No independent certification by Informed-Sport, NSF, or Labdoor."
 
+safetyCap:
+  rule: eu-rule
+  reason:
+    de: "Eine Kapsel enthält 500 mg NMN. Der Hersteller empfiehlt auf seiner Website 1000 mg pro Tag. Die Verordnung (EU) 2026/2732 lässt NMN ab dem 4. Januar 2027 nur bis 300 mg pro Tag zu. Nur bis zu dieser Menge hat die EFSA die Sicherheit bestätigt. Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung verkauft werden darf, haben wir nicht geprüft."
+    en: "One capsule contains 500 mg of NMN. The manufacturer recommends 1,000 mg a day on its website. Regulation (EU) 2026/2732 authorises NMN from 4 January 2027 only up to 300 mg a day. EFSA confirmed its safety only up to this amount. The regulation names no transition period for older stock. Our verdict is a safety recommendation. We have not checked whether an individual pack may be sold."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Britischer Hersteller mit hoher Sichtbarkeit in der gesundes Altern-Community. Labortests vorhanden, aber keine unabhängige Zertifizierung."
-    verdictNote: "Solides Basisprodukt zu fairen Kosten. Wer auf unabhängige Zertifizierung Wert legt, findet bessere Alternativen – zahlt aber mehr."
+    verdictNote: "Aus Sicherheitsgründen nicht empfehlenswert: Schon eine Kapsel mit 500 mg NMN liegt über den 300 mg pro Tag, die in der EU ab dem 4. Januar 2027 höchstens zugelassen sind."
     body:
       description: "Do Not Age NMN 500 ist einer der bekanntesten NMN-Anbieter im deutschsprachigen Raum. Das britische Unternehmen hat sich stark in der Community für gesundes Altern positioniert und veröffentlicht regelmäßig Blogbeiträge zu aktuellen Studien."
       pros:
@@ -67,7 +76,7 @@ locales:
       usage: ""
   en:
     summary: "British NMN brand with high visibility in the longevity community. Lab tests available, but no independent certification."
-    verdictNote: "Solid base product at a fair price. Those who prioritize independent certification will find better options — but at higher cost."
+    verdictNote: "Not recommended for safety reasons: even one capsule with 500 mg of NMN is above the maximum of 300 mg a day authorised in the EU from 4 January 2027."
     body:
       description: "Do Not Age NMN 500 is one of the most recognized NMN brands in the English-speaking market. The British company has established a strong presence in the longevity community and regularly publishes blog posts on current research."
       pros:

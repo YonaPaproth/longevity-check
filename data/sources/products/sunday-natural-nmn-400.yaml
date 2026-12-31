@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,15 +51,24 @@ ratings:
       de: "Deutsches Labor prüft jede Charge, zusätzlich werden Import-Analysen dokumentiert."
       en: "A German lab tests every batch; import analyses are additionally documented."
 
+safetyCap:
+  rule: eu-rule
+  reason:
+    de: "Die Tagesportion enthält nach unseren Daten vom Mai 2026 400 mg NMN. Die Verordnung (EU) 2026/2732 lässt NMN ab dem 4. Januar 2027 nur bis 300 mg pro Tag zu. Nur bis zu dieser Menge hat die EFSA die Sicherheit bestätigt. Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung verkauft werden darf, haben wir nicht geprüft."
+    en: "The daily serving contains 400 mg of NMN according to our data from May 2026. Regulation (EU) 2026/2732 authorises NMN from 4 January 2027 only up to 300 mg a day. EFSA confirmed its safety only up to this amount. The regulation names no transition period for older stock. Our verdict is a safety recommendation. We have not checked whether an individual pack may be sold."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Fermentativ gewonnenes NMN mit 400 mg pro Kapsel, laborgeprüft und vegan nach Sunday-Natural-Standard."
-    verdictNote: "Für Anwender, die NMN lokal kaufen wollen, ist dies die transparenteste Option."
+    verdictNote: "Aus Sicherheitsgründen nicht empfehlenswert: 400 mg NMN pro Tag liegen über den 300 mg, die in der EU ab dem 4. Januar 2027 höchstens zugelassen sind."
     body:
       description: "Sunday Natural nutzt fermentativ gewonnenes β-Nicotinamid-Mononukleotid mit garantierter Reinheit über 99 %. Die Kapseln sind vegan, frei von Magnesiumstearat und werden in Berlin abgefüllt."
       pros:
         - "Jede Charge mit HPLC-Zertifikat"
-        - "400 mg pro Portion, reduzierte Kapselanzahl"
+        - "Nur 1 Kapsel pro Portion"
         - "Produktion und Abfüllung in Deutschland"
         - "Vegane Rezeptur ohne Silikone"
       cons:
@@ -68,12 +77,12 @@ locales:
       usage: "1 Kapsel morgens nüchtern oder mit leichter Mahlzeit. Für empfindliche Mägen auf zwei Einnahmen (morgens/abends) aufteilen."
   en:
     summary: "Fermentation-derived NMN, 400 mg per capsule, lab-tested and vegan to Sunday Natural standards."
-    verdictNote: "For buyers who want to source NMN locally, this is the most transparent option available."
+    verdictNote: "Not recommended for safety reasons: 400 mg of NMN a day is above the maximum of 300 mg authorised in the EU from 4 January 2027."
     body:
       description: "Sunday Natural uses fermentation-derived β-nicotinamide mononucleotide with guaranteed purity above 99%. Capsules are vegan, free of magnesium stearate, and filled in Berlin."
       pros:
         - "HPLC certificate for every batch"
-        - "400 mg per serving reduces capsule count"
+        - "Only 1 capsule per serving"
         - "Production and filling in Germany"
         - "Vegan formula, silicone-free"
       cons:

@@ -25,7 +25,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -54,10 +54,19 @@ ratings:
       de: "MoleQlar veröffentlicht unabhängige HPLC-Analysen für NMN und Resveratrol."
       en: "MoleQlar publishes independent HPLC analyses for NMN and resveratrol."
 
+safetyCap:
+  rule: eu-rule
+  reason:
+    de: "Ein Stick enthält nach unseren Daten vom Mai 2026 500 mg NMN. Die Verordnung (EU) 2026/2732 lässt NMN ab dem 4. Januar 2027 nur bis 300 mg pro Tag zu. Nur bis zu dieser Menge hat die EFSA die Sicherheit bestätigt. Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung verkauft werden darf, haben wir nicht geprüft."
+    en: "One stick contains 500 mg of NMN according to our data from May 2026. Regulation (EU) 2026/2732 authorises NMN from 4 January 2027 only up to 300 mg a day. EFSA confirmed its safety only up to this amount. The regulation names no transition period for older stock. Our verdict is a safety recommendation. We have not checked whether an individual pack may be sold."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Morgendlicher gesundes Altern-Drink mit NMN, TMG, trans-Resveratrol und Kurkuma aus deutscher Produktion."
-    verdictNote: "Komfortabler Stack für alle, die ihren Morgen-NAD-Kreislauf ritualisieren wollen."
+    verdictNote: "Aus Sicherheitsgründen nicht empfehlenswert: 500 mg NMN pro Stick liegen über den 300 mg, die in der EU ab dem 4. Januar 2027 höchstens zugelassen sind."
     body:
       description: "Das Pulver kombiniert 500 mg NMN, 1000 mg TMG, 500 mg trans-Resveratrol und 1000 mg Curcumin-C3 in einem Direktstick. Orange-Ingwer-Aroma maskiert Bitterstoffe ohne Zuckerzusatz."
       pros:
@@ -70,7 +79,7 @@ locales:
       usage: "1 Stick in 200 ml Wasser einrühren und auf nüchternen Magen oder vor dem ersten Kaffee trinken. Anschließend proteinreich frühstücken, um Methylspender wieder aufzufüllen."
   en:
     summary: "Morning healthy-ageing drink with NMN, TMG, trans-resveratrol and turmeric, produced in Germany."
-    verdictNote: "Convenient stack for anyone who wants to make their morning NAD cycle a ritual."
+    verdictNote: "Not recommended for safety reasons: 500 mg of NMN per stick is above the maximum of 300 mg a day authorised in the EU from 4 January 2027."
     body:
       description: "The powder combines 500 mg NMN, 1000 mg TMG, 500 mg trans-resveratrol and 1000 mg Curcumin C3 in a single stick. Orange-ginger flavour masks bitter compounds without added sugar."
       pros:
