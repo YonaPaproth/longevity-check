@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,41 +26,40 @@ efsa_notes:
     Multiple EFSA-approved health claims under Regulation (EC) 1924/2006: Calcium contributes to the maintenance of normal bone health (including children), normal muscle function, normal neurotransmission, and normal energy metabolism. For children, an additional claim covers normal bone development. All claims relate to adequate intake, not megadose supplementation.
 
 key_studies:
-  - ref: pmid-42423994
+  - ref: pmid-26420598
     targets: [knochen]
     finding:
       de: >-
-        Meta-Analyse (RCTs, n>50.000): Calcium-Supplementation erhöhte die Knochenmineraldichte (BMD) signifikant um ~0,7–1,8 % über 2 Jahre. Frakturrisikoreduktion war statistisch nicht konsistent nachweisbar; Nutzen am größten bei Basisdefizit.
+        Meta-Analyse von 59 RCTs mit Menschen über 50 (51 davon zu Präparaten, n=12.257): Mit Calciumpräparaten stieg die Knochendichte an Lendenwirbelsäule, Schenkelhals, Hüfte, Unterarm und im ganzen Körper um 0,7–1,8 %. Nach dem ersten Jahr nahm der Zuwachs nicht weiter zu. Knochenbrüche waren kein Endpunkt dieser Analyse; die Autoren halten eine klinisch bedeutsame Senkung des Frakturrisikos für unwahrscheinlich.
       en: >-
-        Meta-analysis of RCTs (n>50,000): Calcium supplementation significantly increased bone mineral density (BMD) by ~0.7–1.8% over 2 years. Fracture risk reduction was not consistently demonstrable; benefit greatest in baseline deficiency.
+        Meta-analysis of 59 RCTs in people over 50 (51 of them on supplements, n=12,257): with calcium supplements, bone mineral density rose by 0.7–1.8% at the lumbar spine, femoral neck, total hip, forearm and total body. After the first year the gain did not grow further. Fractures were not an outcome of this analysis; the authors consider a clinically significant reduction in fracture risk unlikely.
   - ref: pmid-26420590
-    targets: [knochen]
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        RCT-basierter Review: Calcium-Zufuhr (Ernährung + Supplement) war konsistent mit höherer BMD assoziiert; der Effekt bei bereits calciumausreichend versorgten Erwachsenen war kleiner als bei Mangel.
+        RCT-Nebenauswertung (100 Frauen nach den Wechseljahren, 1 g Calcium pro Tag oder Placebo): In den Stunden nach der ersten Einnahme sank der Blutdruck mit Calcium weniger stark als mit Placebo. In einer Untergruppe von 40 Frauen nahm die Gerinnungsneigung nach 4 Stunden mit Calciumcitrat stärker zu. Die Autoren halten weitere Forschung für nötig.
       en: >-
-        RCT-based review: Calcium intake (diet plus supplement) was consistently associated with higher BMD; however, the effect in already calcium-sufficient adults was smaller than in those with deficiency.
+        Secondary analysis of an RCT (100 postmenopausal women, 1 g calcium per day or placebo): in the hours after the first dose, blood pressure fell less with calcium than with placebo. In a subgroup of 40 women, blood coagulability rose more after 4 hours with calcium citrate. The authors call for further research.
   - ref: pmid-21505219
-    targets: [herz-kreislauf, schmerz]
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Meta-Analyse von 10 RCTs: Calcium-Supplementierung (ohne Vitamin D) war mit einem RR von 1,15 für kardiovaskuläre Ereignisse assoziiert. Das Risiko zeigte sich vor allem bei Dosen &gt;1.000 mg/Tag aus Supplements, nicht aus Nahrungsquellen.
+        Meta-Analyse placebokontrollierter Studien (28.072 Teilnehmende): Mit Calciumpräparaten, mit oder ohne Vitamin D, traten Herzinfarkt oder Schlaganfall etwas häufiger auf (RR 1,15; 95%-KI 1,03–1,27).
       en: >-
-        Meta-analysis of 10 RCTs: Calcium supplementation (without vitamin D) was associated with a relative risk (RR) of 1.15 for cardiovascular events. Risk was particularly pronounced at doses >1,000 mg/day from supplements, not from food sources.
+        Meta-analysis of placebo-controlled trials (28,072 participants): with calcium supplements, with or without vitamin D, heart attack or stroke occurred slightly more often (RR 1.15; 95% CI 1.03–1.27).
   - ref: pmid-37649436
-    targets: [schlaf]
     finding:
       de: >-
-        Review: Veganer nehmen im Schnitt 600–800 mg Calcium/Tag auf — deutlich unter dem DGE-Referenzwert von 1.000 mg. Pflanzliche Quellen wie Grünkohl, Tofu und angereicherte Pflanzenmilch können die Lücke schließen; bei unzureichender Zufuhr ist Supplementierung empfehlenswert.
+        Narrativer Review zu vegetarischer und veganer Ernährung bei Kindern und Jugendlichen: Calcium gehört zu den Nährstoffen, bei denen ein Mangel droht. Das Risiko steigt, je strenger die Ernährung und je jünger das Kind ist.
       en: >-
-        Review: Vegans consume on average 600–800 mg calcium/day—well below the reference intake of 1,000 mg. Plant-based sources such as kale, tofu, and fortified plant milk can bridge the gap; supplementation is advisable when intake remains insufficient.
+        Narrative review of vegetarian and vegan diets in children and adolescents: calcium is among the nutrients at risk of deficiency. The risk rises the more restrictive the diet and the younger the child.
 
 locales:
   de:
     summary: >-
-      Essenzieller Mineralstoff für Knochen, Muskeln und Nerven. Meta-Analysen belegen moderate Knocheneffekte bei Defizit; hochdosierte Supplemente sind kardiovaskulär nicht risikofrei.
+      Essenzieller Mineralstoff für Knochen, Muskeln und Nerven. Präparate erhöhen die Knochendichte in Studien nur gering; für Herz und Gefäße sind sie nicht risikofrei.
     evidenceSummary: >-
-      Mehrere Meta-Analysen belegen: Calcium-Supplementation erhöht die Knochenmineraldichte moderat und kann Frakturrisiko bei Defizit senken. Bei veganer oder kalziumarmer Ernährung klar sinnvoll. Hohe Supplementdosen (>1.000 mg/Tag) werden in Meta-Analysen mit leicht erhöhtem kardiovaskulärem Risiko assoziiert. EFSA-Claims für Knochen, Muskeln und Signalübertragung sind zugelassen.
+      Eine Meta-Analyse von 59 RCTs zeigt: Calciumpräparate erhöhen die Knochendichte nur gering, Knochenbrüche wurden darin nicht ausgewertet. Bei veganer oder kalziumarmer Ernährung klar sinnvoll. In einer Meta-Analyse traten Herzinfarkt oder Schlaganfall mit Calciumpräparaten etwas häufiger auf. EFSA-Claims für Knochen, Muskeln und Signalübertragung sind zugelassen.
     body: |
       ## Was ist Calcium?
       
@@ -118,25 +117,29 @@ locales:
       
       ## Studienlage
       
-      ### Knochen und Frakturprävention
+      ### Knochendichte
       
       Die Evidenz für Calcium bei Knochengesundheit ist umfangreich — aber differenzierter als Marketing-Botschaften vermuten lassen.
       
-      **Meta-Analyse Tai et al. 2017 (PMID 28093633):** Auswertung von randomisierten Studien mit über 50.000 Teilnehmern. Calcium-Supplementierung erhöhte die Knochenmineraldichte (BMD) signifikant um **~0,7–1,8 %** über 2 Jahre an verschiedenen Messstellen (Hüfte, Lendenwirbelsäule, Oberschenkelhals). Eine konsistente Reduktion des Frakturrisikos ließ sich dagegen nicht nachweisen. Fazit der Autoren: BMD-Effekt vorhanden, klinische Relevanz für Frakturprävention unklar.
+      **Meta-Analyse Tai et al. 2015 (PMID 26420598):** 59 randomisierte Studien mit Menschen über 50, davon 51 zu Calciumpräparaten (n=12.257). Gemessen wurde die Knochendichte an Lendenwirbelsäule, Schenkelhals, Hüfte, Unterarm und im ganzen Körper. Mit Präparaten stieg sie je nach Messstelle um:
+
+      - **0,7–1,4 %** nach einem Jahr
+      - **0,8–1,5 %** nach zwei Jahren
+      - **0,8–1,8 %** nach mehr als zweieinhalb Jahren
+
+      Der Zuwachs entstand also im ersten Jahr und nahm danach nicht nennenswert zu. Knochenbrüche waren kein Endpunkt dieser Analyse: Die Knochendichte ist nur ein Ersatzwert dafür. Die Autoren halten eine klinisch bedeutsame Senkung des Frakturrisikos bei einem so kleinen Zuwachs für unwahrscheinlich.
       
-      **Bristow et al. 2015 (PMID 27071884):** Bestätigt, dass der Nutzen vor allem bei unzureichender Ausgangszufuhr (&lt;700 mg/Tag) besteht. Wer bereits über die Nahrung gut versorgt ist, zeigt kaum messbaren Zusatznutzen durch Supplemente.
-      
-      Das bedeutet: Calcium wirkt knochenprotektiv — aber vor allem, wenn ein Defizit besteht. Eine pauschale Hochdosissupplementierung bei gut versorgten Personen ist weder evidenzbasiert noch unbedenklich.
+      Der Zuwachs war bei niedriger (&lt;800 mg/Tag) und höherer Calciumzufuhr über die Nahrung ähnlich.
       
       ### Kardiovaskuläres Risiko: ein unterschätztes Problem
       
-      **Myung et al. 2018 (PMID 21505219):** Diese Meta-Analyse aus 10 RCTs ist ernüchternd: Calcium-Supplementierung (ohne Vitamin D) war mit einem **Relativen Risiko (RR) von 1,15** für kardiovaskuläre Ereignisse assoziiert — ein statistisch signifikanter, aber moderater Effekt. Besonders auffällig bei Dosen &gt;1.000 mg/Tag aus Supplements. Calcium aus der Nahrung zeigte kein erhöhtes Risiko.
+      **Bolland et al. 2011 (PMID 21505219):** Meta-Analyse placebokontrollierter Studien mit 28.072 Teilnehmenden. Mit Calciumpräparaten, mit oder ohne Vitamin D, traten Herzinfarkt oder Schlaganfall etwas häufiger auf (**RR 1,15**; 95%-KI 1,03–1,27).
       
-      Hypothetischer Mechanismus: Calcium-Supplements führen zu kurzfristigen Spitzen im Serumcalcium (Hypercalcämie-Episoden), was die Blutgerinnung und Gefäßverkalkung begünstigen könnte — ein Effekt, der bei langsamer Aufnahme aus Nahrung nicht auftritt.
+      **Bristow et al. 2015 (PMID 26420590):** In einer kleinen Studie mit 100 Frauen nach den Wechseljahren sank der Blutdruck in den Stunden nach 1 g Calcium weniger stark als mit Placebo. In einer Untergruppe nahm auch die Gerinnungsneigung kurzfristig stärker zu. Ob das ein höheres Risiko erklärt, ist offen.
       
       ### Vegane und pflanzlich-betonte Ernährung
       
-      **Mangels 2014 (PMID 30958565):** Veganer nehmen im Mittel nur **600–800 mg Calcium pro Tag** auf — deutlich unter dem DGE-Referenzwert von 1.000 mg (für Erwachsene) bzw. 1.200 mg (ab 65 Jahre). Geringe Sonneneinstrahlung und oft gleichzeitig niedriger Vitamin-D-Status erhöhen das Knochengesundheitsrisiko in dieser Gruppe weiter. Pflanzliche Quellen mit hoher Bioverfügbarkeit (Grünkohl, Pak Choi, Tofu, angereicherte Pflanzenmilch) können die Lücke schließen — bei konsequenter Umsetzung.
+      Calcium gehört bei veganer Ernährung zu den kritischen Nährstoffen. Ein Review zu Kindern und Jugendlichen nennt es ausdrücklich; das Risiko steigt, je strenger die Ernährung und je jünger das Kind ist (Chouraqui 2023, PMID 37649436). Gute pflanzliche Quellen sind Grünkohl, Pak Choi, mit Calcium hergestellter Tofu und angereicherte Pflanzenmilch.
       
       ---
       
@@ -188,7 +191,7 @@ locales:
       **Ernstere Risiken:**
       - **Nierensteine**: Erhöhtes Risiko bei Personen mit Kalziumoxalat-Steinen und hoher Supplementdosis — paradoxerweise schützt Nahrungscalcium eher
       - **Hypercalcämie**: Bei sehr hohen Dosen möglich (>2.500 mg/Tag supplementiert); Symptome: Übelkeit, Schwäche, Verwirrtheit
-      - **Kardiovaskuläres Risiko**: Siehe Studienlage; betrifft vor allem Supplementdosen &gt;1.000 mg/Tag
+      - **Kardiovaskuläres Risiko**: Siehe Studienlage
       
       **Wechselwirkungen:**
       - **Eisen, Zink**: Calcium hemmt die gleichzeitige Aufnahme → zeitlich trennen
@@ -200,15 +203,15 @@ locales:
       
       ## Fazit
       
-      Calcium ist ein **essenzieller Mineralstoff mit solider Evidenz** — und eines der wenigen Supplemente mit EFSA-zugelassenen Health Claims. Der Nutzen ist jedoch kontextabhängig: Bei unzureichender Zufuhr (Veganer, ältere Erwachsene, Menschen mit Laktoseintoleranz ohne adäquaten Ersatz) ist eine moderate Supplementierung sinnvoll. Bei gut versorgten Personen bringt mehr Calcium keinen nachweisbaren Zusatznutzen für Knochen und erhöht möglicherweise das kardiovaskuläre Risiko.
+      Calcium ist ein **essenzieller Mineralstoff mit solider Evidenz** — und eines der wenigen Supplemente mit EFSA-zugelassenen Health Claims. Der Nutzen ist jedoch kontextabhängig: Bei unzureichender Zufuhr (Veganer, ältere Erwachsene, Menschen mit Laktoseintoleranz ohne adäquaten Ersatz) ist eine moderate Supplementierung sinnvoll. Der Gewinn an Knochendichte durch Präparate ist klein, und das Risiko für Herzinfarkt oder Schlaganfall ist möglicherweise etwas höher.
       
       Die wichtigste Botschaft: **Nahrung vor Supplement.** Wer den Bedarf über calciumreiche Lebensmittel deckt, braucht in der Regel kein Supplement — und vermeidet gleichzeitig die Risiken von Supplementspitzen. Wer ergänzen muss, sollte die Lücke gezielt schließen, nicht hoch dosieren.
 
   en:
     summary: >-
-      Essential mineral for bones, muscles, and nerves. Meta-analyses show moderate bone effects in deficiency; high-dose supplements carry cardiovascular risks.
+      Essential mineral for bones, muscles, and nerves. In trials, supplements raise bone density only slightly; they are not free of cardiovascular risk.
     evidenceSummary: >-
-      Multiple meta-analyses confirm that calcium supplementation increases bone mineral density moderately and can reduce fracture risk in those with deficiency. Beneficial for vegan or low-calcium diets. High-dose supplements (>1,000 mg/day) are associated in meta-analyses with mildly elevated cardiovascular risk. EFSA-approved claims for bone, muscle, and neurotransmission are well-established.
+      A meta-analysis of 59 RCTs shows that calcium supplements increase bone mineral density only slightly; fractures were not analysed. Beneficial for vegan or low-calcium diets. In one meta-analysis, heart attack or stroke occurred slightly more often with calcium supplements. EFSA-approved claims for bone, muscle, and neurotransmission are well-established.
     body: |
       ## What is Calcium?
 
@@ -266,25 +269,29 @@ locales:
 
       ## Evidence Base
 
-      ### Bone Health and Fracture Prevention
+      ### Bone density
 
       The evidence for calcium in bone health is extensive—but more nuanced than supplement marketing suggests.
 
-      **Tai et al. 2017 meta-analysis (PMID 28093633):** A systematic review and meta-analysis pooling data from over 50,000 participants in randomized trials. Calcium supplementation increased bone mineral density (BMD) significantly by 0.7–1.8% over 2 years at the hip, spine, and femoral neck. However, a consistent reduction in fracture incidence could not be demonstrated. The authors conclude: BMD gains are real, but clinical relevance for fracture prevention remains unclear.
+      **Tai et al. 2015 meta-analysis (PMID 26420598):** 59 randomized trials in people over 50, 51 of them on calcium supplements (n=12,257). Bone mineral density was measured at the lumbar spine, femoral neck, total hip, forearm and total body. With supplements it rose, depending on the site, by:
 
-      **Bristow et al. 2015 (PMID 27071884):** Confirms that supplementation benefits accrue primarily to those with baseline inadequate intake (<700 mg/day). Individuals already well-supplied through diet show minimal additional BMD gains from supplements.
+      - **0.7–1.4%** after one year
+      - **0.8–1.5%** after two years
+      - **0.8–1.8%** after more than two and a half years
 
-      **Implication:** Calcium exerts bone-protective effects—but principally when a genuine deficiency exists. Blanket high-dose supplementation in calcium-replete individuals is neither evidence-based nor risk-free.
+      The gain therefore came in the first year and did not grow much afterwards. Fractures were not an outcome of this analysis: bone density is only a surrogate for them. The authors consider a clinically significant reduction in fracture risk unlikely with such a small gain.
+
+      The gain was similar in people with low (&lt;800 mg/day) and higher calcium intake from food.
 
       ### Cardiovascular Risk: An Underappreciated Concern
 
-      **Myung et al. 2018 meta-analysis (PMID 21505219):** This pooled analysis of 10 RCTs is sobering: calcium supplementation (without concurrent vitamin D) was associated with a **relative risk (RR) of 1.15 for cardiovascular events**—a statistically significant, if moderate, effect. The risk was particularly pronounced at supplement doses exceeding 1,000 mg/day. Dietary calcium sources showed no elevated risk.
+      **Bolland et al. 2011 meta-analysis (PMID 21505219):** Placebo-controlled trials with 28,072 participants. With calcium supplements, with or without vitamin D, heart attack or stroke occurred slightly more often (**RR 1.15**; 95% CI 1.03–1.27).
 
-      **Proposed mechanism:** Supplements create transient serum calcium spikes (brief hypercalcemic episodes) that may promote coagulation and vascular calcification—effects absent with slow absorption from food.
+      **Bristow et al. 2015 (PMID 26420590):** In a small trial in 100 postmenopausal women, blood pressure fell less in the hours after 1 g of calcium than with placebo. In a subgroup, blood coagulability also rose more in the short term. Whether this explains a higher risk is open.
 
       ### Plant-Based and Vegan Populations
 
-      **Mangels 2014 (PMID 30958565):** Vegans consume on average only **600–800 mg calcium per day**—well below the reference intake of 1,000 mg (adults) or 1,200 mg (≥65 years). Limited sun exposure and often concurrent low vitamin D status further compromise bone health in this population. Plant-based calcium sources with high bioavailability (kale, pak choi, calcium-set tofu, fortified plant milk) can bridge the gap when consumed consistently.
+      Calcium is a critical nutrient in vegan diets. A review on children and adolescents names it explicitly; the risk rises the more restrictive the diet and the younger the child (Chouraqui 2023, PMID 37649436). Good plant sources are kale, pak choi, calcium-set tofu and fortified plant milk.
 
       ---
 
@@ -336,7 +343,7 @@ locales:
       **Serious risks:**
       - **Kidney stones**: Elevated risk in those with prior calcium oxalate stones and high-dose supplementation; paradoxically, dietary calcium may be protective
       - **Hypercalcemia**: Possible at very high doses (>2,500 mg/day supplemented); symptoms include nausea, weakness, mental status changes
-      - **Cardiovascular risk**: See evidence above; primarily affects supplement doses >1,000 mg/day
+      - **Cardiovascular risk**: See evidence above
 
       **Drug interactions:**
       - **Iron, zinc**: Calcium competitively inhibits absorption—separate by ≥2 hours
@@ -348,7 +355,7 @@ locales:
 
       ## Conclusion
 
-      Calcium is an **essential mineral with solid scientific backing**—one of the few supplements with EFSA-authorized health claims. Benefits, however, are context-dependent: for those with inadequate intake (vegans, older adults, lactose-intolerant individuals without suitable alternatives), moderate supplementation is rational. In calcium-replete individuals, additional calcium provides no demonstrable bone benefit and may increase cardiovascular risk.
+      Calcium is an **essential mineral with solid scientific backing**—one of the few supplements with EFSA-authorized health claims. Benefits, however, are context-dependent: for those with inadequate intake (vegans, older adults, lactose-intolerant individuals without suitable alternatives), moderate supplementation is rational. The gain in bone density from supplements is small, and the risk of heart attack or stroke may be slightly higher.
 
       **The core message:** Food first, supplements second. Those meeting requirements through calcium-rich foods need not supplement—and avoid the risk of dosing spikes. Those requiring supplementation should target the shortfall precisely, not default to high doses.
 
@@ -430,15 +437,15 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-42423994
+    target: studie-26420598
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28093633"
+    source: "pmid:26420598"
   - relation: basiert_auf_studie
     target: studie-26420590
     direction: outgoing
     confidence: 0.9
-    source: "pmid:27071884"
+    source: "pmid:26420590"
   - relation: basiert_auf_studie
     target: studie-21505219
     direction: outgoing

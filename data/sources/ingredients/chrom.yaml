@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0.2
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,20 +25,13 @@ efsa_notes:
     The EU permits health claims for chromium regarding the maintenance of normal blood glucose levels and macronutrient metabolism. However, this does not mean that high chromium doses reliably resolve metabolic problems.
 
 key_studies:
-  - ref: pmid-41298601
+  - ref: pmid-17519436
     targets: [blutzucker]
     finding:
       de: >-
-        Systematischer Review: Effekte auf Blutzucker sind inkonsistent und insgesamt eher moderat.
+        Systematischer Review von 41 RCTs, fast die Hälfte davon von schlechter Qualität: Bei gesunden Menschen fand er keinen Nutzen. Bei Menschen mit einer Erkrankung des Zuckerstoffwechsels (Typ 2) lagen Langzeitblutzucker (HbA1c −0,6 Prozentpunkte) und Nüchternblutzucker mit Chrom niedriger, die Blutfette nicht. Größere Effekte kamen häufiger aus Studien von schlechter Qualität; die Autoren halten endgültige Aussagen für verfrüht.
       en: >-
-        Systematic review: Effects on blood glucose are inconsistent and overall rather modest.
-  - ref: pmid-41096492
-    targets: [schlaf]
-    finding:
-      de: >-
-        Review: Chrom bleibt mechanistisch interessant, aber klinische Effekte hängen stark von Population, Ausgangsstatus und Präparat ab.
-      en: >-
-        Review: Chromium remains mechanistically interesting, but clinical effects depend heavily on population, baseline status, and formulation.
+        Systematic review of 41 RCTs, almost half of them of poor quality: it found no benefit in healthy people. In people with a disease of glucose metabolism (type 2), long-term blood sugar (HbA1c −0.6 percentage points) and fasting blood sugar were lower with chromium; blood lipids were not. Larger effects came more often from poor-quality studies, and the authors consider definitive claims premature.
   - ref: study-chrom-ods-nih-2022
     finding:
       de: >-
@@ -125,15 +118,10 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-41298601
+    target: studie-17519436
     direction: outgoing
     confidence: 0.9
-    source: "pmid:17684127"
-  - relation: basiert_auf_studie
-    target: studie-41096492
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:30741566"
+    source: "pmid:17519436"
   - relation: hat_interaktion_mit
     target: eisen
     direction: incoming
