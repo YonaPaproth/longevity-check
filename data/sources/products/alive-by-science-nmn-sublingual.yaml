@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: ["labdoor-verified"]
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Labdoor und hauseigene HPLC-Reports stehen öffentlich zum Download bereit."
       en: "Labdoor and in-house HPLC reports are publicly available for download."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "Zugelassen ist in der EU ab dem 4. Januar 2027 nur NMN von EffePharm (Marke Uthever), höchstens 300 mg pro Tag. Andere Anbieter brauchen die Zustimmung von EffePharm oder eine eigene Zulassung (Verordnung (EU) 2026/2732). Woher das NMN in diesem Produkt stammt, wissen wir nicht. Die Website des Herstellers war am 31. Dezember 2026 leer. Das heißt nicht, dass das Produkt unsicher oder illegal ist. Bestätigt der Hersteller die Zulassung, bewerten wir neu."
+    en: "From 4 January 2027, only NMN from EffePharm (brand name Uthever) is authorised in the EU, at no more than 300 mg a day. Other suppliers need EffePharm's agreement or their own authorisation (Regulation (EU) 2026/2732). We do not know where the NMN in this product comes from. The manufacturer's website was empty on 31 December 2026. This does not mean that the product is unsafe or illegal. If the manufacturer confirms the authorisation, we will review the verdict."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "125 mg NMN pro Lutschtablette, sublingual resorbierbar, Labdoor-getestet und praktisch für Reisen ohne Kühlschrank."
-    verdictNote: "Praktische Lutschtablette ohne Kühlkette. Ob das NMN unter die EU-Zulassung ab dem 4. Januar 2027 fällt, ist nicht bestätigt. Frage vor dem Kauf den Hersteller."
+    verdictNote: "Bis zur Bestätigung nicht empfehlenswert: Ob das NMN unter die EU-Zulassung ab dem 4. Januar 2027 fällt, ist nicht bestätigt. Frage vor dem Kauf den Hersteller."
     body:
       description: "Alive By Science bietet NMN als Lutschtablette an, die unter der Zunge schmilzt. Dadurch umgeht das Pulver weitgehend den Verdauungstrakt und gelangt schneller ins Blut. Jede Tablette enthält 125 mg hochreines Beta-NMN."
       pros:
@@ -69,7 +78,7 @@ locales:
       usage: "1 Tablette unter die Zunge legen und vollständig zergehen lassen, idealerweise morgens. Für höhere Dosierungen bis zu 2 Tabletten über den Tag verteilen."
   en:
     summary: "125 mg NMN sublingual lozenge, Labdoor-tested and travel-friendly without refrigeration."
-    verdictNote: "A practical lozenge without a cold chain. It is not confirmed whether its NMN is covered by the EU authorisation from 4 January 2027. Ask the manufacturer before buying."
+    verdictNote: "Not recommended until confirmed: it is not confirmed whether its NMN is covered by the EU authorisation from 4 January 2027. Ask the manufacturer before buying."
     body:
       description: "Alive By Science offers NMN as a lozenge that dissolves under the tongue, largely bypassing the digestive tract for faster absorption into the bloodstream. Each tablet contains 125 mg of high-purity Beta-NMN."
       pros:

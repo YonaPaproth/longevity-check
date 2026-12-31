@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Elevant verweist auf klinische Studien und HPLC-Analysen, publiziert jedoch nicht jede Charge."
       en: "Elevant references clinical studies and HPLC analyses but does not publish every batch certificate."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "Zugelassen ist in der EU ab dem 4. Januar 2027 nur NMN von EffePharm (Marke Uthever), höchstens 300 mg pro Tag. Andere Anbieter brauchen die Zustimmung von EffePharm oder eine eigene Zulassung (Verordnung (EU) 2026/2732). Elevant nennt ein eigenes Herstellungsverfahren in Europa. Eine EU-Zulassung dafür ist uns nicht bekannt, und die Produktseite nennt keine. Am 31. Dezember 2026 war die Version mit 125 mg ausverkauft; im Shop standen Kapseln mit 250 mg. Das heißt nicht, dass das Produkt unsicher oder illegal ist. Bestätigt der Hersteller die Zulassung, bewerten wir neu."
+    en: "From 4 January 2027, only NMN from EffePharm (brand name Uthever) is authorised in the EU, at no more than 300 mg a day. Other suppliers need EffePharm's agreement or their own authorisation (Regulation (EU) 2026/2732). Elevant refers to its own production process in Europe. We know of no EU authorisation for it, and the product page names none. On 31 December 2026 the 125 mg version was sold out; the shop listed capsules with 250 mg. This does not mean that the product is unsafe or illegal. If the manufacturer confirms the authorisation, we will review the verdict."
+  sourceLabel: "Regulation (EU) 2026/2732"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "NMN aus europäischer Produktion mit klinisch getesteter Prime-Formel und schneller Lieferung über Shop-Apotheke."
-    verdictNote: "NMN aus europäischer Produktion. Ob es unter die EU-Zulassung ab dem 4. Januar 2027 fällt, ist nicht bestätigt. Frage vor dem Kauf den Hersteller."
+    verdictNote: "Bis zur Bestätigung nicht empfehlenswert: Ob dieses NMN unter die EU-Zulassung ab dem 4. Januar 2027 fällt, ist nicht bestätigt. Frage vor dem Kauf den Hersteller."
     body:
       description: "Elevant entwickelt seit Jahren NAD+-Vorstufen für klinische Forschung. Prime NMN liefert 125 mg hochreines NMN pro Kapsel aus europäischer Produktion und wird in Deutschland über Shop-Apotheke vertrieben, sodass Zollrisiken entfallen."
       pros:
@@ -68,7 +77,7 @@ locales:
       usage: "1–2 Kapseln morgens nüchtern oder zu einer leichten Mahlzeit. Bei empfindlichem Magen zusammen mit Nahrung einnehmen und langsam aufdosieren."
   en:
     summary: "NMN from European manufacturing with a clinically tested Prime formula, available via Shop-Apotheke."
-    verdictNote: "NMN from European production. It is not confirmed whether it is covered by the EU authorisation from 4 January 2027. Ask the manufacturer before buying."
+    verdictNote: "Not recommended until confirmed: it is not confirmed whether this NMN is covered by the EU authorisation from 4 January 2027. Ask the manufacturer before buying."
     body:
       description: "Elevant has developed NAD+ precursors for clinical research for years. Prime NMN delivers 125 mg of high-purity NMN per capsule, manufactured in Europe and sold in Germany through Shop-Apotheke, eliminating customs risk."
       pros:
