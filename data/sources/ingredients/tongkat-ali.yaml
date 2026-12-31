@@ -26,44 +26,55 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-21671978
-    targets: [fertilitat, energie]
+    targets: [fertilitat]
     finding:
       de: >-
-        Kleine Datenbasis mit Hinweisen auf war mit Veränderungen verbundene androgenbezogene Marker in bestimmten Gruppen.
+        Studie ohne Kontrollgruppe, 76 Männer mit Testosteronmangel, 200 mg pro Tag über 1 Monat: Beschwerden und Testosteronwerte besserten sich. Ohne Placebogruppe bleibt der Anteil des Extrakts unklar.
       en: >-
-        Small sample with signals for androgen-related markers in specific subgroups, but limited generalizability and modest effect sizes.
-  - ref: pmid-22971603
-    targets: [schlaf]
+        Study without a control group, 76 men with low testosterone, 200 mg a day for 1 month: symptoms and testosterone levels improved. Without a placebo group, the share due to the extract is unclear.
+  - ref: pmid-36013514
+    targets: [fertilitat]
     finding:
       de: >-
-        Review: interessant, aber noch klar im Bereich moderater und vorläufiger Evidenz.
+        Meta-Analyse von 5 RCTs: Das Gesamttestosteron stieg bei Männern stärker als in der Kontrolle. Vor einem Einsatz in der Praxis sei mehr Forschung nötig.
       en: >-
-        Review concluding the evidence is interesting but remains moderate and preliminary, lacking large-scale replication studies.
+        Meta-analysis of 5 RCTs: total testosterone rose more than in controls. The authors say more research is needed before clinical use.
+  - ref: pmid-34987621
+    targets: [verdauung]
+    finding:
+      de: >-
+        EFSA 2021: Der geprüfte Wurzelextrakt (bis 200 mg pro Tag) kann das Erbgut schädigen, besonders in Magen und Dünndarm. Die Sicherheit ist unter keiner Verwendungsbedingung belegt.
+      en: >-
+        EFSA 2021: the root extract assessed (up to 200 mg a day) has the potential to damage DNA, particularly in the stomach and small intestine. Safety was not established under any condition of use.
 
 locales:
   de:
     summary: >-
-      Tongkat Ali ist in Männer- und Testosteron-Stacks populär. Die Daten sind interessant, aber klein, extraktabhängig und nicht frei von Hype.
+      Tongkat Ali ist als Testosteron-Mittel beliebt. Die EFSA sieht die Sicherheit eines geprüften Extrakts als nicht belegt an: Er kann das Erbgut schädigen.
     evidenceSummary: >-
-      Für Tongkat Ali gibt es einige Humanstudien mit Signalen bei Stress, Libido und teils Testosteron-bezogenen Parametern. Die Evidenz ist aber überschaubar, stark extraktabhängig und nicht robust genug für große Versprechen.
+      Eine Meta-Analyse von fünf RCTs fand höhere Testosteronwerte. Dem steht ein Sicherheitsproblem gegenüber: Laut EFSA (2021) kann der geprüfte Wurzelextrakt das Erbgut schädigen, seine Sicherheit ist nicht belegt.
     body: |
       ## Was ist Tongkat Ali?
       
       Tongkat Ali ist ein Pflanzenextrakt, der vor allem in **Männergesundheit-, Performance- und Testosteron-Stacks** auftaucht.
       
-      ## Was ist das Problem?
+      ## Sicherheit: Bewertung der EFSA
       
-      Die Story ist stark, die Human-Evidenz aber noch eher mittel.
+      Die EFSA hat 2021 einen wässrigen Wurzelextrakt mit bis zu 200 mg pro Tag geprüft (PMID 34987621). In Tests schädigte er das Erbgut, im Tierversuch bei der höchsten Dosis in Magen und Zwölffingerdarm. Die EFSA kommt zu dem Schluss, dass die Sicherheit **unter keiner Verwendungsbedingung belegt** ist.
+      
+      ## Was zeigen die Studien?
+      
+      Eine Meta-Analyse von fünf randomisierten Studien fand höhere Testosteronwerte (PMID 36013514). Die oft genannte Studie mit 76 Männern hatte keine Kontrollgruppe (PMID 21671978).
       
       ## Fazit
       
-      Tongkat Ali ist **interessant, aber deutlich weniger settled als seine Fans behaupten**.
+      Hinweise auf höhere Testosteronwerte gibt es, die **Sicherheit ist aber nicht belegt**. Bis das geklärt ist, raten wir zur Vorsicht.
 
   en:
     summary: >-
-      Popular in male health stacks, but evidence is small, extract-dependent, and not hype-free. Interesting signals but modest robustness.
+      Popular as a testosterone supplement. EFSA considers the safety of the extract it assessed not established: it has the potential to damage DNA.
     evidenceSummary: >-
-      Tongkat Ali has several human studies with signals for stress, libido, and testosterone-related parameters. However, evidence remains modest, highly extract-dependent, and not robust enough to support strong therapeutic claims.
+      A meta-analysis of five RCTs found higher testosterone levels. Against this stands a safety problem: according to EFSA (2021), the root extract assessed has the potential to damage DNA, and its safety is not established.
     body: |
       ## What is Tongkat Ali?
 
@@ -75,11 +86,11 @@ locales:
 
       ## The Science: What Actually Exists
 
-      The human evidence for Tongkat Ali consists primarily of small, often industry-sponsored clinical trials conducted between 2009 and 2015. The largest and most frequently cited study (Tambi et al., 2012) examined androgen-related markers in a limited cohort, reporting changes in testosterone-related parameters in specific subgroups. However, the sample sizes are modest, the studies are heterogeneous in design, and many employ proprietary extracts that cannot be directly compared across trials.
+      The human evidence for Tongkat Ali consists primarily of small, often industry-sponsored clinical trials conducted between 2009 and 2015. A frequently cited study (Tambi et al., 2012, PMID 21671978) gave 76 men with low testosterone 200 mg a day for one month. Symptoms and testosterone improved, but there was no control group. However, the sample sizes are modest, the studies are heterogeneous in design, and many employ proprietary extracts that cannot be directly compared across trials.
 
       Key findings across the literature include signals for stress-buffering effects, with improvements in cortisol patterns and mood in small populations; some evidence for modest improvements in sexual function and libido in men with baseline low-normal testosterone; mixed results for direct testosterone elevation (most studies show modest changes in testosterone-adjacent biomarkers rather than striking increases); and potential effects on muscle strength and lean mass, though the evidence is preliminary and confounded by exercise variables in the studied populations.
 
-      The review literature (Ismail et al., 2012) concludes that Tongkat Ali is "interesting but clearly within the domain of moderate and preliminary evidence"—a fair summary that the ingredient's advocates often overlook.
+      A 2022 meta-analysis of five randomised trials (Leisegang et al., PMID 36013514) found a larger rise in total testosterone than in controls. The authors say that more research is needed before clinical use.
 
       ## The Extract Problem: Critical But Underappreciated
 
@@ -89,7 +100,7 @@ locales:
 
       ## Regulatory Status and EU Context
 
-      The European Food Safety Authority (EFSA) has evaluated Tongkat Ali and concluded that there is insufficient evidence to permit health claims related to testosterone, virility, muscle building, or sexual function. This is a meaningful constraint in European regulation: claims that survive EFSA scrutiny have typically met a higher evidentiary bar than is required in other jurisdictions. The absence of approved claims should be interpreted as EFSA's assessment that the current evidence—while interesting—does not yet support marketing language about these endpoints. This reflects a conservative but evidence-driven approach.
+      There are no authorised EU health claims for Tongkat Ali on testosterone, virility, muscle building or sexual function. EFSA has assessed the safety of a root extract as a novel food, with a negative result (see below).
 
       ## Mechanism: Plausible but Unproven in Humans
 
@@ -101,11 +112,13 @@ locales:
 
       ## Safety Considerations
 
-      Tongkat Ali appears well-tolerated in short-term studies, with few serious adverse events reported in trial populations. However, long-term safety data remain minimal. The ingredient's potential hormonal effects warrant caution in individuals with hormone-sensitive cancers, and interactions with medications affecting testosterone or cortisol metabolism have not been systematically studied. The "caution" safety rating reflects this incomplete picture rather than evidence of acute harm.
+      In 2021, EFSA assessed a water extract of the root at up to 200 mg a day (PMID 34987621). A laboratory test showed chromosome damage. In animals, the highest dose damaged DNA in the stomach and duodenum. EFSA concluded that the extract has the potential to damage DNA and that its safety **has not been established under any condition of use**.
+
+      Long-term safety data in humans are minimal. The potential hormonal effects call for caution with hormone-sensitive cancers.
 
       ## The Bottom Line
 
-      Tongkat Ali is genuinely interesting from a mechanistic and preliminary evidence perspective. It is not a fraudulent ingredient, nor is it a myth. However, it is substantially less settled than its reputation in fitness and biohacking communities suggests. The human evidence is real but modest in size and quality; the extract used matters critically and is rarely standardized; the regulatory environment reflects appropriate skepticism about strong claims; and long-term outcomes remain unknown. For individuals interested in evidence-based supplementation, Tongkat Ali represents a speculative purchase with interesting signals but not yet robust proof of benefit for any endpoint. The hype-to-evidence ratio is particularly high for claims about testosterone elevation or sexual enhancement. If exploring Tongkat Ali, ensure the product uses a standardized extract with published clinical backing, maintain realistic expectations, and be aware that regulatory bodies in the EU and elsewhere have not approved strong efficacy claims.
+      There are signs that Tongkat Ali raises testosterone, but its safety is not established. Because EFSA found a potential to damage DNA, caution is the right default until this has been clarified. Standardisation of an extract does not resolve this concern.
 
 relations:
   - relation: hat_regulatorischen_status
@@ -116,4 +129,4 @@ relations:
     target: studie-21671978
     direction: outgoing
     confidence: 0.9
-    source: "pmid:23273445"
+    source: "pmid:21671978"
