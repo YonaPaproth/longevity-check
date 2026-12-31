@@ -30,52 +30,63 @@ key_studies:
     targets: [immunsystem, schilddruese, oxidativer-stress]
     finding:
       de: >-
-        Flagship-Review in The Lancet: Selen ist essenziell für 25 Selenoproteine. Optimaler Blutspiegel für Gesundheit: 125–150 µg/L Plasma-Selen. Enge therapeutische Breite.
+        Review: Selen ist Bestandteil von Selenoproteinen, unter anderem für die Bildung aktiver Schilddrüsenhormone. Der Zusammenhang mit der Gesundheit ist U-förmig: Zusätzliches Selen kann bei niedrigem Status nützen, bei ausreichendem bis hohem Status aber schaden.
       en: >-
-        Landmark Lancet review: Selenium is essential for 25 selenoproteins. Optimal blood level for health: 125–150 µg/L plasma selenium. Narrow therapeutic window.
-  - ref: pmid-23746916
-    targets: [herz-kreislauf, schmerz, verdauung]
+        Review: selenium is part of selenoproteins, some of which produce active thyroid hormone. The link with health is U-shaped: extra selenium may benefit people with low status, but may harm those whose status is adequate to high.
+  - ref: pmid-25734564
     finding:
       de: >-
-        RCT (n=443, Ältere): Selen+CoQ10 über 4 Jahre reduzierten kardiovaskuläre Mortalität um 54 % vs. Placebo. Methodisch umstritten, aber viel zitiert.
+        Systematischer Review (für Europa Studien aus der Suche von Januar 2002 bis November 2014): Ein nicht optimaler Selenstatus war in Europa weit verbreitet, die Zufuhr in Osteuropa niedriger als in Westeuropa. Die Daten sind also älter als zehn Jahre. Ein Anbieter von Nahrungsergänzungsmitteln finanzierte die Arbeit.
       en: >-
-        RCT (n=443, elderly): Selenium+CoQ10 over 4 years reduced cardiovascular mortality by 54% vs. placebo. Methodologically contested, but widely cited.
+        Systematic review (for Europe, literature search from January 2002 to November 2014): suboptimal selenium status was widespread in Europe, and intake was lower in Eastern than in Western Europe. The data are therefore more than ten years old. A supplement distributor funded the work.
+  - ref: pmid-38243784
+    targets: [schilddruese]
+    finding:
+      de: >-
+        Meta-Analyse (35 Studien) bei Hashimoto-Thyreoiditis: Unter Selen sanken TPO-Antikörper, ohne Schilddrüsenhormone auch der TSH-Wert. fT4, fT3 und Schilddrüsenvolumen änderten sich nicht signifikant. Die Sicherheit der Evidenz war insgesamt moderat, für die TPO-Antikörper aber niedrig. Das sind Laborwerte: Bei der Lebensqualität fanden vier von sechs Gruppen keinen signifikanten Unterschied, und ob niedrigere Antikörper Betroffenen nützen, ist offen.
+      en: >-
+        Meta-analysis (35 studies) in Hashimoto thyroiditis: TPO antibodies fell with selenium, and TSH fell in people not taking thyroid hormone. fT4, fT3 and thyroid volume did not change significantly. The certainty of evidence was moderate overall, but low for TPO antibodies. These are laboratory values: for quality of life, four of six cohorts found no significant difference, and whether lower antibodies help patients is open.
+  - ref: pmid-22626835
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        RCT (n=443, 70 bis 88 Jahre, Schweden): Unter Selen plus Coenzym Q10 starben in 5,2 Jahren weniger Menschen an Herz-Kreislauf-Ursachen als unter Placebo (5,9 % vs. 12,6 %). Der Anteil des Selens allein lässt sich nicht bestimmen.
+      en: >-
+        RCT (n=443, aged 70 to 88, Sweden): over 5.2 years, fewer people died of cardiovascular causes with selenium plus coenzyme Q10 than with placebo (5.9% vs. 12.6%). The contribution of selenium alone cannot be determined.
 
 locales:
   de:
     summary: >-
-      Selen ist essenziell für Glutathionperoxidasen und Schilddrüsenhormone. In Deutschland und Österreich ist die Selenversorgung durch selenarme Böden strukturell niedrig.
+      Selen ist essenziell für Glutathionperoxidasen und Schilddrüsenhormone. Aktuelle, repräsentative Werte zur Versorgung in Deutschland liegen uns nicht vor.
     evidenceSummary: >-
-      Vergleichsweise gute Datenlage für essentielle Funktionen: Antioxidantien-Enzyme, Schilddrüse, normale Immunfunktion. EFSA Claims zugelassen. Deutschen Böden sind selenarm – Unterversorgung häufig. Dosierungsfenster eng: Mangel und Überdosierung haben beide ernste Folgen.
+      Selen ist für antioxidative Enzyme, Schilddrüse und normale Immunfunktion nötig; dafür gibt es zugelassene EU-Angaben. Ein zusätzlicher Nutzen von Präparaten bei ausreichender Versorgung ist damit nicht belegt. Zu wenig und zu viel Selen können schaden.
     body: |
       ## Was ist Selen?
-      
-      Selen ist ein **essenzielles Spurenelement**, das struktureller Bestandteil von **25 Selenoproteinen** ist – darunter die **Glutathionperoxidasen** (GPx1–4), die wichtigste Familie antioxidativer Enzyme im Körper, und die **Jodthyronin-Deiodinasen**, die für die Aktivierung von Schilddrüsenhormonen (T4 → T3) verantwortlich sind.
-      
-      ## Das Deutschland-Problem
-      
-      Anders als in vielen anderen Ländern sind die Böden in Deutschland, Österreich und der Schweiz **natürlicherweise selenarm** – eine Folge der Eiszeit und des sauren Regens. Das bedeutet: Wer sich rein mit lokalen pflanzlichen Lebensmitteln ernährt, nimmt strukturell weniger Selen auf.
-      
-      Aktuelle Daten zeigen, dass der Median-Selenspiegel in Deutschland bei **84 µg/L** liegt – deutlich unter dem optimalen Bereich von 125–150 µg/L. Besonders betroffen: Veganer, Ältere, Schwangere.
-      
+
+      Selen ist ein **essenzielles Spurenelement**, das struktureller Bestandteil von **25 Selenoproteinen** ist – darunter die **Glutathionperoxidasen** (GPx1–4), die wichtigste Familie antioxidativer Enzyme im Körper, und die **Jodthyronin-Deiodinasen**, die Schilddrüsenhormone umwandeln: D1 und D2 bilden aus T4 das aktive T3, D3 macht T4 und T3 inaktiv ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23874007/)).
+
+      ## Selenversorgung in Europa
+
+      Ein systematischer Review von 2015 wertete für Europa Veröffentlichungen von 2002 bis 2014 aus und fand in weiten Teilen einen nicht optimalen Selenstatus. Neuere Daten enthält er nicht. Die deutschen Studien darin sind klein oder betreffen einzelne Gruppen, zum Beispiel 178 ältere Frauen: im Mittel 92 µg/L im Serum bei den 159 Frauen mit Mischkost und 86 µg/L bei den Vegetarierinnen. Einen verlässlichen Wert für ganz Deutschland liefern sie nicht.
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Klar belegt (EFSA-zugelassen)
       - Schutz der Zellen vor oxidativem Stress (via GPx-Enzyme)
       - Normale Schilddrüsenfunktion (Deiodinase-Cofaktor)
       - Normale Immunfunktion
       - Spermienbildung und -motilität
-      
+
       ### Vergleichsweise gut untersucht
-      - **Hashimoto-Thyreoiditis**: Mehrere RCTs zeigen Reduktion von Anti-TPO-Antikörpern bei 200 µg/Tag Selenomethionin
-      - **KiSel-10-Studie**: Selen+CoQ10 bei Älteren war mit niedrigeren Werten verbundene kardiovaskuläre Mortalität (umstrittene, aber replizierte Studie)
-      
+      - **Hashimoto-Thyreoiditis**: Eine Meta-Analyse von 35 Studien fand unter Selen niedrigere Anti-TPO-Antikörper (Sicherheit der Evidenz: niedrig) und einen niedrigeren TSH-Wert bei Menschen, die keine Schilddrüsenhormone nahmen. fT4, fT3 und Schilddrüsenvolumen änderten sich nicht signifikant. Das sind Laborwerte, kein nachgewiesener Nutzen: Bei der Lebensqualität fanden vier von sechs Gruppen keinen signifikanten Unterschied ([Huwiler 2024](https://doi.org/10.1089/thy.2023.0556))
+      - **KiSel-10-Studie**: In einer schwedischen Studie mit 443 älteren Menschen starben unter Selen plus CoQ10 weniger an Herz-Kreislauf-Ursachen (5,9 % vs. 12,6 %). Das ist eine einzelne Studie mit einer Kombination, der Anteil des Selens ist unbekannt
+
       ### Nicht belegt
-      - Krebsprävention: SELECT-Studie zeigte keinen Nutzen bei gut versorgten US-Amerikanern (möglicherweise bereits optimal versorgt)
+      - Krebsprävention: Die SELECT-Studie mit 35.533 Männern fand mit 200 µg pro Tag nicht weniger Prostatakrebs oder andere Krebsarten ([Lippman 2009](https://doi.org/10.1001/jama.2008.864))
       - Lebensverlängerung beim Menschen
-      
+
       ## Das enge Dosierungsfenster
-      
+
       Selen ist ein gutes Beispiel für eine enge Dosis-Spanne: Zu wenig ist ungünstig, zu viel kann toxisch sein (z. B. Selenose: Haarausfall, Nagelveränderungen, neurologische Störungen).
 
       | Wert | Menge pro Tag | Gilt für |
@@ -84,77 +95,60 @@ locales:
       | Empfohlene Höchstmenge für Nahrungsergänzungsmittel ([BfR 2024](https://doi.org/10.17590/20240222-142647-0)) | 40 µg pro Tagesdosis eines Produkts | Personen ab 15 Jahren |
 
       Die EFSA hat ihren Wert 2023 von 300 auf 255 µg gesenkt. Grundlage war Haarausfall bei 330 µg pro Tag in einer großen Studie (SELECT). Beide Werte sind keine Einnahmeempfehlung.
-      
-      | Status | Blutspiegel | Wirkung |
-      |---|---|---|
-      | Mangel | &lt;60 µg/L | Immunschwäche, Schilddrüsendysfunktion |
-      | Optimal | 125–150 µg/L | Maximale GPx-Aktivität |
-      | Grenzwertig hoch | &gt;200 µg/L | Kein Zusatznutzen |
-      | Toxisch | &gt;400 µg/L | Selenose-Symptome |
-      
+
+      **Blutspiegel:** Die Aktivität der Glutathionperoxidase erreicht ihr Maximum bei etwa 90–100 µg/L im Plasma oder Serum. Über 120 µg/L war in Beobachtungsstudien das Risiko für Typ-2-Diabetes und einige Krebsarten erhöht ([Review 2015](https://doi.org/10.3390/nu7031494)). Das ist ein Befund aus Beobachtungen, der keine Ursache beweist, und kein allgemeiner Grenzwert für Präparate. Mehr ist aber nicht automatisch besser.
+
       ## Welche Form?
-      
+
       - **Selenomethionin**: Beste Bioverfügbarkeit, natürliche Form, in Studien am besten belegt
       - **Natriumselenit**: Günstiger, aber geringere Bioverfügbarkeit; geeignet für Infusionen
       - **Selen aus Hefe** (selenisierte Hefe): Enthält hauptsächlich Selenomethionin + andere Selenoproteine
-      
+
       ## Praktische Empfehlung
-      
-      Lass deinen Selenspiegel einmal messen (Selen im Vollblut oder Serum). Bei niedrigen Werten solltest du die Dosis ärztlich klären. Bei normalen Werten: Supplementierung ist unnötig und potenziell schädlich.
-      
+
+      Lass deinen Selenspiegel einmal messen (Selen im Vollblut oder Serum). Bei niedrigen Werten solltest du die Dosis ärztlich klären. Bei ausreichenden bis hohen Werten ist von zusätzlichem Selen kein Nutzen zu erwarten, es kann sogar schaden. Einen einzelnen Blutwert, der für alle als Grenze gilt, gibt es nicht.
+
       2–3 **Paranüsse täglich** liefern ca. 100–200 µg Selen. Der Gehalt schwankt stark, und die Menge zählt voll zur Obergrenze von 255 µg. Deshalb nicht mit Selenpräparaten kombinieren.
 
   en:
     summary: >-
-      Selenium is essential for glutathione peroxidases and thyroid hormones. In Germany and Austria, selenium supply is structurally low due to selenium-depleted soils.
+      Selenium is essential for glutathione peroxidases and thyroid hormones. We have no current, representative figures on selenium status in Germany.
     evidenceSummary: >-
-      Comparatively solid evidence base for essential functions: antioxidant enzymes, thyroid, normal immune function. EFSA claims authorized. German soils are selenium-poor – undernutrition common. Dosing window is narrow: both deficiency and overdosing have serious consequences.
+      Selenium is needed for antioxidant enzymes, the thyroid and normal immune function, and EU health claims are authorised for these. This does not show an added benefit of supplements in people with adequate status. Too little and too much selenium can both cause harm.
     body: |
       ## What Is Selenium?
 
-      Selenium is an **essential trace element** that forms the structural backbone of **25 selenoproteins** – including the **glutathione peroxidases** (GPx1–4), the body's primary family of antioxidant enzymes, and the **iodothyronine deiodinases**, which are responsible for activating thyroid hormones (T4 → T3). Without adequate selenium, these proteins cannot be synthesized, and their functions fail silently.
+      Selenium is an **essential trace element** that forms the structural backbone of **25 selenoproteins** – including the **glutathione peroxidases** (GPx1–4), the body's primary family of antioxidant enzymes, and the **iodothyronine deiodinases**, which convert thyroid hormones: D1 and D2 turn T4 into active T3, while D3 inactivates T4 and T3 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23874007/)). Without adequate selenium, these proteins cannot be synthesized, and their functions fail silently.
 
       Selenium operates at the intersection of three critical systems: antioxidant defense, immune function, and thyroid metabolism. This makes it simultaneously one of the most important micronutrients and one of the most misunderstood.
 
-      ## The Central European Problem
+      ## Selenium Status in Europe
 
-      Unlike many regions worldwide, the soils of Germany, Austria, and Switzerland are **naturally selenium-poor** – a legacy of glaciation and decades of acid rain. This is not a minor deficit; it is a structural, geographic reality. For someone eating only locally sourced plant foods, selenium intake is systematically compromised.
-
-      The epidemiological evidence is clear: median selenium levels in Germany sit at **84 µg/L**, compared to 125 µg/L in the UK and considerably higher in North America and parts of Scandinavia. This matters because levels below 85 µg/L are associated with reduced glutathione peroxidase activity – the first functional marker of selenium deficiency.
-
-      Risk groups in Central Europe are particularly vulnerable: vegans and vegetarians (no meat or seafood, the richest sources); elderly populations (poorer absorption, dietary variety often decreases with age); and pregnant women (fetal demand for selenium increases dramatically, particularly for brain and immune development).
+      A 2015 systematic review covered European publications from 2002 to 2014 and found suboptimal selenium status across much of Europe. It contains no newer data. The German studies in it are small or cover specific groups, such as 178 older women: the mean in serum was 92 µg/L in the 159 omnivores and 86 µg/L in the vegetarians. They do not give a reliable figure for Germany as a whole.
 
       ## What the Research Actually Shows
 
       ### Definitively Established (EFSA-authorized claims)
       - **Antioxidant defense**: Selenium is a prosthetic group in glutathione peroxidases, which neutralize hydrogen peroxide and lipid hydroperoxides before they can damage cells. This is not theoretical – it is measurable via GPx activity assays.
-      - **Normal thyroid function**: The three iodothyronine deiodinases (D1, D2, D3) require selenium cofactors to convert T4 (the hormone the thyroid produces) into T3 (the active form tissues use). Without selenium, this conversion stalls, leading to functional hypothyroidism even when TSH and free T4 appear normal.
+      - **Normal thyroid function**: The three iodothyronine deiodinases are selenoproteins. D1 and D2 convert T4 (the hormone the thyroid mainly produces) into T3 (the active form). D3 does the opposite: it inactivates T4 and T3.
       - **Normal immune function**: Multiple selenoproteins (selenoprotein P, thioredoxin reductase) are required for T-cell and B-cell maturation. Selenium deficiency depresses both cellular and humoral immunity.
       - **Spermatogenesis and motility**: Glutathione peroxidase 4 (GPx4) is concentrated in testicular tissue and is essential for sperm development and mitochondrial integrity. Severe selenium deficiency impairs male fertility.
 
       ### Particularly Well-Studied
-      - **Hashimoto's thyroiditis**: Multiple RCTs have shown that supplementing with 200 µg/day of selenomethionine significantly reduces serum anti-TPO antibodies and can improve symptoms. This is not a marginal effect; reductions of 40–50% are typical, and benefit often appears within 3 months. The mechanism is thought to involve selenoprotein P and thioredoxin reductase in Th1/Th2 balance.
-      - **Cardiovascular outcomes in the elderly**: The KiSel-10 study (n=443, mean age 74) found that a combination of 200 µg selenium + 100 mg CoQ10 over four years reduced cardiovascular mortality by 54% in the intention-to-treat analysis. This is a large effect, but the study has methodological limitations: single-center design, Swedish population (different baseline selenium status), and lack of replication. It remains hypothesis-generating rather than definitive.
+      - **Hashimoto's thyroiditis**: A 2024 meta-analysis of 35 studies found lower anti-TPO antibodies with selenium (certainty of evidence: low), and lower TSH in people not taking thyroid hormone. fT4, fT3 and thyroid volume did not change significantly. These are laboratory values, not a demonstrated clinical benefit: for quality of life, four of six cohorts found no significant difference ([Huwiler 2024](https://doi.org/10.1089/thy.2023.0556)).
+      - **Cardiovascular outcomes in the elderly**: In the KiSel-10 study (n=443, aged 70 to 88, Sweden), fewer people died of cardiovascular causes with selenium plus CoQ10 than with placebo over 5.2 years (5.9% vs. 12.6%). This is one trial of a combination, so the contribution of selenium alone is unknown.
 
       ### NOT Supported by Evidence
-      - **Cancer prevention**: The SELECT trial (n=35,533 well-nourished men, average baseline selenium 130 µg/L) found no reduction in prostate, lung, or colorectal cancer with high-dose selenium supplementation. This suggests that in populations already adequately supplied, additional selenium adds no protective benefit. The situation may differ in populations with frank selenium deficiency, but this has not been tested in a definitive RCT.
+      - **Cancer prevention**: The SELECT trial (35,533 relatively healthy men) found no reduction in prostate, lung, or colorectal cancer with 200 µg of selenium a day ([Lippman 2009](https://doi.org/10.1001/jama.2008.864)).
       - **Life extension in humans**: No human longevity studies exist. Animal work in mice suggests potential pathways, but extrapolation to humans is speculative.
 
       ## The Narrow Dosing Window
 
       Selenium exemplifies the principle that "the dose makes the poison." Both too little and too much cause harm.
 
-      | Plasma Level | Clinical Status | Outcome |
-      |---|---|---|
-      | &lt;60 µg/L | Deficiency | Impaired GPx activity, immune dysfunction, thyroid abnormalities |
-      | 60–85 µg/L | Marginal | Reduced antioxidant capacity, risk of functional deficiency with stress |
-      | 85–125 µg/L | Low-normal | Suboptimal enzyme saturation |
-      | 125–150 µg/L | Optimal | Maximal GPx activity, most studies use this range |
-      | 150–200 µg/L | High-normal | No additional benefit documented, approaching upper safe range |
-      | 200–400 µg/L | Borderline toxic | Early selenosis: brittle nails, hair loss, tremor, garlic breath odor |
-      | &gt;400 µg/L | Toxic | Serious selenosis: neurological damage, hair and nail loss, rashes |
+      **Blood level:** glutathione peroxidase activity reaches its maximum at about 90–100 µg/L in plasma or serum. Above 120 µg/L, the risk of type 2 diabetes and some cancers was higher in observational studies ([review 2015](https://doi.org/10.3390/nu7031494)). This is an observational finding that does not prove cause, and not a universal cutoff for supplements. Still, more is not automatically better.
 
-      Acute toxicity occurs above 5 mg in a single dose. For long-term intake, two values need to be kept apart:
+      For long-term intake, two values need to be kept apart:
 
       | Value | Amount per day | Applies to |
       |---|---|---|
@@ -165,7 +159,7 @@ locales:
 
       ## Which Form?
 
-      - **Selenomethionine**: The naturally occurring form in plant proteins and the form best absorbed and retained by human tissues. In animal studies, this form is incorporated into selenoproteins more efficiently than inorganic selenium. It is the form used in most positive human trials (Hashimoto study, KiSel-10).
+      - **Selenomethionine**: The naturally occurring form in plant proteins and the form best absorbed and retained by human tissues. In animal studies, this form is incorporated into selenoproteins more efficiently than inorganic selenium.
       - **Sodium selenite**: An inorganic salt, less efficiently absorbed and incorporated, but appropriate for acute correction and intravenous use in medical settings.
       - **Selenized yeast**: Contains predominantly selenomethionine along with other selenium compounds. Bioavailability is comparable to pure selenomethionine.
 
@@ -173,9 +167,9 @@ locales:
 
       ## Practical Recommendation
 
-      Have your selenium level measured once (whole blood or serum; plasma is also acceptable). Whole-blood selenium better reflects tissue saturation. If your level is below 90 µg/L and you have symptoms suggestive of deficiency (fatigue, poor wound healing, recurrent infections, hair loss, or thyroid autoimmunity), clarify the dose with a doctor and retest after 8–12 weeks.
+      Have your selenium level measured once (whole blood or serum; plasma is also acceptable). Whole-blood selenium better reflects tissue saturation. If the value is low, clarify the cause and any dose with a doctor.
 
-      If your level is already above 125 µg/L, supplementation is unnecessary and carries the risk of moving you toward the toxic range, particularly if you also consume Brazil nuts regularly.
+      If your status is already adequate to high, extra selenium is not expected to help and may be harmful ([Rayman 2012](https://doi.org/10.1016/S0140-6736(11)61452-9)). No single blood value is a cutoff that fits everyone.
 
       Two to three **Brazil nuts daily** supply approximately 100–200 µg of selenium naturally – but the content varies dramatically by soil, so the dose is unpredictable. This amount counts fully towards the upper level of 255 µg, so do not combine it with selenium supplements.
 
@@ -188,14 +182,6 @@ relations:
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
     target: immunsystem
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: stress
-    direction: outgoing
-    confidence: 0.7
-  - relation: wird_eingesetzt_fuer
-    target: herz-kreislauf
     direction: outgoing
     confidence: 0.7
   - relation: wird_eingesetzt_fuer
@@ -214,10 +200,6 @@ relations:
     target: antioxidative-abwehr
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: kontraindiziert_bei
     target: kontra-schilddruesenerkrankung
     direction: outgoing
@@ -231,9 +213,18 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:22381456"
-  - relation: wird_eingesetzt_fuer
-    target: prostata
+  - relation: basiert_auf_studie
+    target: studie-25734564
     direction: outgoing
-    confidence: 0.6
-    evidence_strength: moderat
-    note: "Prospektive Studien zeigen inverse Assoziation zwischen Selenstatus und BPH-Risiko"
+    confidence: 0.9
+    source: "pmid:25734564"
+  - relation: basiert_auf_studie
+    target: studie-38243784
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38243784"
+  - relation: basiert_auf_studie
+    target: studie-22626835
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22626835"
