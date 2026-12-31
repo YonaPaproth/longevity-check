@@ -15,6 +15,7 @@ export const en: Dict = {
     ingredients:   { label: 'Ingredients',     href: '/en/ingredients' },
     products:      { label: 'Products',         href: '/en/products' },
     methodology:   { label: 'Methodology',      href: '/en/methodology' },
+    evidenceReview:{ label: 'Evidence review',  href: '/en/evidence-review' },
     tools: {
       label: 'Tools',
       items: [

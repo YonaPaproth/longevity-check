@@ -71,8 +71,9 @@ The report shows for each finding who reported it, who missed it, each severity 
 
 **Sealed samples.** At the start code compares the chosen statements with the private list of every sample in
 `data/quality/heldout/` and leaves matches out, printing only their number. If a list is missing, the round does not start.
-Sets that are not development sets are refused. Opening a sealed set needs a frozen workflow and its own reviewed change.
-`workflow_sha256` is the value to freeze: it covers both prompts, the version of the right-study check, the answer schemas, models, limits and thresholds.
+Sets that are not development sets are refused. A sealed sample opens only with `--sealed ID`, and only if everything still is as
+in its freeze, which a person has merged: see [the rules of the sealed test](qa-heldout.md). `workflow_sha256` covers both prompts, the
+version of the right-study check, the answer schemas, models, limits and thresholds. The freeze also covers the code.
 
 ## Measures
 
@@ -101,7 +102,7 @@ the rules for a later loop and is not called by anything:
 
 Two frontier reviewers from different providers answer the same `review` packets, each in a fresh session, with
 [`review.md`](../scripts/qa/round/prompts/review.md). This happens only after workflow and criteria are frozen. The result is
-provisional: it can reject a workflow, but it cannot qualify one.
+provisional: it can reject a workflow, but it cannot qualify one. Order, rules and gates: [qa-heldout.md](qa-heldout.md).
 
 ## Limits
 

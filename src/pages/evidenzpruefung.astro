@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import AssuranceFlow from '../components/AssuranceFlow.astro';
 import AssuranceSteps from '../components/AssuranceSteps.astro';
 import { NEW_ISSUE_URL } from '../lib/repository';
 
@@ -64,6 +65,7 @@ const steps = [
       <p>Bei jedem Schritt steht, ob wir ihn schon nutzen oder noch erproben.</p>
     </div>
 
+    <AssuranceFlow locale="de" steps={steps} />
     <AssuranceSteps steps={steps} />
 
     <div class="prose max-w-none">

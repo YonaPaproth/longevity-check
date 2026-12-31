@@ -20,9 +20,19 @@ export class Budget {
     fs.mkdirSync(dir, { recursive: true, mode: 0o700 });
   }
 
-  entries() { return fs.existsSync(this.file) ? fs.readFileSync(this.file, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []; }
+  /** A crash can cut off the last line. Then its call was not sent yet, or its reservation still counts in full. Any other damage is an error. */
+  lines() {
+    const text = fs.existsSync(this.file) ? fs.readFileSync(this.file, 'utf8') : '', end = text.lastIndexOf('\n') + 1;
+    return { whole: text.slice(0, end), torn: text.slice(end) };
+  }
 
-  append(entry) { fs.appendFileSync(this.file, `${JSON.stringify({ at: new Date().toISOString(), ...entry })}\n`, { mode: 0o600 }); }
+  entries() { return this.lines().whole.split('\n').filter(Boolean).map((l) => JSON.parse(l)); }
+
+  append(entry) {
+    const { whole, torn } = this.lines();
+    if (torn) { fs.appendFileSync(`${this.file}.torn`, `${torn}\n`, { mode: 0o600 }); fs.truncateSync(this.file, Buffer.byteLength(whole)); }
+    fs.appendFileSync(this.file, `${JSON.stringify({ at: new Date().toISOString(), ...entry })}\n`, { mode: 0o600 });
+  }
 
   /** One run at a time per store, so two processes cannot spend the same remainder. */
   acquire() {

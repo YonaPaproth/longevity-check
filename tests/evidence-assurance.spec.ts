@@ -27,6 +27,11 @@ for (const { path, other, lang, heading, scope, testing, from } of PAGES) {
     // Steps 3 to 6 are not fully in use. Change this only together with the practice it describes.
     for (const i of [2, 3, 4, 5]) await expect(steps.nth(i)).toContainText(testing);
 
+    // One drawing fits the screen size; its dashed outlines match the steps that are not fully in use.
+    const drawing = page.locator('[data-assurance-flow] svg:visible');
+    await expect(drawing).toHaveCount(1);
+    await expect(drawing.locator('rect[stroke-dasharray]')).toHaveCount(4);
+
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow).toBeLessThanOrEqual(0);
   });
