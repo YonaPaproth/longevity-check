@@ -15,13 +15,13 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 3000
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
-    Keine zugelassenen EFSA Health Claims für Glycin als Supplement. Als Aminosäure ist es in der EU als Nahrungsergänzungsmittel frei erhältlich. In der Medizin als Glycin-Infusion bei Prostataoperationen eingesetzt.
+    Keine zugelassenen EFSA Health Claims für Glycin als Supplement. Als Aminosäure ist es in der EU als Nahrungsergänzungsmittel frei erhältlich.
   en: >-
-    No approved EFSA health claims for glycine as a supplement. As an amino acid, it is freely available as a dietary supplement in the EU. In medicine, glycine infusions are used in prostate surgery.
+    No approved EFSA health claims for glycine as a supplement. As an amino acid, it is freely available as a dietary supplement in the EU.
 
 key_studies:
   - ref: pmid-22529837
@@ -51,7 +51,7 @@ locales:
     summary: >-
       Glycin ist die kleinste Aminosäure und wird für Glutathion, Kollagen und Kreatin benötigt. Als GlyNAC-Kombination wird es auch im Zusammenhang mit Alterung-Hallmarks untersucht.
     evidenceSummary: >-
-      Zum Schlaf gibt es kleine Studien; die hier verlinkte wertete 7 Personen aus und maß Müdigkeit und Leistung am Tag, nicht die Schlafqualität. Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, oxidativem Stress und Mitochondrienfunktion bei älteren Menschen.
+      Zum Schlaf gibt es kleine Studien; die hier verlinkte wertete 7 Personen aus und maß Müdigkeit und Leistung am Tag, nicht die Schlafqualität. Zu GlyNAC, der Kombination mit NAC, gibt es bei älteren Menschen kleine Studien einer Forschungsgruppe mit günstigen Ergebnissen; in der Studie einer anderen Gruppe stieg das Glutathion nicht stärker als mit Placebo.
     body: |
       ## Was ist Glycin?
       
@@ -68,33 +68,43 @@ locales:
       
       Die spannendste gesundes-Alten-Anwendung ist die Kombination mit NAC (N-Acetylcystein). Beide Aminosäuren sind Vorläufer von Glutathion – Glycin liefert die Strukturkomponente, Cystein (via NAC) die reaktive Gruppe.
       
-      Rajagopal Sekhars Forschungsgruppe (Baylor) zeigte in zwei RCTs, dass GlyNAC bei über 70-jährigen Probanden:
-      - Glutathion auf das Niveau 20–30-Jähriger normalisierte
-      - Oxidativen Stress, Entzündungsmarker und Insulinsensitivität war mit Veränderungen verbundene
-      - Mitochondrienfunktion, Körperfett, Muskelmasse und Gehgeschwindigkeit war mit Veränderungen verbundene
+      Zwei kleine Studien der Forschungsgruppe von Rajagopal Sekhar (Baylor College of Medicine) haben GlyNAC bei älteren Erwachsenen geprüft:
+      - **Pilotstudie ohne Placebogruppe** (8 ältere Erwachsene, 24 Wochen): Glutathionmangel, oxidativer Stress und Mitochondrienfunktion besserten sich, ebenso Kraft, Gehgeschwindigkeit und Kognition. 12 Wochen nach dem Absetzen ließen die Verbesserungen nach ([Kumar 2021](https://doi.org/10.1002/ctm2.372))
+      - **Placebokontrollierte Studie** (24 ältere Erwachsene, je 12 pro Gruppe, 16 Wochen): ähnliche Verbesserungen mit GlyNAC, nicht mit Placebo ([Kumar 2023](https://doi.org/10.1093/gerona/glac135))
       
-      **Einschränkung:** n=24, ein Labor, 24 Wochen. Unabhängige Replikationen laufen, aber fehlen noch.
+      **Einschränkung:** Beide Studien sind klein und stammen aus derselben Forschungsgruppe. Eine andere Gruppe loste 117 gesunde ältere Erwachsene auf Placebo oder drei GlyNAC-Dosen aus; 114 beendeten die 2 Wochen. Das Glutathion stieg nicht stärker als mit Placebo ([Lizzo 2022](https://doi.org/10.3389/fragi.2022.852569)). Mehrere Autoren dieser Studie arbeiten bei Nestlé, das Produkte mit Glycin und NAC verkauft.
       
-      ## Schlaf-Effekt: einer der besten belegten Supplementeffekte
+      ## Schlaf: kleine Studien
       
-      3 g Glycin 30 Minuten vor dem Schlafen:
+      In den Studien nahmen die Teilnehmenden 3 g Glycin vor dem Schlafengehen ein:
       - Kürzere Zeit bis zum Einschlafen und bis zum Tiefschlaf in der Polysomnographie, ohne Änderung der Schlafarchitektur, bei Menschen mit unbefriedigendem Schlaf ([Yamadera 2007](https://doi.org/10.1111/j.1479-8425.2007.00262.x))
       - Weniger Tagesmüdigkeit nach verkürztem Schlaf, aber nur am ersten von drei Tagen (Bannai 2012, 7 Ausgewertete)
-      - Möglicher Mechanismus: erweiterte Blutgefäße und dadurch eine niedrigere Körperkerntemperatur, wie sie beim Einschlafen üblich ist
+      - An beiden Studien waren Mitarbeitende des Aminosäure-Herstellers Ajinomoto beteiligt
+      - Möglicher Mechanismus, vor allem aus Tierversuchen: erweiterte Blutgefäße und dadurch eine niedrigere Körperkerntemperatur, wie sie beim Einschlafen üblich ist
       
       ## Ist Glycin sicher?
       
-      Glycin wird in der Medizin in Gramm-Dosen intravenös eingesetzt. Oral gilt es bei bis zu 10 g/Tag als **sicher**. Keine relevanten Wechselwirkungen bekannt. Taste ist leicht süßlich – problemlos im Wasser löslich.
+      In den hier verlinkten GlyNAC-Studien wurde die Kombination gut vertragen: bis zu 3,6 g Glycin pro Tag über 2 Wochen ([Lizzo 2022](https://doi.org/10.3389/fragi.2022.852569)) und nach Körpergewicht dosiert über 16 und 24 Wochen. Eine sichere Obergrenze für Glycin, Wechselwirkungen und eine Einnahme über Jahre haben diese Studien nicht geprüft. Wer Medikamente nimmt, schwanger ist oder stillt, klärt die Einnahme vorher ärztlich ab.
       
       ## Praktische Empfehlung
       
-      Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNAC-Ansatz: **1,33 g Glycin pro 1 g NAC**.
+      Glycin ist günstig (oft unter 0,10 €/g). Für Schlaf und für die GlyNAC-Kombination gibt es nur kleine Studien. Die folgenden Dosen wurden **untersucht**. Dass eine davon etwas bringt, ist damit nicht gesichert.
+
+      | Studie | Untersuchte Dosis | Dauer | Personen |
+      |---|---|---|---|
+      | Schlaf (Yamadera 2007) | 3 g Glycin vor dem Schlafengehen | im Abstract nicht genannt | im Abstract nicht genannt |
+      | Müdigkeit am Tag (Bannai 2012) | 3 g Glycin, 30 Minuten vor dem Schlafengehen | 3 Nächte | 7 ausgewertet |
+      | GlyNAC, ohne Placebo (Kumar 2021) | pro kg Körpergewicht und Tag etwa 100 mg Glycin und 130 mg NAC (umgerechnet) | 24 Wochen | 8 |
+      | GlyNAC, mit Placebo (Kumar 2023) | pro kg Körpergewicht und Tag je 100 mg Glycin und NAC | 16 Wochen | 24 |
+      | GlyNAC, mit Placebo (Lizzo 2022) | je 1,2, 2,4 oder 3,6 g Glycin und NAC pro Tag | 2 Wochen | 117 ausgelost, 114 beendet |
+
+      Zum besten Einnahmezeitpunkt und dazu, wie schnell ein Effekt auf den Schlaf eintritt, liefern diese Studien keine belastbare Antwort.
 
   en:
     summary: >-
       Glycine is the smallest amino acid, required for glutathione, collagen, and creatine. In GlyNAC form, it shows promise for aging markers in older adults.
     evidenceSummary: >-
-      There are small sleep studies; the one linked here analysed 7 people and measured daytime fatigue and performance, not sleep quality. As GlyNAC combined with NAC, smaller RCTs show significant improvements in glutathione status, oxidative stress, and mitochondrial function in older adults.
+      There are small sleep studies; the one linked here analysed 7 people and measured daytime fatigue and performance, not sleep quality. For GlyNAC, the combination with NAC, small studies by one research group in older adults reported favourable results; in a trial by a different group, glutathione did not rise more than with placebo.
     body: |
       ## What Is Glycine?
 
@@ -118,60 +128,50 @@ locales:
 
       ### Clinical Evidence: The Baylor GlyNAC Trials
 
-      Rajagopal Sekhar's research group at Baylor University conducted two randomized controlled trials in healthy older adults:
+      Two small studies by Rajagopal Sekhar's research group at Baylor College of Medicine tested GlyNAC in older adults:
 
-      **Study Design**: Adults aged 60+ years (BMI 25–32 kg/m²), randomized to either GlyNAC (1.33 g glycine + 1 g NAC daily) or placebo for 24 weeks. Stratified randomization; outcomes were pre-specified.
+      - **Pilot study without a placebo group** (8 older adults, 24 weeks): glutathione deficiency, oxidative stress and mitochondrial function improved, as did strength, gait speed and cognition. The improvements declined 12 weeks after stopping ([Kumar 2021](https://doi.org/10.1002/ctm2.372))
+      - **Placebo-controlled trial** (24 older adults, 12 per group, 16 weeks): similar improvements with GlyNAC, but not with placebo ([Kumar 2023](https://doi.org/10.1093/gerona/glac135))
 
-      **Key Results** (2021 trial, n=24):
-      - Plasma glutathione normalized to young-adult (age 20–30) levels within 12 weeks and remained elevated through week 24
-      - Markers of oxidative stress (plasma F2-isoprostanes, a lipid peroxidation marker) decreased by approximately 30%
-      - Inflammatory markers (TNF-α, IL-6) showed modest but measurable improvements
-      - Insulin sensitivity (HOMA-IR index) improved
-      - Mitochondrial hydrogen peroxide emission (measured via specialized respirometry) decreased significantly—indicating reduced intramitochondrial oxidative stress
-      - Body composition improved: fat mass decreased, lean mass increased
-      - Walking speed increased by approximately 0.1 m/s (clinically meaningful in older adults; 0.05–0.1 m/s change predicts mortality)
-      - Grip strength improved modestly but significantly
+      **Limitations:** Both studies are small and come from the same research group. A different group randomised 117 healthy older adults to placebo or one of three GlyNAC doses; 114 completed the 2 weeks. Glutathione did not rise more than with placebo ([Lizzo 2022](https://doi.org/10.3389/fragi.2022.852569)). Several authors of this trial work for Nestlé, which markets products with glycine and NAC.
 
-      A placebo-controlled trial in 24 older adults (12 per group, 16 weeks; PMID: 35975308) also reported improvements in glutathione deficiency, oxidative stress, mitochondrial function, insulin resistance and physical function with GlyNAC, but not with placebo.
+      ## Sleep: Small Studies
 
-      **Critical Limitations**: Small sample sizes (24 older adults in the placebo-controlled trial), single-center trials from a single research group, no more than 24 weeks. No long-term follow-up beyond 6 months. Independent replication trials are underway but not yet published. The magnitude of biological benefit requires confirmation before broad clinical recommendation; however, the consistency of biomarker changes is encouraging.
+      The evidence on sleep comes from a few small, short studies.
 
-      ## Sleep: One of the Best-Documented Supplement Effects
-
-      Glycine has perhaps the strongest evidence base for any supplement effect on sleep—not because of enormous effect sizes, but because the mechanism is biologically plausible, human data are consistent, and the effect is dose-dependent.
-
-      **Dosing Protocol**: 3 g glycine, dissolved in water or a light beverage, consumed 30 minutes before bedtime
+      **Studied dose**: 3 g glycine before bedtime (30 minutes before in Bannai 2012)
 
       **Observed Effects**:
       - Shorter time to sleep onset and to slow-wave sleep on polysomnography, without changes in sleep architecture, in people with unsatisfactory sleep ([Yamadera 2007](https://doi.org/10.1111/j.1479-8425.2007.00262.x))
       - Less daytime fatigue after restricted sleep, but only on the first of three days (Bannai 2012, 7 people analysed)
-      - No rebound insomnia or tolerance development upon discontinuation
+      - Employees of the amino acid manufacturer Ajinomoto were involved in both studies
 
-      **Proposed Mechanism**: Glycine causes **peripheral vasodilation**—widening of blood vessels in skin and extremities—thereby lowering core body temperature. Core body temperature drop is a fundamental circadian sleep trigger; thermoreceptors in the preoptic anterior hypothalamus (the body's thermostat) detect this change and promote sleep onset. Additionally, glycine binds to spinal and brainstem glycine receptors (part of inhibitory neurotransmission), suppressing arousal-promoting neural pathways.
+      **Proposed Mechanism**, mainly from animal experiments: glycine widens blood vessels in the skin and thereby lowers core body temperature, as normally happens when falling asleep.
 
-      **Evidence Quality**: Multiple small randomized controlled trials (n = 11–18), consistent direction of effect, dose-response relationship, plausible mechanism confirmed in human PET and animal studies. Meta-analyses support efficacy. Effect sizes are modest but clinically meaningful for older adults or individuals with sleep-onset insomnia.
+      **Evidence Quality**: Low. The two studies above are very small, and larger trials are needed.
 
       ## Safety and Tolerability
 
-      Glycine is used clinically at very high intravenous doses (up to 1–1.5 g/kg body weight) during transurethral resection of the prostate (TURP) and other surgical procedures. Oral glycine is considered **safe** at doses up to 10–20 g daily in humans; no serious adverse events have been reported in the scientific literature.
+      In the GlyNAC trials linked here the combination was well tolerated: up to 3.6 g of glycine per day for 2 weeks ([Lizzo 2022](https://doi.org/10.3389/fragi.2022.852569)), and dosed by body weight for 16 and 24 weeks. These trials did not examine a safe upper limit for glycine, interactions or use over years. Anyone who takes medication, is pregnant or is breastfeeding should ask a doctor first.
 
-      - **Gastrointestinal effects**: Well tolerated; no significant GI disturbances at 3–10 g daily. Sweet taste is mild, easily masked in beverages
-      - **Drug interactions**: None documented; glycine is an endogenous amino acid
-      - **Long-term safety**: Limited long-term data available, but no safety signals in published trials
-      - **Contraindications**: None identified in humans; theoretical concern in schizophrenia (glycine is thought to be hyperactive in this condition), but no clinical evidence of harm
-      - **Pregnancy/Lactation**: Insufficient data; conservative approach is to avoid high-dose supplementation
 
       ## Practical Recommendations
 
-      Glycine is inexpensive (typically €0.08–0.15 per gram), demonstrably safe, and supported by solid evidence for sleep optimization and as a component of age-targeted strategies.
+      Glycine is inexpensive (typically €0.08–0.15 per gram). For sleep and for the GlyNAC combination there are only small studies. The doses below were **studied**. None of them is thereby established as effective.
 
-      **For sleep optimization**: 3 g glycine, 30 minutes before bed, on an empty stomach or after a light meal.
+      | Study | Dose studied | Duration | People |
+      |---|---|---|---|
+      | Sleep (Yamadera 2007) | 3 g glycine before bedtime | not stated in the abstract | not stated in the abstract |
+      | Daytime fatigue (Bannai 2012) | 3 g glycine, 30 minutes before bedtime | 3 nights | 7 analysed |
+      | GlyNAC, no placebo (Kumar 2021) | per kg body weight and day about 100 mg glycine and 130 mg NAC (converted) | 24 weeks | 8 |
+      | GlyNAC, with placebo (Kumar 2023) | per kg body weight and day 100 mg each of glycine and NAC | 16 weeks | 24 |
+      | GlyNAC, with placebo (Lizzo 2022) | 1.2, 2.4 or 3.6 g each of glycine and NAC per day | 2 weeks | 117 randomised, 114 completed |
 
-      **For GlyNAC-based aging support**: 1.33 g glycine combined with 1 g NAC daily, divided into morning and evening doses. This ratio reflects the stoichiometry of glutathione synthesis. Expect 8–12 weeks before biomarker changes become apparent. Plasma glutathione can be measured in specialized reference labs (HPLC-based assays) if you wish to track response; most general practitioners are unfamiliar with this measurement.
+      These studies give no reliable answer on the best time to take glycine or on how quickly an effect on sleep appears.
 
-      **Timing**: For sleep, glycine works optimally when core body temperature naturally begins to drop (evening). For GlyNAC, consistency matters more than timing of doses.
 
-      **Expected timeline**: Sleep effects within 1 week; GlyNAC biomarker changes within 8–12 weeks. Sustained use is required; benefits decline upon discontinuation.
+
+
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -261,8 +261,3 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:23615880"
-  - relation: basiert_auf_studie
-    target: studie-33587619
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:33587619"
