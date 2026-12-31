@@ -18,6 +18,7 @@ import { join, basename } from 'path';
 import { execSync } from 'child_process';
 import matter from 'gray-matter';
 import { entityDate } from './lib/entity-date';
+import { autoVerdict, compositeScore, type SafetyRule } from '../../src/utils/scoring';
 
 const ROOT = join(import.meta.dirname, '../..');
 const SOURCES_DIR = join(ROOT, 'data/sources/products');
@@ -93,39 +94,16 @@ interface ProductSource {
     labelHonesty: RatingDimension;
     thirdPartyTesting: RatingDimension;
   };
+  /** Limits the verdict, not the score. See data/sources/schema.md. */
+  safetyCap?: { rule: SafetyRule; reason: BilingualString; sourceLabel: string; sourceUrl: string; checkedAt: string };
   locales: { de: LocaleContent; en: LocaleContent };
   faq?: FaqItem[];
 }
 
-// ── Scoring (mirrors src/utils/scoring.ts) ───────────────────────────────────
+// ── Verdict ──────────────────────────────────────────────────────────────────
 
-const WEIGHTS = {
-  evidenceForIngredient: 0.15,
-  valueForMoney:         0.15,
-  productQuality:        0.30,
-  labelHonesty:          0.25,
-  thirdPartyTesting:     0.15,
-};
-
-// Thresholds: ≥7.0 empfehlenswert, ≥5.5 akzeptabel, <5.5 nicht-empfehlenswert
-function compositeScore(ratings: ProductSource['ratings']): number {
-  return (
-    ratings.evidenceForIngredient.score * WEIGHTS.evidenceForIngredient +
-    ratings.valueForMoney.score         * WEIGHTS.valueForMoney +
-    ratings.productQuality.score        * WEIGHTS.productQuality +
-    ratings.labelHonesty.score          * WEIGHTS.labelHonesty +
-    ratings.thirdPartyTesting.score     * WEIGHTS.thirdPartyTesting
-  );
-}
-
-function autoVerdict(score: number, evidenceScore?: number): string {
-  if (evidenceScore !== undefined) {
-    if (evidenceScore < 3) return 'nicht-empfehlenswert';
-    if (evidenceScore <= 5) return score >= 5.5 ? 'akzeptabel' : 'nicht-empfehlenswert';
-  }
-  if (score >= 7.0) return 'empfehlenswert';
-  if (score >= 5.5) return 'akzeptabel';
-  return 'nicht-empfehlenswert';
+function productVerdict(source: ProductSource): string {
+  return autoVerdict(compositeScore(source.ratings), source.ratings.evidenceForIngredient.score, source.safetyCap?.rule);
 }
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
@@ -197,11 +175,18 @@ function buildFrontmatter(source: ProductSource, locale: 'de' | 'en'): string {
     lines.push('certifications: []');
   }
 
-  const score = compositeScore(source.ratings);
-  const evidenceScore = source.ratings?.evidenceForIngredient?.score;
-  const verdict = autoVerdict(score, evidenceScore);
-  lines.push(`verdict: "${verdict}"`);
+  lines.push(`verdict: "${productVerdict(source)}"`);
   lines.push(`verdictNote: ${yamlQuote(escapeMdx(lc.verdictNote))}`);
+
+  if (source.safetyCap) {
+    const cap = source.safetyCap;
+    lines.push('safetyCap:');
+    lines.push(`  rule: ${cap.rule}`);
+    lines.push(`  reason: ${yamlQuote(escapeMdx(cap.reason[locale]))}`);
+    lines.push(`  sourceLabel: ${yamlQuote(cap.sourceLabel)}`);
+    lines.push(`  sourceUrl: ${yamlQuote(cap.sourceUrl)}`);
+    lines.push(`  checkedAt: ${formatDate(cap.checkedAt)}`);
+  }
 
   if (meta.featuredImage) lines.push(`featuredImage: "${meta.featuredImage}"`);
   if (meta.amazonAsin) lines.push(`amazonAsin: "${meta.amazonAsin}"`);
@@ -269,7 +254,8 @@ function generateEntity(source: ProductSource): object {
     vendor: source.meta.vendor,
     ingredient: source.meta.ingredient,
     form: source.meta.form,
-    verdict: autoVerdict(compositeScore(source.ratings), source.ratings?.evidenceForIngredient?.score),
+    verdict: productVerdict(source),
+    ...(source.safetyCap && { safetyRule: source.safetyCap.rule }),
     compositeScore: Math.round(compositeScore(source.ratings) * 100) / 100,
     updatedAt: entityDate(join(OUT_ENTITIES, `${source.id}.json`), source.meta.updatedAt),
   };

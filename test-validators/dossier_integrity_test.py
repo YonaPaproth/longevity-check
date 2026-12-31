@@ -351,6 +351,25 @@ class ProductScoring(Fixture):
         f = self.found(result, 'H1')[0]
         self.assertEqual((f['verdict_now'], f['hypothetical_verdict_at_cap']), ('empfehlenswert', 'akzeptabel'))
 
+    def test_safety_rule_limits_both_verdicts(self):
+        self.dossier('fantasium', evidenceLevel='4')
+        path = 'data/sources/products/fantasium-a.yaml'
+        with open(os.path.join(self.root, path), encoding='utf8') as fh:
+            product = yaml.safe_load(fh)
+        for rule, expected in (('upper-level', ('akzeptabel', 'akzeptabel')), ('eu-rule', ('nicht-empfehlenswert', 'nicht-empfehlenswert'))):
+            self.write(path, {**product, 'safetyCap': {'rule': rule}})
+            f = self.found(self.run_audit()[1], 'H1')[0]
+            self.assertEqual((f['verdict_now'], f['hypothetical_verdict_at_cap'], f['safety_rule']), (*expected, rule))
+        for bad in ({'rule': 'typo'}, {}, 'eu-rule'):
+            self.write(path, {**product, 'safetyCap': bad})
+            repo, _ = self.run_audit()
+            self.assertEqual([(k, r) for k, _, r in repo.unreadable], [('product', 'safetyCap without a known rule')])
+
+    def test_safety_rule_never_raises_a_verdict(self):
+        low = {k: 2 for k, _ in audit.SCORE_WEIGHTS}
+        for rule in (None, 'upper-level', 'eu-rule'):
+            self.assertEqual(audit.computed_verdict(low, rule=rule), 'nicht-empfehlenswert')
+
     def test_unit_error_also_in_combinations(self):
         self.dossier('jod', typical_dose_mg=0.2)
         self.product('jod-kombi', ['jod', 'fantasium'], doseMg=225)

@@ -51,12 +51,21 @@ ratings:
       de: "Pure Encapsulations testet jede Charge über unabhängige Labors auf Schwermetalle und Potenz."
       en: "Pure Encapsulations tests each batch through independent labs for heavy metals and potency."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Eine Kapsel liefert laut Hersteller 50 mg Vitamin B6 (als Pyridoxal-5-Phosphat), empfohlen sind 1 bis 2 Kapseln täglich, also 50 bis 100 mg. Schon eine Kapsel liegt über der Obergrenze von 12 mg pro Tag für Erwachsene, die Vitamin B6 aus der Nahrung einschließt."
+    en: "One capsule provides 50 mg of vitamin B6 (as pyridoxal 5'-phosphate) according to the manufacturer, who suggests 1 to 2 capsules a day, so 50 to 100 mg. A single capsule is already above the upper level of 12 mg a day for adults, which includes vitamin B6 from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Hypoallergenes aktives B6 als Pyridoxal-5-Phosphat mit 50 mg pro Kapsel, beliebt für P5P-lastige Neuro- und Energieprotokolle."
-    verdictNote: "Sauberes P5P für alle, die aktive B6-Formen brauchen."
+    verdictNote: "Sauber hergestelltes P5P, aber weit über der Obergrenze für Vitamin B6 dosiert. Nur nach ärztlicher Rücksprache."
     body:
-      description: "50 mg Pyridoxal-5-Phosphat pro hypoallergener Kapsel. Die Formulierung verzichtet auf Gluten, Milch, Soja und unnötige Zusatzstoffe und richtet sich an empfindliche Personen."
+      description: "50 mg Vitamin B6 (als Pyridoxal-5-Phosphat) pro hypoallergener Kapsel. Die Formulierung verzichtet auf Gluten, Milch, Soja und unnötige Zusatzstoffe und richtet sich an empfindliche Personen."
       pros:
         - "**Aktive B6-Form:** Direkte Nutzung ohne Leberumwandlung"
         - "**Hypoallergen:** Frei von gängigen Triggern"
@@ -64,13 +73,13 @@ locales:
         - "**Reputabler Hersteller:** Pure Encapsulations liefert konsequent hochwertige Rohstoffe"
       cons:
         - "**Keine Zertifizierung für Sport:** Für Profisport wäre NSF interessant"
-        - "**Hohe Dosierung:** 50 mg P5P entsprechen rechnerisch etwa 34 mg Vitamin B6. Das liegt über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene und über den 0,9 mg, die das BfR für Nahrungsergänzungsmittel höchstens empfiehlt"
-      usage: "Nur nach ärztlicher Rücksprache einnehmen. Bei Kribbeln oder Taubheitsgefühl absetzen und ärztlich abklären lassen."
+        - "**Hohe Dosierung:** Der Hersteller empfiehlt 1 bis 2 Kapseln täglich, also 50 bis 100 mg Vitamin B6. Das liegt weit über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene und über den 0,9 mg, die das BfR für Nahrungsergänzungsmittel höchstens empfiehlt"
+      usage: "Der Hersteller nennt 1 Kapsel, 1- bis 2-mal täglich zu einer Mahlzeit. Das liegt über der Obergrenze: nur nach ärztlicher Rücksprache einnehmen. Bei Kribbeln oder Taubheitsgefühl absetzen und ärztlich abklären lassen."
   en:
     summary: "Hypoallergenic active B6 as pyridoxal-5-phosphate, 50 mg per capsule — popular for neuro and energy protocols."
-    verdictNote: "Clean P5P for anyone who needs the active form of vitamin B6."
+    verdictNote: "Cleanly made P5P, but dosed far above the upper level for vitamin B6. Only on medical advice."
     body:
-      description: "50 mg pyridoxal-5-phosphate per hypoallergenic capsule. The formula avoids gluten, dairy, soy, and unnecessary additives, making it suitable for sensitive individuals."
+      description: "50 mg of vitamin B6 (as pyridoxal-5-phosphate) per hypoallergenic capsule. The formula avoids gluten, dairy, soy, and unnecessary additives, making it suitable for sensitive individuals."
       pros:
         - "**Active B6 form:** Directly usable without hepatic conversion"
         - "**Hypoallergenic:** Free from common triggers"
@@ -78,5 +87,5 @@ locales:
         - "**Reputable manufacturer:** Pure Encapsulations consistently delivers high-quality raw materials"
       cons:
         - "**No sport certification:** NSF would be useful for competitive athletes"
-        - "**High dose:** 50 mg of P5P equals about 34 mg of vitamin B6 by calculation. That is above the EFSA upper level of 12 mg per day for adults and above the 0.9 mg that the BfR recommends as a maximum for food supplements"
-      usage: "Take only on medical advice. If you notice tingling or numbness, stop and see a doctor."
+        - "**High dose:** The manufacturer suggests 1 to 2 capsules a day, so 50 to 100 mg of vitamin B6. That is far above the EFSA upper level of 12 mg per day for adults and above the 0.9 mg that the BfR recommends as a maximum for food supplements"
+      usage: "The manufacturer states 1 capsule, 1 to 2 times daily, with meals. This is above the upper level: take only on medical advice. If you notice tingling or numbness, stop and see a doctor."

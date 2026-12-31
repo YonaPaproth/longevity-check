@@ -54,6 +54,15 @@ const ingredients = defineCollection({
 
 // ── Product collection ────────────────────────────────────────────────────────
 
+// A documented EU rule or upper intake level that limits the verdict (src/utils/scoring.ts).
+const safetyCap = z.object({
+  rule: z.enum(['eu-rule', 'upper-level']),
+  reason: z.string(),
+  sourceLabel: z.string(),
+  sourceUrl: z.string().url(),
+  checkedAt: z.coerce.date(),
+});
+
 const products = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/products' }),
   schema: z.object({
@@ -93,6 +102,7 @@ const products = defineCollection({
     ])).default([]),
     verdict: z.enum(['empfehlenswert', 'akzeptabel', 'nicht-empfehlenswert']),
     verdictNote: z.string(),
+    safetyCap: safetyCap.optional(),
     faq: z.array(z.object({
       question: z.string(),
       answer: z.string(),
@@ -209,6 +219,7 @@ const enProducts = defineCollection({
     ])).default([]),
     verdict: z.enum(['empfehlenswert', 'akzeptabel', 'nicht-empfehlenswert']),
     verdictNote: z.string(),
+    safetyCap: safetyCap.optional(),
     faq: z.array(z.object({
       question: z.string(),
       answer: z.string(),

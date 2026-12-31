@@ -1,0 +1,27 @@
+---
+/** Says why a safety rule limits the verdict of a product, whatever its score. */
+interface Props {
+  cap: { rule: 'eu-rule' | 'upper-level'; reason: string; sourceLabel: string; sourceUrl: string; checkedAt: Date };
+  locale: 'de' | 'en';
+}
+const { cap, locale } = Astro.props;
+const text = {
+  de: {
+    title: { 'eu-rule': 'Sicherheitsregel: EU-Vorschrift', 'upper-level': 'Sicherheitsregel: Obergrenze erreicht oder überschritten' },
+    effect: { 'eu-rule': 'Deshalb empfehlen wir das Produkt unabhängig vom Score nicht.', 'upper-level': 'Deshalb lautet das Urteil unabhängig vom Score höchstens „Akzeptabel“.' },
+    source: 'Quelle', checked: 'geprüft am',
+  },
+  en: {
+    title: { 'eu-rule': 'Safety rule: EU law', 'upper-level': 'Safety rule: upper level reached or exceeded' },
+    effect: { 'eu-rule': 'We therefore do not recommend this product, whatever its score.', 'upper-level': 'The verdict is therefore “Acceptable” at most, whatever the score.' },
+    source: 'Source', checked: 'checked on',
+  },
+}[locale];
+const checked = cap.checkedAt.toLocaleDateString(locale === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+<aside data-safety-cap={cap.rule} class:list={['rounded-2xl border p-5 mb-6 text-sm leading-relaxed', cap.rule === 'eu-rule' ? 'bg-red-50 border-red-200 text-red-900' : 'bg-amber-50 border-amber-200 text-amber-900']}>
+  <p class="font-semibold mb-1">{text.title[cap.rule]}</p>
+  <p>{cap.reason} {text.effect[cap.rule]}</p>
+  <p class="mt-2 text-xs">{text.source}: <a href={cap.sourceUrl} target="_blank" rel="noopener noreferrer" class="underline">{cap.sourceLabel}</a>, {text.checked} {checked}</p>
+</aside>
