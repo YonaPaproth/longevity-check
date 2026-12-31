@@ -19,24 +19,37 @@ const translated = ({ de, en }, a, b) => {
   const [x, y] = [only(a), only(b)];
   return Boolean(x && y && x !== y && numbers(a) && numbers(a) === numbers(b));
 };
-/** Two of three have to agree: the same words of the statement, the same words of the source, the same kind of error. */
-export function sameError(item, a, b) {
+/** How many of three signs agree: the same words of the statement, the same words of the source, the same kind of error. */
+function signs(item, a, b) {
   const passage = item.sources.find((s) => s.id === a.source)?.passages.find((p) => p.id === a.passage)?.text ?? '';
   const source = a.source === b.source && a.passage === b.passage && touches([passage], a.source_quote, b.source_quote);
   const words = touches([item.statement.de, item.statement.en], a.statement_quote, b.statement_quote) || translated(item.statement, a.statement_quote, b.statement_quote);
-  return [words, source, a.category === b.category].filter(Boolean).length >= 2;
+  return [words, source, a.category === b.category].filter(Boolean).length;
 }
+/** Two of three have to agree. */
+export const sameError = (item, a, b) => signs(item, a, b) >= 2;
 
-/** Groups findings about one statement. An independent checker can join two groups with `same_as`. */
-export function group(item, findings, verdicts) {
-  const groups = [];
-  for (const f of findings) {
-    const g = groups.find((x) => sameError(item, x[0], f));
-    if (g) g.push(f); else groups.push([f]);
+/**
+ * Groups findings about one statement. An independent checker or a person can join two groups with `same_as`.
+ * The findings of the frontier (`first`) are grouped on their own. A finding of a low-cost model then joins the group it fits
+ * best, but it never makes one group out of two of them.
+ */
+export function group(item, findings, verdicts, first = () => true) {
+  const base = findings.filter(first), late = new Set(findings.filter((f) => !first(f)).map((f) => f.key)), joins = verdicts.filter((v) => v.same_as);
+  const gather = (list) => list.reduce((out, f) => { const g = out.find((x) => sameError(item, x[0], f)); if (g) g.push(f); else out.push([f]); return out; }, []);
+  const at = (groups, key) => groups.find((g) => g.some((f) => f.key === key)), merge = (groups, a, b) => { if (a && b && a !== b) { const [x, y] = groups.indexOf(a) < groups.indexOf(b) ? [a, b] : [b, a]; x.push(...y); groups.splice(groups.indexOf(y), 1); } };
+  const fixed = gather(base);
+  for (const v of joins) if (!late.has(v.finding) && !late.has(v.same_as)) merge(fixed, at(fixed, v.finding), at(fixed, v.same_as));
+  const original = new Map(fixed.map((g) => [g, [...g]])), rest = [];
+  for (const f of findings.filter((x) => late.has(x.key))) {
+    const [n, g] = fixed.map((x) => [Math.max(...original.get(x).map((y) => signs(item, y, f))), x]).reduce((a, b) => (b[0] > a[0] ? b : a), [0, null]);
+    if (n >= 2) g.push(f); else rest.push(f);
   }
-  for (const v of verdicts) if (v.same_as) {
-    const [a, b] = [v.finding, v.same_as].map((k) => groups.findIndex((g) => g.some((f) => f.key === k)));
-    if (a >= 0 && b >= 0 && a !== b) { groups[Math.min(a, b)].push(...groups[Math.max(a, b)]); groups.splice(Math.max(a, b), 1); }
+  const groups = [...fixed, ...gather(rest)];
+  for (const v of joins) if (late.has(v.finding) || late.has(v.same_as)) {
+    const [a, b] = [at(groups, v.finding), at(groups, v.same_as)];
+    if (!original.has(a) || !original.has(b)) merge(groups, a, b);
+    else if (a !== b && late.has(v.finding)) b.push(...a.splice(a.findIndex((f) => f.key === v.finding), 1)); // moved, not merged
   }
   return groups;
 }
@@ -44,12 +57,19 @@ export function group(item, findings, verdicts) {
 /**
  * @param statement { id, item, reviews: [{ reviewer, tier, status, outcome, findings, warnings }] }
  * @param verdicts valid answers of independent checkers   @param decisions Map finding key -> decision of a person
+ * @param sealed in a sealed test each decision counts for itself: a rejected finding never shares a group with one that is not, so
+ *   it can neither hide a real error nor get credit for one. Findings marked `owner_error` are one error of their own.
  */
-export function compare({ id, item, reviews }, verdicts, decisions) {
+export function compare({ id, item, reviews }, verdicts, decisions, sealed = false) {
   const all = reviews.flatMap((r) => r.findings), readers = reviews.filter((r) => r.status === 'valid').map((r) => r.reviewer);
   const own = verdicts.filter((v) => all.some((f) => f.key === v.finding));
-  const rows = group(item, all, own).map((g) => {
-    const checks = own.filter((v) => g.some((f) => f.key === v.finding)), human = g.map((f) => decisions.get(f.key)).filter(Boolean);
+  const joined = [...decisions].filter(([, d]) => d.same_as).map(([finding, d]) => ({ finding, same_as: d.same_as })); // a person may join two groups as well
+  const late = new Set(reviews.filter((r) => r.tier === 'low-cost').flatMap((r) => r.findings.map((f) => f.key)));
+  const kind = (f) => (!sealed ? 'rest' : decisions.get(f.key)?.decision === 'rejected' ? 'rejected' : decisions.get(f.key)?.owner_error ? 'owner' : 'rest'), part = (k) => all.filter((f) => kind(f) === k);
+  const grouped = (list) => group(item, list, [...own, ...joined], (f) => !late.has(f.key));
+  const rows = [...grouped(part('rest')), ...[part('owner')].filter((g) => g.length), ...grouped(part('rejected'))].map((g) => {
+    const checks = own.filter((v) => g.some((f) => f.key === v.finding)), of = (l) => l.map((f) => decisions.get(f.key)).filter(Boolean), base = g.filter((f) => !late.has(f.key));
+    const human = of(base).length ? of(base) : of(g); // the error itself is settled on the findings of the frontier, if there are any
     const by = [...new Set(g.map((f) => f.reviewer))], severities = Object.fromEntries(by.map((r) => [r, worst(g.filter((f) => f.reviewer === r).map((f) => f.severity))]));
     const said = new Set(checks.map((v) => v.verdict)), decided = new Set(human.map((d) => d.decision));
     return {
@@ -57,6 +77,8 @@ export function compare({ id, item, reviews }, verdicts, decisions) {
       severities, checked_severity: worst(checks.map((v) => v.severity).filter(Boolean)),
       severity_differs: new Set([...Object.values(severities), ...checks.map((v) => v.severity).filter(Boolean)]).size > 1,
       check: !checks.length ? 'open' : said.size > 1 ? 'disputed' : [...said][0],
+      by_frontier: base.length > 0, // false: only a low-cost model reported it
+      owner_error: g.every((f) => kind(f) === 'owner'),
       context: Object.fromEntries(checks.map((v) => [v.finding, v.aspects])),
       decision: !human.length ? 'open' : decided.size > 1 ? 'contradictory' : [...decided][0],
       severity: human.length && decided.size === 1 && human[0].decision === 'confirmed' ? worst(human.map((d) => d.severity)) : null, // set by a person only
@@ -115,7 +137,7 @@ const per = (total, n) => (total === null || !n ? null : total / n);
 /** @param calls stored answers of the low-cost models   @param files accepted answer files of frontier reviewers */
 export function metrics({ rows, calls, files, evidence, decisions, paid }) {
   const models = Object.fromEntries([...new Set(calls.map((c) => c.model))].sort().map((m) => {
-    const own = calls.filter((c) => c.model === m), s = own.map((c) => c.seconds).filter((x) => typeof x === 'number');
+    const own = calls.filter((c) => c.model === m), times = own.map((c) => c.seconds), s = times.every(Number.isFinite) ? times : []; // one unknown time makes both figures unknown
     return [m, { answers: own.length, valid: own.filter((c) => c.status === 'valid').length, seconds_median: quantile(s, 0.5), seconds_p95: quantile(s, 0.95), tokens: Object.fromEntries(['input', 'output', 'reasoning'].map((k) => [k, known(own.map((c) => c.usage?.[k]))])), list_price_usd: known(own.map((c) => c.usd)), pass_usd: known(own.map((c) => c.pass_usd)) }];
   }));
   const found = rows.flatMap((r) => r.findings), confirmed = found.filter((f) => f.decision === 'confirmed').length, checked = found.filter((f) => f.check === 'confirmed').length;
