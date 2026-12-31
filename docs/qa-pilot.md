@@ -1,5 +1,6 @@
 # Shadow QA (#44), phase one
 
+For the review of one pull request (packet, returned review, regression report), see [qa-orchestration.md](qa-orchestration.md).
 For the offline comparison of inexpensive models, see [qa-benchmark.md](qa-benchmark.md).
 
 Only an explicitly dispatched local simulation. Existing CI uses pinned read-only
