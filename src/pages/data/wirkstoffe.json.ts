@@ -12,6 +12,8 @@ export async function GET() {
       category: d.category,
       summary: d.summary,
       evidenceLevel: parseInt(d.evidenceLevel),
+      evidenceScope: d.evidence_scope ?? null,
+      evidenceBasis: d.evidence_basis ?? null,
       evidenceSummary: d.evidenceSummary,
       efsaClaimsAllowed: d.efsa_health_claims_allowed,
       efsaNotes: d.efsa_notes ?? null,

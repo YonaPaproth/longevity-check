@@ -410,7 +410,7 @@ const faqSchema = d.faq && d.faq.length > 0 ? {
           <p class="text-sm text-slate-600">{ingredient.data.evidenceSummary}</p>
         </div>
         <div class="flex flex-col items-start sm:items-end gap-2 shrink-0">
-          <EvidenceBadge level={ingredient.data.evidenceLevel} />
+          <EvidenceBadge level={ingredient.data.evidenceLevel} scope={ingredient.data.evidence_scope} basis={ingredient.data.evidence_basis} />
           <a href={`/wirkstoffe/${ingredient.data.slug}`}
              class="text-sm text-teal-600 hover:text-teal-800 font-medium no-underline whitespace-nowrap">
             Dossier lesen →

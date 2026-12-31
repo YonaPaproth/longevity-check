@@ -31,12 +31,49 @@ export const EVIDENCE_LEVELS: Record<EvidenceLevel, Record<Locale, { label: stri
   },
 };
 
-export function evidenceLabel(level: string | number, locale: Locale): string {
-  return EVIDENCE_LEVELS[String(level) as EvidenceLevel]?.[locale].label ?? String(level);
+/**
+ * Classes that do not rate trials. For an essential nutrient the need is
+ * established by its functions in the body, so the RCT-based definitions above
+ * do not apply. The numeric level stays in the data for existing consumers.
+ */
+export type EvidenceBasis = 'essential-nutrient';
+
+export const EVIDENCE_BASES: Record<EvidenceBasis, Record<Locale, { label: string; definition: string }>> = {
+  'essential-nutrient': {
+    de: { label: 'Essenzieller Nährstoff', definition: 'Der Körper braucht diesen Nährstoff. Eingestuft ist nur diese lebenswichtige Funktion, nicht die Studienlage zu Präparaten. Ob ein Präparat bei ausreichender Versorgung nützt, sagt die Einstufung nicht.' },
+    en: { label: 'Essential Nutrient', definition: 'The body needs this nutrient. The class covers only this essential function, not trials of supplements. It does not say whether a supplement helps people with adequate intake.' },
+  },
+};
+
+/** Optional limits of a level: what it was assessed for (scope) and whether it rates trials at all (basis). */
+export interface EvidenceLimits {
+  scope?: string;
+  basis?: EvidenceBasis;
+}
+
+/** Value of the evidence filter on the ingredient lists. */
+export const evidenceKey = (d: { evidenceLevel: string; evidence_basis?: EvidenceBasis }): string => d.evidence_basis ?? d.evidenceLevel;
+
+export function evidenceLabel(level: string | number, locale: Locale, { scope, basis }: EvidenceLimits = {}): string {
+  const label = EVIDENCE_BASES[(basis ?? level) as EvidenceBasis]?.[locale].label
+    ?? EVIDENCE_LEVELS[String(level) as EvidenceLevel]?.[locale].label ?? String(level);
+  return scope ? `${label} (${scope})` : label;
 }
 
 /** "What is not supported" line of the dossier summary, consistent with the definitions above. */
-export function evidenceGap(level: string | number, locale: Locale): string {
+export function evidenceGap(level: string | number, locale: Locale, { scope, basis }: EvidenceLimits = {}): string {
+  if (basis === 'essential-nutrient') {
+    return locale === 'de'
+      ? 'Ein zusätzlicher Nutzen von Präparaten bei ausreichender Versorgung. Die Einstufung gilt nur für die lebenswichtige Funktion des Nährstoffs.'
+      : 'An added benefit of supplements in people with adequate intake. The class covers only the essential function of the nutrient.';
+  }
+  if (scope) {
+    // Lead with the scope: larger trials may exist outside it.
+    const small = Number(level) === 3;
+    return locale === 'de'
+      ? `Bewertet ist hier nur: ${scope}. ${small ? 'Dafür gibt es nur Beobachtungsstudien oder kleine RCTs, ein Nutzen ist nicht gesichert. Die Langzeit-Sicherheit ist dabei weitgehend unerforscht.' : evidenceGap(level, locale)} Studien an anderen Gruppen oder mit anderer Anwendung zählen für die Stufe nicht.`
+      : `Only this is rated here: ${scope}. ${small ? 'For this there are only observational studies or small RCTs, and a benefit is not confirmed. Its long-term safety is largely unexplored.' : evidenceGap(level, locale)} Studies in other groups or of other uses do not count towards the level.`;
+  }
   const n = Number(level);
   if (n <= 2) {
     return locale === 'de'

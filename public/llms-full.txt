@@ -84,6 +84,8 @@ Fields per claim:
 
 Lower number = stronger evidence. An evidenceLevel of 1 is the strongest.
 
+If `evidenceBasis` is `essential-nutrient`, ignore the number and use this meaning: The body needs this nutrient. The class covers only this essential function, not trials of supplements. It does not say whether a supplement helps people with adequate intake. If `evidenceScope` is set, the level applies only to those people or uses.
+
 ---
 
 ## Safety Rating Scale
