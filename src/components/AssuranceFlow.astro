@@ -1,0 +1,81 @@
+---
+/**
+ * Diagram of the Evidence Assurance process: one wide drawing for larger screens, one tall drawing for phones.
+ * Outlines follow `inUse` of the step list, so the picture cannot claim more than the text.
+ */
+interface Props {
+  locale: 'de' | 'en';
+  steps: { inUse: boolean }[];
+}
+const { locale, steps } = Astro.props;
+
+const text = {
+  de: {
+    steps: [['Evidenz', 'sammeln'], ['Automatische', 'Prüfungen'], ['KI-Prüfung'], ['Zweite', 'KI-Prüfung'], ['Mensch', 'entscheidet'], ['Korrigieren']],
+    keep: ['Text bleibt'],
+    error: 'Fehler bestätigt',
+    ok: 'kein Fehler',
+    again: ['erneut', 'prüfen'],
+    aria: 'Ablauf in sechs Schritten: Evidenz sammeln, automatische Prüfungen, KI-Prüfung, zweite KI-Prüfung, dann entscheidet ein Mensch. Ohne Fehler bleibt der Text. Ein bestätigter Fehler wird korrigiert, und die Prüfungen beginnen von vorn.',
+    caption: 'Nach jeder Korrektur beginnen die Prüfungen von vorn. Durchgezogener Rahmen: im Einsatz. Gestrichelter Rahmen: ganz oder teilweise in Erprobung.',
+  },
+  en: {
+    steps: [['Collect', 'evidence'], ['Automatic', 'checks'], ['AI review'], ['Second', 'AI review'], ['A person', 'decides'], ['Correct']],
+    keep: ['Text stays'],
+    error: 'error confirmed',
+    ok: 'no error',
+    again: ['check', 'again'],
+    aria: 'Process in six steps: collect evidence, automatic checks, AI review, second AI review, then a person decides. Without an error the text stays. A confirmed error is corrected, and the checks start again.',
+    caption: 'After every correction the checks start again. Solid outline: in use. Dashed outline: fully or partly being tested.',
+  },
+}[locale];
+
+type Point = [x: number, y: number];
+const layouts = [
+  {
+    id: 'wide', class: 'hidden sm:block', width: 724, height: 292, box: [148, 64],
+    steps: [[2, 2], [194, 2], [386, 2], [574, 2], [574, 114], [194, 114]] as Point[],
+    keep: [574, 226] as Point,
+    arrows: ['M150 34H192', 'M342 34H384', 'M534 34H572', 'M648 66V112', 'M574 146H344', 'M268 114V68', 'M648 178V224'],
+    error: { x: 459, y: 138, anchor: 'middle' }, ok: { x: 638, y: 206, anchor: 'end' }, again: { x: 278, y: 86, anchor: 'start' },
+  },
+  {
+    id: 'tall', class: 'sm:hidden', width: 320, height: 568, box: [148, 64],
+    steps: [[86, 2], [86, 98], [86, 194], [86, 290], [86, 386], [2, 502]] as Point[],
+    keep: [170, 502] as Point,
+    arrows: ['M160 66V96', 'M160 162V192', 'M160 258V288', 'M160 354V384', 'M110 450V500', 'M212 450V500', 'M16 502V130H84'],
+    error: { x: 118, y: 480, anchor: 'start' }, ok: { x: 220, y: 480, anchor: 'start' }, again: { x: 24, y: 300, anchor: 'start' },
+  },
+] as const;
+const baseline = (lines: readonly string[], i: number) => (lines.length === 1 ? 46 : 38 + i * 16);
+---
+
+<figure class="my-6" data-assurance-flow>
+  {layouts.map(({ id, width, height, box: [w, h], ...l }) => (
+    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={text.aria} class:list={['w-full h-auto mx-auto text-slate-800', l.class]} style={`max-width:${width}px`} font-size="13" data-layout={id}>
+      <defs>
+        <marker id={`flow-arrow-${id}`} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+          <path d="M0 0L8 4L0 8Z" class="fill-slate-500" />
+        </marker>
+      </defs>
+      {l.arrows.map((d) => <path d={d} fill="none" class="stroke-slate-500" stroke-width="1.5" marker-end={`url(#flow-arrow-${id})`} />)}
+      {l.steps.map(([x, y], i) => (
+        <g transform={`translate(${x} ${y})`} text-anchor="middle">
+          <rect width={w} height={h} rx="10" class="fill-white stroke-teal-700" stroke-width="1.5" stroke-dasharray={steps[i].inUse ? undefined : '5 4'} />
+          <text x={w / 2} y={text.steps[i].length === 1 ? 26 : 19} font-size="12" font-weight="700" class="fill-teal-700">{i + 1}</text>
+          {text.steps[i].map((line, n) => <text x={w / 2} y={baseline(text.steps[i], n)} font-weight="600" fill="currentColor">{line}</text>)}
+        </g>
+      ))}
+      <g transform={`translate(${l.keep[0]} ${l.keep[1]})`} text-anchor="middle">
+        <rect width={w} height={h} rx="32" class="fill-slate-100 stroke-slate-400" stroke-width="1.5" />
+        <text x={w / 2} y="37" font-weight="600" fill="currentColor">{text.keep[0]}</text>
+      </g>
+      <g font-size="12" class="fill-slate-600">
+        <text x={l.error.x} y={l.error.y} text-anchor={l.error.anchor}>{text.error}</text>
+        <text x={l.ok.x} y={l.ok.y} text-anchor={l.ok.anchor}>{text.ok}</text>
+        {text.again.map((line, n) => <text x={l.again.x} y={l.again.y + n * 15} text-anchor={l.again.anchor}>{line}</text>)}
+      </g>
+    </svg>
+  ))}
+  <figcaption class="mt-3 text-sm text-slate-600">{text.caption}</figcaption>
+</figure>
