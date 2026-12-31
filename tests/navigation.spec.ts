@@ -84,3 +84,26 @@ test.describe('navigation dropdowns on a laptop', () => {
     await expect(panel).toBeHidden();
   });
 });
+
+for (const { path, link } of [
+  { path: '/', link: '/evidenzpruefung/' },
+  { path: '/en/', link: '/en/evidence-review/' },
+]) {
+  test(`${path} links the evidence page in the menu, and the menu fits narrow and wide screens`, async ({ page }) => {
+    for (const width of [768, 1024, 1366]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(path);
+      const nav = page.locator('header nav');
+      await expect(nav.locator(`a[href="${link}"]`)).toBeVisible();
+      const fits = await page.locator('header').evaluate((header) => {
+        const items = [...header.querySelectorAll('nav > *')].map((item) => item.getBoundingClientRect());
+        const logo = header.querySelector('a')!.getBoundingClientRect();
+        return items[0].left > logo.right && items.at(-1)!.right <= window.innerWidth && items.every((item) => item.height < 34);
+      });
+      expect(fits, `width ${width}`).toBe(true);
+    }
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.locator('#menu-btn').click();
+    await expect(page.locator(`#mobile-menu a[href="${link}"]`)).toBeVisible();
+  });
+}

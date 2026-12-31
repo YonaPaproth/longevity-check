@@ -422,6 +422,9 @@ limits the verdict and never changes a score (`SAFETY_CAPS` in
 - `eu-rule`: an EU rule bans or limits, for safety reasons, what the daily serving
   contains → `nicht-empfehlenswert`. This is a safety recommendation, not a finding
   that an individual pack is illegal; name transition periods
+- `eu-unconfirmed`: an EU rule requires an authorisation, and we could not
+  confirm that it covers the product → `nicht-empfehlenswert`; say what is
+  missing and that this is no proof of an unsafe or illegal product
 - `upper-level`: the full daily serving alone reaches or exceeds an upper
   intake level → at most `akzeptabel`
 

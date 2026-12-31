@@ -14,7 +14,6 @@ meta:
   evidenceLevel: "2"
   safety_rating: likely-safe
   efsa_health_claims_allowed: false
-  typical_dose_mg: 300
   publishedAt: "2026-05-14"
   updatedAt: "2026-12-31"
 
@@ -64,7 +63,7 @@ key_studies:
 locales:
   de:
     summary: >-
-      NMN ist eine Vorstufe von NAD+, einem zellulären Energieträger. Tierstudien sind vielversprechend – belastbare Humanstudien fehlen bisher.
+      NMN ist eine Vorstufe von NAD+, einem zellulären Energieträger. Tierstudien sind vielversprechend – belastbare Humanstudien fehlen bisher. In der EU ab 4. Januar 2027 mit Auflagen zugelassen.
     evidenceSummary: >-
       Mehrere kleine RCTs (randomisierte Studien) am Menschen zeigen, dass NMN den NAD+-Spiegel im Blut war mit höheren Werten verbunden. Ob das jedoch die Gesundheit oder Lebenserwartung war mit Veränderungen verbunden, ist nicht belegt. Die meisten positiven Ergebnisse stammen aus Tierversuchen.
     body: |
@@ -79,7 +78,7 @@ locales:
       ### Das Positive
       - NMN wird vom Körper aufgenommen und war in kleinen Humanstudien mit höheren NAD+-Spiegeln im Blut verbunden
       - Tierstudien (Mäuse) zeigen eindrucksvolle Effekte: bessere Muskelfunktion, mehr Energie, längere Lebensspanne
-      - Erste kleine Humanstudien zeigen keine ernsthaften Nebenwirkungen bei 250–1.200 mg/Tag
+      - Kleine Humanstudien mit 250–1.250 mg pro Tag über 4 bis 24 Wochen zeigten keine schweren Nebenwirkungen, die auf NMN zurückgeführt wurden ([EFSA 2026](https://doi.org/10.2903/j.efsa.2026.10007), Anhang A)
       
       ### Das Problem
       - Der Sprung von **Mäusen zu Menschen** ist beim Altern besonders schwierig
@@ -93,14 +92,28 @@ locales:
       
       Die EFSA hält NMN bis **300 mg pro Tag** für Erwachsene für sicher, außer in Schwangerschaft und Stillzeit ([EFSA 2026](https://doi.org/10.2903/j.efsa.2026.10007)). Bewertet wurde chemisch hergestelltes NMN. In einer Studie an Ratten über 90 Tage zeigten sich Effekte auf die Fortpflanzungsorgane. Die Dosis ohne solche Effekte lag, bezogen auf das Körpergewicht, 93-mal höher als die geprüfte Menge. Das reichte der EFSA als Abstand.
       
-      Mehr als 300 mg pro Tag hat die EFSA in diesem Gutachten nicht bewertet. Das heißt nicht, dass höhere Mengen nachweislich schaden. Aussagekräftige Langzeitdaten beim Menschen fehlen.
+      Die EFSA prüfte auch Studien am Menschen: mit bis zu 900 mg pro Tag über 60 Tage und 250 mg pro Tag über 24 Wochen. Sie fand darin keine schädlichen Wirkungen. Als sicher bestätigt hat sie trotzdem nur die beantragten 300 mg pro Tag. Den Nutzen von NMN hat sie nicht geprüft.
+
+      Aussagekräftige Langzeitdaten beim Menschen fehlen.
       
+      ## Vier Mengen, die man nicht verwechseln sollte
+
+      | Menge | Wert | Was sie bedeutet |
+      |---|---|---|
+      | Zugelassene Höchstmenge in der EU | 300 mg pro Tag | Rechtliche Grenze ab dem 4. Januar 2027, keine Einnahmeempfehlung |
+      | Mengen in Studien | meist 250–1.250 mg pro Tag | Was getestet wurde. Eine einheitliche Studiendosis gibt es nicht |
+      | Wirksame Menge | nicht bekannt | Ein gesundheitlicher Nutzen ist nicht belegt. NAD+-Werte im Blut sind nur ein Messwert |
+      | Tolerierbare Obergrenze (UL) | für NMN nicht festgelegt | Für Nicotinamid, zu dem NMN im Körper wird, liegt sie bei 900 mg pro Tag. 300 mg NMN entsprechen 109,7 mg Nicotinamid |
+
+      Quelle: [EFSA 2026](https://doi.org/10.2903/j.efsa.2026.10007).
+
       ## Regulatorischer Status in der EU
       
       NMN ist ein **Novel Food** (Verordnung (EU) 2015/2283) und braucht deshalb eine Zulassung. Die [Durchführungsverordnung (EU) 2026/2732](https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj) lässt es **ab dem 4. Januar 2027** zu, unter diesen Bedingungen:
       
       - Nur in Nahrungsergänzungsmitteln, höchstens **300 mg pro Tag**
-      - Nur für Erwachsene, nicht in Schwangerschaft und Stillzeit. Dieser Hinweis muss auf der Packung stehen
+      - Nur für Erwachsene, nicht in Schwangerschaft und Stillzeit. Dieser Hinweis und die Bezeichnung „Beta-Nicotinamid-Mononukleotid“ müssen auf der Packung stehen
+      - Nur chemisch aus Nicotinamid-Ribosid-Chlorid hergestellt, mit mindestens 99 % Reinheit. Durch Fermentation gewonnenes NMN beschreibt die Zulassung nicht
       - Bis zum 4. Januar 2032 darf nur **EffePharm (Shanghai)** dieses NMN auf den Markt bringen. Andere Anbieter brauchen die Zustimmung von EffePharm oder eine eigene Zulassung ohne dessen geschützte Daten
       
       Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Offen ist, wie die Regel für Marken gilt, die ihren Rohstoff bei EffePharm kaufen. Ob ein einzelnes Produkt verkauft werden darf, haben wir nicht geprüft.
@@ -129,7 +142,7 @@ locales:
       ### What's supported
       - NMN is absorbed by the body and in small human studies has been associated with higher blood NAD+ levels
       - Animal studies (mice) show striking effects: better muscle function, more energy, longer lifespan
-      - Early small human studies show no serious side effects at 250–1,200 mg/day
+      - Small human studies with 250–1,250 mg a day over 4 to 24 weeks showed no serious side effects attributed to NMN ([EFSA 2026](https://doi.org/10.2903/j.efsa.2026.10007), Appendix A)
       
       ### The problem
       - The leap from **mice to humans** is especially difficult in ageing research
@@ -143,14 +156,28 @@ locales:
       
       EFSA considers NMN safe for adults at up to **300 mg a day**, except during pregnancy and breastfeeding ([EFSA 2026](https://doi.org/10.2903/j.efsa.2026.10007)). It assessed chemically synthesised NMN. A 90-day study in rats showed effects on the reproductive organs. The dose without such effects was, relative to body weight, 93 times higher than the amount assessed. EFSA considered this margin sufficient.
       
-      EFSA did not assess more than 300 mg a day in this opinion. This does not mean that higher amounts are proven to be harmful. Meaningful long-term human data are lacking.
+      EFSA also reviewed human studies with up to 900 mg a day for 60 days and 250 mg a day for 24 weeks, and found no adverse effects in them. Even so, it confirmed safety only for the 300 mg a day that was applied for. It did not assess the benefit of NMN.
+
+      Meaningful long-term human data are lacking.
       
+      ## Four Amounts That Are Easy to Confuse
+
+      | Amount | Value | What it means |
+      |---|---|---|
+      | Authorised maximum in the EU | 300 mg a day | Legal limit from 4 January 2027, not a recommended dose |
+      | Amounts in studies | mostly 250–1,250 mg a day | What was tested. There is no uniform study dose |
+      | Effective amount | not known | A health benefit is not established. Blood NAD+ is only a measured value |
+      | Tolerable upper intake level (UL) | not set for NMN | For nicotinamide, which NMN becomes in the body, it is 900 mg a day. 300 mg of NMN corresponds to 109.7 mg of nicotinamide |
+
+      Source: [EFSA 2026](https://doi.org/10.2903/j.efsa.2026.10007).
+
       ## Regulatory Status in the EU
       
       NMN is a **novel food** (Regulation (EU) 2015/2283) and therefore needs an authorisation. [Implementing Regulation (EU) 2026/2732](https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj) authorises it **from 4 January 2027** under these conditions:
       
       - Only in food supplements, at no more than **300 mg a day**
-      - Only for adults, not during pregnancy or breastfeeding. The pack must say so
+      - Only for adults, not during pregnancy or breastfeeding. The pack must say so and use the name “beta-nicotinamide mononucleotide”
+      - Only if made chemically from nicotinamide riboside chloride, with a purity of at least 99%. The authorisation does not describe NMN made by fermentation
       - Until 4 January 2032 only **EffePharm (Shanghai)** may place this NMN on the market. Other suppliers need EffePharm's agreement or their own authorisation without its protected data
       
       The regulation names no transition period for older stock. It is unclear how the rule applies to brands that buy their raw material from EffePharm. We have not checked whether an individual product may be sold.

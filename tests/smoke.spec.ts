@@ -55,7 +55,7 @@ test.describe('smoke tests for critical pages', () => {
     await gotoOk(page, '/wirkstoffe/magnesium');
 
     await expect(page.locator('main h1').first()).toContainText('Magnesium');
-    await expect(page.locator('text=/Evidenz/i').first()).toBeVisible();
+    await expect(page.locator('main').getByText(/Evidenz/i).first()).toBeVisible();
     await expect(page.getByRole('heading', { name: /Wichtigste Studien/i })).toBeVisible();
 
     await issues.expectNoIssues();
@@ -108,6 +108,7 @@ test.describe('smoke tests for critical pages', () => {
 test('product pages state the safety rule and show the capped verdict', async ({ page }) => {
   for (const [url, rule, verdict] of [
     ['/produkte/thorne-red-yeast-rice-cholesterol', 'eu-rule', 'Nicht empfehlenswert'],
+    ['/produkte/elevant-prime-nmn-125', 'eu-unconfirmed', 'Nicht empfehlenswert'],
     ['/en/products/now-foods-zinc-50', 'upper-level', 'Acceptable'],
   ]) {
     await page.goto(url);

@@ -30,12 +30,14 @@ export function compositeScore(ratings: Ratings): number {
 // Thresholds: ≥7.0 empfehlenswert | 5.5–6.9 akzeptabel | <5.5 nicht-empfehlenswert
 // Evidence cap (2026-07-24): prevents high-quality products with weak ingredient
 // evidence from being rated "empfehlenswert" (e.g., lithium with evidence score 5).
-// Safety cap (2026-12-31): a documented EU rule or upper intake level limits the
+// Safety cap (2026-12-31): a documented EU rule, an unconfirmed EU authorisation or an upper intake level limits the
 // verdict, whatever the score. The cap can only lower a verdict, never raise it.
 export type Verdict = 'empfehlenswert' | 'akzeptabel' | 'nicht-empfehlenswert';
 export const SAFETY_CAPS = {
   /** An EU safety rule bans or limits what the daily serving contains. Not a finding that a pack is illegal. */
   'eu-rule': 'nicht-empfehlenswert',
+  /** An EU rule requires an authorisation, and we could not confirm that it covers this product. */
+  'eu-unconfirmed': 'nicht-empfehlenswert',
   /** The full daily serving alone reaches or exceeds an upper intake level (UL). */
   'upper-level': 'akzeptabel',
 } as const satisfies Record<string, Verdict>;

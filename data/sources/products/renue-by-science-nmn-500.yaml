@@ -15,7 +15,7 @@ meta:
   servingsPerPack: 60
   pricePerDayEur: 0.87
   form: capsule
-  availableInDE: true
+  availableInDE: false
   publishedAt: "2026-05-16"
   lastPriceCheck: "2026-05-16"
   featuredImage: ""
@@ -54,8 +54,8 @@ ratings:
 safetyCap:
   rule: eu-rule
   reason:
-    de: "Die Tagesportion enthält nach unseren Daten vom Mai 2026 500 mg NMN. Die Verordnung (EU) 2026/2732 lässt NMN ab dem 4. Januar 2027 nur bis 300 mg pro Tag zu. Nur bis zu dieser Menge hat die EFSA die Sicherheit bestätigt. Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung verkauft werden darf, haben wir nicht geprüft."
-    en: "The daily serving contains 500 mg of NMN according to our data from May 2026. Regulation (EU) 2026/2732 authorises NMN from 4 January 2027 only up to 300 mg a day. EFSA confirmed its safety only up to this amount. The regulation names no transition period for older stock. Our verdict is a safety recommendation. We have not checked whether an individual pack may be sold."
+    de: "Die Tagesportion enthält 500 mg NMN. Der Hersteller nannte am 31. Dezember 2026 für seine liposomalen Kapseln 2 Kapseln mit je 250 mg pro Tag und schrieb, dass er sie nicht in die EU liefert. Die Verordnung (EU) 2026/2732 lässt NMN ab dem 4. Januar 2027 nur bis 300 mg pro Tag zu. Nur bis zu dieser Menge hat die EFSA die Sicherheit bestätigt. Eine Übergangsfrist für ältere Ware nennt die Verordnung nicht. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung verkauft werden darf, haben wir nicht geprüft."
+    en: "The daily serving contains 500 mg of NMN. On 31 December 2026 the manufacturer listed 2 capsules of 250 mg each a day for its liposomal capsules and said that it does not deliver them to the EU. Regulation (EU) 2026/2732 authorises NMN from 4 January 2027 only up to 300 mg a day. EFSA confirmed its safety only up to this amount. The regulation names no transition period for older stock. Our verdict is a safety recommendation. We have not checked whether an individual pack may be sold."
   sourceLabel: "Regulation (EU) 2026/2732"
   sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj"
   checkedAt: "2026-12-31"
@@ -73,7 +73,7 @@ locales:
       cons:
         - "**Preis:** Im Vergleich zu europäischen Alternativen leicht überteuert"
         - "**Keine unabhängige Zertifizierung:** Eigene CoA sind kein Ersatz für NSF oder Informed-Sport"
-        - "**Versand aus USA:** Lieferzeiten und Zollrisiko für EU-Kunden"
+        - "**Keine Lieferung in die EU:** So steht es beim Hersteller (geprüft am 31. Dezember 2026)"
       usage: ""
   en:
     summary: "US brand focused on delivery formats, offering NMN in several forms. In-house COA available; no independent certification."
@@ -87,6 +87,6 @@ locales:
       cons:
         - "**Price:** Slightly overpriced compared to European alternatives"
         - "**No independent certification:** In-house COA is not a substitute for NSF or Informed Sport"
-        - "**Ships from the US:** Longer delivery times and customs risk for EU customers"
+        - "**No delivery to the EU:** This is what the manufacturer states (checked on 31 December 2026)"
       usage: ""
 ---
