@@ -51,6 +51,18 @@
       "maximum": 5,
       "description": "1=Multiple consistent RCTs in humans. Meta-analyses available. Effect is well-replicated. 2=At least one solid RCT in humans. Effect is plausible but needs more replication. 3=Observational studies or small RCTs only. Human evidence is preliminary. 4=Animal or in vitro data only. No convincing human evidence. 5=No relevant studies, or evidence is limited to testimonials and case reports."
     },
+    "evidence_scope": {
+      "type": "object",
+      "description": "Only for ingredients: limit of the evidence level per locale",
+      "properties": { "de": { "type": "string" }, "en": { "type": "string" } },
+      "required": ["de", "en"],
+      "additionalProperties": false
+    },
+    "evidence_basis": {
+      "type": "string",
+      "enum": ["essential-nutrient"],
+      "description": "Only for ingredients: class that replaces the RCT-based evidenceLevel definitions. essential-nutrient=The body needs this nutrient. The class covers only this essential function, not trials of supplements. It does not say whether a supplement helps people with adequate intake."
+    },
     "safety": {
       "type": "string",
       "enum": ["safe", "likely-safe", "caution", "insufficient-data"]

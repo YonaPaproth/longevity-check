@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { WEIGHTS } from '../utils/scoring';
-import { EVIDENCE_LEVELS, type EvidenceLevel } from '../lib/evidence-levels';
+import { EVIDENCE_BASES, EVIDENCE_LEVELS, type EvidenceLevel } from '../lib/evidence-levels';
 
 const examples: Record<EvidenceLevel, string> = {
   '1': 'Omega-3 für Triglyceride',
@@ -37,6 +37,7 @@ const evidenceRows = (Object.keys(examples) as EvidenceLevel[]).map((level) => (
           ))}
         </tbody>
       </table>
+      <p><strong>{EVIDENCE_BASES['essential-nutrient'].de.label}</strong> (eigene Einstufung ohne Stufe): {EVIDENCE_BASES['essential-nutrient'].de.definition} Bisher haben wir Selen und Molybdän so eingestuft. Andere Vitamine und Mineralstoffe tragen noch eine Stufe; das haben wir noch nicht geprüft. Gilt eine Stufe nur für bestimmte Personen oder Anwendungen, steht das in Klammern daneben.</p>
 
       <h2>Produkt-Bewertung (5 Dimensionen)</h2>
       <p>Jedes Produkt wird in fünf Dimensionen bewertet. Den größten Einfluss auf das Gesamturteil haben <strong>Produktqualität</strong> und <strong>Label-Ehrlichkeit</strong> — denn diese bestimmen, ob ein Produkt hält, was es verspricht. Der <strong>Forschungsstand des Wirkstoffs</strong> fließt ein, aber mit bewusst geringerem Gewicht: Ein hochwertiges Magnesiumprodukt soll nicht wegen der Selbstverständlichkeit „Magnesium wirkt" eine bessere Bewertung bekommen als ein weniger gut deklariertes Konkurrenzprodukt. Das <strong>Gesamturteil</strong> wird automatisch aus dem gewichteten Durchschnitt berechnet — keine manuellen Overrides.</p>

@@ -14,6 +14,7 @@ const ratingDimension = z.object({
 });
 
 const evidenceLevel = z.enum(['1', '2', '3', '4', '5']);
+const evidenceBasis = z.enum(['essential-nutrient']);
 // Definitions and labels: src/lib/evidence-levels.ts
 
 // ── Wirkstoff-Dossier collection ─────────────────────────────────────────────
@@ -27,6 +28,8 @@ const ingredients = defineCollection({
     category: z.enum(['nad-precursors', 'senolytics', 'antioxidants', 'adaptogens', 'metabolic', 'cognitive', 'hormonal', 'general-health', 'other']),
     summary: z.string().max(200),
     evidenceLevel,
+    evidence_scope: z.string().optional(),
+    evidence_basis: evidenceBasis.optional(),
     evidenceSummary: z.string(),
     efsa_health_claims_allowed: z.boolean(),
     efsa_notes: z.string().optional(),
@@ -157,6 +160,8 @@ const enIngredients = defineCollection({
     category: z.enum(['nad-precursors', 'senolytics', 'antioxidants', 'adaptogens', 'metabolic', 'cognitive', 'hormonal', 'general-health', 'other']),
     summary: z.string().max(200),
     evidenceLevel,
+    evidence_scope: z.string().optional(),
+    evidence_basis: evidenceBasis.optional(),
     evidenceSummary: z.string(),
     efsa_health_claims_allowed: z.boolean(),
     efsa_notes: z.string().optional(),

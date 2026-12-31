@@ -27,7 +27,7 @@ const feed = z.strictObject({
   methodology: z.strictObject({ url: z.url(), weights: z.record(dimensions, z.number()) }),
   ingredients: z.array(z.strictObject({
     ...record, category: text, aliases: z.array(text), external_ids: externalIdsSchema.optional(),
-    evidenceLevel: z.int().min(1).max(5), evidenceSummary: text, safetyRating: text, safetyScope: optionalText,
+    evidenceLevel: z.int().min(1).max(5), evidenceScope: optionalText, evidenceBasis: z.enum(['essential-nutrient']).nullable(), evidenceSummary: text, safetyRating: text, safetyScope: optionalText,
     typicalDoseMg: z.number().nullable(), efsaClaimsAllowed: z.boolean(), efsaNotes: optionalText, studies,
   })),
   products: z.array(z.strictObject({

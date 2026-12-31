@@ -118,6 +118,8 @@ interface IngredientSource {
     external_ids?: ExternalIds;
     category: string;
     evidenceLevel: string;
+    evidence_scope?: LocalisedString;
+    evidence_basis?: 'essential-nutrient';
     safety_rating: string;
     safety_scope?: LocalisedString;
     efsa_health_claims_allowed: boolean;
@@ -283,6 +285,8 @@ function buildMdxFrontmatter(source: IngredientSource, locale: 'de' | 'en'): str
     `category: ${meta.category}`,
     yamlScalar('summary', lc.summary),
     `evidenceLevel: "${meta.evidenceLevel}"`,
+    ...(meta.evidence_scope ? [yamlScalar('evidence_scope', meta.evidence_scope[locale])] : []),
+    ...(meta.evidence_basis ? [`evidence_basis: ${meta.evidence_basis}`] : []),
     yamlScalar('evidenceSummary', escapeMdx(lc.evidenceSummary)),
     `efsa_health_claims_allowed: ${meta.efsa_health_claims_allowed}`,
     yamlScalar('efsa_notes', escapeMdx(efsa)),
@@ -350,6 +354,8 @@ function generateEntity(source: IngredientSource): object {
     aliases: meta.aliases,
     category: meta.category,
     evidenceLevel: parseInt(meta.evidenceLevel, 10),
+    ...(meta.evidence_scope && { evidence_scope: meta.evidence_scope }),
+    ...(meta.evidence_basis && { evidence_basis: meta.evidence_basis }),
     safety: meta.safety_rating,
     ...(meta.safety_scope && { safety_scope: meta.safety_scope }),
     efsa_approved: meta.efsa_health_claims_allowed,

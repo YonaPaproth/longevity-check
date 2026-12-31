@@ -54,6 +54,8 @@ and in the KG entity JSON.
 | `aliases`                   | string[] | Trade names, alternate spellings, common search terms   |
 | `category`                  | string  | `nad-precursors \| senolytics \| antioxidants \| adaptogens \| metabolic \| other` |
 | `evidenceLevel`             | string  | `"1"–"5"`: 1 = Multiple consistent RCTs in humans. Meta-analyses available. Effect is well-replicated. 2 = At least one solid RCT in humans. Effect is plausible but needs more replication. 3 = Observational studies or small RCTs only. Human evidence is preliminary. 4 = Animal or in vitro data only. No convincing human evidence. 5 = No relevant studies, or evidence is limited to testimonials and case reports. |
+| `evidence_scope.de`, `evidence_scope.en` | string | Optional limit of the evidence level, shown next to it |
+| `evidence_basis`            | string  | Optional class shown instead of the level: `essential-nutrient` = The body needs this nutrient. The class covers only this essential function, not trials of supplements. It does not say whether a supplement helps people with adequate intake. |
 | `safety_rating`             | string  | `safe \| likely-safe \| caution \| insufficient-data`   |
 | `safety_scope.de`, `safety_scope.en` | string | Optional limit of the safety rating, shown next to it |
 | `efsa_health_claims_allowed`| boolean | Whether EFSA has approved any health claims              |
