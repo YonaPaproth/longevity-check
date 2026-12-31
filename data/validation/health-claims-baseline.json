@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1328,
-    "high": 570,
-    "medium": 758
+    "total": 1322,
+    "high": 569,
+    "medium": 753
   },
   "entries": [
     {
@@ -1751,14 +1751,6 @@
       "file": "src/content/en/ingredients/taurin.mdx",
       "match": "diabetes",
       "excerpt": "Several small trials in people with type 2 diabetes or metabolic syndrome report modest improvements in insulin sensitivity and fasting glucose with taurine supplementation (1–3 g…"
-    },
-    {
-      "fingerprint": "25044af3e37bd761",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/tongkat-ali.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Tongkat Ali has several human studies with signals for stress, libido, and testosterone-related parameters. However, evidence remains modest, highly extract-depe…"
     },
     {
       "fingerprint": "2514cb63726efdb1",
@@ -3633,14 +3625,6 @@
       "excerpt": "NGF und BDNF nehmen mit dem Alter ab. Niedrige Spiegel sind mit kognitiver Beeinträchtigung, Depression und neurodegenerativen Erkrankungen assoziiert. Substanzen, die diese Fakto…"
     },
     {
-      "fingerprint": "52670ee9bc09f35c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/tongkat-ali.mdx",
-      "match": "cortisol",
-      "excerpt": "finding: \"Small study reporting effects on cortisol and mood parameters, but limited sample and single-centre design.\""
-    },
-    {
       "fingerprint": "52b85ddac74b400e",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5153,14 +5137,6 @@
       "excerpt": "However, piperine is not a benign absorption helper—it's a systemic modifier of drug metabolism. Anyone on chronic medications should discuss piperine supplementation with their d…"
     },
     {
-      "fingerprint": "7c3a5e1a2f63fd92",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/taurin.mdx",
-      "match": "longevity",
-      "excerpt": "Taurine is a genuinely unusual longevity candidate: it has endogenous decline with age, demonstrated causal roles in animal aging models, plausible human correlates, mechanistic b…"
-    },
-    {
       "fingerprint": "7c6c1808098dcae6",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5239,14 +5215,6 @@
       "file": "src/content/en/ingredients/rhodiola.mdx",
       "match": "longevity",
       "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically,…"
-    },
-    {
-      "fingerprint": "7ed4387fb243c2c0",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/tongkat-ali.mdx",
-      "match": "cortisol",
-      "excerpt": "Tongkat Ali appears well-tolerated in short-term studies, with few serious adverse events reported in trial populations. However, long-term safety data remain minimal. The ingredi…"
     },
     {
       "fingerprint": "7ee5d50444fda983",
@@ -6159,14 +6127,6 @@
       "file": "src/content/en/products/elevant-prime-nmn-125.mdx",
       "match": "longevity",
       "excerpt": "explanation: \"Clear labeling including batch information; no overstated longevity claims.\""
-    },
-    {
-      "fingerprint": "9484ac5003dcdbab",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/tongkat-ali.mdx",
-      "match": "Stimmung",
-      "excerpt": "finding: \"Kleine Studie mit Effekten auf Stressparameter und Stimmung.\""
     },
     {
       "fingerprint": "9544026ef8fe11bc",
@@ -9839,14 +9799,6 @@
       "file": "src/content/en/ingredients/ashwagandha.mdx",
       "match": "stress",
       "excerpt": "Multiple systematic reviews (2021–2023) confirm significant reductions in stress and anxiety with standardised ashwagandha extracts. Effect sizes are moderate (SMD ~0.5–0.8 for st…"
-    },
-    {
-      "fingerprint": "ec9f5b112d7b2be1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/tongkat-ali.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Für Tongkat Ali gibt es einige Humanstudien mit Signalen bei Stress, Libido und teils Testosteron-bezogenen Parametern. Die Evidenz ist aber überschaubar, stark …"
     },
     {
       "fingerprint": "ecce021b323f3747",

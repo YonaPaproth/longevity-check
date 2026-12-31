@@ -29,23 +29,36 @@ key_studies:
     targets: [energie]
     finding:
       de: >-
-        Review: Hinweise auf Effekte bei Müdigkeit und Wohlbefinden, aber heterogene Studienbasis.
+        Review zur körperlichen Leistung: Viele Studien haben methodische Mängel. Eine bessere Leistung durch Ginseng ist in gut gemachten Studien nicht gezeigt.
       en: >-
-        Review: Evidence suggests effects on fatigue and well-being, but the underlying study base is heterogeneous in quality and methodology.
+        Review on physical performance: many studies have methodological flaws. Better performance with ginseng has not been shown in well-designed studies.
   - ref: pmid-12020172
     targets: [verdauung]
     finding:
       de: >-
-        Im Allgemeinen gut verträglich, aber nicht frei von Interaktions- und Sicherheitsfragen.
+        Systematische Übersicht zur Sicherheit: Nebenwirkungen ähnlich häufig wie mit Placebo, am häufigsten Kopfschmerzen, Schlaf- und Magen-Darm-Beschwerden. Mögliche Wechselwirkungen mit Warfarin, Phenelzin und Alkohol.
       en: >-
-        Generally well-tolerated, but not without interaction and safety concerns—particularly relevant for individuals taking medications or with specific health conditions.
-  - ref: pmid-20435159
+        Systematic review of safety: adverse events about as frequent as with placebo, most often headache, sleep and gastrointestinal complaints. Possible interactions with warfarin, phenelzine and alcohol.
+  - ref: pmid-21154383
     targets: [kognition]
     finding:
       de: >-
-        Einige Hinweise auf akute kognitive Effekte, aber keine starke, konsistente Evidenz.
+        Cochrane-Review, 9 randomisierte Studien, 5 davon auswertbar: Einzelne Aspekte besserten sich, überzeugende Belege für eine bessere Denkleistung bei Gesunden fehlen.
       en: >-
-        Evidence for acute cognitive effects exists, but no strong or consistent evidence base supports broad claims about cognitive enhancement or sustained performance gains.
+        Cochrane review, 9 randomised trials, 5 of them usable: some aspects improved, but convincing evidence for better cognition in healthy people is lacking.
+  - ref: pmid-27822924
+    targets: [energie]
+    finding:
+      de: >-
+        Meta-Analyse, 12 RCTs mit 630 Personen: kleiner Effekt auf Müdigkeit (4 RCTs), kein Effekt auf die körperliche Leistung (8 RCTs). Die Autoren halten die Belege für unzureichend.
+      en: >-
+        Meta-analysis, 12 RCTs with 630 people: small effect on fatigue (4 RCTs), no effect on physical performance (8 RCTs). The authors consider the evidence insufficient.
+  - ref: pmid-21646440
+    finding:
+      de: >-
+        Offene Studie mit 12 Gesunden, 28 Tage: Der Blutspiegel des Testmedikaments Midazolam sank um etwa ein Drittel. Ginseng kann Medikamente schwächer wirken lassen.
+      en: >-
+        Open-label study in 12 healthy people, 28 days: blood levels of the test drug midazolam fell by about a third. Ginseng may weaken some medicines.
 
 locales:
   de:
@@ -58,6 +71,16 @@ locales:
       
       Panax Ginseng ist ein klassisches Adaptogen und wird seit langem für **Energie, Belastbarkeit und Vitalität** genutzt.
       
+      ## Was zeigen die Studien?
+
+      - **Müdigkeit:** kleiner Effekt in vier randomisierten Studien, laut Meta-Analyse unzureichend belegt (PMID 27822924)
+      - **Körperliche Leistung:** kein Effekt in acht randomisierten Studien (PMID 27822924)
+      - **Denkleistung:** keine überzeugenden Belege bei Gesunden (Cochrane-Review, PMID 21154383)
+
+      ## Wechselwirkungen
+
+      Ginseng senkte in einer Studie mit 12 Gesunden den Blutspiegel des Testmedikaments Midazolam um etwa ein Drittel (PMID 21646440) und kann Medikamente dadurch schwächer wirken lassen. Mögliche Wechselwirkungen mit Warfarin, Phenelzin und Alkohol sind beschrieben (PMID 12020172). Bei Medikamenten vorher ärztlich abklären.
+
       ## Das Problem
       
       „Ginseng“ ist ein Oberbegriff, und die Qualität von Studien hängt stark vom verwendeten Extrakt ab.
@@ -92,13 +115,13 @@ locales:
 
       ## Fatigue and Subjective Well-Being
 
-      The strongest evidence for ginseng involves self-reported fatigue and energy. A 2009 Cochrane review (Bahrke et al.) identified signals for improvement in fatigue perception and general well-being, but acknowledged the underlying studies were small, used different extracts, and often lacked adequate blinding or control conditions. Effect sizes were modest and not consistent across all trials.
+      A 2016 meta-analysis (Bach et al., PMID 27822924) covered 12 randomised trials with 630 people. In four trials, fatigue improved slightly more than with placebo. In eight trials, physical performance did not improve. The authors consider the evidence insufficient because the trials were few and small. A 2009 review (Bahrke et al., PMID 19574616) also found that better physical performance has not been shown in well-designed studies.
 
-      Real-world interpretation: Some people report modest energy improvements, especially in contexts of chronic fatigue or age-related energy decline. Others notice nothing. This is not a magic bullet—it is a weak-to-moderate signal in a noisy evidence base.
+      In practice, this is a weak signal in a small evidence base.
 
       ## Cognitive Function
 
-      Acute cognitive effects have been documented in some trials. A 2010 study (Reay et al.) found ginseng improved reaction time and attention in a single-dose paradigm. However, sustained cognitive enhancement across multiple weeks of dosing has not been convincingly demonstrated. Claims about ginseng supporting long-term brain health or "cognitive aging" remain speculative.
+      A 2010 Cochrane review (Geng et al., PMID 21154383) found nine randomised trials, of which five could be analysed, all in healthy people. Some aspects of cognition, behaviour and quality of life improved, but the authors see no convincing evidence of a cognitive benefit in healthy people and no high-quality evidence in people with dementia.
 
       For most users interested in cognitive support, the evidence for ginseng is substantially weaker than for compounds like citicoline, bacopa, or caffeine.
 
@@ -110,13 +133,13 @@ locales:
 
       Ginseng is generally well-tolerated at standard doses (200–400 mg daily of standardized extract), with most users experiencing no adverse effects. However, several important caveats exist:
 
-      - **CYP3A4 inhibition**: Ginseng may inhibit cytochrome P450 3A4, potentially increasing levels of certain medications (some statins, immunosuppressants, certain psychiatric drugs). If you take any medications, discuss ginseng use with your doctor.
+      - **Effect on CYP3A**: In a study of 12 healthy people, 500 mg twice daily for 28 days lowered blood levels of the test drug midazolam by about a third (PMID 21646440). Ginseng may therefore weaken medicines broken down by CYP3A. If you take any medication, discuss ginseng with your doctor.
       - **Estrogen sensitivity**: Case reports link ginseng to vaginal bleeding in postmenopausal women. Risk is likely low but not zero.
       - **Blood pressure and heart rate**: Some individuals report increased blood pressure or palpitations, especially at high doses.
       - **Sleep and anxiety**: Stimulant-like effects can worsen insomnia or anxiety in sensitive individuals, particularly if taken late in the day.
-      - **Interactions with anticoagulants and antiplatelet agents**: Ginseng may have mild antiplatelet activity; use cautiously alongside aspirin or other anticoagulants.
+      - **Reported interactions**: Possible interactions with warfarin, phenelzine and alcohol have been described (PMID 12020172). Do not combine ginseng with blood thinners without medical advice.
 
-      The 2002 Coon et al. safety review (an early systematic assessment) confirmed ginseng's overall tolerability but highlighted these interaction risks and recommended monitoring in specific populations.
+      The 2002 safety review (Coon & Ernst, PMID 12020172) found adverse events about as often as with placebo. Serious events appeared only in isolated reports, where the cause was often unclear.
 
       ## Regulatory Status
 
@@ -135,9 +158,9 @@ locales:
 
       ## The Honest Bottom Line
 
-      Ginseng is more credible than many modern "adaptogenic" trend ingredients—it has centuries of use and a genuine albeit modest evidence base. It is also far less powerful than marketing claims suggest. For some people, particularly those with chronic fatigue or age-related energy decline, a standardized ginseng extract may offer real (if modest) benefit. For others, it will have no noticeable effect.
+      Ginseng is more credible than many modern "adaptogenic" trend ingredients—it has centuries of use and a genuine albeit modest evidence base. It is also far less powerful than marketing claims suggest. Trials show a small effect on fatigue, but the evidence is not sufficient to rely on it.
 
-      The ingredient is not "proven" for cognitive enhancement, longevity, or broad stress resilience, and EU regulators have declined to authorize such claims. If you choose to use it, do so with realistic expectations: a weak-to-moderate support for fatigue perception, not a supplement that will transform your energy or cognition. And ensure you are not creating a drug interaction that your doctor should know about.
+      The ingredient is not "proven" for cognitive enhancement, longevity, or broad stress resilience, and EU regulators have declined to authorize such claims. If you choose to use it, do so with realistic expectations: a possible small effect on fatigue, not a supplement that will transform your energy or cognition. And ensure you are not creating a drug interaction that your doctor should know about.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -160,7 +183,7 @@ relations:
     target: studie-19574616
     direction: outgoing
     confidence: 0.9
-    source: "pmid:19678779"
+    source: "pmid:19574616"
   - relation: basiert_auf_studie
     target: studie-12020172
     direction: outgoing
