@@ -16,7 +16,7 @@ frozen. The command is always the same; the files decide what is left to do.
 
 | Step | By | Result in `reports/qa-rounds/NAME/` |
 |---|---|---|
-| 1. Audit and evidence | code | `round.json`, `set/`: statements as committed, frozen source texts, audit signals |
+| 1. Audit and evidence | code | `round.json`, `set/`: statements as committed, frozen source texts, audit signals, marks of the right-study check |
 | 2. Two independent answers | GLM 5.4, DeepSeek V4.1 Flash | stored by `qa:benchmark` |
 | 3. Blind review of **every** statement | frontier model, in a fresh session | `packets/review-*.md` out, `answers/*.json` in |
 | 4. Check of each finding | another provider | `packets/verify-*.md` out, `answers/*.json` in |
@@ -49,6 +49,18 @@ Code can only test that a reading is complete and consistent. **Whether it is ri
 as a proposal, and by a person for good.** The low-cost candidates keep the prompt they were measured with, so they give no
 such table; their findings go through step 4 like all others.
 
+**Right study?** With supplied evidence, a reviewer compares a text with the linked paper and easily overlooks that the text
+means *another* paper. Correcting the text would then be the wrong repair. So the question is asked twice, independently:
+
+- Code (`scripts/qa/round/study.mjs`) compares what identifies a study: `title-differs`, `author-differs`, `year-differs`,
+  `topic-missing`, `names-another-study`, `design-differs`, `species-differs`, `result-contradicts`, `numbers-from-elsewhere`.
+  Two marks, or another title, count as "probably another study"; one mark is a reason to look.
+- The blind reviewer answers `right_study` with `yes`, `doubtful` or `no`, without seeing the marks. `no` needs a finding.
+
+Both only raise a question. These statements come first in the decision packet, and a person settles which study is meant.
+Silence proves nothing: a related paper by the same authors with similar numbers passes. An abstract often lacks numbers
+that the full text has, so `numbers-from-elsewhere` is the weakest mark.
+
 **Single findings.** Two findings count as the same error if at least two of three signs agree: the words of the statement,
 the words of the source, the category. A German and an English quote count as the same words if they hold the same numbers.
 The report shows for each finding who reported it, who missed it, each severity and the result of the check. Equal outcomes do not hide different reasons.
@@ -59,7 +71,7 @@ The report shows for each finding who reported it, who missed it, each severity 
 **Sealed samples.** At the start code compares the chosen statements with the private list of every sample in
 `data/quality/heldout/` and leaves matches out, printing only their number. If a list is missing, the round does not start.
 Sets that are not development sets are refused. Opening a sealed set needs a frozen workflow and its own reviewed change.
-`workflow_sha256` is the value to freeze: it covers both prompts, the answer schemas, models, limits and thresholds.
+`workflow_sha256` is the value to freeze: it covers both prompts, the version of the right-study check, the answer schemas, models, limits and thresholds.
 
 ## Measures
 

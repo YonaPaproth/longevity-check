@@ -11,6 +11,7 @@ import { resolveModels } from '../scripts/qa/benchmark/providers.mjs';
 import { CANDIDATES, round } from '../scripts/qa/round/cli.mjs';
 import { agreement, compare, metrics, sameError } from '../scripts/qa/round/compare.mjs';
 import { nextStep } from '../scripts/qa/round/correction.mjs';
+import { likelyOther, studySignals } from '../scripts/qa/round/study.mjs';
 import { buildPackets, checkReview, checkVerification, numbers, packetFile, PROMPTS, reviewAnswer, shown, verifyAnswer } from '../scripts/qa/round/frontier.mjs';
 
 const code = (expected) => (error) => { assert.equal(error.code, expected, error.message); return true; };
@@ -61,10 +62,11 @@ const reading = (n, change = {}) => Object.entries({
   population: entry('population', 'not_in_statement'), intervention: entry('intervention', 'match', { statement_quote: 'Substance A', source: `pmid:${n}`, passage: 'P2', source_quote: 'received 200 mg substance A or placebo' }),
   comparator: entry('comparator', 'not_in_statement'), endpoint: entry('endpoint', 'not_in_statement'), statistics: entry('statistics', 'not_in_statement'), ...change,
 }).map(([, v]) => v);
+const RIGHT = { answer: 'yes', reason: '' };
 const DIFFERS = { statistics: entry('statistics', 'differs', { statement_quote: 'improved sleep quality', source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups (p = 0.41)' }) };
 const defect = (o = {}) => ({ category: 'accuracy', severity: 'critical', aspects: ['statistics'], statement_quote: 'improved sleep quality', source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups (p = 0.41)', rationale: 'The primary endpoint showed no difference.', correction_de: 'Kein Unterschied.', correction_en: 'No difference.', confidence: 'high', ...o });
 const envelope = (kind, packet, answers, o = {}) => ({ version: 1, prompt: PROMPTS[kind].version, packet, reviewer: { provider: 'Anthropic', model: 'frontier-a', reasoning: null }, seen_before: false, minutes: 4, usage: null, answers, ...o });
-const answerAll = (packet) => packet.statements.map((s) => (s.statement.en.includes('improved') ? { id: s.id, outcome: 'fail', reading: reading(1, DIFFERS), findings: [defect()], unverifiable: [] } : { id: s.id, outcome: 'pass', reading: reading(2), findings: [], unverifiable: [] }));
+const answerAll = (packet) => packet.statements.map((s) => (s.statement.en.includes('improved') ? { id: s.id, right_study: RIGHT, outcome: 'fail', reading: reading(1, DIFFERS), findings: [defect()], unverifiable: [] } : { id: s.id, right_study: RIGHT, outcome: 'pass', reading: reading(2), findings: [], unverifiable: [] }));
 const checkAll = (packet) => packet.statements.flatMap((s) => s.findings.map((f) => ({ finding: f.finding, verdict: 'confirmed', severity: 'critical', aspects: { population: 'not_relevant', intervention: 'supports', comparator: 'supports', endpoint: 'supports', statistics: 'supports' }, source: 'pmid:1', passage: 'P3', source_quote: 'did not differ between the groups (p = 0.41)', rationale: 'Between groups, not significant.', same_as: null })));
 const OPENAI = { reviewer: { provider: 'OpenAI', model: 'frontier-b', reasoning: null }, minutes: null };
 const packetOf = (r, kind) => r.packets.find((p) => p.kind === kind);
@@ -210,7 +212,7 @@ test('a sealed statement never enters a round, and a round refuses to start if i
 });
 
 const item = { id: 'c-1', statement: { de: DE[0], en: EN[0] }, sources: [{ id: 'pmid:1', title: 'T', access: 'abstract', passages: PASSAGES }] };
-const answer = (o = {}) => ({ id: 'c-1', outcome: 'fail', reading: reading(1, DIFFERS), findings: [defect()], unverifiable: [], ...o });
+const answer = (o = {}) => ({ id: 'c-1', right_study: RIGHT, outcome: 'fail', reading: reading(1, DIFFERS), findings: [defect()], unverifiable: [], ...o });
 const errors = (a) => checkReview(a, item).errors.join('; ');
 
 test('a real quote is not enough: the reading of all five aspects has to be complete and consistent', () => {
@@ -231,6 +233,49 @@ test('a real quote is not enough: the reading of all five aspects has to be comp
   assert.deepEqual(invented.errors, []);
   assert.match(invented.warnings[0], /40 is called a match/, 'a number that the quote does not show goes to a person');
   assert.deepEqual(numbers('1,37 kg, 1.37, 12,500 und 1.000'), [1.37, 1.37, 12500, 1000]);
+});
+
+const paper = (title, authors, year, body, access = 'abstract') => ({ id: 'pmid:1', title, access, passages: [{ id: 'P1', text: `${title}. ${authors}. Journal. ${year}. Publication type: Journal Article.` }, { id: 'P2', text: body }] });
+const shownAs = (o = {}) => ({ ingredient: { de: 'Zink', en: 'Zinc', aliases: ['Zinkgluconat'] }, de: 'RCT (n=40): Zink (25 mg) verkürzte die Dauer um 3,5 Tage.', en: 'RCT (n=40): zinc (25 mg) shortened the duration by 3.5 days.', study: { title: 'Zinc lozenges for the common cold in adults', authors: 'Meyer A et al.', year: 2020 }, ...o });
+const RIGHT_PAPER = paper('Zinc lozenges for the common cold in adults', 'Meyer, Schmidt', 2020, 'Adults (n=40) took 25 mg zinc or placebo. Duration was 3.5 days shorter.');
+const marks = (...a) => studySignals(...a).map((m) => m.code);
+
+test('the right study raises no mark; a different paper, author, year, topic, species or result does', () => {
+  assert.deepEqual(marks(shownAs(), RIGHT_PAPER), []);
+  assert.deepEqual(marks(shownAs({ study: { ...shownAs().study, year: 2021 } }), RIGHT_PAPER), [], 'print and online year may differ by one');
+  const other = studySignals(shownAs(), paper('Hindlimb anatomy of the running cheetah', 'Hudson, Corr', 2011, 'Muscle mass of eight cheetahs was measured.'));
+  for (const c of ['title-differs', 'author-differs', 'year-differs', 'topic-missing', 'numbers-from-elsewhere']) assert.ok(other.some((m) => m.code === c), c);
+  assert.ok(likelyOther(other));
+  // The registry took over the title of the linked paper, but the author and the text still describe the paper that was meant.
+  const retitled = studySignals(shownAs({ study: { title: RIGHT_PAPER.title, authors: 'Prasad AS', year: 2000 } }), RIGHT_PAPER);
+  assert.deepEqual(retitled.map((m) => m.code), ['author-differs', 'year-differs']); assert.ok(likelyOther(retitled));
+  assert.deepEqual(marks(shownAs(), paper(RIGHT_PAPER.title, 'Meyer', 2020, 'Mice (n=40) took 25 mg zinc for 3.5 days.')), []);
+  assert.deepEqual(marks(shownAs({ en: 'RCT in 40 patients: 25 mg zinc for 3.5 days.' }), paper('Zinc lozenges for the common cold', 'Meyer', 2020, 'Mice (n=40) took 25 mg zinc for 3.5 days.')), ['species-differs']);
+  assert.deepEqual(marks(shownAs({ en: 'Meta-analysis (n=40): 25 mg zinc, 3.5 days.' }), RIGHT_PAPER), ['design-differs']);
+  assert.deepEqual(marks(shownAs({ en: 'As Prasad et al. (2000) showed, 25 mg zinc (n=40) for 3.5 days.' }), RIGHT_PAPER), ['names-another-study']);
+  assert.deepEqual(marks(shownAs({ en: 'Zinc (25 mg) reduced sleep latency.', de: 'Zink (25 mg).' }), paper(RIGHT_PAPER.title, 'Meyer', 2020, 'There is no evidence that 25 mg zinc had an effect on sleep onset latency.')), ['result-contradicts']);
+  assert.ok(!likelyOther([{ code: 'topic-missing' }]), 'one mark is only a reason to look');
+});
+
+test('spelling of a substance differs between languages, and one missing number is no sign of another study', () => {
+  assert.deepEqual(marks(shownAs({ ingredient: { de: 'Vitamin D3', en: 'Vitamin D3', aliases: ['Cholecalciferol'] }, study: { title: 'Vitamin D and falls', authors: 'Meyer A', year: 2020 } }), paper('Vitamin D and falls', 'Meyer', 2020, 'n=40, 25 mg, 3.5 days')), []);
+  assert.deepEqual(marks(shownAs(), paper(RIGHT_PAPER.title, 'Meyer', 2020, 'Adults (n=40) took 25 mg zinc.')), []);
+  assert.deepEqual(marks(shownAs(), { id: 'page:citation', title: 'T', access: 'metadata-only', passages: [] }), []);
+});
+
+test('a reviewer who doubts the study has to say why, and the wrong study is a finding', async (t) => {
+  assert.match(errors(answer({ right_study: undefined })), /right_study/);
+  assert.match(errors(answer({ right_study: { answer: 'doubtful', reason: '' } })), /needs a reason/);
+  assert.match(errors(answer({ right_study: { answer: 'no', reason: 'Another substance.' } })), /no metadata or relevance finding/);
+  assert.equal(errors(answer({ right_study: { answer: 'no', reason: 'Another substance.' }, findings: [defect({ category: 'metadata' })] })), '');
+  const { go, dir } = setup(t), r = await go(START), p = packetOf(r, 'review');
+  assert.doesNotMatch(JSON.stringify(p.statements), /differs|contradicts|marks/, 'the reviewer does not see the marks of the code');
+  assert.ok(r.round.study['demo#1'].some((m) => m.code === 'result-contradicts' || m.code === 'topic-missing'));
+  write(path.join(dir, 'answers/a.json'), envelope('review', p.id, answerAll(p).map((a) => ({ ...a, right_study: { answer: 'doubtful', reason: 'Other number of participants.' } }))));
+  const after = await go();
+  assert.deepEqual(after.state.problems, []);
+  assert.ok(after.state.rows.every((x) => x.study.doubts.length === 1 && x.reasons.includes('study-questioned')));
+  assert.match(fs.readFileSync(path.join(dir, 'decision-packet.md'), 'utf8'), /Right study\?[\s\S]*Other number of participants/);
 });
 
 test('a check must be independent, and a confirmed finding cannot misread the source', () => {
@@ -293,7 +338,7 @@ test('packets depend on content only and carry no field of the case beyond state
 
 test('the interface for corrections allows two rounds, each with an independent regression review', () => {
   const h = (c) => c.repeat(64), by = { provider: 'OpenAI', model: 'b' };
-  const reg = (claim, o = {}) => ({ reviewer: { provider: 'Anthropic', model: 'a' }, binding: { commit: 'a'.repeat(40), claim_sha256: claim, evidence_sha256: h('e'), prompt: 'review-1', prompt_sha256: h('f'), model: 'a' }, outcome: 'pass', resolved: ['f-1'], new_findings: [], ...o });
+  const reg = (claim, o = {}) => ({ reviewer: { provider: 'Anthropic', model: 'a' }, binding: { commit: 'a'.repeat(40), claim_sha256: claim, evidence_sha256: h('e'), prompt: PROMPTS.review.version, prompt_sha256: h('f'), model: 'a' }, outcome: 'pass', resolved: ['f-1'], new_findings: [], ...o });
   const task = (...iterations) => ({ version: 1, statement: 'demo#1', claim_sha256: h('0'), evidence_sha256: h('e'), commit: 'a'.repeat(40), findings: [{ key: 'f-1', severity: 'major', confirmed_by: 'Test Person' }], proposals: [], max_iterations: 2, regression_review: { required: true, scope: 'whole-statement', other_provider_than_correction: true }, iterations, approved_by: null });
   const it = (claim, regression) => ({ corrected_by: by, claim_sha256: claim, regression });
   assert.equal(nextStep(task()), 'correct');
