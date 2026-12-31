@@ -370,7 +370,7 @@ test('the interface for corrections allows two rounds, each with an independent 
 const RULE = 'Rules.', freezeText = (o) => JSON.stringify({ version: 1, sample: 'h', status: 'frozen', prepared_at: '2026-01-01', note: '', ...o });
 async function sealedSetup(t) {
   const s = setup(t), { root, store } = s;
-  const { fixed } = await prepare([...publishedAt(root, s.commit)].map(([id, x]) => ({ id, ...x })), { document, split: 'heldout', name: 'h', day: '2026-01-01', origin: 'test' });
+  const { fixed } = await prepare([...publishedAt(root, s.commit)].map(([id, x]) => ({ id, ...x })), { document, split: 'prospective', name: 'h', day: '2026-01-01', origin: 'test' });
   writeCases(path.join(store, 'h-sealed/fixed'), fixed, { name: 'h' });
   const draw = JSON.stringify({ ids: ['demo#1', 'demo#2'] }), sum = (f) => sha256(fs.readFileSync(path.join(store, f)));
   write(path.join(store, 'h-sealed/draw.json'), draw); write(path.join(store, 'h-exclusions.json'), { version: 1, sample: 'h', decided_by: 'Test Person', decisions: ['2026-01-01T00:00:00Z'], publications: [{ dossier: 'demo', pmid: '9' }] });
