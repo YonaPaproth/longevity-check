@@ -43,8 +43,9 @@ Packets are never rebuilt. The same files always give the same report.
 
 **Interpretation.** A quote that exists can still be misread. A frontier review therefore compares population, intervention,
 comparator, endpoint and statistics one by one, with a quote from both sides. Code rejects an answer that leaves one out,
-calls something a match and faults it at the same time, or passes a part that could not be checked. A number called a match
-but missing from the quote becomes a warning. The checker then judges for each finding whether these five were read right.
+or passes a part that could not be checked. A number called a match
+but missing from the quote becomes a warning, and so does an aspect that is called a match and faulted at the same time: a finding
+with a real quote always reaches a person. The checker then judges for each finding whether these five were read right.
 Code can only test that a reading is complete and consistent. **Whether it is right is decided by the independent checker
 as a proposal, and by a person for good.** The low-cost candidates keep the prompt they were measured with, so they give no
 such table; their findings go through step 4 like all others.

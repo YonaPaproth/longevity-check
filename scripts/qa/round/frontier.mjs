@@ -73,9 +73,12 @@ export function checkReview(raw, item) {
     const said = r.relation !== 'not_in_statement', sourced = ['match', 'differs'].includes(r.relation);
     if ((r.statement_quote !== null) !== said) errors.push(`${r.aspect}: "${r.relation}" does not fit the statement quote`);
     else if (said && !inStatement(item, r.statement_quote)) errors.push(`${r.aspect}: statement quote is not in the statement`);
-    const given = [r.source, r.passage, r.source_quote].filter((x) => x !== null).length;
+    // Without any source text there is only the citation to point to. Its id alone is no quote, and "match" can rest on nothing more.
+    const bare = !item.sources.some((s) => s.passages.length) && r.passage === null && r.source_quote === null;
+    const given = bare ? 0 : [r.source, r.passage, r.source_quote].filter((x) => x !== null).length;
     // "not_in_source" may quote the nearest passage to show what the source reports instead.
-    if (given !== (sourced ? 3 : 0) && !(r.relation === 'not_in_source' && given === 3)) errors.push(`${r.aspect}: "${r.relation}" does not fit the source quote`);
+    if (bare && sourced) warnings.push(`${r.aspect}: "${r.relation}" rests on the citation alone`);
+    else if (given !== (sourced ? 3 : 0) && !(r.relation === 'not_in_source' && given === 3)) errors.push(`${r.aspect}: "${r.relation}" does not fit the source quote`);
     else if (given && !located(r)) errors.push(`${r.aspect}: source quote is not in the named passage`);
     else if (r.relation === 'match') {
       const has = numbers(r.source_quote), lost = numbers(r.statement_quote).filter((n) => !has.includes(n));
@@ -89,7 +92,7 @@ export function checkReview(raw, item) {
   for (const [i, f] of a.findings.entries()) {
     if (!inStatement(item, f.statement_quote)) errors.push(`finding ${i + 1}: statement quote is not in the statement`);
     if (!located(f)) errors.push(`finding ${i + 1}: source quote is not in the named passage`);
-    for (const x of f.aspects) if (relation.get(x) === 'match') errors.push(`finding ${i + 1}: ${x} is called a match`);
+    for (const x of f.aspects) if (relation.get(x) === 'match') warnings.push(`finding ${i + 1}: ${x} is called a match`);
   }
   for (const u of a.unverifiable) if (!inStatement(item, u.statement_quote)) errors.push('an unverifiable part is not in the statement');
   if ((a.outcome === 'fail') !== (a.findings.length > 0)) errors.push('outcome does not fit the findings');
