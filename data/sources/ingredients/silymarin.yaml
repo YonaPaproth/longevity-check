@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 300
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -29,46 +29,62 @@ key_studies:
     targets: [leber]
     finding:
       de: >-
-        Review: potenziell nützlich in bestimmten Leberkontexten, aber heterogene klinische Evidenz.
+        Review: Silymarin hat antioxidative Eigenschaften und verringerte in Tierversuchen Leberschäden durch verschiedene Gifte. Es wurde bei mehreren Lebererkrankungen eingesetzt; die Zusammenfassung nennt keine Ergebnisse klinischer Studien.
       en: >-
-        Review: potentially useful in certain liver contexts, but heterogeneous clinical evidence.
-  - ref: pmid-21738288
+        Review: silymarin acts as an antioxidant and reduced liver damage from several toxins in animal experiments. It has been used in several liver diseases; the abstract gives no clinical trial results.
+  - ref: pmid-22343419
     targets: [leber]
     finding:
       de: >-
-        Leberbezogene Pflanzenstoffe wie Silymarin sind interessant, aber nicht gleichzusetzen mit gesicherten medizinischen Kontextn.
+        RCT (nichtalkoholische Fettleber, 12 Monate) zu einem Kombinationspräparat aus Silybin, Phosphatidylcholin und Vitamin E: 179 Personen wurden behandelt, 138 per Protokoll ausgewertet, 108 davon ohne Hepatitis C. Für diese 108 geben die Autoren beim Anteil mit normalem γGT-Wert einen Unterschied zu Placebo an (p=0,03). Das passt nicht zu den Endwerten im Diagramm (etwa 46 % und 43 %); die Präparatgruppe war niedriger gestartet. ALT und die Verfettung im Ultraschall unterschieden sich nicht signifikant. Zu Beginn waren Verfettung, Entzündung der Portalfelder und Fibrose ungleich verteilt. Der Gewebebefund besserte sich nur im Vergleich zum Ausgangswert, und nur 35 Personen (32 ohne und 3 mit Hepatitis C) hatten eine zweite Biopsie. Ein Hersteller finanzierte die Studie. Über Silymarin allein sagt sie nichts.
       en: >-
-        Liver-related plant compounds like silymarin are interesting, but not equivalent to established medical contexts.
+        RCT (nonalcoholic fatty liver disease, 12 months) of a combination product of silybin, phosphatidylcholine and vitamin E: 179 people were treated and 138 analysed per protocol, 108 of them without hepatitis C. For these 108, the authors report a difference from placebo in the share with a normal γGT (p=0.03). This does not fit the final shares in the paper's chart (about 46% and 43%); the product group had started lower. ALT and steatosis on ultrasound did not differ significantly. At the start, steatosis, portal infiltration and fibrosis were unevenly distributed. Histology improved only against baseline, and only 35 people (32 without and 3 with hepatitis C) had a second biopsy. A manufacturer funded the trial. It says nothing about silymarin alone.
 
 locales:
   de:
     summary: >-
       Silymarin ist der klassische Leber-Stoff. Die Evidenz ist nicht null, aber deutlich gemischter als sein Ruf in Detox- und Liver-Support-Produkten.
     evidenceSummary: >-
-      Silymarin ist vor allem für leberbezogene Fragestellungen untersucht. Es gibt biologische Plausibilität und einzelne positive Daten, aber keine robuste Basis für breite Detox- oder gesundes Altern-Versprechen.
+      Silymarin ist vor allem bei Leberthemen untersucht. Die hier verlinkte klinische Studie prüfte ein Kombinationspräparat und belegt keine Wirkung von Silymarin allein. Für Detox oder gesundes Altern gibt es keine belastbare Grundlage.
     body: |
       ## Was ist Silymarin?
-      
+
       Silymarin ist ein Wirkstoffkomplex aus der **Mariendistel**, der seit langem mit **Lebergesundheit** verbunden wird.
-      
+
       ## Warum ist der Stoff so populär?
-      
+
       Weil er perfekt in die Story von:
       - Detox
       - Leberreinigung
       - Schutz vor „modernen Belastungen"
-      
+
       passt.
-      
+
+      ## Was zeigen die Studien?
+
+      Ein Review von 2010 beschreibt antioxidative Eigenschaften und weniger Leberschäden in Tierversuchen ([Abenavoli 2010](https://doi.org/10.1002/ptr.3207)).
+
+      Eine Studie über 12 Monate prüfte bei nichtalkoholischer Fettleber Silybin **zusammen mit Phosphatidylcholin und Vitamin E** ([Loguercio 2012](https://doi.org/10.1016/j.freeradbiomed.2012.02.008)). Von 179 behandelten Personen brachen 41 ab, 138 wurden per Protokoll ausgewertet. Die folgenden Ergebnisse gelten für die 108 von ihnen ohne Hepatitis C:
+
+      - **Leberwerte:** Die Autoren geben beim Anteil mit normalem γGT-Wert nach 12 Monaten einen Unterschied zu Placebo an (p=0,03). Das passt nicht zu den Anteilen, die wir aus ihrem Diagramm ablesen: am Ende etwa 46 % und 43 %, zu Beginn 32 % und 46 %. Den Widerspruch können wir nicht auflösen. Bei ALT gab es keinen signifikanten Unterschied. Von den Personen mit anfangs erhöhten Leberwerten erreichten mit dem Präparat mehr den Normalbereich (p&lt;0,01).
+      - **Ultraschall:** Die Verfettung unterschied sich nicht signifikant.
+
+      Zwei weitere Ergebnisse gelten nicht nur für diese 108:
+
+      - **Gewebe (Nebenziel):** Nur 35 Personen hatten eine zweite Biopsie, 32 ohne und 3 mit Hepatitis C. Der Befund besserte sich nur in der Präparatgruppe gegenüber dem Ausgangswert. Einen Test zwischen den Gruppen nennt die Arbeit nicht.
+      - **Gewicht:** Von den Personen mit Übergewicht oder Adipositas erreichten mit dem Präparat 15 % einen normalen BMI, mit Placebo 2,1 %. Auf welche Personen sich das genau bezieht, geht aus der Arbeit nicht hervor. Auch hier fehlt ein Test zwischen den Gruppen.
+
+      Verfettung, Entzündung der Portalfelder und Fibrose waren zu Beginn ungleich verteilt. Das Unternehmen Istituto Biochimico Italiano, das das Präparat herstellt, finanzierte die Studie. Auf Silymarin allein lässt sich das nicht übertragen.
+
       ## Fazit
-      
+
       Silymarin ist **nicht wertlos, aber deutlich weniger magisch als Liver-Detox-Marketing**.
 
   en:
     summary: >-
       Silymarin is the classic liver compound. Evidence exists but is considerably mixed compared to its reputation in detox and liver support products.
     evidenceSummary: >-
-      Silymarin has primarily been studied for liver-related questions. There is biological plausibility and some positive data, but no robust foundation for broad detoxification or healthy aging claims.
+      Silymarin has mainly been studied for liver-related questions. The clinical trial linked here tested a combination product and does not show an effect of silymarin alone. There is no robust basis for detox or healthy aging claims.
     body: |
       ## What is Silymarin?
 
@@ -88,13 +104,21 @@ locales:
 
       The evidence base for silymarin is modest in size and heterogeneous in quality. Most studies have focused on specific liver pathologies rather than healthy aging or preventive "detox."
 
-      **Chronic Liver Disease:** Several small to medium-sized randomized controlled trials have examined silymarin in chronic hepatitis C, alcoholic liver disease, and nonalcoholic fatty liver disease (NAFLD). Results have been inconsistent. Some trials showed modest improvements in liver enzyme levels (ALT, AST) or histological markers of inflammation, while others found no significant benefit. A 2018 systematic review (Abenavoli et al., published in *Phytotherapy Research*) concluded that silymarin is "potentially useful" in certain liver contexts but acknowledged "heterogeneous clinical evidence" and the need for larger, better-designed trials.
+      **Review evidence:** A 2010 review describes antioxidant activity, protection against liver damage in animals and the use of milk thistle in several liver diseases ([Abenavoli et al. 2010](https://doi.org/10.1002/ptr.3207)). Its abstract gives no clinical trial results.
 
-      **Hepatitis C:** In the pre-direct-acting antiviral era, some research suggested silymarin might have antiviral or immunomodulatory effects. However, these studies were generally small and conducted in populations that now have access to curative treatments. The relevance to modern hepatitis C management is limited.
+      **Nonalcoholic fatty liver disease (NAFLD):** A 12-month trial tested a **combination** of silybin, phosphatidylcholine and vitamin E ([Loguercio et al. 2012](https://doi.org/10.1016/j.freeradbiomed.2012.02.008)). Of 179 people treated, 41 withdrew and 138 were analysed per protocol. The following results are for the 108 of them without hepatitis C:
 
-      **Alcoholic Liver Disease:** A few trials in patients with documented alcoholic liver disease found marginal improvements with silymarin supplementation, but effect sizes were small and many studies had methodological limitations (small sample size, short follow-up, inadequate blinding).
+      - **Liver enzymes:** the authors report a difference from placebo in the share with a normal γGT after 12 months (p=0.03). This does not fit the shares we read from their chart: about 46% and 43% at the end, 32% and 46% at the start. We cannot resolve this discrepancy. ALT did not differ significantly. Among people with raised liver enzymes at the start, more reached the normal range with the product (p&lt;0.01).
+      - **Ultrasound:** steatosis did not differ significantly.
 
-      **NAFLD and Metabolic Syndrome:** Emerging evidence suggests silymarin may have modest effects on liver fat accumulation and metabolic markers in NAFLD, but again, the evidence is not robust. Most studies are small and some lack adequate control conditions.
+      Two further results are not limited to these 108:
+
+      - **Histology (secondary outcome):** only 35 people had a second biopsy, 32 without and 3 with hepatitis C. Histology improved against baseline in the product group only. The paper reports no test between the groups.
+      - **Weight:** among people who were overweight or obese, 15% reached a normal body mass index with the product and 2.1% with placebo. The paper does not make clear which patients this covers, and it reports no test between the groups.
+
+      Steatosis, portal infiltration and fibrosis were unevenly distributed at baseline. The company Istituto Biochimico Italiano, which makes the product, funded the trial. The result cannot be transferred to silymarin alone.
+
+      **Other liver diseases:** Silymarin has also been studied in viral hepatitis and alcoholic liver disease. We link no checked trial results for these, so this page makes no statement about a benefit.
 
       ## Mechanisms of Action: Why Plausibility Doesn't Equal Efficacy
 
@@ -109,25 +133,25 @@ locales:
 
       ## Safety and Tolerability
 
-      Silymarin is well-tolerated overall. Adverse event rates in clinical trials are low and mostly consist of mild gastrointestinal symptoms (nausea, diarrhea, dyspepsia). Serious adverse effects are rare.
+      In the 2012 trial of the combination product, side effects were generally transient and included diarrhea, altered taste and itching; no serious ones were recorded. We link no checked study on the long-term safety of silymarin alone.
 
-      It is generally classified as "likely safe" by standards organizations. There is a theoretical concern that because silymarin modulates certain cytochrome P450 enzymes, it could interact with medications metabolized by these pathways, but clinical evidence of significant interactions is limited. Nevertheless, individuals taking medications should inform their healthcare provider if they plan to use silymarin.
+      There is a theoretical concern that because silymarin modulates certain cytochrome P450 enzymes, it could interact with medications metabolized by these pathways, but clinical evidence of significant interactions is limited. Nevertheless, individuals taking medications should inform their healthcare provider if they plan to use silymarin.
 
       ## Regulatory Status and Health Claims
 
-      In the European Union, no standalone health claims regarding liver protection, detoxification, or hepatic cleansing are approved for silymarin. This reflects the European Food Safety Authority's (EFSA) interpretation that the clinical evidence is insufficient to support such claims. Some traditional use registrations exist (allowing marketing as a traditional herbal remedy under specific conditions), but these do not constitute proof of efficacy and come with the caveat that the preparation has a "long history of use."
+      In the European Union, no standalone health claims regarding liver protection, detoxification, or hepatic cleansing are approved for silymarin. This is a regulatory status and does not by itself show that an effect is absent. Some traditional use registrations exist (allowing marketing as a traditional herbal remedy under specific conditions), but these do not constitute proof of efficacy and come with the caveat that the preparation has a "long history of use."
 
       In the United States, the FDA does not approve herbal extracts as drugs for specific disease claims. Silymarin is marketed as a dietary supplement, which requires no pre-market approval and allows only structure–function claims not directed at disease prevention or treatment.
 
       ## Current Consensus and Realistic Expectations
 
-      The current scientific consensus is that silymarin is biologically plausible and shows promise in preliminary studies, but lacks robust clinical evidence for specific health benefits in otherwise healthy individuals. It may have modest value in people with documented liver disease under medical supervision, but it is not a substitute for established treatments and lifestyle modifications (alcohol cessation, weight loss, medication adherence).
+      Silymarin is biologically plausible, but the studies linked here do not provide robust clinical evidence for specific health benefits in otherwise healthy individuals. In people with liver disease, a benefit of silymarin alone is not shown by the studies linked here, and it is not a substitute for established treatments and lifestyle modifications (alcohol cessation, weight loss, medication adherence).
 
       The gap between silymarin's popular reputation—as a universal liver detoxifier—and what the evidence actually shows is substantial. Marketing claims about "liver cleansing" or "detox support" exceed the science. The extract did not become popular because large clinical trials proved its efficacy; rather, it became popular because it fit into a compelling wellness narrative and has reasonable tolerability.
 
       ## Who Might Consider It and Why
 
-      Someone with chronic liver disease (hepatitis, NAFLD, alcoholic liver disease) might consider silymarin as an adjunct to medical treatment and lifestyle modification, with the understanding that evidence for benefit is modest and that it is not a replacement for proven therapies.
+      Someone with chronic liver disease (hepatitis, NAFLD, alcoholic liver disease) should discuss silymarin with the treating doctor first. The studies linked here do not establish a benefit, and it is not a replacement for proven therapies.
 
       Someone in good health seeking to optimize liver function through supplements should understand that the evidence does not support a broad hepatoprotective role in healthy populations. Avoiding known liver toxins (excess alcohol, acetaminophen overuse), maintaining a healthy diet, and regular exercise are far better supported by evidence.
 
@@ -138,10 +162,6 @@ relations:
     target: leber
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: hat_regulatorischen_status
     target: efsa-nicht-zugelassen
     direction: outgoing
@@ -150,4 +170,9 @@ relations:
     target: studie-20564545
     direction: outgoing
     confidence: 0.9
-    source: "pmid:29562618"
+    source: "pmid:20564545"
+  - relation: basiert_auf_studie
+    target: studie-22343419
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22343419"

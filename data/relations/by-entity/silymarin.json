@@ -8,12 +8,6 @@
       "confidence": 0.7
     },
     {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-nicht-zugelassen",
       "direction": "outgoing",
@@ -29,17 +23,11 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-28137772",
+      "target": "studie-22343419",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:28137772"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-21738288",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:21738288"
+      "source": "pmid:22343419",
+      "evidence_level": "human_rct"
     }
   ]
 }

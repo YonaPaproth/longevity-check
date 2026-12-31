@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,20 +25,26 @@ efsa_notes:
     The EU has not authorized any health claims for maca regarding libido, hormones, or energy.
 
 key_studies:
-  - ref: pmid-18654924
-    targets: [fertilitat, stress]
+  - ref: pmid-20691074
     finding:
       de: >-
-        Mögliche Vorteile bei subjektivem Wohlbefinden, aber keine starke Datenbasis.
+        Systematischer Review (4 RCTs, 131 Personen): begrenzte Hinweise auf ein besseres sexuelles Verlangen oder eine bessere Sexualfunktion; eine der Studien fand keinen Unterschied. Zahl, Größe und Qualität der Studien reichen für ein klares Urteil nicht aus. Fruchtbarkeit wurde nicht untersucht.
       en: >-
-        Possible benefits for subjective well-being in menopausal women, but limited by small evidence base.
+        Systematic review (4 RCTs, 131 people): limited evidence of better sexual desire or function; one of the trials found no difference. The number, size and quality of the trials are too limited for a firm conclusion. Fertility was not assessed.
+  - ref: pmid-18784609
+    targets: [depression]
+    finding:
+      de: >-
+        RCT im Crossover (14 Frauen nach der Menopause beendeten die Studie, 3,5 g/Tag, je 6 Wochen): Unter Maca waren Beschwerdewerte für Psyche und Sexualfunktion niedriger als unter Placebo. Die gemessenen Hormonwerte änderten sich nicht.
+      en: >-
+        Crossover RCT (completed by 14 postmenopausal women, 3.5 g/day, 6 weeks each): symptom scores for mood and sexual function were lower with maca than with placebo. The hormones measured did not change.
 
 locales:
   de:
     summary: >-
       Maca wird für Libido, Energie und hormonelle Balance beworben. Die Human-Daten sind da, aber eher klein und nicht so robust wie der Hype.
     evidenceSummary: >-
-      Maca ist vor allem für Libido, subjektives Wohlbefinden und menopausale Symptome untersucht. Es gibt positive Signale, aber die Daten sind klein und heterogen. Solide Hormoneffekte oder gesundes Altern-Vorteile sind nicht überzeugend belegt.
+      Maca ist vor allem für Libido, subjektives Wohlbefinden und menopausale Symptome untersucht. Es gibt positive Signale, aber die Daten sind klein und heterogen. Effekte auf Hormone, Fruchtbarkeit oder gesundes Altern sind mit den hier geprüften Studien nicht belegt.
     body: |
       ## Was ist Maca?
       
@@ -46,7 +52,9 @@ locales:
       
       ## Reality Check
       
-      Es gibt ein paar positive Studien – aber wenig, was nach wirklich harter klinischer Evidenz aussieht.
+      Ein systematischer Review von 2010 fand vier kleine Studien mit zusammen 131 Personen. Drei zeigten ein besseres sexuelles Verlangen oder eine bessere Sexualfunktion, eine nicht. Die Autoren halten die Daten für zu begrenzt für ein klares Urteil ([Review 2010](https://doi.org/10.1186/1472-6882-10-44)).
+
+      **Fruchtbarkeit** ist ein anderer Endpunkt. Der Review hat sie nicht untersucht, und wir haben keine geprüfte Studie verlinkt, die einen Nutzen dafür zeigt.
       
       ## Fazit
       
@@ -56,7 +64,7 @@ locales:
     summary: >-
       Marketed for libido, energy, and hormonal balance. Human data exist but are modest in size and strength—weaker evidence than typical promotion suggests.
     evidenceSummary: >-
-      Maca has been studied primarily for sexual desire, well-being, and menopausal symptoms. While some positive signals exist, the evidence base is small and heterogeneous. Robust effects on hormone levels or long-term aging outcomes are not convincingly demonstrated.
+      Maca has been studied primarily for sexual desire, well-being, and menopausal symptoms. While some positive signals exist, the evidence base is small and heterogeneous. The studies checked here do not show effects on hormone levels, fertility or long-term aging outcomes.
     body: |
       ## What is Maca?
 
@@ -68,33 +76,33 @@ locales:
 
       ## Evidence for Sexual Function
 
-      The strongest evidence for maca relates to sexual desire and erectile function, primarily in small human trials. A 2002 study by Gonzales and colleagues found that men taking maca showed improvements in sexual desire compared to placebo, without measurable changes in testosterone or other major hormones—an unexpected finding that suggests effects may be psychological or depend on downstream mechanisms not captured by basic hormone assays. More recent systematic reviews note these improvements consistently, but also acknowledge that most trials are small (typically 20–60 participants), short in duration (8–12 weeks), and sometimes poorly designed by modern standards.
-
-      Evidence is less clear for women. Some studies report benefits for sexual function or satisfaction in menopausal or postmenopausal women, but the number of high-quality trials remains limited.
+      A 2010 systematic review found four small trials with 131 people in total ([Shin et al. 2010](https://doi.org/10.1186/1472-6882-10-44)). Three of them reported better sexual desire or function than with placebo: one in healthy men, one in men with mild erectile dysfunction and one in postmenopausal women. One trial in eight cyclists found no difference from placebo. The trials lasted 2 to 12 weeks. The review calls their number, size and quality too limited for firm conclusions.
 
       ## Menopausal Symptoms and Mood
 
-      A 2008 study by Brooks and colleagues examined maca in menopausal women and found modest improvements in self-reported well-being and mood, though the sample was small and the clinical significance uncertain. Sexual dysfunction associated with menopause showed some improvement in certain trials, though effect sizes were generally small. Whether these benefits persist beyond the trial period or scale to broader quality-of-life improvements remains unknown.
+      One of the four trials in the 2010 review is a crossover trial by Brooks and colleagues, published in 2008. Fourteen postmenopausal women completed it and took 3.5 g of maca a day for 6 weeks. Scores for psychological symptoms and sexual dysfunction were lower than with placebo, while hormone levels did not change. With 14 participants, the result is preliminary. Whether it lasts beyond the trial period is unknown.
 
-      ## Hormone and Fertility Effects
+      ## Hormones and Fertility
 
-      Claims that maca improves testosterone, estrogen balance, or fertility are popular in online marketing. However, the human evidence is mixed. While a few small studies suggest possible benefits for sperm count or motility in men, the effect sizes are modest and not consistently replicated. For women, evidence for fertility benefit is anecdotal rather than rigorously demonstrated. Maca does not appear to significantly alter major circulating hormones in most users, which both explains its likely safety profile and raises questions about mechanisms behind reported benefits.
+      Marketing often links maca to testosterone, estrogen balance or fertility. In the 2008 trial, estradiol, FSH, LH and SHBG did not change.
+
+      **Fertility is a different endpoint from sexual function.** The 2010 review looked at sexual function only, and this page links no checked study that shows a fertility benefit.
 
       ## Safety and Tolerability
 
-      Maca appears well-tolerated in short-term use, with most adverse events in trials being mild gastrointestinal symptoms or headache. No serious safety signals have emerged from the available literature. Long-term safety data (beyond 12–24 weeks) are sparse. Because maca does not exert strong hormonal effects in most users, concerns about hormone-sensitive cancers or estrogen dominance are largely theoretical. However, individuals on blood thinners or with thyroid disease should exercise caution, as some traditional uses and preliminary in vitro data have raised questions (though human evidence of clinically significant interactions remains absent).
+      The two studies linked here are too small and too short to judge safety. The 2010 review reports no adverse event data for any of the four trials. Long-term safety is therefore unclear. People who take medicines or have a thyroid condition should ask a doctor or pharmacist first.
 
       ## Regulatory Status
 
-      Maca has not been approved by the European Food Safety Authority (EFSA) for any health claims. In the United States, it is marketed as a dietary supplement under the Dietary Supplement Health and Education Act (DSHEA), which means manufacturers can sell it without pre-market approval, but cannot make disease claims.
+      No health claim for maca is authorised in the EU. That is a regulatory status, not proof that maca has no effect. In the United States, it is marketed as a dietary supplement under the Dietary Supplement Health and Education Act (DSHEA), which means manufacturers can sell it without pre-market approval, but cannot make disease claims.
 
       ## Typical Dosing
 
-      Clinical trials typically use 1,500–3,000 mg of dried root powder daily, divided into one or more doses. Some formulations contain standardized extracts at lower doses (e.g., 600–1,000 mg), though the potency and consistency of these products vary widely.
+      The trials in the 2010 review used 1.5 to 3.5 g a day. The best dose is not known. These are study doses, not a recommendation.
 
       ## Bottom Line
 
-      Maca presents an interesting case of a traditionally used plant with some positive signals in small human trials, primarily for sexual desire and well-being. However, the evidence base is modest in size, often limited by small sample sizes and short follow-up periods. The mechanism remains unclear, and effects on hormones—one of the main selling points—are inconsistently demonstrated. For individuals seeking to improve sexual function or menopausal symptoms, maca may be worth exploring as a low-risk trial, particularly if guided by a knowledgeable practitioner. However, it should not be considered a proven therapy for these conditions, nor should marketing claims about hormone optimization be trusted without further evidence. Larger, well-designed trials and longer-term safety studies would help clarify its true benefits and risks.
+      Maca is a traditional food plant with limited positive signals for sexual desire and function from a few small trials. Effects on hormones and fertility are not supported by the studies checked here. It is not a proven treatment, and larger, longer trials are needed.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -105,7 +113,13 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
-  - relation: wird_eingesetzt_fuer
-    target: fertilitat
+  - relation: basiert_auf_studie
+    target: studie-20691074
     direction: outgoing
-    confidence: 0.5
+    confidence: 0.9
+    source: "pmid:20691074"
+  - relation: basiert_auf_studie
+    target: studie-18784609
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18784609"

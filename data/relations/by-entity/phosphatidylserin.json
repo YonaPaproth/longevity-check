@@ -14,34 +14,10 @@
       "confidence": 0.7
     },
     {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "verdauung",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "neuroprotektiv",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
       "relation": "kontraindiziert_bei",
       "target": "kontra-blutgerinnungsstoerung",
       "direction": "outgoing",
       "confidence": 0.7
-    },
-    {
-      "relation": "hat_regulatorischen_status",
-      "target": "efsa-zugelassen",
-      "direction": "outgoing",
-      "confidence": 1
     },
     {
       "relation": "basiert_auf_studie",
@@ -53,13 +29,6 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-19966578",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:19966578"
-    },
-    {
-      "relation": "basiert_auf_studie",
       "target": "studie-25933483",
       "direction": "outgoing",
       "confidence": 0.9,
@@ -68,11 +37,19 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-19861941",
+      "target": "studie-21103034",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:19861941",
-      "evidence_level": "expert_review"
+      "source": "pmid:21103034",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-15512856",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:15512856",
+      "evidence_level": "human_rct"
     }
   ]
 }

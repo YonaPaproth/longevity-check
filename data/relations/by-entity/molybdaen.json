@@ -2,18 +2,6 @@
   "entity": "molybdaen",
   "relations": [
     {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "oxidativer-stress",
-      "direction": "outgoing",
-      "confidence": 0.7
-    },
-    {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
@@ -21,17 +9,11 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-11911815",
+      "target": "studie-38187804",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:11911815"
-    },
-    {
-      "relation": "basiert_auf_studie",
-      "target": "studie-8906638",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:8906638"
+      "source": "pmid:38187804",
+      "evidence_level": "expert_review"
     }
   ]
 }
