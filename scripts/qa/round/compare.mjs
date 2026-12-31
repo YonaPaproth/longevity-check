@@ -57,13 +57,17 @@ export function group(item, findings, verdicts, first = () => true) {
 /**
  * @param statement { id, item, reviews: [{ reviewer, tier, status, outcome, findings, warnings }] }
  * @param verdicts valid answers of independent checkers   @param decisions Map finding key -> decision of a person
+ * @param sealed in a sealed test each decision counts for itself: a rejected finding never shares a group with one that is not, so
+ *   it can neither hide a real error nor get credit for one. Findings marked `owner_error` are one error of their own.
  */
-export function compare({ id, item, reviews }, verdicts, decisions) {
+export function compare({ id, item, reviews }, verdicts, decisions, sealed = false) {
   const all = reviews.flatMap((r) => r.findings), readers = reviews.filter((r) => r.status === 'valid').map((r) => r.reviewer);
   const own = verdicts.filter((v) => all.some((f) => f.key === v.finding));
   const joined = [...decisions].filter(([, d]) => d.same_as).map(([finding, d]) => ({ finding, same_as: d.same_as })); // a person may join two groups as well
   const late = new Set(reviews.filter((r) => r.tier === 'low-cost').flatMap((r) => r.findings.map((f) => f.key)));
-  const rows = group(item, all, [...own, ...joined], (f) => !late.has(f.key)).map((g) => {
+  const kind = (f) => (!sealed ? 'rest' : decisions.get(f.key)?.decision === 'rejected' ? 'rejected' : decisions.get(f.key)?.owner_error ? 'owner' : 'rest'), part = (k) => all.filter((f) => kind(f) === k);
+  const grouped = (list) => group(item, list, [...own, ...joined], (f) => !late.has(f.key));
+  const rows = [...grouped(part('rest')), ...[part('owner')].filter((g) => g.length), ...grouped(part('rejected'))].map((g) => {
     const checks = own.filter((v) => g.some((f) => f.key === v.finding)), of = (l) => l.map((f) => decisions.get(f.key)).filter(Boolean), base = g.filter((f) => !late.has(f.key));
     const human = of(base).length ? of(base) : of(g); // the error itself is settled on the findings of the frontier, if there are any
     const by = [...new Set(g.map((f) => f.reviewer))], severities = Object.fromEntries(by.map((r) => [r, worst(g.filter((f) => f.reviewer === r).map((f) => f.severity))]));
@@ -74,8 +78,7 @@ export function compare({ id, item, reviews }, verdicts, decisions) {
       severity_differs: new Set([...Object.values(severities), ...checks.map((v) => v.severity).filter(Boolean)]).size > 1,
       check: !checks.length ? 'open' : said.size > 1 ? 'disputed' : [...said][0],
       by_frontier: base.length > 0, // false: only a low-cost model reported it
-      rejected_by: by.filter((r) => { const mine = g.filter((f) => f.reviewer === r); return mine.every((f) => decisions.get(f.key)?.decision === 'rejected'); }),
-      owner_error: g.some((f) => decisions.get(f.key)?.owner_error === true),
+      owner_error: g.every((f) => kind(f) === 'owner'),
       context: Object.fromEntries(checks.map((v) => [v.finding, v.aspects])),
       decision: !human.length ? 'open' : decided.size > 1 ? 'contradictory' : [...decided][0],
       severity: human.length && decided.size === 1 && human[0].decision === 'confirmed' ? worst(human.map((d) => d.severity)) : null, // set by a person only
@@ -134,7 +137,7 @@ const per = (total, n) => (total === null || !n ? null : total / n);
 /** @param calls stored answers of the low-cost models   @param files accepted answer files of frontier reviewers */
 export function metrics({ rows, calls, files, evidence, decisions, paid }) {
   const models = Object.fromEntries([...new Set(calls.map((c) => c.model))].sort().map((m) => {
-    const own = calls.filter((c) => c.model === m), s = own.map((c) => c.seconds).filter((x) => typeof x === 'number');
+    const own = calls.filter((c) => c.model === m), times = own.map((c) => c.seconds), s = times.every(Number.isFinite) ? times : []; // one unknown time makes both figures unknown
     return [m, { answers: own.length, valid: own.filter((c) => c.status === 'valid').length, seconds_median: quantile(s, 0.5), seconds_p95: quantile(s, 0.95), tokens: Object.fromEntries(['input', 'output', 'reasoning'].map((k) => [k, known(own.map((c) => c.usage?.[k]))])), list_price_usd: known(own.map((c) => c.usd)), pass_usd: known(own.map((c) => c.pass_usd)) }];
   }));
   const found = rows.flatMap((r) => r.findings), confirmed = found.filter((f) => f.decision === 'confirmed').length, checked = found.filter((f) => f.check === 'confirmed').length;

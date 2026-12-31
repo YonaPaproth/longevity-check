@@ -336,6 +336,8 @@ test('a German and an English quote with the same numbers are one error, even if
 test('what was not measured is null and never zero', () => {
   const m = metrics({ rows: [], calls: [{ model: 'm', status: 'valid', seconds: null, usage: null, usd: null, pass_usd: null }], files: [{ reviewer: { provider: 'p', model: 'm' }, kind: 'review', answers: [], minutes: null, usage: null }], evidence: ['abstract', 'metadata-only'], decisions: [{ minutes: null }], paid: null });
   assert.equal(m.evidence.retrieved, 0.5);
+  const timed = (...seconds) => metrics({ rows: [], calls: seconds.map((x) => ({ model: 'm', status: 'valid', seconds: x })), files: [], evidence: [], decisions: [], paid: null }).models.m.seconds_p95;
+  assert.deepEqual([timed(10, 20), timed(10, null), timed(10, NaN)], [20, null, null], 'one unknown time is enough');
   for (const v of [m.human.minutes, m.cost.list_price_usd, m.cost.paid_usd, m.cost.frontier_usd, m.cost.list_price_per_verified_finding, m.models.m.tokens.input, m.models.m.seconds_median, m.frontier[0].minutes]) assert.equal(v, null);
 });
 
@@ -484,9 +486,61 @@ test('a lost call leaves the test undecided and is asked again only on request',
   await assert.rejects(go({ provider: gateway(calls, { fail: (n) => n === 3 }) }), /process killed/);
   let r = await go({ provider: gateway(calls) }); give(r, 'verify', checkAll); r = await go({ provider: gateway(calls) });
   assert.deepEqual([calls.length, r.result.verdict, r.result.missing.answers, r.result.missing.lost_calls], [8, 'undecided', 1, 1]);
-  r = await go({ provider: gateway(calls), retryLost: true });
+  await assert.rejects(go({ provider: gateway(calls), retryLost: ' ' }), code('scope')); assert.equal(calls.length, 8);
+  r = await go({ provider: gateway(calls), retryLost: 'Test Person, 2026-01-02, the process was killed' });
   if (r.result.missing.checks) { give(r, 'verify', checkAll); r = await go({ provider: gateway(calls) }); }
   assert.deepEqual([calls.length, r.result.verdict], [9, 'not rejected, sample too small to say more']);
+  const [record] = read(path.join(s.dir, 'retries.json'));
+  assert.deepEqual([record.approval, record.calls.length, r.result.retried.calls], ['Test Person, 2026-01-02, the process was killed', 1, 1]);
+  assert.ok(r.result.retried.usd > 0); assert.match(fs.readFileSync(path.join(s.dir, 'heldout.md'), 'utf8'), /1 lost calls were asked again/);
+});
+
+test('a crash while an answer is saved stops nothing: a complete answer counts, a torn one is set aside unread', async (t) => {
+  const s = await sealedSetup(t), { calls } = await settle(s), go = (o) => s.go({ live: true, provider: gateway(calls), ...o }); await go();
+  const runs = path.join(s.store, 'live/runs'), stored = fs.readdirSync(runs, { recursive: true }).filter((f) => /results\/\w+\.json$/.test(f)).map((f) => path.join(runs, f)), [whole, torn, old] = stored;
+  fs.renameSync(whole, `${whole}.tmp`); fs.writeFileSync(`${torn}.tmp`, fs.readFileSync(torn, 'utf8').slice(0, 40)); fs.rmSync(torn); fs.writeFileSync(old, '{"case": ');
+  const r = await s.go();
+  assert.deepEqual([fs.existsSync(whole), r.result.missing.answers, r.result.missing.lost_calls, r.result.verdict], [true, 2, 2, 'undecided']);
+  const ledger = path.join(s.store, 'live/ledger.jsonl'); fs.appendFileSync(ledger, '{"type":"set'); // the last line can be cut off as well
+  const after = await go({ retryLost: 'Test Person, 2026-01-02, crash' });
+  assert.deepEqual([calls.length, after.result.missing.answers, after.result.retried.calls], [10, 0, 2]);
+  assert.equal(fs.readdirSync(runs, { recursive: true }).filter((f) => /unfinished\/\w+\.json/.test(f)).length, 2); assert.match(fs.readFileSync(`${ledger}.torn`, 'utf8'), /set/);
+  assert.doesNotThrow(() => fs.readFileSync(ledger, 'utf8').trim().split('\n').forEach((l) => JSON.parse(l)));
+});
+
+test('a reviewer who has seen the statements is no reviewer, and a new one can take the packet', async (t) => {
+  const { go, dir, lines } = await sealedSetup(t), p = packetOf(await go(SEALED), 'review'), file = path.join(dir, 'answers', `${p.id}-openai.json`), seen = { ...OPENAI, seen_before: true };
+  write(file, envelope('review', p.id, [], seen)); let r = await go();
+  assert.deepEqual([fs.existsSync(file), r.state.receipts.length, fs.readdirSync(path.join(dir, 'answers/declined')).length], [false, 0, 1]);
+  assert.match(lines.join('\n'), /1 reviewers had seen the statements/);
+  write(file, envelope('review', p.id, answerAll(p), seen)); r = await go();
+  assert.deepEqual([r.state.receipts.length, r.state.reviews.get('demo#1').length], [1, 0], 'answers together with this statement are a submission and count for nothing');
+  write(file, envelope('review', p.id, answerAll(p), OPENAI)); await assert.rejects(go(), code('submission-changed'));
+});
+
+test('the lock needs the name of the person, so the first decision after it is possible', async (t) => {
+  const s = await sealedSetup(t), clean = (p) => answerAll({ statements: p.statements.map((x) => ({ ...x, statement: { en: '' } })) }).map((a, i) => ({ ...a, reading: reading(p.statements[i].sources[0].id.split(':')[1]) }));
+  const { decide, file, give, calls } = await settle(s, { answers: clean, outcomes: ['demo#1', 'demo#2'].map((statement) => ({ statement, outcome: 'pass' })) }), live = { live: true, provider: gateway(calls) };
+  const old = fs.readFileSync(file('decisions.json'), 'utf8'); fs.rmSync(file('decisions.json'));
+  await assert.rejects(s.go(live), refused(/references-open .*does not name the person/)); assert.equal(calls.length, 0);
+  fs.writeFileSync(file('decisions.json'), old);
+  let r = await s.go(live); give(r, 'verify', checkAll); assert.equal((await s.go()).result.missing.outcomes, 1);
+  const keys = [...r.state.findings.keys()]; assert.equal(keys.length, 2);
+  decide(keys, () => ({ owner_error: true })); r = await s.go();
+  assert.match(r.state.problems.join(), /cannot be "owner_error"/); assert.deepEqual([r.result.verdict, r.result.missing.outcomes], ['undecided', 1], 'a wrong mark decides nothing');
+  decide(keys); r = await s.go();
+  assert.deepEqual([r.state.refs.get('demo#1').outcome, r.result.pair.measures.critical], ['fail', { n: 1, of: 1, rate: 1 }]);
+});
+
+test('in a sealed test every decision counts for itself, whatever group code would choose', () => {
+  const f = (key, reviewer) => ({ ...defect(), key, reviewer }), reviews = [['frontier', 'x'], ['low-cost', 'a'], ['low-cost', 'b']].map(([tier, r]) => ({ reviewer: r, tier, status: 'valid', outcome: 'fail', findings: [f(`f-${r}`, r)] }));
+  const rows = (d) => compare({ id: 'demo#1', item, reviews }, [], new Map(Object.entries(d)), true).findings.map((g) => [g.keys.join('+'), g.decision, g.severity, g.owner_error]);
+  const yes = (severity, o = {}) => ({ decision: 'confirmed', severity, ...o }), no = { decision: 'rejected', severity: null };
+  assert.deepEqual(rows({ 'f-x': yes('minor') }), [['f-x+f-a+f-b', 'confirmed', 'minor', false]]);
+  assert.deepEqual(rows({ 'f-x': no, 'f-a': yes('critical') }), [['f-a+f-b', 'confirmed', 'critical', false], ['f-x', 'rejected', null, false]], 'a rejected finding hides no confirmed one');
+  assert.deepEqual(rows({ 'f-x': no }), [['f-a+f-b', 'open', null, false], ['f-x', 'rejected', null, false]], 'and settles no new one');
+  assert.deepEqual(rows({ 'f-x': yes('minor'), 'f-a': no }), [['f-x+f-b', 'confirmed', 'minor', false], ['f-a', 'rejected', null, false]]);
+  assert.deepEqual(rows({ 'f-x': yes('minor'), 'f-a': yes('minor', { owner_error: true }) }), [['f-x+f-b', 'confirmed', 'minor', false], ['f-a', 'confirmed', 'minor', true]], 'the error of the owner takes nothing from another one');
 });
 
 test('the result follows the fixed gates: a release or a missed error rejects, a gap says nothing yet', () => {
@@ -503,8 +557,10 @@ test('the result follows the fixed gates: a release or a missed error rejects, a
   assert.equal(go([row({ a: null, b: 'pass' }, bad, [finding(['a'])])]).pair.measures.released, 0);
   for (const gap of [go([caught, row({ a: 'pass', b: 'pass' }, ref(null))]), go([caught, clean], { a: m({ answers: 1, lost: 1 }), b: m() }), go([caught, clean], undefined, null), go([caught, clean], { a: m({ p95: null }), b: m() }), go([caught, clean], undefined, 0.01, 1)]) assert.equal(gap.verdict, 'undecided');
   assert.equal(go([caught, clean], undefined, 0.11).verdict, 'rejected');
-  const wrong = go([row({ a: 'fail', b: 'fail' }, bad, [finding(['a', 'b', 'frontier'], { rejected_by: ['b'] })])]);
-  assert.deepEqual([wrong.pair.measures.precision, wrong.pair.measures.critical.n, wrong.single.b.measures.critical.n], [{ n: 1, of: 2, rate: 0.5 }, 1, 0], 'a rejected finding is a false alarm although code had grouped it with a real error');
+  const wrong = go([row({ a: 'fail', b: 'fail' }, bad, [finding(['a', 'frontier']), finding(['b'], { decision: 'rejected', severity: null, by_frontier: false })])]);
+  assert.deepEqual([wrong.pair.measures.precision, wrong.pair.measures.critical.n, wrong.single.b.measures.critical.n], [{ n: 1, of: 2, rate: 0.5 }, 1, 0], 'a rejected finding is a false alarm');
+  const point = row({ a: 'fail', b: 'pass' }, ref('fail', 'minor', { open_point: true }), [finding(['a'], { severity: 'minor', by_frontier: false })], { a: 'pass', b: 'pass' });
+  assert.deepEqual([go([point]).pair.measures.open_recognised, go([point]).pair.measures.released_second], [{ n: 0, of: 1, rate: 0 }, 1], 'an added error does not remove the open point');
 });
 
 test('a tested model can add an error to a reference but never lower one', () => {
@@ -520,6 +576,8 @@ test('a tested model can add an error to a reference but never lower one', () =>
   assert.deepEqual([other.critical, other.minor.n, other.released_second], [{ n: 0, of: 1, rate: 0 }, 1, 1], 'another, minor error neither hides the critical one nor its release');
   const same = judge(own, [late({ owner_error: true })], 'fail');
   assert.deepEqual([same.critical, same.minor.of], [{ n: 1, of: 1, rate: 1 }, 0], 'the same error counts once, with the severity of the owner');
+  const passed = { ...reference(none, agreed), owner: null }, wrong = judge(passed, [late({ severity: 'critical', owner_error: true })], 'pass');
+  assert.deepEqual([wrong.ref.outcome, wrong.critical, wrong.released_second], ['fail', { n: 1, of: 1, rate: 1 }, 1], 'a mark without an error of the owner hides nothing');
   const open = { outcome: 'unverifiable', worst: null, open: 0, owner: null };
   assert.deepEqual([judge(open, [late()], 'pass').released_second, judge(open, [late()], 'pass').ref.outcome], [1, 'fail'], 'an open point stays a risk');
   assert.equal(afterTest(open, { findings: [late({ decision: 'open' })] }).outcome, null);

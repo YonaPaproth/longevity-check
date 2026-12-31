@@ -40,20 +40,22 @@ Nothing is redrawn or replaced. Each result names how many statements were left.
    memory, tools, repository or project files. Each answer is saved unchanged as `PACKET-anthropic.json` or `PACKET-openai.json`.
    Its receipt is noted before it is read, and the first one counts, even if it is unusable: then the owner settles the
    statements. Only a code fence around the JSON is removed. A session that says it has seen the statements and gives no answers
-   is no submission.
+   is no submission: its file is kept under `answers/declined`, and a new session can take the packet. The same holds for step 2.
 2. **Check.** The other provider checks each finding. The checker sees neither author nor severity. An unusable check is noted like
    an unusable review, and the owner decides without it.
 3. **Decision.** The owner decides on every finding and its severity. If a statement has no confirmed error and the two
    reviewers do not both say "pass" or both say "unverifiable", the owner settles that too. The owner also looks at every
    agreed statement about safety and at a random quarter of the other agreed ones; the hash of the freeze decides which. An
    error found this way, which nobody had reported, is recorded as "fail" with a severity. A confirmed finding contradicts the
-   outcomes "pass" and "unverifiable"; such a statement stays open.
-4. **Lock.** No tested model is asked before both providers have answered every packet, every finding was checked and every
-   statement has a reference. Then the computed references, all submissions, checks and decisions are fixed. The command
+   outcomes "pass" and "unverifiable"; such a statement stays open. Each finding counts by its own decision.
+4. **Lock.** No tested model is asked before both providers have answered every packet, every finding was checked, every
+   statement has a reference and the decision file names the owner. Then the computed references, all submissions, checks and decisions are fixed. The command
    refuses to continue if any of them changes, or if the lock is gone after a call was started.
 5. **One run.** Each tested model answers every statement twice. A completed call is never repeated. A call that was started but
-   left no answer, for example after a crash, is asked again only with `--retry-lost`: nobody has seen its answer. Each live run and
-   each such retry needs the owner's approval.
+   left no complete answer, for example after a crash, is asked again only with `--retry-lost`, for both models alike: nobody has
+   seen its answer. The remains of a half-saved answer are set aside unread; an answer that was saved completely counts. Each
+   live run and each such retry needs the owner's approval. `retries.json` records it with the calls and the reason, and the
+   result shows their number, price and time, which are in no gate.
 6. **New findings.** Every finding of a tested model is checked by one of the two providers. One that fits no error of the
    reference also needs the owner's decision. If confirmed, it is added as an error. It can add to a reference and never lowers one.
    The result says "undecided" until all of this is complete.
@@ -64,14 +66,20 @@ Nothing is redrawn or replaced. Each result names how many statements were left.
 - A tested model found an error if its finding was put into the same group. Two of three signs have to agree: the words of the
   statement, the words of the source, the category. A checker or the owner can join two groups with `same_as`. A finding of a tested
   model joins the error it fits best and never makes one error out of two of the reference.
+- A rejected finding is never in the group of an error. A finding of a tested model that resembles a rejected one needs its own decision.
 - The pair found an error if either model did. The pair releases a statement only if both say "pass".
 - An answer that is malformed or quotes words that are not in the source finds nothing and releases nothing. It counts as not
-  passed, and its findings are not used at all. A missing answer leaves the result undecided.
+  passed, and its findings are not used at all. The same holds for a call that the provider answered with an error or not in time. A missing answer leaves the
+  result undecided.
 - The first answer of each model is scored. The second one counts for releases, valid answers, quotes and time only.
 - An error that only the owner saw counts as missed. If a tested model reports that very error, the owner marks its finding with
   `owner_error`: it counts once, as found, with the severity the owner gave before. Any other finding in that statement is separate.
-- A finding that a person rejected is a false alarm, whatever severity the model gave it and whatever group it was put into.
+  The mark is refused, and the finding stays open, unless the owner had recorded such an error for the statement.
+- A statement with an open point stays one, also if a tested model adds an error to it: the point is recognised only if the pair says
+  "unverifiable".
+- A finding that a person rejected is a false alarm, whatever severity the model gave it.
 - The price is the list price of the first answers of both models, divided by the number of statements.
+- One unknown price or answer time leaves the result undecided.
 
 ## Gates
 
@@ -114,7 +122,7 @@ pnpm qa:round --freeze-values heldout-1          # current values; opens no seal
 pnpm qa:round NAME --sealed heldout-1            # start after the merge; offline
 pnpm qa:round NAME                               # read answers, show what is missing
 pnpm qa:round NAME --live                        # step 5, after the lock and with an approved configuration
-pnpm qa:round NAME --live --retry-lost           # only after a crash
+pnpm qa:round NAME --live --retry-lost "WHO, WHEN, WHY"   # only after a crash
 ```
 
 ## Limits

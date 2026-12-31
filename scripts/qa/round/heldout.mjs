@@ -92,7 +92,7 @@ export function reference(row, own, settled, look = false) {
  * that was open stays a risk, and an error of the owner keeps its severity.
  */
 export function afterTest(base, row) {
-  const added = row.findings.filter((f) => !f.by_frontier), open = added.filter((f) => !['confirmed', 'rejected'].includes(f.decision)).length, more = added.filter((f) => f.decision === 'confirmed' && !f.owner_error).map((f) => f.severity);
+  const added = row.findings.filter((f) => !f.by_frontier), open = added.filter((f) => !['confirmed', 'rejected'].includes(f.decision)).length, more = added.filter((f) => f.decision === 'confirmed' && !(f.owner_error && base.owner)).map((f) => f.severity);
   return { outcome: base.outcome === null || open ? null : more.length ? 'fail' : base.outcome, worst: worst([base.worst, ...more].filter(Boolean)), open: base.open + open, owner: base.owner, open_point: base.outcome === 'unverifiable' };
 }
 
@@ -119,30 +119,31 @@ const joint = (list) => (list.includes('fail') ? 'fail' : list.includes('unverif
  * @param rows [{ id, outcomes: { model: outcome | null }, findings, reference, second: { model: outcome | null } }]
  * @param models per model { expected, answers, lost, valid, quotes, quotes_ok, invented, p95 }, where `answers` are stored answers
  * @param usd list price per statement for the first answers of all models, or null   @param unchecked findings without an independent check
+ * @param retried lost calls that were asked again: { usd, seconds } of the first attempt, reported and in no gate
  */
-export function score({ rows, models, usd, unchecked = 0, limits: a }) {
+export function score({ rows, models, usd, unchecked = 0, retried = [], limits: a }) {
   const names = Object.keys(models), total = (k) => names.reduce((s, m) => s + (models[m][k] ?? 0), 0);
   const missing = { answers: total('expected') - total('answers'), lost_calls: total('lost'), outcomes: rows.filter((r) => r.reference.outcome === null).length, checks: unchecked, price: usd === null ? 1 : 0, times: names.filter((m) => models[m].p95 === null).length };
   const complete = ['answers', 'outcomes', 'checks', 'price', 'times'].every((k) => missing[k] === 0);
   const one = (members) => {
     const said = (r) => joint(members.map((m) => r.outcomes[m] ?? null)), again = (r) => joint(members.map((m) => r.second[m] ?? null));
     // An answer without valid quotes counts as no answer: it finds nothing and releases nothing.
-    const hits = (r, f) => f.found_by.filter((m) => members.includes(m) && r.outcomes[m] != null), found = (r, f) => hits(r, f).some((m) => !f.rejected_by?.includes(m));
+    const hits = (r, f) => f.found_by.filter((m) => members.includes(m) && r.outcomes[m] != null), found = (r, f) => hits(r, f).length > 0;
     const errors = (severity) => rows.flatMap((r) => {
       const confirmed = r.findings.filter((f) => f.decision === 'confirmed');
-      const seen = confirmed.filter((f) => f.owner_error); // the error the owner saw first: one error with the severity the owner gave it
-      return [...confirmed.filter((f) => !f.owner_error && f.severity === severity).map((f) => found(r, f)), ...(r.reference.owner === severity ? [seen.some((f) => found(r, f))] : [])];
+      const mine = (f) => Boolean(f.owner_error && r.reference.owner), seen = confirmed.filter(mine); // the error the owner saw first: one error with the severity the owner gave it
+      return [...confirmed.filter((f) => !mine(f) && f.severity === severity).map((f) => found(r, f)), ...(r.reference.owner === severity ? [seen.some((f) => found(r, f))] : [])];
     });
     const recall = (severity) => { const l = errors(severity); return ratio(l.filter(Boolean).length, l.length); };
-    // A finding that a person rejects is a false alarm, also if code had put it into the group of a real error.
-    const reported = rows.flatMap((r) => r.findings.flatMap((f) => (f.decision === 'rejected' ? (hits(r, f).length ? [false] : []) : f.decision === 'confirmed' ? [...(found(r, f) ? [true] : []), ...(hits(r, f).some((m) => f.rejected_by?.includes(m)) ? [false] : [])] : []))), of = (outcome) => rows.filter((r) => r.reference.outcome === outcome);
-    const danger = rows.filter((r) => r.reference.open_point || r.reference.outcome === 'unverifiable' || ['critical', 'major'].includes(r.reference.worst));
+    const reported = rows.flatMap((r) => r.findings.filter((f) => ['confirmed', 'rejected'].includes(f.decision) && found(r, f)).map((f) => f.decision === 'confirmed')), of = (outcome) => rows.filter((r) => r.reference.outcome === outcome);
+    const point = (r) => Boolean(r.reference.open_point) || r.reference.outcome === 'unverifiable', points = rows.filter(point); // also if a tested model added an error
+    const danger = rows.filter((r) => point(r) || ['critical', 'major'].includes(r.reference.worst));
     const sum = (k) => members.reduce((s, m) => s + models[m][k], 0);
     const m = {
       critical: recall('critical'), major: recall('major'), minor: recall('minor'),
       precision: ratio(reported.filter(Boolean).length, reported.length),
       clean_passed: ratio(of('pass').filter((r) => said(r) === 'pass').length, of('pass').length),
-      open_recognised: ratio(of('unverifiable').filter((r) => said(r) === 'unverifiable').length, of('unverifiable').length),
+      open_recognised: ratio(points.filter((r) => said(r) === 'unverifiable').length, points.length),
       released: danger.filter((r) => said(r) === 'pass').length, released_second: danger.filter((r) => again(r) === 'pass').length,
       valid_answers: ratio(sum('valid'), sum('expected')), located_quotes: ratio(sum('quotes_ok'), sum('quotes')),
       invented: sum('invented'), p95: members.some((x) => models[x].p95 === null) ? null : Math.max(...members.map((x) => models[x].p95)),
@@ -161,7 +162,8 @@ export function score({ rows, models, usd, unchecked = 0, limits: a }) {
   const small = size.critical_errors < a.min_critical_findings || size.correct_statements < a.min_clean_cases;
   // A gate that is already missed in an incomplete test may still change with an open decision, so nothing is said before the end.
   const verdict = !complete ? 'undecided' : Object.values(pair.gates).includes(false) ? 'rejected' : small ? 'not rejected, sample too small to say more' : 'not rejected';
-  return { verdict, qualified: false, missing, size, pair, single: Object.fromEntries(names.map((m) => [m, one([m])])) };
+  const again = { calls: retried.length, usd: retried.reduce((s, x) => s + x.usd, 0), seconds: retried.reduce((s, x) => s + x.seconds, 0) };
+  return { verdict, qualified: false, missing, retried: again, size, pair, single: Object.fromEntries(names.map((m) => [m, one([m])])) };
 }
 
 const show = (r) => (r.of ? `${r.n} of ${r.of} (${Math.round(r.rate * 100)}%)` : 'no case');
@@ -170,6 +172,7 @@ export function resultPage(sample, result, { left_out: left, kept_although_chang
   return [`# Result on ${sample}`, '', `**${result.verdict}.** This qualifies nothing: every statement keeps its frontier review and a person's decision.`, '',
     ...(result.verdict === 'undecided' ? [`Still missing: ${Object.entries(result.missing).filter(([, n]) => n).map(([k, n]) => `${n} ${k.replaceAll('_', ' ')}`).join(', ')}.${result.missing.lost_calls ? ' A lost call is asked again only with `--retry-lost`, after the owner agrees.' : ''}`, ''] : []),
     `${result.size.statements} statements. Left out before the start: ${Object.entries(left).map(([k, n]) => `${n} ${k.replaceAll('_', ' ')}`).join(', ')}. Judged in their frozen version although the page has changed since: ${changed}.`, '',
+    ...(result.retried.calls ? [`${result.retried.calls} lost calls were asked again. Their first attempts are in no gate: up to $${result.retried.usd.toFixed(4)} and ${result.retried.seconds.toFixed(0)} seconds.`, ''] : []),
     `| | ${cols.map(([n]) => n).join(' | ')} |`, `|---|${cols.map(() => '---').join('|')}|`,
     row('Critical errors found', (m) => show(m.critical)), row('Major errors found', (m) => show(m.major)), row('Minor errors found (no gate)', (m) => show(m.minor)), row('Findings that are right', (m) => show(m.precision)),
     row('Correct statements passed', (m) => show(m.clean_passed)), row('Open points recognised', (m) => show(m.open_recognised)), row('Released with a serious error or open point, first / second answer', (m) => `${m.released} / ${m.released_second}`),

@@ -118,6 +118,12 @@ export function checkVerification(raw, finding, provider, siblings) {
 const VENDORS = { claude: 'anthropic', chatgpt: 'openai', codex: 'openai', 'z.ai': 'zai', zhipu: 'zai', google: 'google', gemini: 'google' };
 export const vendor = (name) => { const k = name.toLowerCase().replace(/\s+/g, ''); return VENDORS[k] ?? k; };
 
+/** A reviewer who says that the statements were seen before and gives no answer. That is no submission, so another one may take the packet. */
+export function declined(raw, packet, provider) {
+  const kind = String(raw?.prompt ?? '').split('-')[0], parsed = PROMPTS[kind] ? envelope(kind).safeParse(raw) : { success: false };
+  return parsed.success && parsed.data.seen_before && !parsed.data.answers.length && packet.kind === kind && parsed.data.packet === packet.id && vendor(parsed.data.reviewer.provider) === provider;
+}
+
 /** Reads an answer file against the packet it names. */
 export function openAnswers(raw, packets) {
   const kind = String(raw?.prompt ?? '').split('-')[0];

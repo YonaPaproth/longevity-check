@@ -9,7 +9,12 @@ import { buildMessages } from './prompt.mjs';
 import { resolveModels } from './providers.mjs';
 import { checkResponse, responseJsonSchema } from './response.mjs';
 
-const write = (file, value) => fs.writeFileSync(file, `${JSON.stringify(value, null, 1)}\n`, { flag: 'wx', mode: 0o600 });
+/** Complete or not there: written beside the target, then renamed. A crash can only leave `FILE.tmp`. Nothing is overwritten. */
+const write = (file, value) => {
+  if (fs.existsSync(file)) throw new Error(`${file} exists`);
+  fs.writeFileSync(`${file}.tmp`, `${JSON.stringify(value, null, 1)}\n`, { flag: 'wx', mode: 0o600, flush: true });
+  fs.renameSync(`${file}.tmp`, file);
+};
 // Content decides: a changed source, claim, prompt, policy or model makes a new request, everything else is reused.
 /** Also the name of the result file, so a reader can find one answer without opening others. */
 export const requestId = (config, track, item, model, repeat) => sha256([config.sha256, track, caseHash(item), model, repeat].join('|')).slice(0, 16);
