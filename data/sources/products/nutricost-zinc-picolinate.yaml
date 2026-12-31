@@ -50,10 +50,19 @@ ratings:
       de: "Nutricost verweist auf Third-Party-Testing und GMP-Herstellung. Kein spezifisches Zertifikat wie NSF Sport vorhanden."
       en: "Nutricost references third-party testing and GMP production. No specific certification such as NSF Sport present."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Nach unseren Daten liefert die Tagesportion 25 mg Zink. Das erreicht allein schon die Obergrenze von 25 mg pro Tag für Erwachsene, die Zink aus der Nahrung einschließt."
+    en: "According to our data, the daily serving provides 25 mg of zinc. This alone reaches the upper level of 25 mg a day for adults, which includes zinc from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Zinkpicolinat mit 25 mg pro Kapsel zu einem sehr günstigen Preis. Solides Basics-Supplement für Immunsystem und allgemeine Gesundheit."
-    verdictNote: "Wenn du einfach ein günstiges, solides Zinkprodukt willst, ist Nutricost eine gute Wahl. Für DE-Käufer gibt es aber praktischere lokale Alternativen."
+    verdictNote: "Günstiges, einfaches Zinkprodukt, das allein schon die Obergrenze pro Tag erreicht. Für Käufer in Deutschland gibt es praktischere lokale Alternativen."
     body:
       description: "Nutricost Zinc Picolinate liefert **25 mg Zinkpicolinat pro Kapsel** — eine gut bioverfügbare Zinkverbindung, die häufig als verträglicher als Zinkgluconat oder Zinksulfat gilt. Zink ist für zahlreiche Körperfunktionen essenziell: Immunabwehr, Wundheilung, Hormonstoffwechsel und kognitive Leistung."
       pros:
@@ -69,7 +78,7 @@ locales:
       usage: "Tägliche Einnahme vorher ärztlich abklären. Zu einer Mahlzeit nehmen."
   en:
     summary: "Zinc picolinate at 25 mg per capsule at a very affordable price. Solid basics supplement for immune function and general health."
-    verdictNote: "If you want a simple, affordable, solid zinc product, Nutricost is a good choice. For German buyers, more convenient local alternatives exist."
+    verdictNote: "Inexpensive, simple zinc product that alone reaches the daily upper level. For German buyers, more convenient local alternatives exist."
     body:
       description: "Nutricost Zinc Picolinate delivers **25 mg zinc picolinate per capsule** — a well-bioavailable zinc compound often considered more tolerable than zinc gluconate or sulfate. Zinc is essential for numerous body functions: immune defense, wound healing, hormone metabolism, and cognitive performance."
       pros:

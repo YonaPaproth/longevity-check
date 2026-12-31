@@ -1,0 +1,47 @@
+// The safety cap limits the verdict of a product and never touches its score.
+import assert from 'node:assert/strict';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import matter from 'gray-matter';
+import { SAFETY_CAPS, autoVerdict } from '../src/utils/scoring.ts';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const at = (...p) => path.join(root, ...p);
+
+test('safety cap: an EU rule always ends in "not recommended"', () => {
+  for (const score of [2, 6, 9.9]) assert.equal(autoVerdict(score, 9, 'eu-rule'), 'nicht-empfehlenswert');
+});
+
+test('safety cap: an upper level allows "acceptable" at most and never raises a verdict', () => {
+  assert.equal(autoVerdict(9.9, 9, 'upper-level'), 'akzeptabel');
+  assert.equal(autoVerdict(6, 9, 'upper-level'), 'akzeptabel');
+  assert.equal(autoVerdict(4, 9, 'upper-level'), 'nicht-empfehlenswert');
+  assert.equal(autoVerdict(9.9, 2, 'upper-level'), 'nicht-empfehlenswert');
+});
+
+test('safety cap: without a rule the verdict is unchanged, and an unknown rule is an error', () => {
+  assert.equal(autoVerdict(7, 9), 'empfehlenswert');
+  assert.equal(autoVerdict(9.9, 5), 'akzeptabel');
+  assert.throws(() => autoVerdict(9, 9, 'typo'), /Unknown safety rule/);
+});
+
+test('safety cap: source, both pages and graph entity agree for every capped product', () => {
+  const page = (dir, id) => matter(readFileSync(at(dir, `${id}.mdx`), 'utf8')).data;
+  let capped = 0;
+  for (const f of readdirSync(at('data/sources/products')).filter((f) => f.endsWith('.yaml'))) {
+    const id = f.slice(0, -5), { safetyCap } = matter(readFileSync(at('data/sources/products', f), 'utf8')).data;
+    if (!existsSync(at('src/content/products', `${id}.mdx`))) continue;
+    const de = page('src/content/products', id), en = page('src/content/en/products', id);
+    const entity = JSON.parse(readFileSync(at('data/entities/products', `${id}.json`), 'utf8'));
+    assert.deepEqual([de.safetyCap?.rule, en.safetyCap?.rule, entity.safetyRule], Array(3).fill(safetyCap?.rule), id);
+    if (!safetyCap) continue;
+    capped++;
+    assert.ok(safetyCap.rule in SAFETY_CAPS, id);
+    assert.ok(safetyCap.reason.de && safetyCap.reason.en && safetyCap.sourceUrl && safetyCap.checkedAt, id);
+    assert.notEqual(de.verdict, 'empfehlenswert', id);
+    assert.deepEqual([en.verdict, entity.verdict], [de.verdict, de.verdict], id);
+  }
+  assert.ok(capped > 0);
+});

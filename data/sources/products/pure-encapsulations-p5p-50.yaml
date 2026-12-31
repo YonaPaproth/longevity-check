@@ -51,10 +51,19 @@ ratings:
       de: "Pure Encapsulations testet jede Charge über unabhängige Labors auf Schwermetalle und Potenz."
       en: "Pure Encapsulations tests each batch through independent labs for heavy metals and potency."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion von 50 mg P5P entspricht rechnerisch etwa 34 mg Vitamin B6. Das liegt über der Obergrenze von 12 mg pro Tag für Erwachsene, die Vitamin B6 aus der Nahrung einschließt."
+    en: "The daily serving of 50 mg P5P corresponds to about 34 mg of vitamin B6 by calculation. This is above the upper level of 12 mg a day for adults, which includes vitamin B6 from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Hypoallergenes aktives B6 als Pyridoxal-5-Phosphat mit 50 mg pro Kapsel, beliebt für P5P-lastige Neuro- und Energieprotokolle."
-    verdictNote: "Sauberes P5P für alle, die aktive B6-Formen brauchen."
+    verdictNote: "Sauber hergestelltes P5P, aber weit über der Obergrenze für Vitamin B6 dosiert. Nur nach ärztlicher Rücksprache."
     body:
       description: "50 mg Pyridoxal-5-Phosphat pro hypoallergener Kapsel. Die Formulierung verzichtet auf Gluten, Milch, Soja und unnötige Zusatzstoffe und richtet sich an empfindliche Personen."
       pros:
@@ -68,7 +77,7 @@ locales:
       usage: "Nur nach ärztlicher Rücksprache einnehmen. Bei Kribbeln oder Taubheitsgefühl absetzen und ärztlich abklären lassen."
   en:
     summary: "Hypoallergenic active B6 as pyridoxal-5-phosphate, 50 mg per capsule — popular for neuro and energy protocols."
-    verdictNote: "Clean P5P for anyone who needs the active form of vitamin B6."
+    verdictNote: "Cleanly made P5P, but dosed far above the upper level for vitamin B6. Only on medical advice."
     body:
       description: "50 mg pyridoxal-5-phosphate per hypoallergenic capsule. The formula avoids gluten, dairy, soy, and unnecessary additives, making it suitable for sensitive individuals."
       pros:

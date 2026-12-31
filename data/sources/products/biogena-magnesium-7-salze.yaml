@@ -51,10 +51,19 @@ ratings:
       de: "Hausinterne Laborprüfung jeder Charge, zusätzlich externe Analytik nach EU-Pharmastandard."
       en: "In-house laboratory testing of every batch, plus external analysis according to EU pharmaceutical standards."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die volle Tagesportion von 2 Kapseln liefert 300 mg Magnesium. Das liegt über der Obergrenze von 250 mg pro Tag aus Präparaten und angereicherten Lebensmitteln."
+    en: "The full daily serving of 2 capsules provides 300 mg of magnesium. This is above the upper level of 250 mg a day from supplements and fortified foods."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Sieben verschiedene Magnesium-Verbindungen für breite Bioverfügbarkeit, Premium-Qualität aus Österreich."
-    verdictNote: "Premium-Magnesium mit durchdachter Multi-Salz-Strategie. Lohnt sich für Anwender, die Wert auf Bioverfügbarkeit legen."
+    verdictNote: "Hochwertige Mischung aus sieben Magnesiumsalzen. Die volle Tagesportion liegt über der Obergrenze, 1 Kapsel (150 mg) darunter."
     body:
       description: "BIOGENA setzt bei diesem Magnesium auf sieben verschiedene Verbindungen — darunter Glycinat, Citrat, Malat und Taurat. Die Idee: Verschiedene Magnesiumsalze werden über unterschiedliche Transportmechanismen aufgenommen, was die Gesamtabsorption optimieren soll."
       pros:
@@ -70,7 +79,7 @@ locales:
       usage: "1 Kapsel (150 mg) täglich zu einer Mahlzeit. 2 Kapseln nur nach ärztlicher Rücksprache, dann auf morgens und abends verteilt."
   en:
     summary: "Seven different magnesium compounds for broad bioavailability, premium quality from Austria."
-    verdictNote: "Premium magnesium with thoughtful multi-salt strategy. Worth it for users who value bioavailability."
+    verdictNote: "High-quality blend of seven magnesium salts. The full daily serving is above the upper level; 1 capsule (150 mg) is below it."
     body:
       description: "BIOGENA uses seven different compounds for this magnesium — including glycinate, citrate, malate, and taurate. The idea: different magnesium salts are absorbed through different transport mechanisms, which should optimize overall absorption."
       pros:

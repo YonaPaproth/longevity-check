@@ -51,10 +51,19 @@ ratings:
       de: "Regelmäßige USP-ähnliche Labortests, Veröffentlichungen auf Anfrage."
       en: "Regular USP-equivalent lab tests; results available on request."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die volle Tagesportion von 2 Tabletten liefert 400 mg Magnesium. Das liegt über der Obergrenze von 250 mg pro Tag aus Präparaten und angereicherten Lebensmitteln."
+    en: "The full daily serving of 2 tablets provides 400 mg of magnesium. This is above the upper level of 250 mg a day from supplements and fortified foods."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Günstigste 400-mg-Magnesiumcitrat-Tabletten mit GMP-Herkunft und guter Löslichkeit."
-    verdictNote: "Der beste Preis-pro-mg-Deal für unkompliziertes Magnesiumcitrat."
+    verdictNote: "Günstiges Magnesiumcitrat. Die volle Tagesportion liegt über der Obergrenze, 1 Tablette (200 mg) darunter."
     body:
       description: "Die Tabletten liefern 400 mg elementares Magnesium aus Magnesiumcitrat in zwei Tabletten. Das Citrat löst sich schnell und ist dadurch gut bioverfügbar."
       pros:
@@ -69,7 +78,7 @@ locales:
       usage: "1 Tablette (200 mg) täglich mit Wasser. 2 Tabletten nur nach ärztlicher Rücksprache."
   en:
     summary: "One of the cheapest 400 mg magnesium citrate tablets with GMP production and good solubility."
-    verdictNote: "Best price-per-mg deal for straightforward magnesium citrate."
+    verdictNote: "Inexpensive magnesium citrate. The full daily serving is above the upper level; 1 tablet (200 mg) is below it."
     body:
       description: "Two tablets deliver 400 mg elemental magnesium from magnesium citrate. The citrate form dissolves quickly, which contributes to good bioavailability."
       pros:

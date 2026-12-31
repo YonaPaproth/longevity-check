@@ -52,10 +52,19 @@ ratings:
       de: "Sunday veröffentlicht Analysen auf Anfrage, führt interne Schwermetalltests durch."
       en: "Sunday Natural publishes analyses on request and conducts internal heavy metal testing."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die volle Tagesportion von 2 Kapseln liefert 300 mg Magnesium. Das liegt über der Obergrenze von 250 mg pro Tag aus Präparaten und angereicherten Lebensmitteln."
+    en: "The full daily serving of 2 capsules provides 300 mg of magnesium. This is above the upper level of 250 mg a day from supplements and fortified foods."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Sieben Magnesiumformen plus Co-Faktoren, made in Germany und ohne Zusatzstoffe – praktisch für Vielseitigkeit."
-    verdictNote: "Wer sich nicht auf eine Magnesiumform festlegen will, bekommt hier ein vielseitiges Komplettpaket."
+    verdictNote: "Vielseitige Mischung mehrerer Magnesiumformen. Die volle Tagesportion liegt über der Obergrenze, 1 Kapsel (150 mg) darunter."
     body:
       description: "Der Magnesium Komplex kombiniert bisglycinat, malat, citrat, taurat, orotat, gluconat und lactat. Jede Tagesportion liefert 300 mg elementares Magnesium, ergänzt um Bioperin für bessere Aufnahme."
       pros:
@@ -70,7 +79,7 @@ locales:
       usage: "1 Kapsel (150 mg) täglich. 2 Kapseln nur nach ärztlicher Rücksprache, dann auf morgens und abends verteilt. Bei sensiblen Mägen zu den Mahlzeiten einnehmen."
   en:
     summary: "Seven magnesium forms plus co-factors, made in Germany with no unnecessary additives."
-    verdictNote: "If you don't want to commit to a single magnesium form, this is a versatile all-in-one option."
+    verdictNote: "Versatile blend of several magnesium forms. The full daily serving is above the upper level; 1 capsule (150 mg) is below it."
     body:
       description: "The Magnesium Complex combines bisglycinate, malate, citrate, taurate, orotate, gluconate, and lactate. Each daily serving delivers 300 mg elemental magnesium, complemented by BioPerine for improved absorption."
       pros:

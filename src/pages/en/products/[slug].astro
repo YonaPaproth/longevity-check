@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import RatingBar from '../../../components/RatingBar.astro';
+import SafetyCap from '../../../components/SafetyCap.astro';
 import VerdictBadge from '../../../components/VerdictBadge.astro';
 import EvidenceBadge from '../../../components/EvidenceBadge.astro';
 import LegalNotice from '../../../components/LegalNotice.astro';
@@ -129,6 +130,8 @@ const ratingLabels: Record<string, string> = {
         ))}
       </div>
     )}
+
+    {d.safetyCap && <SafetyCap cap={d.safetyCap} locale="en" />}
 
     <!-- Score + Verdict -->
     <div class:list={[

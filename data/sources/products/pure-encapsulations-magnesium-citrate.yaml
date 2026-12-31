@@ -51,32 +51,41 @@ ratings:
       de: "Pharmazeutische COAs verfügbar, unabhängige Tests stichprobenartig."
       en: "Pharmaceutical COAs available; independent testing done on a spot-check basis."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die volle Tagesportion von 2 Kapseln liefert 300 mg Magnesium. Das liegt über der Obergrenze von 250 mg pro Tag aus Präparaten und angereicherten Lebensmitteln."
+    en: "The full daily serving of 2 capsules provides 300 mg of magnesium. This is above the upper level of 250 mg a day from supplements and fortified foods."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "150 mg elementares Magnesium als Citrat pro Kapsel, hypoallergen und gut bioverfügbar."
-    verdictNote: "Für empfindliche Verdauung oder histaminische Typen eine sichere Magnesium-Citrat-Quelle ohne Zusatzstoffe."
+    verdictNote: "Magnesiumcitrat ohne Zusatzstoffe. 2 Kapseln pro Tag liegen über der Obergrenze, 1 Kapsel (150 mg) darunter."
     body:
       description: "Die Dose enthält 90 pflanzliche Kapseln, jede liefert 150 mg elementares Magnesium aus Magnesiumcitrat. Frei von Gluten, Milch, Soja sowie künstlichen Farbstoffen."
       pros:
-        - "Gute Verträglichkeit selbst bei 300 mg"
         - "Frei von Stearaten oder Titanoxid"
         - "90 Portionen für drei Monate"
         - "Transparentes Etikett mit Citrat-Gesamtgewicht"
       cons:
+        - "2 Kapseln: 300 mg pro Tag liegen über der europäischen Obergrenze von 250 mg Magnesium aus Präparaten und angereicherten Lebensmitteln; höhere Mengen können abführend wirken"
         - "Keine Option mit Magnesiummix (Glycinat, Malat)"
         - "Citrat kann bei empfindlichen Personen abführend wirken"
-      usage: "1 Kapsel zu einer Mahlzeit, bei höherem Bedarf morgens und abends je 1 Kapsel. Mit ausreichend Wasser einnehmen und Einnahme über den Tag verteilen."
+      usage: "1 Kapsel (150 mg) täglich zu einer Mahlzeit mit ausreichend Wasser. 2 Kapseln nur nach ärztlicher Rücksprache, dann auf morgens und abends verteilt."
   en:
     summary: "150 mg elemental magnesium as citrate per capsule, hypoallergenic and well-absorbed."
-    verdictNote: "A clean magnesium citrate source without additives, suitable for sensitive digestion or histamine-sensitive individuals."
+    verdictNote: "Magnesium citrate without additives. 2 capsules a day are above the upper level; 1 capsule (150 mg) is below it."
     body:
       description: "The bottle contains 90 vegetable capsules; each delivers 150 mg elemental magnesium from magnesium citrate. Free from gluten, dairy, soy, and artificial dyes."
       pros:
-        - "Well tolerated even at 300 mg"
         - "Free from stearates and titanium dioxide"
         - "90 servings — a three-month supply"
         - "Transparent label including total citrate weight"
       cons:
+        - "2 capsules: 300 mg a day is above the European upper level of 250 mg of magnesium from supplements and fortified foods; higher amounts can have a laxative effect"
         - "No blended magnesium option (glycinate, malate)"
         - "Citrate can have a mild laxative effect in sensitive individuals"
-      usage: "1 capsule with a meal; for higher needs, take 1 capsule in the morning and 1 in the evening. Take with plenty of water and spread doses throughout the day."
+      usage: "1 capsule (150 mg) daily with a meal and plenty of water. Take 2 capsules only on medical advice, split between morning and evening."

@@ -55,9 +55,15 @@ test('integrity audit: verdict equals the generated product pages', { skip }, ()
   const generated = (f) => f.endsWith('.mdx') && existsSync(path.join(root, 'data/sources/products', f.replace(/mdx$/, 'yaml')));
   const products = readdirSync(dir).filter(generated).map((f) => {
     const fm = matter(readFileSync(path.join(dir, f), 'utf8')).data;
-    return { f, verdict: fm.verdict, scores: KEYS.map((k) => fm.ratings[k].score) };
+    return { f, verdict: fm.verdict, cap: fm.safetyCap?.rule, scores: KEYS.map((k) => fm.ratings[k].score) };
   });
   assert.ok(products.length > 0);
   const { verdicts } = mirrored(products.map((p) => p.scores));
-  assert.deepEqual(products.filter((p, i) => p.verdict !== verdicts[i]).map((p) => p.f), []);
+  // The audit mirrors the score only. A product with a safety cap is compared with scoring.ts instead.
+  const expected = (p, i) => {
+    if (!p.cap) return verdicts[i];
+    const ratings = Object.fromEntries(KEYS.map((k, n) => [k, { score: p.scores[n] }]));
+    return autoVerdict(compositeScore(ratings), ratings.evidenceForIngredient.score, p.cap);
+  };
+  assert.deepEqual(products.filter((p, i) => p.verdict !== expected(p, i)).map((p) => p.f), []);
 });
