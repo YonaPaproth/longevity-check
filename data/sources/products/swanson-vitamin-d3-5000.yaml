@@ -51,10 +51,19 @@ ratings:
       de: "Swanson veröffentlicht COAs und lässt zufällig Chargen von unabhängigen Laboren prüfen."
       en: "Swanson publishes COAs and randomly tests batches with independent labs."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion liefert 125 µg (5000 IE) Vitamin D. Das liegt über der Obergrenze von 100 µg (4000 IE) pro Tag für Erwachsene, die Vitamin D aus der Nahrung einschließt."
+    en: "The daily serving provides 125 µg (5,000 IU) of vitamin D. This is above the upper level of 100 µg (4,000 IU) a day for adults, which includes vitamin D from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "5000-IU-D3-Softgels mit nur 0,05 € pro Tag – bestes Preis-Leistungs-Verhältnis für Langzeiteinnahme."
-    verdictNote: "Wer viel D3 zum kleinsten Preis sucht, wird hier fündig."
+    verdictNote: "Sehr günstiges Vitamin D3, aber über der Obergrenze pro Tag dosiert. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert."
     body:
       description: "Jede Softgel liefert 125 µg (5000 IU) Vitamin D3 aus Lanolin, gelöst in Olivenöl und eingeschlossen in Gelatine. Die Packung reicht für mehr als acht Monate täglicher Einnahme."
       pros:
@@ -68,7 +77,7 @@ locales:
       usage: "Nur nach ärztlicher Rücksprache einnehmen. Zu einer fetthaltigen Mahlzeit nehmen und den Blutwert kontrollieren lassen."
   en:
     summary: "5000 IU D3 softgels at just €0.05 per day — best value for long-term supplementation."
-    verdictNote: "The go-to for anyone wanting maximum D3 at the lowest price."
+    verdictNote: "Very inexpensive vitamin D3, but dosed above the daily upper level. Only on medical advice and with your blood level checked."
     body:
       description: "Each softgel delivers 125 µg (5000 IU) vitamin D3 from lanolin, dissolved in olive oil and enclosed in gelatin. The bottle provides over eight months of daily supply."
       pros:

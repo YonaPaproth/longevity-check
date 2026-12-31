@@ -31,7 +31,7 @@ export function census(root, { compositeScore, autoVerdict }) {
     price_per_day: products.size, verdict: products.size, graph_link: relations.length,
   };
   const flagged = (test) => [...new Set(pages.filter(([, p]) => !test(p)).map(([f]) => f.slice(0, -4)))].sort();
-  const price = flagged(pricePerDayFits), verdict = flagged((p) => p.verdict === autoVerdict(compositeScore(p.ratings), p.ratings.evidenceForIngredient.score));
+  const price = flagged(pricePerDayFits), verdict = flagged((p) => p.verdict === autoVerdict(compositeScore(p.ratings), p.ratings.evidenceForIngredient.score, p.safetyCap?.rule));
   const differs = pairs.filter(([f, p]) => { const q = en.get(f); return [...LABEL, 'pricePerDayEur', 'servingIntervalDays', 'verdict'].some((k) => p[k] !== q[k]) || SCORES.some((k) => p.ratings[k].score !== q.ratings[k].score); }).map(([f]) => f.slice(0, -4));
   return { dossiers: dossiers.length, products: products.size, opportunities, signals: { price_per_day: price, verdict, product_numbers_de_en: differs } };
 }

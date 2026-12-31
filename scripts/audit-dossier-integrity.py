@@ -379,6 +379,7 @@ def check_product(p):
     need(isinstance(p['ratings'], dict), 'ratings is not a mapping')
     c = p['meta']['containedIngredients'] = p['meta'].get('containedIngredients') or []
     need(is_dicts(c) and all(x.get('slug') for x in c), 'containedIngredients without slug')
+    safety_rule(p)
     return p
 
 
@@ -483,8 +484,28 @@ def rating_scores(ratings):
     return out if all(is_number(v) for v in out.values()) else None
 
 
-def computed_verdict(scores, evidence=None):
-    """Verdict of the site for these scores; `evidence` replaces the evidence score for a what-if."""
+# Highest verdict a product with a safety rule may get. Written out here on purpose, not read from
+# src/utils/scoring.ts: the tests compare both, so a change on one side alone fails.
+VERDICTS = ('nicht-empfehlenswert', 'akzeptabel', 'empfehlenswert')
+SAFETY_LIMIT = {'eu-rule': 'nicht-empfehlenswert', 'upper-level': 'akzeptabel'}
+
+
+def safety_rule(product):
+    """The safety rule of a product or None; an unknown or missing rule in a cap is an error."""
+    cap = product.get('safetyCap')
+    if cap is None:
+        return None
+    need(isinstance(cap, dict) and cap.get('rule') in SAFETY_LIMIT, 'safetyCap without a known rule')
+    return cap['rule']
+
+
+def computed_verdict(scores, evidence=None, rule=None):
+    """Verdict of the site; `evidence` replaces the evidence score for a what-if, `rule` is the safety rule."""
+    verdict = score_verdict(scores, evidence)
+    return verdict if rule is None else min(verdict, SAFETY_LIMIT[rule], key=VERDICTS.index)
+
+
+def score_verdict(scores, evidence=None):
     s = scores if evidence is None else {**scores, 'evidenceForIngredient': evidence}
     total, ev = 0, s['evidenceForIngredient']
     for key, weight in SCORE_WEIGHTS:
@@ -822,8 +843,9 @@ def run(repo):
             else:
                 cover.add('product-evidence-score', pid, 'checked', 'compared with a triage heuristic; not a confirmation of the score')
             if code:
-                add(code, main, product=pid, basis=basis, verdict_now=computed_verdict(scores),
-                    hypothetical_verdict_at_cap=computed_verdict(scores, min(scores['evidenceForIngredient'], info['heuristic_cap'])), **info)
+                add(code, main, product=pid, basis=basis, verdict_now=computed_verdict(scores, rule=safety_rule(p)),
+                    hypothetical_verdict_at_cap=computed_verdict(scores, min(scores['evidenceForIngredient'], info['heuristic_cap']), safety_rule(p)),
+                    safety_rule=safety_rule(p), **info)
         dose = p['meta'].get('doseMg')
         if main in DOSE_CEILING_MG and is_number(dose):
             cover.add('product-dose', pid, 'checked')

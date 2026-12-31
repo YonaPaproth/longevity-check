@@ -51,10 +51,19 @@ ratings:
       de: "Kein NSF, aber Life Extension veröffentlicht Analysenzertifikate."
       en: "No NSF certification, but Life Extension publishes certificates of analysis."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die volle Tagesportion von bis zu 6 Lutschtabletten liefert rund 112 mg Zink. Das liegt über der Obergrenze von 25 mg pro Tag für Erwachsene, die Zink aus der Nahrung einschließt."
+    en: "The full daily serving of up to 6 lozenges provides about 112 mg of zinc. This is above the upper level of 25 mg a day for adults, which includes zinc from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "18,75 mg Zinkacetat als Lutschtablette für akute Immunphasen, Life-Extension-Qualität und angenehmer Citrusgeschmack."
-    verdictNote: "Wenn es um Zink-Lutschtabletten für die Reiseapotheke geht, ist das unser bevorzugtes Produkt."
+    verdictNote: "Angenehme Lutschtabletten, aber die volle Tagesportion liegt weit über der Obergrenze für Zink. Mehr als 1 Lutschtablette pro Tag nur nach ärztlicher Rücksprache."
     body:
       description: "Diese Lutschtabletten liefern **18,75 mg Zink als Zinkacetat**. Die Form eignet sich besonders für die ersten Erkältungssymptome, weil der Wirkstoff direkt über die Mundschleimhaut abgegeben wird."
       pros:
@@ -70,7 +79,7 @@ locales:
       usage: "Mehr als 1 Lutschtablette pro Tag nur nach ärztlicher Rücksprache."
   en:
     summary: "18.75 mg zinc acetate lozenges for acute immune support — Life Extension quality with a pleasant citrus flavor."
-    verdictNote: "Our preferred zinc lozenge for the travel medicine kit."
+    verdictNote: "Pleasant lozenges, but the full daily serving is far above the upper level for zinc. More than 1 lozenge per day only on medical advice."
     body:
       description: "Each lozenge delivers **18.75 mg zinc as zinc acetate**. The format is particularly suited for the first signs of a cold, as the active compound is released directly via the oral mucosa."
       pros:

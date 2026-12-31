@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { z } from 'zod';
 import { externalIdsSchema } from '../src/lib/external-ids';
-import { compositeScore, WEIGHTS } from '../src/utils/scoring';
+import { autoVerdict, compositeScore, WEIGHTS } from '../src/utils/scoring';
 
 const text = z.string();
 const optionalText = text.nullable();
@@ -36,6 +36,9 @@ const feed = z.strictObject({
     priceFreshness: z.enum(['current', 'stale', 'unknown']),
     ratings: z.record(dimensions, z.strictObject({ score, explanation: text })),
     transparencyScore: score, verdict: text, reasoning: text,
+    safetyCap: z.strictObject({
+      rule: z.enum(['eu-rule', 'upper-level']), reason: text, sourceLabel: text, sourceUrl: z.url(), checkedAt: date,
+    }).nullable(),
   })),
   claims: z.array(z.strictObject({
     ...record, ingredients: associations, verdict: text, reasoning: text, studies,
@@ -60,6 +63,7 @@ test('both v1 feeds use the public schema and published canonical URLs', async (
     expect(data.products.some(p => p.ingredients.length > 1)).toBe(true);
     for (const p of data.products) {
       expect(p.transparencyScore).toBe(Number(compositeScore(p.ratings).toFixed(2)));
+      if (p.safetyCap) expect(p.verdict).toBe(autoVerdict(compositeScore(p.ratings), p.ratings.evidenceForIngredient.score, p.safetyCap.rule));
       expect(p.ingredients[0].slug).toBe(p.primaryIngredient);
     }
     expect(data.claims.flatMap(c => c.studies).some(s => s.provenance === 'registry')).toBe(true);

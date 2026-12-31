@@ -416,6 +416,18 @@ src/
 - 5.5–6.9 → `akzeptabel`
 - < 5.5 → `nicht-empfehlenswert`
 
+**Safety cap (since 2026-12-31).** The optional `safetyCap` in a product YAML
+limits the verdict and never changes a score (`SAFETY_CAPS` in
+`src/utils/scoring.ts`, fields in `data/sources/schema.md`):
+- `eu-rule`: an EU rule bans or limits, for safety reasons, what the daily serving
+  contains → `nicht-empfehlenswert`. This is a safety recommendation, not a finding
+  that an individual pack is illegal; name transition periods
+- `upper-level`: the full daily serving alone reaches or exceeds an upper
+  intake level → at most `akzeptabel`
+
+Set it only with a source that was read. Exceeding only the BfR maximum is no
+cap; state it as a caution on the page.
+
 **Weights:** evidenceForIngredient 15% | valueForMoney 15% | productQuality 30% | labelHonesty 25% | thirdPartyTesting 15%
 
 ### evidenceForIngredient

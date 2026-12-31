@@ -21,67 +21,76 @@ meta:
   featuredImage: ""
   amazonAsin: ""
   iherbId: ""
-  certifications: ["nsf"]
+  certifications: []
   verdict: empfehlenswert
 
 ratings:
   evidenceForIngredient:
     score: 7
     explanation:
-      de: "Rotschimmelreis enthält Monacolin K (natürliches Statin). Evidenz für LDL-Senkung vorhanden, aber regulatorisch umstritten in der EU."
-      en: "Red yeast rice contains monacolin K (a natural statin). Evidence for LDL reduction exists, but regulatorily contested in the EU."
+      de: "Rotschimmelreis enthält Monacolin K (natürliches Statin). Evidenz für LDL-Senkung vorhanden."
+      en: "Red yeast rice contains monacolin K (a natural statin). Evidence for LDL reduction exists."
   valueForMoney:
     score: 7
     explanation:
       de: "0,58 € pro Tag für eine Kombi aus Rotschimmelreis + CoQ10 von Thorne ist angemessen."
       en: "€0.58 per day for a red yeast rice + CoQ10 combination from Thorne is reasonable."
   productQuality:
-    score: 9
+    score: 6
     explanation:
-      de: "Thorne garantiert standardisierten Monacolin-K-Gehalt und ergänzt CoQ10 zur Kompensation der Statin-typischen CoQ10-Depletion."
-      en: "Thorne guarantees standardized monacolin K content and adds CoQ10 to compensate for the statin-typical CoQ10 depletion."
+      de: "Solide Rezeptur mit wenigen Hilfsstoffen, laut Hersteller nach GMP geprüft und mit weniger als 0,05 ppm Citrinin. Der Rohstoff ist nicht näher benannt und nicht als standardisiert ausgewiesen."
+      en: "Solid formula with few excipients; the manufacturer states GMP compliance and less than 0.05 ppm citrinin. The raw material is not named and not declared as standardised."
   labelHonesty:
-    score: 9
+    score: 5
     explanation:
-      de: "Monacolin-K-Gehalt und CoQ10-Menge klar deklariert. Thorne-typische Transparenz."
-      en: "Monacolin K content and CoQ10 amount clearly declared — typical Thorne transparency."
+      de: "Rotschimmelreis (600 mg) und CoQ10 (15 mg) je Kapsel sind angegeben, ebenso mögliche Nebenwirkungen. Der Gehalt des Wirkstoffs Monacolin K fehlt, und laut Produktseite sind keine Wechselwirkungen bekannt, obwohl Monacolin K chemisch dem Statin Lovastatin entspricht."
+      en: "Red yeast rice (600 mg) and CoQ10 (15 mg) per capsule are stated, as are possible side effects. The amount of the active substance monacolin K is missing, and the product page says no interactions are known, although monacolin K is chemically identical to the statin lovastatin."
   thirdPartyTesting:
-    score: 9
+    score: 5
     explanation:
-      de: "NSF Certified for Sport, Thornes hauseigenes Analytiklabor prüft jede Charge."
-      en: "NSF Certified for Sport; Thorne's in-house analytical lab tests every batch."
+      de: "Thorne gibt an, das Produkt sei von Dritten geprüft und zertifiziert, und erklärt dazu das Siegel „NSF Contents Certified“. Das ist eine Herstellerangabe: Ein Zertifikat oder einen Eintrag bei NSF für dieses Produkt konnten wir nicht bestätigen."
+      en: "Thorne says the product is third-party tested and certified, and explains the “NSF Contents Certified” mark. This is a manufacturer statement: we could not confirm a certificate or an NSF listing for this product."
+
+safetyCap:
+  rule: eu-rule
+  reason:
+    de: "Rotschimmelreis enthält Monacoline. Die Verordnung (EU) 2026/2677 verbietet Monacoline aus Rotschimmelreis in Lebensmitteln und Nahrungsergänzungsmitteln, ohne Mindestmenge. Sie gilt seit 29. Dezember 2026. Ware, die vorher rechtmäßig auf dem Markt war, darf noch bis 29. Dezember 2027 verkauft werden. Unser Urteil ist eine Sicherheitsempfehlung. Ob eine einzelne Packung noch verkauft werden darf, haben wir nicht geprüft."
+    en: "Red yeast rice contains monacolins. Regulation (EU) 2026/2677 bans monacolins from red yeast rice in food and food supplements, with no minimum amount. It has been in force since 29 December 2026. Products that were lawfully on the market before may be sold until 29 December 2027. Our verdict is a safety recommendation. We have not checked whether an individual pack may still be sold."
+  sourceLabel: "Regulation (EU) 2026/2677"
+  sourceUrl: "https://publications.europa.eu/resource/cellar/197c0d0d-f371-11f1-a9c0-01aa75ed71a1.0006.01/DOC_1"
+  checkedAt: "2026-12-31"
 
 locales:
   de:
-    summary: "Rotschimmelreis-Extrakt mit CoQ10 zur Unterstützung des Lipidprofils, Thorne-Qualität."
-    verdictNote: "Durchdachte Kombi: Rotschimmelreis + CoQ10 als natürliche Lipid-Unterstützung. Aber: In der EU ist Monacolin K >3 mg/Tag regulatorisch eingeschränkt."
+    summary: "Rotschimmelreis (600 mg) mit CoQ10 (15 mg) je Kapsel. Neue Ware mit Monacolinen aus Rotschimmelreis ist in der EU seit 29. Dezember 2026 verboten."
+    verdictNote: "Aus Sicherheitsgründen nicht empfehlenswert: Für Monacoline aus Rotschimmelreis ließ sich keine sichere Menge festlegen. Die EU hat sie am 29. Dezember 2026 verboten, mit Übergangsfrist für ältere Ware bis 29. Dezember 2027."
     body:
       description: "Thorne kombiniert Rotschimmelreis (Red Yeast Rice) mit Coenzym Q10. Rotschimmelreis enthält Monacolin K — chemisch identisch mit dem Statin Lovastatin. Thorne ergänzt CoQ10, da Statine (und Monacolin K) die körpereigene CoQ10-Produktion hemmen können."
       pros:
-        - "Intelligente Kombination: Monacolin K + CoQ10 gegen Statin-typische Depletion"
-        - "Thorne-Qualität mit NSF-Zertifizierung"
-        - "Standardisierter Monacolin-K-Gehalt (nicht bei allen Anbietern der Fall)"
+        - "Mengen von Rotschimmelreis und CoQ10 je Kapsel angegeben"
+        - "Thorne nennt für Citrinin weniger als 0,05 ppm"
         - "120 Kapseln = 2 Monate bei 2 Kapseln/Tag"
       cons:
-        - "EFSA hat 2022 Health Claims für Monacolin K eingeschränkt (>3 mg/Tag nicht mehr zulässig)"
+        - "Sicherheitsgrund für das EU-Verbot: Schon 3 mg pro Tag könnten Muskeln und Leber schwer schädigen, und eine sichere Menge darunter ließ sich nicht festlegen (Verordnung (EU) 2026/2677)"
         - "Monacolin K ist ein natürliches Statin — dieselben Nebenwirkungen möglich (Myopathie, Leberwerte)"
         - "Nicht ohne ärztliche Begleitung einnehmen, besonders bei bestehender Statin-Therapie"
-        - "Citrinin-Kontamination ist bei minderwertigen Rotschimmelreis-Produkten ein Risiko (Thorne kontrolliert das)"
-      usage: "2 Kapseln täglich zu einer Mahlzeit. Regelmäßig Leberwerte und Lipidprofil kontrollieren lassen. Nicht zusammen mit verschreibungspflichtigen Statinen einnehmen."
+        - "Der Monacolin-K-Gehalt ist auf der Produktseite nicht angegeben"
+        - "Laut Thorne nicht in Schwangerschaft und Stillzeit einnehmen"
+      usage: "Wir empfehlen die Einnahme nicht. Der Hersteller nennt 1 bis 2 Kapseln täglich. Nicht zusammen mit verschreibungspflichtigen Statinen einnehmen. Wer das Produkt bereits nimmt, sollte ärztlich klären, wie es weitergeht."
   en:
-    summary: "Red yeast rice extract with CoQ10 for lipid profile support, Thorne quality."
-    verdictNote: "Well-designed combo: red yeast rice + CoQ10 for natural lipid support. Note: in the EU, monacolin K >3 mg/day is regulatorily restricted."
+    summary: "Red yeast rice (600 mg) with CoQ10 (15 mg) per capsule. New products with monacolins from red yeast rice are banned in the EU since 29 December 2026."
+    verdictNote: "Not recommended for safety reasons: no safe amount of monacolins from red yeast rice could be set. The EU banned them on 29 December 2026, with a transition for older stock until 29 December 2027."
     body:
       description: "Thorne combines red yeast rice with coenzyme Q10. Red yeast rice contains monacolin K — chemically identical to the statin lovastatin. Thorne adds CoQ10 because statins (and monacolin K) can suppress the body's own CoQ10 production."
       pros:
-        - "Smart combination: monacolin K + CoQ10 to counter statin-typical CoQ10 depletion"
-        - "Thorne quality with NSF certification"
-        - "Standardized monacolin K content (not guaranteed by all suppliers)"
+        - "Amounts of red yeast rice and CoQ10 per capsule stated"
+        - "Thorne states less than 0.05 ppm citrinin"
         - "120 capsules = 2 months at 2 capsules/day"
       cons:
-        - "EFSA restricted monacolin K health claims in 2022 (>3 mg/day no longer permitted)"
+        - "Safety reason for the EU ban: as little as 3 mg a day could severely harm muscles and liver, and no safe amount below that could be set (Regulation (EU) 2026/2677)"
         - "Monacolin K is a natural statin — same side effects possible (myopathy, liver values)"
         - "Do not take without medical supervision, especially if already on statin therapy"
-        - "Citrinin contamination is a risk with low-quality red yeast rice (Thorne controls for this)"
-      usage: "2 capsules daily with a meal. Monitor liver values and lipid profile regularly. Do not combine with prescription statins."
+        - "The product page does not state the monacolin K content"
+        - "According to Thorne, not to be taken during pregnancy or breastfeeding"
+      usage: "We do not recommend taking it. The manufacturer states 1 to 2 capsules daily. Do not combine with prescription statins. If you already take it, ask a doctor how to proceed."
 ---

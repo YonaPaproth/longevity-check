@@ -11,7 +11,7 @@ meta:
   vendorUrl: "https://www.nowfoods.com"
   affiliateUrl: ""
   priceEur: 24
-  doseMg: 400
+  doseMg: 200
   servingsPerPack: 90
   pricePerDayEur: 0.27
   form: capsule
@@ -33,8 +33,8 @@ ratings:
   valueForMoney:
     score: 8
     explanation:
-      de: "0,27 € pro 400 mg Polyphenole ist stark."
-      en: "€0.27 per 400 mg of polyphenols is strong value."
+      de: "0,27 € pro 400 mg Extrakt ist stark."
+      en: "€0.27 per 400 mg of extract is strong value."
   productQuality:
     score: 8
     explanation:
@@ -53,29 +53,31 @@ ratings:
 
 locales:
   de:
-    summary: "Grüntee-Extrakt mit 400 mg EGCg und 98 % Polyphenolen, entkoffeiniert und Non-GMO."
+    summary: "400 mg Grüntee-Extrakt mit 200 mg EGCg und 98 % Polyphenolen, entkoffeiniert und Non-GMO."
     verdictNote: "Konzentrierter Grüntee-Booster für Antioxidantien-Fans ohne Koffein."
     body:
-      description: "Das Produkt enthält entkoffeinierten Grüntee-Extrakt, standardisiert auf 98 % Polyphenole, 80 % Catechine und 50 % EGCg. Die Kapseln sind vegetarisch und frei von Soja."
+      description: "Eine Kapsel enthält 400 mg entkoffeinierten Grüntee-Extrakt, standardisiert auf 98 % Polyphenole, 80 % Catechine und 50 % EGCg. Das sind 200 mg EGCg; die 400 mg im Namen beziehen sich auf den Extrakt. Die Kapseln sind vegetarisch und frei von Soja."
       pros:
         - "Hoher EGCg-Anteil mit minimalem Koffein (&lt;4 mg)"
         - "Non-GMO Project Verified"
         - "Preislich attraktiv bei 90 Portionen"
       cons:
+        - "Die EFSA konnte für EGCG aus Präparaten keine sichere Menge festlegen"
         - "Kein zusätzlicher Vitamin-C-Stabilisator"
         - "Fettlösliche Aufnahmehilfe fehlt"
-      usage: "1 Kapsel zu einer Mahlzeit mit etwas Fett einnehmen. Nicht auf nüchternen Magen nutzen und nicht mehr als 1 Kapsel pro Tag: Ab 800 mg EGCG täglich aus Präparaten stiegen in Studien Leberwerte an (EFSA 2018)."
+      usage: "1 Kapsel zu einer Mahlzeit mit etwas Fett einnehmen. Nicht auf nüchternen Magen nutzen und nicht mehr als 1 Kapsel pro Tag: Ab 800 mg EGCG täglich aus Präparaten stiegen in Studien Leberwerte an (EFSA 2018). Nicht in Schwangerschaft und Stillzeit, nicht unter 18 Jahren und nicht am selben Tag mit anderen Grüntee-Produkten einnehmen. Diese Warnhinweise und weniger als 800 mg EGCG pro Tagesportion schreibt die Verordnung (EU) 2022/2340 vor."
   en:
-    summary: "Green tea extract with 400 mg EGCg, 98% polyphenols, decaffeinated and Non-GMO."
+    summary: "400 mg green tea extract with 200 mg EGCg, 98% polyphenols, decaffeinated and Non-GMO."
     verdictNote: "Concentrated green tea extract for antioxidant enthusiasts — without the caffeine."
     body:
-      description: "The product contains decaffeinated green tea extract standardized to 98% polyphenols, 80% catechins, and 50% EGCg. Capsules are vegetarian and soy-free."
+      description: "One capsule contains 400 mg of decaffeinated green tea extract standardized to 98% polyphenols, 80% catechins, and 50% EGCg. That is 200 mg of EGCg; the 400 mg in the name refers to the extract. Capsules are vegetarian and soy-free."
       pros:
         - "High EGCg content with minimal caffeine (&lt;4 mg)"
         - "Non-GMO Project Verified"
         - "Attractive price at 90 servings"
       cons:
+        - "EFSA could not set a safe amount for EGCG from supplements"
         - "No added vitamin C stabilizer"
         - "No fat-based absorption aid included"
-      usage: "1 capsule with a meal containing some fat. Do not take on an empty stomach; take no more than 1 capsule per day: from 800 mg EGCG a day from supplements, liver values rose in trials (EFSA 2018)."
+      usage: "1 capsule with a meal containing some fat. Do not take on an empty stomach; take no more than 1 capsule per day: from 800 mg EGCG a day from supplements, liver values rose in trials (EFSA 2018). Do not take during pregnancy or breastfeeding, under the age of 18, or on the same day as other green tea products. Regulation (EU) 2022/2340 requires these warnings and less than 800 mg EGCG per daily portion."
 ---
