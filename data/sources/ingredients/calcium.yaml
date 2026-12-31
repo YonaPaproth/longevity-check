@@ -30,9 +30,9 @@ key_studies:
     targets: [knochen]
     finding:
       de: >-
-        Meta-Analyse von 59 RCTs mit Menschen über 50 (51 davon zu Präparaten, n=12.257): Calciumpräparate erhöhten die Knochendichte um 0,7–1,8 %. Der Zuwachs war klein und nahm nach dem ersten Jahr nicht weiter zu. Dass dadurch das Frakturrisiko klinisch bedeutsam sinkt, halten die Autoren für unwahrscheinlich.
+        Meta-Analyse von 59 RCTs mit Menschen über 50 (51 davon zu Präparaten, n=12.257): Mit Calciumpräparaten stieg die Knochendichte an Lendenwirbelsäule, Schenkelhals, Hüfte, Unterarm und im ganzen Körper um 0,7–1,8 %. Nach dem ersten Jahr nahm der Zuwachs nicht weiter zu. Knochenbrüche waren kein Endpunkt dieser Analyse; die Autoren halten eine klinisch bedeutsame Senkung des Frakturrisikos für unwahrscheinlich.
       en: >-
-        Meta-analysis of 59 RCTs in people over 50 (51 of them on supplements, n=12,257): calcium supplements increased bone mineral density by 0.7–1.8%. The gain was small and did not grow further after the first year. The authors consider a clinically significant reduction in fracture risk unlikely.
+        Meta-analysis of 59 RCTs in people over 50 (51 of them on supplements, n=12,257): with calcium supplements, bone mineral density rose by 0.7–1.8% at the lumbar spine, femoral neck, total hip, forearm and total body. After the first year the gain did not grow further. Fractures were not an outcome of this analysis; the authors consider a clinically significant reduction in fracture risk unlikely.
   - ref: pmid-26420590
     targets: [herz-kreislauf]
     finding:
@@ -48,7 +48,6 @@ key_studies:
       en: >-
         Meta-analysis of placebo-controlled trials (28,072 participants): with calcium supplements, with or without vitamin D, heart attack or stroke occurred slightly more often (RR 1.15; 95% CI 1.03–1.27).
   - ref: pmid-37649436
-    targets: [knochen]
     finding:
       de: >-
         Narrativer Review zu vegetarischer und veganer Ernährung bei Kindern und Jugendlichen: Calcium gehört zu den Nährstoffen, bei denen ein Mangel droht. Das Risiko steigt, je strenger die Ernährung und je jünger das Kind ist.
@@ -60,7 +59,7 @@ locales:
     summary: >-
       Essenzieller Mineralstoff für Knochen, Muskeln und Nerven. Präparate erhöhen die Knochendichte in Studien nur gering; für Herz und Gefäße sind sie nicht risikofrei.
     evidenceSummary: >-
-      Eine Meta-Analyse von 59 RCTs zeigt: Calciumpräparate erhöhen die Knochendichte nur gering, eine bedeutsame Senkung des Frakturrisikos halten die Autoren für unwahrscheinlich. Bei veganer oder kalziumarmer Ernährung klar sinnvoll. In einer Meta-Analyse traten Herzinfarkt oder Schlaganfall mit Calciumpräparaten etwas häufiger auf. EFSA-Claims für Knochen, Muskeln und Signalübertragung sind zugelassen.
+      Eine Meta-Analyse von 59 RCTs zeigt: Calciumpräparate erhöhen die Knochendichte nur gering, Knochenbrüche wurden darin nicht ausgewertet. Bei veganer oder kalziumarmer Ernährung klar sinnvoll. In einer Meta-Analyse traten Herzinfarkt oder Schlaganfall mit Calciumpräparaten etwas häufiger auf. EFSA-Claims für Knochen, Muskeln und Signalübertragung sind zugelassen.
     body: |
       ## Was ist Calcium?
       
@@ -118,11 +117,17 @@ locales:
       
       ## Studienlage
       
-      ### Knochen und Frakturprävention
+      ### Knochendichte
       
       Die Evidenz für Calcium bei Knochengesundheit ist umfangreich — aber differenzierter als Marketing-Botschaften vermuten lassen.
       
-      **Meta-Analyse Tai et al. 2015 (PMID 26420598):** 59 randomisierte Studien mit Menschen über 50, davon 51 zu Calciumpräparaten (n=12.257). Präparate erhöhten die Knochendichte an allen fünf Messstellen um **0,7–1,8 %**. Der Zuwachs war nach zweieinhalb Jahren ähnlich groß wie nach einem Jahr. Fazit der Autoren: Der Effekt ist klein und nimmt nicht weiter zu; eine klinisch bedeutsame Senkung des Frakturrisikos ist unwahrscheinlich.
+      **Meta-Analyse Tai et al. 2015 (PMID 26420598):** 59 randomisierte Studien mit Menschen über 50, davon 51 zu Calciumpräparaten (n=12.257). Gemessen wurde die Knochendichte an Lendenwirbelsäule, Schenkelhals, Hüfte, Unterarm und im ganzen Körper. Mit Präparaten stieg sie je nach Messstelle um:
+
+      - **0,7–1,4 %** nach einem Jahr
+      - **0,8–1,5 %** nach zwei Jahren
+      - **0,8–1,8 %** nach mehr als zweieinhalb Jahren
+
+      Der Zuwachs entstand also im ersten Jahr und nahm danach nicht nennenswert zu. Knochenbrüche waren kein Endpunkt dieser Analyse: Die Knochendichte ist nur ein Ersatzwert dafür. Die Autoren halten eine klinisch bedeutsame Senkung des Frakturrisikos bei einem so kleinen Zuwachs für unwahrscheinlich.
       
       Der Zuwachs war bei niedriger (&lt;800 mg/Tag) und höherer Calciumzufuhr über die Nahrung ähnlich.
       
@@ -206,7 +211,7 @@ locales:
     summary: >-
       Essential mineral for bones, muscles, and nerves. In trials, supplements raise bone density only slightly; they are not free of cardiovascular risk.
     evidenceSummary: >-
-      A meta-analysis of 59 RCTs shows that calcium supplements increase bone mineral density only slightly; the authors consider a meaningful reduction in fracture risk unlikely. Beneficial for vegan or low-calcium diets. In one meta-analysis, heart attack or stroke occurred slightly more often with calcium supplements. EFSA-approved claims for bone, muscle, and neurotransmission are well-established.
+      A meta-analysis of 59 RCTs shows that calcium supplements increase bone mineral density only slightly; fractures were not analysed. Beneficial for vegan or low-calcium diets. In one meta-analysis, heart attack or stroke occurred slightly more often with calcium supplements. EFSA-approved claims for bone, muscle, and neurotransmission are well-established.
     body: |
       ## What is Calcium?
 
@@ -264,11 +269,17 @@ locales:
 
       ## Evidence Base
 
-      ### Bone Health and Fracture Prevention
+      ### Bone density
 
       The evidence for calcium in bone health is extensive—but more nuanced than supplement marketing suggests.
 
-      **Tai et al. 2015 meta-analysis (PMID 26420598):** 59 randomized trials in people over 50, 51 of them on calcium supplements (n=12,257). Supplements increased bone mineral density by **0.7–1.8%** at all five skeletal sites. The gain after two and a half years was similar to the gain after one year. The authors conclude that the effect is small and non-progressive, and that a clinically significant reduction in fracture risk is unlikely.
+      **Tai et al. 2015 meta-analysis (PMID 26420598):** 59 randomized trials in people over 50, 51 of them on calcium supplements (n=12,257). Bone mineral density was measured at the lumbar spine, femoral neck, total hip, forearm and total body. With supplements it rose, depending on the site, by:
+
+      - **0.7–1.4%** after one year
+      - **0.8–1.5%** after two years
+      - **0.8–1.8%** after more than two and a half years
+
+      The gain therefore came in the first year and did not grow much afterwards. Fractures were not an outcome of this analysis: bone density is only a surrogate for them. The authors consider a clinically significant reduction in fracture risk unlikely with such a small gain.
 
       The gain was similar in people with low (&lt;800 mg/day) and higher calcium intake from food.
 
