@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 250
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,19 +26,25 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-26395129
-    targets: [energie, fertilitat]
+    targets: [fertilitat]
     finding:
       de: >-
-        Kleine Humanstudien mit Signalen, aber keine breite robuste Evidenz.
+        RCT mit gesunden Männern von 45 bis 55 Jahren: 2-mal täglich 250 mg gereinigtes Shilajit über 90 Tage erhöhten Testosteron und DHEAS gegenüber Placebo. Das sind Laborwerte. Ein spürbarer Nutzen ist damit nicht belegt.
       en: >-
-        Small human studies with signals, but no broad robust evidence base.
-  - ref: pmid-12204876
-    targets: [energie]
+        RCT in healthy men aged 45 to 55: 250 mg purified shilajit twice a day for 90 days raised testosterone and DHEAS compared with placebo. These are laboratory values and do not establish a noticeable benefit.
+  - ref: pmid-22482077
+    targets: [kognition]
     finding:
       de: >-
-        Qualitäts- und Reinheitsfragen sind bei mineralischen Naturprodukten besonders wichtig.
+        Übersichtsarbeit: Die meisten möglichen Anwendungen stützen sich auf Laborversuche, aussagekräftige klinische Studien fehlten. Ungereinigtes Shilajit kann Schwermetalle und Schimmelpilzgifte enthalten.
       en: >-
-        Quality and purity concerns are particularly important for mineral-based natural products.
+        Review: most possible uses rest on laboratory research, and well-established clinical trials were lacking. Unpurified shilajit may contain heavy metals and mycotoxins.
+  - ref: pmid-11936709
+    finding:
+      de: >-
+        Systematischer Review zu traditionellen indischen Mitteln allgemein, nicht speziell zu Shilajit: Schwermetalle, vor allem Blei, kamen regelmäßig vor und führten wiederholt zu schweren Schäden.
+      en: >-
+        Systematic review of traditional Indian remedies in general, not of shilajit specifically: heavy metals, particularly lead, were regularly found and repeatedly caused serious harm.
 
 locales:
   de:
@@ -75,13 +81,13 @@ locales:
 
       ## What We Know About the Evidence
 
-      The human research on shilajit is sparse and methodologically limited. Most available studies are small, conducted in India, and frequently have design limitations such as inadequate placebo controls or unclear randomization methods. The 2016 study by Pandit et al. (PMID: 26395129) evaluated purified shilajit in clinical settings and reported signals of activity, but the sample sizes were modest and the findings cannot be generalized broadly. A 2012 review by Carrasco-Gallardo et al. (PMID: 23717060) noted that shilajit is biochemically interesting in theory—containing compounds like fulvic acid and various minerals—but concluded the evidence remains preliminary.
+      The human research on shilajit is sparse and methodologically limited. Most available studies are small, conducted in India, and frequently have design limitations such as inadequate placebo controls or unclear randomization methods. The 2016 RCT by Pandit et al. (PMID: 26395129) gave healthy men aged 45 to 55 purified shilajit (250 mg twice a day) for 90 days. Testosterone and DHEAS rose compared with placebo, but these are laboratory values and do not establish a noticeable benefit. A 2012 review by Carrasco-Gallardo et al. (PMID: 22482077) presents possible uses, mostly from laboratory research, and states that well-established clinical trials were lacking.
 
       Most mechanistic studies are conducted in laboratory or animal models, not humans. While test-tube and animal data can be suggestive, they do not reliably predict human effects. The gap between "shilajit is interesting in a petri dish" and "shilajit reliably improves energy in humans" is large and unbridged.
 
       ## The Quality Problem
 
-      The more pressing concern with shilajit products is quality and safety. As a natural mineral product sourced from remote mountain regions, shilajit is prone to contamination with heavy metals, microbial pathogens, and other impurities. A 2002 review by Ernst (PMID: 12204876) specifically highlighted quality and purity concerns in herbo-mineral products, noting that contamination is particularly common in these categories. Unlike pharmaceutical manufacturing, supplement production is less stringently regulated in most jurisdictions, and testing standards for shilajit products vary widely.
+      The more pressing concern with shilajit products is quality and safety. As a natural mineral product sourced from remote mountain regions, shilajit is prone to contamination with heavy metals, microbial pathogens, and other impurities. A 2002 systematic review by Ernst (PMID: 11936709) found that heavy metals, particularly lead, were regularly present in traditional Indian remedies and repeatedly caused serious harm. It covered such remedies in general, not shilajit specifically. Unlike pharmaceutical manufacturing, supplement production is less stringently regulated in most jurisdictions, and testing standards for shilajit products vary widely.
 
       Independent testing of commercial shilajit products has occasionally revealed elevated levels of lead, mercury, or arsenic—heavy metals that accumulate in the body and pose serious health risks with chronic exposure. Because shilajit products often lack third-party verification and are sourced from unregulated suppliers, the risk-benefit calculation shifts dramatically. A contaminated product may do far more harm than any theoretical benefit from the active compounds.
 
@@ -103,3 +109,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:26395129"
+  - relation: basiert_auf_studie
+    target: studie-22482077
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22482077"
+  - relation: basiert_auf_studie
+    target: studie-11936709
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:11936709"

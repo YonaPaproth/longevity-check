@@ -1,0 +1,21 @@
+{
+  "entity": "studie-19821403",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "gelenke",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19821403",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "untersucht",
+      "target": "schmerz",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19821403",
+      "evidence_level": "meta_analysis"
+    }
+  ]
+}

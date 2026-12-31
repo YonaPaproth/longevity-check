@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1389,
-    "high": 586,
-    "medium": 803
+    "total": 1339,
+    "high": 575,
+    "medium": 764
   },
   "entries": [
     {
@@ -65,22 +65,6 @@
       "excerpt": "<h3 class=\"font-semibold text-slate-800 mb-2\">\"Gibt es Studien, die Ashwagandha mit Stressreduktion verbinden?\"</h3>"
     },
     {
-      "fingerprint": "012dd5be337a5408",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "Cortisol",
-      "excerpt": "- **Cortisol regulation**: Helps clear cortisol after stress responses, potentially protecting against chronic stress-induced cognitive decline"
-    },
-    {
-      "fingerprint": "012dd5be337a5408",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "- **Cortisol regulation**: Helps clear cortisol after stress responses, potentially protecting against chronic stress-induced cognitive decline"
-    },
-    {
       "fingerprint": "01829e692f4a67e0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -97,28 +81,12 @@
       "excerpt": "Nutricost Creatine Monohydrate liefert **5 g reines Kreatin-Monohydrat pro Portion** in Pulverform. Kreatin-Monohydrat ist der meistuntersuchte und am besten belegte Wirkstoff im …"
     },
     {
-      "fingerprint": "01945f15038d32e3",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "sicher",
-      "excerpt": "Bei Standarddosen (300–600 mg/Tag, 8–12 Wochen) gilt Ashwagandha als **wahrscheinlich sicher**. Kontrollierte Studien zeigten keine Leberwert-Auffälligkeiten. Fallberichte zu Lebe…"
-    },
-    {
       "fingerprint": "0199b18acd3057f3",
       "severity": "high",
       "rule": "unapproved-effect",
       "file": "src/content/ingredients/l-theanin.mdx",
       "match": "wirkt",
       "excerpt": "## Mechanismus: Wie wirkt L-Theanin?"
-    },
-    {
-      "fingerprint": "01eec5a275331750",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/calcium.mdx",
-      "match": "erhöht",
-      "excerpt": "evidenceSummary: \"Mehrere Meta-Analysen belegen: Calcium-Supplementation erhöht die Knochenmineraldichte moderat und kann Frakturrisiko bei Defizit senken. Bei veganer oder kalziu…"
     },
     {
       "fingerprint": "01fbc97e81d73151",
@@ -241,22 +209,6 @@
       "excerpt": "summary: \"L-theanine shows signals for subjective calm and attention, but the evidence is not robust enough to support broad everyday stress-reduction claims.\""
     },
     {
-      "fingerprint": "04c8c2b6ee3b8ed1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"RCT: PS attenuated cortisol elevation during stress testing and was associated with improvements in mood and cognitive performance under stress.\""
-    },
-    {
-      "fingerprint": "04c8c2b6ee3b8ed1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"RCT: PS attenuated cortisol elevation during stress testing and was associated with improvements in mood and cognitive performance under stress.\""
-    },
-    {
       "fingerprint": "04dc708fea8ac349",
       "severity": "high",
       "rule": "disease-treatment",
@@ -335,30 +287,6 @@
       "file": "src/pages/en/ingredients/by-effect/index.astro",
       "match": "Stress",
       "excerpt": "'oxidativer-stress': '🔬 Oxidative Stress',"
-    },
-    {
-      "fingerprint": "069ecff913d0ecf1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/schisandra.mdx",
-      "match": "Stress",
-      "excerpt": "**Stress and Cognitive Function:** A 2010 systematic review by Panossian et al. (PMID 20109491) examined schisandra's role in the broader adaptogen concept but noted that robust o…"
-    },
-    {
-      "fingerprint": "069ecff913d0ecf1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/schisandra.mdx",
-      "match": "stress",
-      "excerpt": "**Stress and Cognitive Function:** A 2010 systematic review by Panossian et al. (PMID 20109491) examined schisandra's role in the broader adaptogen concept but noted that robust o…"
-    },
-    {
-      "fingerprint": "069ecff913d0ecf1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/schisandra.mdx",
-      "match": "stress",
-      "excerpt": "**Stress and Cognitive Function:** A 2010 systematic review by Panossian et al. (PMID 20109491) examined schisandra's role in the broader adaptogen concept but noted that robust o…"
     },
     {
       "fingerprint": "06ae5d0f46fd4d38",
@@ -449,20 +377,20 @@
       "excerpt": "| **Magnesiumglycinat** | Sehr hoch (~80%) | Schlaf, Nerven, allgemein – gute Verträglichkeit |"
     },
     {
+      "fingerprint": "07d36f41737b688c",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/same.mdx",
+      "match": "depression",
+      "excerpt": "SAMe is studied for depressive disorders, but the reviews disagree. It is not a casual wellness supplement: it has drug-like properties and real safety considerations. A benefit f…"
+    },
+    {
       "fingerprint": "07da2026d76f4251",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/ingredients/ergothionein.mdx",
       "match": "stress",
       "excerpt": "**Limited Mechanistic Understanding:** While we know ergothioneine can neutralize oxidative stress in vitro, the relative importance of this mechanism in human aging versus other …"
-    },
-    {
-      "fingerprint": "07e2bd02b7579527",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/l-glutamin.mdx",
-      "match": "sicher",
-      "excerpt": "L-Glutamin gilt als sehr gut verträglich und sicher. Mengen bis 40 g/Tag wurden in klinischen Studien ohne relevante Nebenwirkungen eingesetzt."
     },
     {
       "fingerprint": "080e3fcd3da1fa58",
@@ -841,14 +769,6 @@
       "excerpt": "| Einsatz | Prüfungen, Nachtdienst, akuter Stress | Burnout-Prävention, Schlaf, Testosteron |"
     },
     {
-      "fingerprint": "0ed6f78ee94e7065",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/phosphatidylserin.mdx",
-      "match": "sicher",
-      "excerpt": "Die ursprünglichen RCTs (1990er Jahre) nutzten **bovines PS** (aus Rinderhirn) – mit starken Effekten, aber BSE-Risiko. Seit Anfang 2000er wurden alle Studien auf **Soja-PS** (Sha…"
-    },
-    {
       "fingerprint": "0eeb3d0bf309a70f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -879,6 +799,14 @@
       "file": "src/content/ingredients/vitamin-d3.mdx",
       "match": "gut belegt",
       "excerpt": "summary: \"Vitamin D3 ist bei nachgewiesenem Mangel gut belegt für Knochen, Muskeln und Immunabwehr. Ohne Mangel ist der Zusatznutzen deutlich schwächer – kein Universal-Upgrade.\""
+    },
+    {
+      "fingerprint": "0fa6c0e135cb3ab6",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/glycin.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"RCT (24 older adults, 12 each on GlyNAC or placebo, 16 weeks): with GlyNAC, but not with placebo, glutathione deficiency, oxidative stress, mitochondrial function, insul…"
     },
     {
       "fingerprint": "0fa72f2519f1ce5a",
@@ -1009,14 +937,6 @@
       "excerpt": "Vitamin D3 ist kein Zaubermittel, aber bei nachgewiesenem Mangel – der in Deutschland im Winter weit verbreitet ist – relevant und gut untersucht. Für Knochen, Muskelkraft und Inf…"
     },
     {
-      "fingerprint": "125fef9acf830dd5",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/sea-moss.mdx",
-      "match": "sicher",
-      "excerpt": "finding: \"Review: Degradiertes Carrageen (Poligeenan) hat entzündungsfördernde Eigenschaften in Tiermodellen. Food-Grade Carrageen gilt als sicher, aber die Debatte ist nicht abge…"
-    },
-    {
       "fingerprint": "1276497919e0d618",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1039,14 +959,6 @@
       "file": "src/content/en/ingredients/l-tyrosin.mdx",
       "match": "stress",
       "excerpt": "- **Catecholamines:** Dopamine → Noradrenaline → Adrenaline (the stress hormone cascade)"
-    },
-    {
-      "fingerprint": "12a31d19b00b2265",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-glutamin.mdx",
-      "match": "stress",
-      "excerpt": "L-glutamine is a physiologically important amino acid with well-documented clinical relevance in critical care. For healthy, well-nourished athletes and the general population, th…"
     },
     {
       "fingerprint": "12ee2c5f597aae34",
@@ -1089,14 +1001,6 @@
       "excerpt": "finding: \"Erste Humanpilot-Studie (n=10): NMN wurde sicher aufgenommen und war mit höheren Werten verbundene Blut-NAD+-Metaboliten. Keine klinischen Endpunkte bewertet.\""
     },
     {
-      "fingerprint": "1398a07be4faa79f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/natural-factors-l-glutamine-5000.mdx",
-      "match": "stress",
-      "excerpt": "verdictNote: \"A reasonable pick for targeted L-glutamine use. Not for the muscle-building marketing angle, but for gut barrier support or high-stress contexts.\""
-    },
-    {
       "fingerprint": "13ba342c811dcbed",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -1119,14 +1023,6 @@
       "file": "src/content/en/products/bloom-naturals-selen-3-fach-komplex.mdx",
       "match": "anti-aging",
       "excerpt": "explanation: \"The product communicates source, dosage, and standard benefits clearly. No excessive anti-aging hype, but standard micronutrient marketing is still present.\""
-    },
-    {
-      "fingerprint": "140cdd0fc66dfd9b",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3.mdx",
-      "match": "verbessert",
-      "excerpt": "Vitamin D ist fettlöslich – Einnahme zur Mahlzeit verbessert die Resorption um ca. 30%. Toxizität (Hypercalcämie) tritt erst bei anhaltend über 10.000 IU/Tag auf; bei üblichen Sup…"
     },
     {
       "fingerprint": "14a05404be0a2870",
@@ -1183,6 +1079,22 @@
       "file": "src/content/en/ingredients/myo-inositol.mdx",
       "match": "longevity",
       "excerpt": "- **Longevity endpoints not studied:** Myo-inositol is not a longevity supplement in the evidence-based sense — no data on aging-related outcomes."
+    },
+    {
+      "fingerprint": "15f2ada6b1de9c74",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "cortisol",
+      "excerpt": "- **Stress response, complex of phosphatidic acid and PS**: In a trial with 80 people, 400 mg a day of the complex blunted the cortisol rise in a stress test; higher doses did not…"
+    },
+    {
+      "fingerprint": "15fb907a6113efaa",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/glycin.mdx",
+      "match": "Schlaf",
+      "excerpt": "finding: \"Randomisierte Crossover-Studie (10 gesunde Männer, 7 ausgewertet; drei Nächte mit verkürztem Schlaf): Mit 3 g Glycin vor dem Schlafen war die Tagesmüdigkeit nur am erste…"
     },
     {
       "fingerprint": "160e47a8f7d319a6",
@@ -1265,20 +1177,20 @@
       "excerpt": "Cistanche (often referring to *Cistanche deserticola* or *Cistanche tubulosa*) is a parasitic plant native to desert regions of Central Asia and China. Known in Traditional Chines…"
     },
     {
+      "fingerprint": "17a90f8e9dcea999",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/astaxanthin.mdx",
+      "match": "longevity",
+      "excerpt": "Astaxanthin is a biologically credible antioxidant with a mechanistically distinctive membrane-spanning mode of action. The human evidence points mainly to **skin moisture and ela…"
+    },
+    {
       "fingerprint": "17aaf291153ee08f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/ingredients/sulforaphan.mdx",
       "match": "stress",
       "excerpt": "What makes sulforaphan particularly interesting is its mechanism: it activates **Nrf2** (Nuclear factor erythroid 2-related factor 2) — a transcription factor that upregulates hun…"
-    },
-    {
-      "fingerprint": "17eff1ab2a46ccfe",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/phosphatidylserin.mdx",
-      "match": "Cortisol",
-      "excerpt": "finding: \"Review: PS macht 15 % der Gehirn-Phospholipide aus. Unterstützt Neurotransmitterfreisetzung, Acetylcholinproduktion, Cortisol-Clearing und neuronale Plastizität.\""
     },
     {
       "fingerprint": "18051eacaacb931b",
@@ -1361,6 +1273,22 @@
       "excerpt": "- Zwei placebokontrollierte Studien berichten nach rund 60 Tagen niedrigere Cortisolwerte sowie bessere Scores bei wahrgenommenem Stress."
     },
     {
+      "fingerprint": "197101ae6fe7bfe2",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/phosphatidylserin.mdx",
+      "match": "Stress",
+      "excerpt": "Die EFSA prüfte 2010 Angaben zu Gedächtnis, kognitiver Funktion und Stress. Ihr Ergebnis: Ein Ursache-Wirkungs-Zusammenhang ist nicht belegt, weil der Stoff nicht ausreichend char…"
+    },
+    {
+      "fingerprint": "198f1e5fd3e0bdb7",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/glycin.mdx",
+      "match": "Schlaf",
+      "excerpt": "Zum besten Einnahmezeitpunkt und dazu, wie schnell ein Effekt auf den Schlaf eintritt, liefern diese Studien keine belastbare Antwort."
+    },
+    {
       "fingerprint": "19b5fd68417f8c5f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -1383,6 +1311,14 @@
       "file": "src/content/products/sunday-natural-ashwagandha-600.mdx",
       "match": "Cortisol",
       "excerpt": "explanation: \"Ashwagandha (KSM-66) hat gute RCT-Evidenz für Stressreduktion, Cortisol und Schlafqualität.\""
+    },
+    {
+      "fingerprint": "19fde23976918b68",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/same.mdx",
+      "match": "depression",
+      "excerpt": "Results in depression are inconsistent. A 2002 review (Mischoulon & Fava, PMID 12420702) described benefits over placebo in small trials. A 2016 Cochrane review (Galizia et al., P…"
     },
     {
       "fingerprint": "1a04087012410f7e",
@@ -1537,28 +1473,12 @@
       "excerpt": "More recent meta-analyses and systematic reviews suggest tryptophan is less consistently effective than once hoped. A 2009 review by Richard et al. examining the role of tryptopha…"
     },
     {
-      "fingerprint": "1da9f26fb6063f98",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/glynac.mdx",
-      "match": "longevity",
-      "excerpt": "Is it a longevity game-changer? Too early to say. But for older adults seeking affordable, evidence-based strategies to slow aging, GlyNAC deserves serious consideration — especia…"
-    },
-    {
       "fingerprint": "1dbf30d5102321c2",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/ingredients/l-theanin.mdx",
       "match": "stress",
       "excerpt": "- **Subjective stress scales** are vulnerable to placebo effects; separating true pharmacological effect from expectation is difficult."
-    },
-    {
-      "fingerprint": "1dd9a3be2c285243",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "finding: \"Review: PS comprises ~15% of brain phospholipids. Supports neurotransmitter release, acetylcholine production, cortisol clearance, and neuronal plasticity.\""
     },
     {
       "fingerprint": "1e5789ac90d615a8",
@@ -1769,6 +1689,14 @@
       "excerpt": "- **Stress buffer:** Traditional use for stress and anxiety has some modern support via HPA axis modulation in animal studies."
     },
     {
+      "fingerprint": "22fd9edb56e39a62",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/glynac.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"RCT (24 older adults, 12 each on GlyNAC or placebo, 16 weeks): with GlyNAC, but not with placebo, glutathione deficiency, oxidative stress, mitochondrial function, insul…"
+    },
+    {
       "fingerprint": "232a9405ada79b9c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1839,22 +1767,6 @@
       "file": "src/content/ingredients/ergothionein.mdx",
       "match": "sicher",
       "excerpt": "## Ist Ergothionein sicher?"
-    },
-    {
-      "fingerprint": "2580684464636411",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-glutamin.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Klinisch gut belegt bei Intensivpatienten (parenterale Gabe) — Infektionsrate, Krankenhausaufenthalt, Darmbarriere. Für Sportler und Gesunde zeigen orale Supplem…"
-    },
-    {
-      "fingerprint": "2592ace326ec9d82",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kollagen.mdx",
-      "match": "longevity",
-      "excerpt": "Collagen supplementation has a more credible evidence base than most beauty supplements. The skin elasticity data is consistent across multiple independent trials; the joint pain …"
     },
     {
       "fingerprint": "25b31e61205744a1",
@@ -2369,6 +2281,14 @@
       "excerpt": "if (q.q9 === 'hoch') return 'weil Sport und Stress den Bedarf erhöhen';"
     },
     {
+      "fingerprint": "3003bfb3407e2e9e",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/nmn.mdx",
+      "match": "sicher",
+      "excerpt": "Die EFSA prüfte auch Studien am Menschen: mit bis zu 900 mg pro Tag über 60 Tage und 250 mg pro Tag über 24 Wochen. Sie fand darin keine schädlichen Wirkungen. Als sicher bestätig…"
+    },
+    {
       "fingerprint": "3020e17cb19a42a0",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -2457,38 +2377,6 @@
       "excerpt": "finding: \"Magnesiumergänzung verbesserte Stressparameter und Schlafqualität; Mangel und Stress verstärken sich gegenseitig in einem negativen Kreislauf.\""
     },
     {
-      "fingerprint": "32a0188368191f8a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "Cortisol",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
-      "fingerprint": "32a0188368191f8a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
-      "fingerprint": "32a0188368191f8a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
-      "fingerprint": "32a0188368191f8a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
       "fingerprint": "32f856341e195a55",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2503,14 +2391,6 @@
       "file": "src/content/research-review/2026-06-27.mdx",
       "match": "Arthrose",
       "excerpt": "Das Design ist solide: Patienten mit radiologisch bestätigter Knie-Arthrose (Kellgren-Lawrence Grad 2–3) erhielten die Kombi oder Placebo über einen definierten Zeitraum. Die prim…"
-    },
-    {
-      "fingerprint": "33c3024539009ff2",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "finding: \"RCT: PS attenuated cortisol elevation during stress testing and was associated with improvements in mood and cognitive performance under stress.\""
     },
     {
       "fingerprint": "33e843d0ea4f8ff7",
@@ -2535,6 +2415,14 @@
       "file": "src/content/products/now-foods-5-htp-100.mdx",
       "match": "Stimmung",
       "excerpt": "explanation: \"5-HTP zeigt Effekte auf Stimmung und Schlaf, benötigt aber Vorsicht bei Medikation.\""
+    },
+    {
+      "fingerprint": "346d5eddba498781",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/life-extension-phosphatidylserine.mdx",
+      "match": "stress",
+      "excerpt": "explanation: \"Small trials on memory are inconsistent. A stress trial tested a complex with phosphatidic acid, not PS alone.\""
     },
     {
       "fingerprint": "34a34480a8d51bfb",
@@ -2575,14 +2463,6 @@
       "file": "src/content/en/ingredients/flohsamenschalen.mdx",
       "match": "diabetes",
       "excerpt": "The Silva et al. 2013 systematic review found moderate evidence that soluble fibers (including psyllium) improve postprandial glucose responses and modestly lower fasting glucose …"
-    },
-    {
-      "fingerprint": "350ef75a376e834b",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "sicher",
-      "excerpt": "finding: \"Systematischer Review: Ashwagandha ist bei empfohlenen Dosen (300–600 mg/Tag) sicher. Leberwerte in kontrollierten Studien unauffällig. Nebenwirkungsrate gering.\""
     },
     {
       "fingerprint": "3588ce468994f397",
@@ -2753,30 +2633,6 @@
       "excerpt": "Bei 150–300 µg/Tag: **wahrscheinlich sicher** für gesunde Erwachsene. Bei Schilddrüsenerkrankungen (Hashimoto, Hyperthyreose, Knotenstruma): nur unter ärztlicher Kontrolle supplem…"
     },
     {
-      "fingerprint": "3b166d9c10d84bb3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
-      "fingerprint": "3b166d9c10d84bb3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
-      "fingerprint": "3b166d9c10d84bb3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Cortisol modulation**: Evidence suggests PS can attenuate the cortisol elevation in response to acute stress. The Baumeister trial found that PS reduced stress-induced cortiso…"
-    },
-    {
       "fingerprint": "3b4b47db608b785f",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2785,28 +2641,12 @@
       "excerpt": "For supplement stacks aimed at healthy aging and longevity optimization, phosphorus should not be included unless there is documented hypophosphatemia or a specific medical indica…"
     },
     {
-      "fingerprint": "3b5a4ac6bc80ab7e",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "sicher",
-      "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
       "fingerprint": "3b64b029a851f216",
       "severity": "high",
       "rule": "unapproved-effect",
       "file": "src/content/en/ingredients/curcumin.mdx",
       "match": "longevity",
       "excerpt": "Curcumin modulates inflammatory and oxidative signaling pathways and shows moderate effects on inflammatory markers and joint pain in RCTs—**but only with enhanced formulations or…"
-    },
-    {
-      "fingerprint": "3b80e712fac0de7c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/phosphatidylserin.mdx",
-      "match": "Cortisol",
-      "excerpt": "- Regulierung des **Cortisol-Clearings** nach Stressreaktionen"
     },
     {
       "fingerprint": "3b9116925e53fc3b",
@@ -2895,14 +2735,6 @@
       "file": "src/content/products/sunday-natural-ashwagandha-600.mdx",
       "match": "Stressreduktion",
       "excerpt": "explanation: \"Ashwagandha (KSM-66) hat gute RCT-Evidenz für Stressreduktion, Cortisol und Schlafqualität.\""
-    },
-    {
-      "fingerprint": "3d81313a460577e1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/calcium.mdx",
-      "match": "wirkt",
-      "excerpt": "Das bedeutet: Calcium wirkt knochenprotektiv — aber vor allem, wenn ein Defizit besteht. Eine pauschale Hochdosissupplementierung bei gut versorgten Personen ist weder evidenzbasi…"
     },
     {
       "fingerprint": "3d8db348d4851111",
@@ -3121,6 +2953,14 @@
       "excerpt": "# 2. Finde ashwagandha → wird_eingesetzt_fuer → stress"
     },
     {
+      "fingerprint": "4258ae3484a1f054",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/glycin.mdx",
+      "match": "Schlaf",
+      "excerpt": "evidenceSummary: \"Zum Schlaf gibt es kleine Studien; die hier verlinkte wertete 7 Personen aus und maß Müdigkeit und Leistung am Tag, nicht die Schlafqualität. Zu GlyNAC, der Komb…"
+    },
+    {
       "fingerprint": "42744d60b5b273ee",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3223,14 +3063,6 @@
       "file": "src/content/ingredients/fucoidan.mdx",
       "match": "verbessert",
       "excerpt": "finding: \"3-armiger doppelblinder RCT (n=90, 4 Wochen): Fucoidan-reicher Extrakt aus Saccharina latissima erhöhte signifikant nützliche Darmbakterien (Bifidobacterium, Faecalibact…"
-    },
-    {
-      "fingerprint": "4531cdaaf2ab8e50",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glycin.mdx",
-      "match": "stress",
-      "excerpt": "- Mitochondrial hydrogen peroxide emission (measured via specialized respirometry) decreased significantly—indicating reduced intramitochondrial oxidative stress"
     },
     {
       "fingerprint": "45320cb207505bf6",
@@ -3377,22 +3209,6 @@
       "excerpt": "The result is a top 10 dominated by **meta-analyses of RCTs** and **randomized clinical studies**. At the top: **saffron** for depression/anxiety, **omega-3** for vascular biomark…"
     },
     {
-      "fingerprint": "47ff7087495e34a6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlaf",
-      "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
-      "fingerprint": "47ff7087495e34a6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlaf",
-      "excerpt": "Glycin ist günstig (oft unter 0,10 €/g), sicher und hat solide Evidenz für Schlaf und als GlyNAC-Kombination. Als reines Schlaf-Supplement: **3 g vor dem Schlafen**. Für den GlyNA…"
-    },
-    {
       "fingerprint": "4821beb628dd0750",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3473,14 +3289,6 @@
       "excerpt": "summary: \"NSF-zertifiziertes Glycinpulver mit 1 g pro Scoop, in Studien auf Schlafqualität und Aminosäureversorgung untersucht.\""
     },
     {
-      "fingerprint": "49a0ed5eacc51494",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-glutamin.mdx",
-      "match": "belegt für",
-      "excerpt": "summary: \"L-Glutamin ist die häufigste freie Aminosäure im Körper. Stark klinisch belegt für Intensivpatienten; bei Gesunden ist die Evidenz für orale Supplementierung begrenzter.\""
-    },
-    {
       "fingerprint": "4a3f1d78bd4b8a1c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3529,6 +3337,14 @@
       "excerpt": "## Ist Myo-Inositol sicher?"
     },
     {
+      "fingerprint": "4b0267195c323340",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/schisandra.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"Review of adaptogens as a group: studies in animals and nerve cells suggest protection under stress, and some clinical trials suggest less fatigue. For schisandra alone …"
+    },
+    {
       "fingerprint": "4b10eb94fc2357d3",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3551,14 +3367,6 @@
       "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
       "match": "stress",
       "excerpt": "explanation: \"L-theanine reduces stress and improves attention according to multiple human studies.\""
-    },
-    {
-      "fingerprint": "4b927290529faab5",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-glutamin.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Strongly supported in critical illness (parenteral route): reduced infections, shorter hospital stays, improved gut barrier. For athletes and healthy people, ora…"
     },
     {
       "fingerprint": "4bb7ec966f23af2f",
@@ -3623,14 +3431,6 @@
       "file": "src/content/en/ingredients/vitamin-b3.mdx",
       "match": "longevity",
       "excerpt": "Vitamin B3 comprises primarily **nicotinic acid** (niacin) and **nicotinamide**. Both forms are precursors to **NAD+**, a central coenzyme required for energy production, redox re…"
-    },
-    {
-      "fingerprint": "4c8c4ebe5a5d36fc",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/life-extension-phosphatidylserine.mdx",
-      "match": "cortisol",
-      "excerpt": "explanation: \"Phosphatidylserine has studies on stress response, cortisol, and cognitive performance, though with small sample sizes.\""
     },
     {
       "fingerprint": "4ca572aad9c0c320",
@@ -3777,6 +3577,30 @@
       "excerpt": "**For healthy, euglycemic adults:** There is essentially no evidence that supplementation confers meaningful benefit. Normal chromium intake from food (broccoli, whole grains, mea…"
     },
     {
+      "fingerprint": "50bb216c24776186",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "Stress",
+      "excerpt": "- **Stress response, complex of phosphatidic acid and PS**: In a trial with 80 people, 400 mg a day of the complex blunted the cortisol rise in a stress test; higher doses did not…"
+    },
+    {
+      "fingerprint": "50bb216c24776186",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "- **Stress response, complex of phosphatidic acid and PS**: In a trial with 80 people, 400 mg a day of the complex blunted the cortisol rise in a stress test; higher doses did not…"
+    },
+    {
+      "fingerprint": "50bb216c24776186",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "- **Stress response, complex of phosphatidic acid and PS**: In a trial with 80 people, 400 mg a day of the complex blunted the cortisol rise in a stress test; higher doses did not…"
+    },
+    {
       "fingerprint": "50d772a40caae16f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3889,12 +3713,36 @@
       "excerpt": "verdictNote: \"Wer Bacopa langfristig für Fokus und Stress nutzt, bekommt hier vergleichsweise transparente Reinheit ohne Allergene.\""
     },
     {
+      "fingerprint": "540137d248fc6bc2",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/schisandra.mdx",
+      "match": "Stress",
+      "excerpt": "**Stress and Cognitive Function:** A 2010 review by Panossian and Wikman (PMID 27713248) covers adaptogens as a group and takes a positive view of their effect on fatigue under st…"
+    },
+    {
+      "fingerprint": "540137d248fc6bc2",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/schisandra.mdx",
+      "match": "stress",
+      "excerpt": "**Stress and Cognitive Function:** A 2010 review by Panossian and Wikman (PMID 27713248) covers adaptogens as a group and takes a positive view of their effect on fatigue under st…"
+    },
+    {
       "fingerprint": "54843a9eddefdc69",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/claims/safran-preis-gesundheit.mdx",
       "match": "Stress",
       "excerpt": "Die stärksten Human-Daten liegen bei **depressiven Symptomen** und teils bei **Stress, Angst oder PMS**. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen Vorteile geg…"
+    },
+    {
+      "fingerprint": "54e33e101fbf3014",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "In 2010, EFSA assessed claims on memory, cognitive function and stress. It concluded that a cause and effect relationship could not be established, because the substance was not s…"
     },
     {
       "fingerprint": "554c5ef701afd837",
@@ -3911,14 +3759,6 @@
       "file": "src/content/en/research-review/2026-07-11.mdx",
       "match": "diabetes",
       "excerpt": "- **Resveratrol** with the strongest paper in the set: an **umbrella review plus meta-analysis** in type 2 diabetes"
-    },
-    {
-      "fingerprint": "55c90e545a957d7f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/jarrow-phosphatidylserine-100.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"Phosphatidylserine can support memory, stress response, and attention.\""
     },
     {
       "fingerprint": "55ec95c57bfd0c57",
@@ -4369,30 +4209,6 @@
       "excerpt": "finding: \"Review: zinc deficiency increases with age, correlates with immunosenescence, inflammation, and oxidative stress. Supplementation in older adults improved immune paramet…"
     },
     {
-      "fingerprint": "61964032e752b8ad",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Individuals under chronic stress**: Those with consistently elevated cortisol due to work or life stress may benefit from PS's cortisol-modulating effects, though stress reduc…"
-    },
-    {
-      "fingerprint": "61964032e752b8ad",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Individuals under chronic stress**: Those with consistently elevated cortisol due to work or life stress may benefit from PS's cortisol-modulating effects, though stress reduc…"
-    },
-    {
-      "fingerprint": "61964032e752b8ad",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Individuals under chronic stress**: Those with consistently elevated cortisol due to work or life stress may benefit from PS's cortisol-modulating effects, though stress reduc…"
-    },
-    {
       "fingerprint": "61c77facf68ce4d7",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4407,14 +4223,6 @@
       "file": "src/content/ingredients/melatonin.mdx",
       "match": "sicher",
       "excerpt": "## Ist Melatonin sicher?"
-    },
-    {
-      "fingerprint": "61e69911bc5b2d03",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlaf",
-      "excerpt": "## Schlaf-Effekt: einer der besten belegten Supplementeffekte"
     },
     {
       "fingerprint": "6214cb8de8e5c23d",
@@ -4561,14 +4369,6 @@
       "excerpt": "## Ist NAC sicher?"
     },
     {
-      "fingerprint": "65aeb068007e69bf",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/nmn.mdx",
-      "match": "sicher",
-      "excerpt": "Nach aktuellem Stand: **wahrscheinlich sicher** bei kurzzeitiger Einnahme bis ~1.200 mg/Tag. Eine Tierstudie (2022) mit NR – einer verwandten Substanz – zeigte Hinweise auf war mi…"
-    },
-    {
       "fingerprint": "65b373717011f1b6",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -4663,14 +4463,6 @@
       "file": "src/content/en/ingredients/lithium-orotat.mdx",
       "match": "longevity",
       "excerpt": "**The problem:** All of this evidence applies to lithium at therapeutic serum levels. The pharmacology of micro-dosing—5 mg elemental lithium—is essentially unknown in randomized …"
-    },
-    {
-      "fingerprint": "67fcc5283810bfc0",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/now-foods-egcg-400.mdx",
-      "match": "stress",
-      "excerpt": "1 capsule with a meal containing some fat. Do not take on an empty stomach; limit to 2 capsules per day to avoid liver stress."
     },
     {
       "fingerprint": "683701e4ca15e261",
@@ -4857,14 +4649,6 @@
       "excerpt": "- **Effect of saffron on depression, anxiety and mood disorder: a GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials.**"
     },
     {
-      "fingerprint": "6ceb66d519d8285d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/same.mdx",
-      "match": "Stimmung",
-      "excerpt": "summary: \"SAMe ist interessant für Stimmung, Leber und Methylierung. Es hat klinische Substanz, wird aber deutlich arzneinäher eingeordnet als viele andere Supplements.\""
-    },
-    {
       "fingerprint": "6cf4db13d4e1c720",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4935,14 +4719,6 @@
       "file": "src/content/ingredients/vitamin-e.mdx",
       "match": "sicher",
       "excerpt": "- Bei 15–100 mg/Tag natürlich: **wahrscheinlich sicher**"
-    },
-    {
-      "fingerprint": "6f2fef88a57969cb",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/luteolin.mdx",
-      "match": "neurodegenerative",
-      "excerpt": "- **Lack of Robust Clinical Trials**: As of 2026, there are no large, well-designed, double-blind, placebo-controlled trials of luteolin supplementation in cognitively normal adul…"
     },
     {
       "fingerprint": "6f7d7bdb7fbe5352",
@@ -5137,14 +4913,6 @@
       "excerpt": "verdictNote: \"Gute Wahl für Schlaf-Kontexte mit GABA-Fokus, solange man keine streng qualitätsorientierte Evidenz erwartet.\""
     },
     {
-      "fingerprint": "732688121f75be61",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/life-extension-phosphatidylserine.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"Phosphatidylserine has studies on stress response, cortisol, and cognitive performance, though with small sample sizes.\""
-    },
-    {
       "fingerprint": "7346cedf4ee2f263",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5159,14 +4927,6 @@
       "file": "src/content/ingredients/rhodiola.mdx",
       "match": "Burnout",
       "excerpt": "finding: \"Begrenzte Evidenz. RCT (n=60, stressbedingte Erschöpfung): SHR-5 (576 mg/Tag, 28 Tage) schnitt auf der Burnout-Skala nach Pines und bei einzelnen Aufmerksamkeitsmaßen be…"
-    },
-    {
-      "fingerprint": "73987816a4f979e0",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-glutamin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Review: L-glutamine becomes a conditionally essential amino acid under physiological stress (sepsis, trauma, intense training) — endogenous production becomes insufficie…"
     },
     {
       "fingerprint": "74079715a17ece6c",
@@ -5417,14 +5177,6 @@
       "excerpt": "Die meisten Supplement-Nutzer nehmen mehrere Produkte — eins für Magnesium, eins für Omega-3, ein weiteres für Vitamin D. Aber viele Supplements enthalten mehr als einen Wirkstoff…"
     },
     {
-      "fingerprint": "7bd33cb33d9e6171",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/now-foods-maca-750.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"Maca has smaller studies on libido and stress resilience, but few hard endpoints.\""
-    },
-    {
       "fingerprint": "7be32942ce8635f2",
       "severity": "high",
       "rule": "drug-comparison",
@@ -5505,14 +5257,6 @@
       "excerpt": "summary: \"Rapamycin is the best-supported longevity drug in animal studies, but it is prescription-only and not approved for anti-aging use in humans.\""
     },
     {
-      "fingerprint": "7e096a969a893493",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glynac.mdx",
-      "match": "stress",
-      "excerpt": "Is it a longevity game-changer? Too early to say. But for older adults seeking affordable, evidence-based strategies to slow aging, GlyNAC deserves serious consideration — especia…"
-    },
-    {
       "fingerprint": "7e33a093c377b675",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5567,22 +5311,6 @@
       "file": "src/content/ingredients/sulforaphan.mdx",
       "match": "Stress",
       "excerpt": "- **Thioredoxin** (reduziert oxidativen Stress)"
-    },
-    {
-      "fingerprint": "7f4eebcc0d940123",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "- **Individuals under chronic stress**: Those with consistently elevated cortisol due to work or life stress may benefit from PS's cortisol-modulating effects, though stress reduc…"
-    },
-    {
-      "fingerprint": "7f4eebcc0d940123",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "cortisol",
-      "excerpt": "- **Individuals under chronic stress**: Those with consistently elevated cortisol due to work or life stress may benefit from PS's cortisol-modulating effects, though stress reduc…"
     },
     {
       "fingerprint": "7f507af7cb0bb5c5",
@@ -5689,6 +5417,30 @@
       "excerpt": "**Darm-Hirn-Achse und Stimmung:** Kleinere RCTs zeigen Reduktion von Angst- und Depressions-Scores mit spezifischen „Psychobiotika\"-Stämmen. Ergebnisse vielversprechend, aber Stud…"
     },
     {
+      "fingerprint": "8293aca48452ad04",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "- **Individuals under chronic stress**: The trial linked here tested a complex with phosphatidic acid in a laboratory stress test, not PS alone and not everyday stress."
+    },
+    {
+      "fingerprint": "8293aca48452ad04",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "- **Individuals under chronic stress**: The trial linked here tested a complex with phosphatidic acid in a laboratory stress test, not PS alone and not everyday stress."
+    },
+    {
+      "fingerprint": "8293aca48452ad04",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "- **Individuals under chronic stress**: The trial linked here tested a complex with phosphatidic acid in a laboratory stress test, not PS alone and not everyday stress."
+    },
+    {
       "fingerprint": "82c940b5a7081d5e",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5761,14 +5513,6 @@
       "excerpt": "L-Carnitin wird oft als „Fatburner\" vermarktet — eine Bezeichnung, die die Evidenz nicht hergibt. Was diese Meta-Analyse zeigt, ist subtiler und klinisch relevanter: L-Carnitin ka…"
     },
     {
-      "fingerprint": "8553e40cbfd340b5",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/astaxanthin.mdx",
-      "match": "neurodegenerative",
-      "excerpt": "Preclinical data are intriguing: astaxanthin has shown protective effects in animal models of Alzheimer's disease, Parkinson's disease, and cerebral ischemia. Blood-brain barrier …"
-    },
-    {
       "fingerprint": "85c456ba1e222cc6",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5783,14 +5527,6 @@
       "file": "src/pages/en/tools/api.astro",
       "match": "stress",
       "excerpt": "# 2. Find ashwagandha → wird_eingesetzt_fuer → stress"
-    },
-    {
-      "fingerprint": "86017ace205d7a5f",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/same.mdx",
-      "match": "depression",
-      "excerpt": "SAMe is a legitimate therapeutic option for depression, supported by reasonable clinical evidence and a long history of use in European medicine. It is not a casual wellness suppl…"
     },
     {
       "fingerprint": "860565048415a652",
@@ -5873,14 +5609,6 @@
       "excerpt": "Choudhary et al. (n=50, 8 weeks): improvement in memory, attention, and information-processing speed on standardised tests. Plausible via stress reduction (cortisol impairs cognit…"
     },
     {
-      "fingerprint": "875ebfe78bf18091",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/astaxanthin.mdx",
-      "match": "stress",
-      "excerpt": "A 2010 RCT by Park et al. (PMID 20637008) showed that astaxanthin attenuated exercise-induced immunosuppression and reduced oxidative stress biomarkers in sedentary men undergoing…"
-    },
-    {
       "fingerprint": "876cbef66405e808",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5951,14 +5679,6 @@
       "file": "src/content/ingredients/curcumin.mdx",
       "match": "Longevity",
       "excerpt": "Curcumin moduliert entzündliche und oxidative Signalwege und zeigt in RCTs moderate Effekte auf Entzündungsmarker und Gelenkschmerzen — aber **nur mit verbesserten Formulierungen …"
-    },
-    {
-      "fingerprint": "89c596a9fd0c0c0d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/astaxanthin.mdx",
-      "match": "schützt",
-      "excerpt": "finding: \"Review: Astaxanthin überquert die Blut-Hirn-Schranke und schützt Neuronen vor oxidativem Stress. Antioxidative Kapazität 6.000× höher als Vitamin C in vitro.\""
     },
     {
       "fingerprint": "89cea7688006ab28",
@@ -6089,14 +5809,6 @@
       "excerpt": "title: \"NMN activates your longevity genes and extends your lifespan\""
     },
     {
-      "fingerprint": "8b69eba34c6a6ae8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-milk-thistle-30-1.mdx",
-      "match": "Fokus",
-      "excerpt": "verdictNote: \"Konzentriertes Mariendistelprodukt für Personen mit Fokus auf Leberregeneration.\""
-    },
-    {
       "fingerprint": "8be3511a6499a755",
       "severity": "high",
       "rule": "disease-treatment",
@@ -6111,6 +5823,14 @@
       "file": "src/content/en/ingredients/safran.mdx",
       "match": "stress",
       "excerpt": "Saffron is the dried stigma of *Crocus sativus*. As a culinary spice it is famously expensive; as a supplement it is usually sold as a standardised extract. In research, saffron i…"
+    },
+    {
+      "fingerprint": "8c22d6f2a6a42d81",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/glycin.mdx",
+      "match": "stress",
+      "excerpt": "- **Pilot study without a placebo group** (8 older adults, 24 weeks): glutathione deficiency, oxidative stress and mitochondrial function improved, as did strength, gait speed and…"
     },
     {
       "fingerprint": "8c58b0e568f0cd31",
@@ -6489,14 +6209,6 @@
       "excerpt": "finding: \"Magnesiumergänzung verbesserte Stressparameter und Schlafqualität; Mangel und Stress verstärken sich gegenseitig in einem negativen Kreislauf.\""
     },
     {
-      "fingerprint": "950cc8a1a082f364",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/selen.mdx",
-      "match": "stress",
-      "excerpt": "| 60–85 µg/L | Marginal | Reduced antioxidant capacity, risk of functional deficiency with stress |"
-    },
-    {
       "fingerprint": "9544026ef8fe11bc",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6559,14 +6271,6 @@
       "file": "src/content/en/ingredients/reishi.mdx",
       "match": "stress",
       "excerpt": "In Traditional Chinese Medicine (TCM), Reishi has been prescribed to extend lifespan, calm the spirit (shen), and strengthen the body's defensive qi (wei qi—roughly equivalent to …"
-    },
-    {
-      "fingerprint": "961045a068d4c479",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-glutamin.mdx",
-      "match": "gut belegt",
-      "excerpt": "evidenceSummary: \"Klinisch gut belegt bei Intensivpatienten (parenterale Gabe) — Infektionsrate, Krankenhausaufenthalt, Darmbarriere. Für Sportler und Gesunde zeigen orale Supplem…"
     },
     {
       "fingerprint": "96133abfe72cae81",
@@ -6647,22 +6351,6 @@
       "file": "src/pages/wirkstoffe/nach-wirkung/[id].astro",
       "match": "Stimmung",
       "excerpt": "'blutzucker': 'Blutzucker', 'stress': 'Stress', 'depression': 'Stimmung',"
-    },
-    {
-      "fingerprint": "991ab0e6cfdeffc1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Cortisol regulation**: Helps clear cortisol after stress responses, potentially protecting against chronic stress-induced cognitive decline"
-    },
-    {
-      "fingerprint": "991ab0e6cfdeffc1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
-      "match": "stress",
-      "excerpt": "- **Cortisol regulation**: Helps clear cortisol after stress responses, potentially protecting against chronic stress-induced cognitive decline"
     },
     {
       "fingerprint": "991d26cd0590f10c",
@@ -7049,14 +6737,6 @@
       "excerpt": "- **Life extension in humans**: No human longevity studies exist. Animal work in mice suggests potential pathways, but extrapolation to humans is speculative."
     },
     {
-      "fingerprint": "a1cf8ae088ede80c",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "sicher",
-      "excerpt": "Glycin wird in der Medizin in Gramm-Dosen intravenös eingesetzt. Oral gilt es bei bis zu 10 g/Tag als **sicher**. Keine relevanten Wechselwirkungen bekannt. Taste ist leicht süßli…"
-    },
-    {
       "fingerprint": "a1dbdd8f7ab6aab1",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7137,6 +6817,14 @@
       "excerpt": "A review by Maher (2024, PMID 39004102) reports that in rodent models, including Alzheimer mice, fisetin protected nerve cells from oxidative stress and inflammation. A more recen…"
     },
     {
+      "fingerprint": "a39ba68351ae88bf",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"RCT (n=80, 3 weeks, complex of phosphatidic acid and PS): with 400 mg a day, the cortisol rise in a stress test was smaller than with placebo. This was not seen with 600…"
+    },
+    {
       "fingerprint": "a400a831e7af00b6",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7185,14 +6873,6 @@
       "excerpt": "- Cognitive enhancement or anti-aging effects beyond correcting deficiency"
     },
     {
-      "fingerprint": "a45bc0bf62006eba",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/same.mdx",
-      "match": "depression",
-      "excerpt": "Response rates typically ranged from 40–50% in SAMe treatment arms versus 25–30% in placebo arms—a meaningful but not dramatic advantage. Onset of action may be faster than SSRIs …"
-    },
-    {
       "fingerprint": "a45dacd38a84864e",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -7217,20 +6897,20 @@
       "excerpt": "- Anti-aging or longevity endpoints"
     },
     {
-      "fingerprint": "a4d6098beb971e3a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/phosphatidylserin.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"RCT: PS dämpfte Cortisolanstieg bei Belastungstest und war mit Veränderungen verbundene Stimmung und kognitive Leistung unter Stress.\""
-    },
-    {
       "fingerprint": "a4df46e62ec609f6",
       "severity": "high",
       "rule": "unapproved-effect",
       "file": "src/content/research-review/2026-07-18.mdx",
       "match": "Anti-Aging",
       "excerpt": "Für MikroScore ist das redaktionell relevant, weil es Quercetin aus der diffusen „Anti-Aging\"-Ecke herausholt und in einen konkreten, testbaren Anwendungsbereich bringt. Die Frage…"
+    },
+    {
+      "fingerprint": "a5095bb997473448",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/natural-factors-l-glutamine-5000.mdx",
+      "match": "stress",
+      "excerpt": "verdictNote: \"A decent plain powder. A benefit for muscle growth, the gut barrier or stress is not established.\""
     },
     {
       "fingerprint": "a512c8db4078d5c7",
@@ -7377,14 +7057,6 @@
       "excerpt": "- **Anti-aging in normal-weight individuals without metabolic disease**: No RCT evidence"
     },
     {
-      "fingerprint": "a80b8f0eed6e3260",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-glutamin.mdx",
-      "match": "Stress",
-      "excerpt": "L-Glutamin ist eine wichtige Aminosäure mit gut belegter klinischer Relevanz in der Intensivmedizin. Für gesunde, gut ernährte Sportler ist der Nutzen oraler Supplementierung jedo…"
-    },
-    {
       "fingerprint": "a82156785eef66cf",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7487,14 +7159,6 @@
       "file": "src/content/products/pure-encapsulations-l-theanine-200.mdx",
       "match": "Stress",
       "excerpt": "explanation: \"L-Theanin reduziert Stress und verbesserte Aufmerksamkeit laut mehreren Humanstudien.\""
-    },
-    {
-      "fingerprint": "ac16f919e609815a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-maca-1500.mdx",
-      "match": "Stimmung",
-      "excerpt": "explanation: \"Maca besitzt Humanstudien zu Libido und Stimmung, Evidenz moderat.\""
     },
     {
       "fingerprint": "ac8231b190446e4c",
@@ -7649,14 +7313,6 @@
       "excerpt": "- Type 2 diabetes (increased renal loss)"
     },
     {
-      "fingerprint": "b0a2f956797cfefa",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/glynac.mdx",
-      "match": "longevity",
-      "excerpt": "## The verdict for longevity"
-    },
-    {
       "fingerprint": "b0f11cd1e5f94056",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7767,14 +7423,6 @@
       "file": "src/content/ingredients/alpha-liponsaeure.mdx",
       "match": "Stress",
       "excerpt": "finding: \"Review: ALA verbesserte die Insulinsensitivität via AMPK-Aktivierung und reduziert oxidativen Stress in Mitochondrien.\""
-    },
-    {
-      "fingerprint": "b32eb38a180701c2",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/phosphatidylserin.mdx",
-      "match": "Stimmung",
-      "excerpt": "finding: \"RCT: PS dämpfte Cortisolanstieg bei Belastungstest und war mit Veränderungen verbundene Stimmung und kognitive Leistung unter Stress.\""
     },
     {
       "fingerprint": "b38f4e102676807c",
@@ -7977,6 +7625,14 @@
       "excerpt": "finding: \"Umbrella review of 10 meta-analyses: Resveratrol showed no significant effects on fasting glucose, HbA1c, insulin, HOMA-IR, HDL, triglycerides, or total cholesterol in t…"
     },
     {
+      "fingerprint": "b6c865393c91f1a9",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "evidenceSummary: \"In small RCTs in older people with memory complaints, significant advantages over placebo appeared only in single tests or subgroups. One trial used PS bound to …"
+    },
+    {
       "fingerprint": "b70a694fbd432e63",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8073,6 +7729,14 @@
       "excerpt": "summary: \"GABA klingt logisch für Entspannung und Schlaf. Das Hauptproblem: oral eingenommen erreicht es das Gehirn wahrscheinlich nur begrenzt.\""
     },
     {
+      "fingerprint": "b8c304ec8628df60",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/glynac.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"Open-label pilot study without a placebo group (8 older adults, 24 weeks): glutathione deficiency, oxidative stress, mitochondrial function, inflammation markers, streng…"
+    },
+    {
       "fingerprint": "b8d60af1e16814d3",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -8103,6 +7767,14 @@
       "file": "src/content/products/jarrow-suntheanine-l-theanine.mdx",
       "match": "Fokus",
       "excerpt": "verdictNote: \"Beständige Wirkung auf Fokus- und Ruhe-Kontexte – gut geeignet mit Kaffee.\""
+    },
+    {
+      "fingerprint": "b958732f65f3ca18",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/astaxanthin.mdx",
+      "match": "stress",
+      "excerpt": "evidenceSummary: \"Small RCTs mainly study skin, eyes and markers of oxidative stress. They show benefits for skin moisture and elasticity, but not for blood pressure or LDL choles…"
     },
     {
       "fingerprint": "b9ab43e52cf55594",
@@ -8167,6 +7839,14 @@
       "file": "src/content/en/ingredients/kreatin.mdx",
       "match": "stress",
       "excerpt": "- Cognitive effects are primarily established in stress-exposed or sleep-deprived individuals and vegetarians — not suitable as an everyday stimulant"
+    },
+    {
+      "fingerprint": "ba708730e659b7e0",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/kollagen.mdx",
+      "match": "Anti-aging",
+      "excerpt": "summary: \"Collagen is one of the most popular supplements. Trials report skin and joint improvements, but studies without company funding found no significant skin effect. Anti-ag…"
     },
     {
       "fingerprint": "ba8420b0f46980b4",
@@ -8305,14 +7985,6 @@
       "excerpt": "- Schlafstörungen ab 55 Jahren (alter Rhythmus: besonders untersucht)"
     },
     {
-      "fingerprint": "bd30fb376bbba9d4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/products/natural-factors-l-glutamine-5000.mdx",
-      "match": "gut belegt",
-      "excerpt": "explanation: \"L-Glutamin ist klinisch gut belegt bei Intensivpatienten (parenteral). Orale Supplementierung bei gesunden Sportlern zeigt in RCTs wenig überzeugenden Mehrwert. Darm…"
-    },
-    {
       "fingerprint": "bd6d3cc0f8633a96",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8359,14 +8031,6 @@
       "file": "src/content/en/ingredients/ashwagandha.mdx",
       "match": "Stress",
       "excerpt": "- Stress scores and subjective sleep quality are susceptible to placebo effects; double-blinding is difficult because ashwagandha has a distinctive odour"
-    },
-    {
-      "fingerprint": "be65cec2b004bddc",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/astaxanthin.mdx",
-      "match": "longevity",
-      "excerpt": "summary: \"Astaxanthin is a membrane-spanning carotenoid antioxidant. Small RCTs show consistent benefits for skin protection and visual fatigue; cardiovascular and longevity data …"
     },
     {
       "fingerprint": "be7889137b26b76f",
@@ -8471,6 +8135,14 @@
       "file": "src/content/products/jarrow-acetyl-l-carnitine-1000.mdx",
       "match": "Fokus",
       "excerpt": "2 Kapseln morgens nüchtern oder vor dem Training einnehmen. Bei sensiblen Mägen zu einer leichten Mahlzeit nehmen und mit Alpha-GPC kombinieren für zusätzlichen Fokus."
+    },
+    {
+      "fingerprint": "c05456e47f9baaeb",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/astaxanthin.mdx",
+      "match": "Stress",
+      "excerpt": "evidenceSummary: \"Kleine RCTs untersuchen vor allem Haut, Augen und Marker für oxidativen Stress. Bei Hautfeuchtigkeit und Elastizität zeigen sie Vorteile, bei Blutdruck und LDL-C…"
     },
     {
       "fingerprint": "c0a47ade4eae52bb",
@@ -8609,14 +8281,6 @@
       "excerpt": "summary: \"L-Theanin 200 mg pro Kapsel für entspannte Konzentration, großpackung.\""
     },
     {
-      "fingerprint": "c474e1f7aede2215",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/natural-factors-l-glutamine-5000.mdx",
-      "match": "stress",
-      "excerpt": "Most useful in specific contexts: high physiological stress, gut barrier support, recovery, or intense endurance training. Well absorbed on an empty stomach or post-workout."
-    },
-    {
       "fingerprint": "c47cd151bc60bed0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8655,14 +8319,6 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "stress",
       "excerpt": "- Acute stress: small effect (SMD 0.31), mostly from studies at high risk of bias. No effect on fatigue; no serious adverse events."
-    },
-    {
-      "fingerprint": "c63a30f4f0549346",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Stress",
-      "excerpt": "- Oxidativen Stress, Entzündungsmarker und Insulinsensitivität war mit Veränderungen verbundene"
     },
     {
       "fingerprint": "c66399ab34869b66",
@@ -8751,14 +8407,6 @@
       "file": "src/content/en/products/life-extension-ashwagandha-ksm66.mdx",
       "match": "stress",
       "excerpt": "summary: \"300 mg KSM-66 branded extract per capsule, third-party tested for stress markers and sleep contexts.\""
-    },
-    {
-      "fingerprint": "c7476d6450cc5fa3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sunday-natural-schisandra.mdx",
-      "match": "Stress",
-      "excerpt": "explanation: \"Schisandra besitzt traditionelle Anwendung und erste Humanstudien zu Stress, Evidenz bleibt begrenzt.\""
     },
     {
       "fingerprint": "c7bed5dfee5e6a1c",
@@ -9065,6 +8713,14 @@
       "excerpt": "Ashwagandha (*Withania somnifera*) is a root plant used in traditional Ayurvedic medicine and is classified as an **adaptogen** — a term for substances thought to modulate physiol…"
     },
     {
+      "fingerprint": "cd4bfab572c775ee",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/glycin.mdx",
+      "match": "Stress",
+      "excerpt": "finding: \"RCT (24 ältere Erwachsene, je 12 mit GlyNAC oder Placebo, 16 Wochen): Mit GlyNAC, nicht mit Placebo, besserten sich unter anderem Glutathionmangel, oxidativer Stress, Mi…"
+    },
+    {
       "fingerprint": "cd6a8ef98c0b5ad7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9193,6 +8849,14 @@
       "excerpt": "summary: \"Ashwagandha wird zu Stress- und Cortisol-Themen untersucht. Die beobachteten Effekte sind begrenzt, populationsabhängig und keine Grundlage für Totalversprechen.\""
     },
     {
+      "fingerprint": "d1608349ae642dd7",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "stress",
+      "excerpt": "efsa_notes: \"In 2010, EFSA assessed claims on memory, cognitive function and stress and found that a cause and effect relationship could not be established, because the substance …"
+    },
+    {
       "fingerprint": "d171a45127647404",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9207,14 +8871,6 @@
       "file": "src/content/ingredients/5-htp.mdx",
       "match": "sicher",
       "excerpt": "## Ist 5-HTP sicher?"
-    },
-    {
-      "fingerprint": "d1beb6d7860dfd47",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/natural-factors-l-glutamine-5000.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"L-glutamine is well supported clinically in ICU patients (parenteral). Oral supplementation in healthy athletes shows little convincing benefit in RCTs. Gut barrier …"
     },
     {
       "fingerprint": "d201b9e6671e73a6",
@@ -9489,14 +9145,6 @@
       "excerpt": "Für das rote Meereskarotinoid gibt es diese Woche einen **8-wöchigen RCT** aus dem Iran (Sci Rep), der Astaxanthin bei Patienten mit **manifester Herzinsuffizienz** (Stadium C/D, …"
     },
     {
-      "fingerprint": "d987c5336d2e930f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-glutamin.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Review: L-Glutamin wird unter körperlichem Stress (Sepsis, Trauma, intensives Training) zur \\\"konditionell essentiellen\\\" Aminosäure — körpereigene Produktion reicht dan…"
-    },
-    {
       "fingerprint": "d9f7d55dd04c299c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9591,14 +9239,6 @@
       "file": "src/content/products/igennus-vitamin-d3-k2.mdx",
       "match": "Fokus",
       "excerpt": "summary: \"4000 IE Vitamin D3 plus 100 mcg MK-7 in Triglyceridöl, entwickelt von britischen Kliniker:innen mit Fokus auf Stabilität.\""
-    },
-    {
-      "fingerprint": "dbc558a6bdeffe56",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/phosphatidylserin.mdx",
-      "match": "sicher",
-      "excerpt": "Bei 100–300 mg/Tag gilt es als **wahrscheinlich sicher**. Bei hohen Dosen (&gt;800 mg/Tag): vereinzelte Berichte über Magenprobleme. Mögliche Wechselwirkung mit Antikoagulantien (…"
     },
     {
       "fingerprint": "dbc688fa6e3571e6",
@@ -9703,6 +9343,14 @@
       "file": "src/pages/wirkstoffe/nach-wirkung/[id].astro",
       "match": "Stress",
       "excerpt": "'oxidativer-stress': 'Oxidativer Stress', 'knochen': 'Knochen', 'augen': 'Augen',"
+    },
+    {
+      "fingerprint": "dec6e6dfb29981a5",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/kollagen.mdx",
+      "match": "longevity",
+      "excerpt": "Collagen has been studied more than most beauty supplements, but the skin benefits were not confirmed in studies without company funding or in high-quality studies. The joint pain…"
     },
     {
       "fingerprint": "dee065b55922392f",
@@ -9839,14 +9487,6 @@
       "file": "src/content/en/ingredients/vitamin-c.mdx",
       "match": "stress",
       "excerpt": "finding: \"Cochrane review (29 RCTs): regular vitamin C intake shortened cold duration by ~8% (adults) to 14% (children). Prevention of colds was only shown under extreme physical …"
-    },
-    {
-      "fingerprint": "e1985155bc145c42",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/astaxanthin.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Review: Astaxanthin überquert die Blut-Hirn-Schranke und schützt Neuronen vor oxidativem Stress. Antioxidative Kapazität 6.000× höher als Vitamin C in vitro.\""
     },
     {
       "fingerprint": "e19da2e22da42321",
@@ -10025,14 +9665,6 @@
       "excerpt": "- **Thioredoxin** (reduces oxidative stress)"
     },
     {
-      "fingerprint": "e4b30929b26c979b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/natural-factors-l-glutamine-5000.mdx",
-      "match": "Stress",
-      "excerpt": "Am sinnvollsten bei konkretem Bedarf: erhöhter physiologischer Stress, Unterstützung der Darmbarriere, Rekonvaleszenz oder intensiver Ausdauersport. Auf leeren Magen oder nach dem…"
-    },
-    {
       "fingerprint": "e4b3d237a07ee1d0",
       "severity": "high",
       "rule": "disease-treatment",
@@ -10081,14 +9713,6 @@
       "excerpt": "## Ist Glycin sicher?"
     },
     {
-      "fingerprint": "e67b2b66f01ff7eb",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/astaxanthin.mdx",
-      "match": "longevity",
-      "excerpt": "Astaxanthin is a biologically credible antioxidant with a mechanistically distinctive membrane-spanning mode of action. Its strongest human evidence is in **skin protection** (UV …"
-    },
-    {
       "fingerprint": "e6bf7d0d502bd037",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10135,14 +9759,6 @@
       "file": "src/content/products/thorne-magnesium-bisglycinate.mdx",
       "match": "Schlafqualität",
       "excerpt": "explanation: \"Magnesium fördert Muskelentspannung und Schlafqualität, Glycinat ist besonders bioverfügbar.\""
-    },
-    {
-      "fingerprint": "e808ad15175be828",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glynac.mdx",
-      "match": "stress",
-      "excerpt": "- Mitochondrial hydrogen peroxide production decreased (less oxidative stress)"
     },
     {
       "fingerprint": "e84d3e95e5cef759",
@@ -10225,14 +9841,6 @@
       "excerpt": "- **Beneficial vascular effects of oral phosphatidylserine supplementation in type 2 diabetes**"
     },
     {
-      "fingerprint": "ea39609484b94963",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/sunday-natural-schisandra.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"Schisandra has a history of traditional use and early human studies on stress, but overall evidence remains limited.\""
-    },
-    {
       "fingerprint": "ea82f720a05ced35",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10247,6 +9855,14 @@
       "file": "src/content/products/life-extension-lutein-zeaxanthin.mdx",
       "match": "Fokus",
       "excerpt": "- **Klares Zielprofil:** reiner Carotinoid-Fokus statt Mischformel"
+    },
+    {
+      "fingerprint": "eb49da336d0d682f",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/astaxanthin.mdx",
+      "match": "neurodegenerative",
+      "excerpt": "Preclinical data are intriguing: astaxanthin has shown protective effects in animal models of Alzheimer's disease, Parkinson's disease, and cerebral ischemia. However, human clini…"
     },
     {
       "fingerprint": "eb79ccd649ccea6a",
@@ -10279,6 +9895,14 @@
       "file": "src/pages/wirkstoffe/nach-wirkung/index.astro",
       "match": "Stimmung",
       "excerpt": "'depression': '💭 Stimmung',"
+    },
+    {
+      "fingerprint": "ec8694281e02f285",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/same.mdx",
+      "match": "depression",
+      "excerpt": "evidenceSummary: \"SAMe is a central methyl donor. Results in depression are inconsistent: a 2016 Cochrane review found no strong evidence of a difference from placebo, while a lar…"
     },
     {
       "fingerprint": "ec8fbcde366aceea",
@@ -10329,14 +9953,6 @@
       "excerpt": "hoch:    'Deine Ernährung liefert wenig der wichtigsten Magnesiumquellen, und Sport oder Stress erhöhen den Bedarf zusätzlich. Magnesiummangel äußert sich oft in Muskelkrämpfen, s…"
     },
     {
-      "fingerprint": "ed5dafb418862c34",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/astaxanthin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Review: Astaxanthin crosses the blood-brain barrier and protects neurons from oxidative stress. In vitro antioxidant capacity is 6,000× higher than vitamin C (ORAC assay…"
-    },
-    {
       "fingerprint": "edb7b1b476651edf",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10375,14 +9991,6 @@
       "file": "src/content/en/ingredients/gynostemma.mdx",
       "match": "longevity",
       "excerpt": "- **AMPK activation ≠ longevity guarantee**: While AMPK activation is necessary for many aspects of metabolic health, it is not sufficient on its own to extend lifespan. Multiple …"
-    },
-    {
-      "fingerprint": "ee5b136e1833cee2",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/kollagen.mdx",
-      "match": "anti-aging",
-      "excerpt": "summary: \"Collagen is one of the most popular supplements. Human trials support benefits for skin elasticity and joint markers; broader anti-aging claims remain unproven.\""
     },
     {
       "fingerprint": "ee6295651d58fb31",
@@ -10553,28 +10161,12 @@
       "excerpt": "- You seek general health or longevity benefits (no evidence)."
     },
     {
-      "fingerprint": "f1fe422609dd6767",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/same.mdx",
-      "match": "depression",
-      "excerpt": "The strongest clinical evidence for SAMe comes from depression research. Multiple randomized controlled trials, predominantly from Italy and Germany, have demonstrated efficacy fo…"
-    },
-    {
       "fingerprint": "f24801be35f30246",
       "severity": "high",
       "rule": "disease-treatment",
       "file": "src/content/en/research-review/2026-07-04.mdx",
       "match": "depression",
       "excerpt": "- **Effect of saffron on depression, anxiety and mood disorder: a GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials.**"
-    },
-    {
-      "fingerprint": "f2cd8da44d76e12a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glycin.mdx",
-      "match": "stress",
-      "excerpt": "- Markers of oxidative stress (plasma F2-isoprostanes, a lipid peroxidation marker) decreased by approximately 30%"
     },
     {
       "fingerprint": "f2dca146112b4601",
@@ -10759,6 +10351,14 @@
       "file": "src/content/ingredients/ashwagandha.mdx",
       "match": "Cortisol",
       "excerpt": "Choudhary et al. (n=50, 8 Wochen): Verbesserung von Gedächtnis, Aufmerksamkeit und Informationsverarbeitungsgeschwindigkeit auf standardisierten Tests. Plausibel durch Stress-Redu…"
+    },
+    {
+      "fingerprint": "f7356bf793dcc22e",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/phosphatidylserin.mdx",
+      "match": "cortisol",
+      "excerpt": "finding: \"RCT (n=80, 3 weeks, complex of phosphatidic acid and PS): with 400 mg a day, the cortisol rise in a stress test was smaller than with placebo. This was not seen with 600…"
     },
     {
       "fingerprint": "f75353ce5684a40c",

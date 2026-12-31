@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 250
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,20 +25,33 @@ efsa_notes:
     The EFSA has not approved health claims for Baicalin regarding inflammation, brain health, or longevity.
 
 key_studies:
-  - ref: pmid-27094574
-    targets: [schlaf]
+  - ref: pmid-28288320
+    targets: [entzuendung]
     finding:
       de: >-
-        Traditionsreiche Nutzung, moderne Humanbelege bleiben begrenzt.
+        Review zu antioxidativen und entzündungsbezogenen Effekten von Baicalin und Baicalein in Krankheitsmodellen. Ein Nutzen als Nahrungsergänzung beim Menschen folgt daraus nicht.
       en: >-
-        Long traditional use in China, but modern human evidence remains limited and inconclusive."
+        Review of antioxidant and inflammation-related effects of baicalin and baicalein in disease models. It does not establish a benefit as a supplement in humans.
+  - ref: pmid-19004559
+    finding:
+      de: >-
+        Review zu Laborstudien mit den Flavonen aus Scutellaria an Tumorzellen und in Tiermodellen. Keine Belege für einen Nutzen als Nahrungsergänzung.
+      en: >-
+        Review of laboratory studies of Scutellaria flavones in tumour cells and in animal models. No evidence of a benefit as a supplement.
+  - ref: pmid-29935544
+    targets: [entzuendung, gelenke]
+    finding:
+      de: >-
+        RCT mit 351 randomisierten Personen mit koronarer Herzkrankheit und rheumatoider Arthritis, alle zusätzlich mit Atorvastatin und Tocilizumab behandelt: Nach 12 Wochen mit 500 mg Baicalin pro Tag waren Triglyzeride und hs-CRP niedriger als mit Placebo. Die Angaben zu LDL sind widersprüchlich: Der Text nennt eine Verbesserung, der Zahlenwert liegt aber höher als mit Placebo. Auf Gesunde nicht übertragbar.
+      en: >-
+        RCT in 351 randomised people with coronary artery disease and rheumatoid arthritis, all also treated with atorvastatin and tocilizumab: after 12 weeks at 500 mg baicalin a day, triglycerides and hs-CRP were lower than with placebo. The LDL data are contradictory: the text reports an improvement, but the value is higher than with placebo. Not transferable to healthy people.
 
 locales:
   de:
     summary: >-
       Baicalin ist ein TCM-Flavonoid mit interessanter Entzündungs- und Neuro-Story. Klinisch ist das Ganze noch ziemlich früh.
     evidenceSummary: >-
-      Baicalin ist präklinisch breit untersucht, etwa bei Entzündung, neurobiologische Forschung und Stoffwechsel. Für konkrete klinische Vorteile als Supplement beim Menschen ist die Evidenz derzeit jedoch schwach.
+      Baicalin ist vor allem in Labor- und Tierversuchen untersucht. Eine größere Humanstudie betraf Menschen mit Herzkrankheit und Rheuma, die auch andere Medikamente bekamen. Für gesunde Menschen ist ein Nutzen als Nahrungsergänzung nicht belegt.
     body: |
       ## Was ist Baicalin?
       
@@ -52,7 +65,7 @@ locales:
     summary: >-
       Baicalin is a TCM flavonoid with an interesting anti-inflammatory and neuroprotective story, but clinical evidence remains early-stage.
     evidenceSummary: >-
-      Baicalin is extensively studied preclinically in inflammation, neuro-research, and metabolism. For concrete clinical benefits as a supplement in humans, evidence is currently weak.
+      Baicalin has mainly been studied in the laboratory and in animals. One larger human trial involved people with heart disease and rheumatoid arthritis who also received other medicines. For healthy people, a benefit as a supplement is not established.
     body: |
       ## What is Baicalin?
 
@@ -72,14 +85,14 @@ locales:
 
       **The short answer: Very little.**
 
-      - **Inflammatory markers:** A handful of small studies in humans (n &lt; 100 each) report reductions in inflammatory biomarkers (CRP, TNF-α) with Scutellaria extract at 1–3 g/day for 4–12 weeks. Most are published in lower-tier journals; blinding, randomization quality, and independent replication are inconsistent.
-      - **Clinical endpoints:** No large RCTs in healthy or diseased populations examining hard outcomes (disease incidence, symptom relief, mortality reduction).
-      - **Neuroprotection and cognition:** No human trials examining cognitive or neurological benefit.
+      - **Inflammatory markers and blood lipids:** One RCT (Hang et al. 2018, PMID 29935544) gave 500 mg a day for 12 weeks to people with both coronary artery disease and rheumatoid arthritis. All of them also received atorvastatin and tocilizumab. Triglycerides and hs-CRP were lower than with placebo. The LDL data are contradictory: the text reports an improvement, but the value is higher than with placebo. The result has not been shown in healthy people.
+      - **Clinical endpoints:** We did not find any RCT showing fewer illnesses or deaths.
+      - **Neuroprotection and cognition:** We did not find any human trial showing a benefit.
       - **Aging and longevity:** No human data.
 
       ## The preclinical-to-clinical gap
 
-      Baicalin is a classic case of **impressive laboratory results with minimal clinical validation**. The mechanisms are sound and broad, but translating preclinical promise to human benefit has not yet happened in any rigorous, published RCT.
+      Baicalin is a classic case of **impressive laboratory results with minimal clinical validation**. The mechanisms are sound and broad, but a benefit for healthy people has not been shown in a published RCT that we found.
 
       ## Regulatory status
 
@@ -108,3 +121,18 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-28288320
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28288320"
+  - relation: basiert_auf_studie
+    target: studie-19004559
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:19004559"
+  - relation: basiert_auf_studie
+    target: studie-29935544
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:29935544"

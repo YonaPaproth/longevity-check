@@ -33,13 +33,6 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-20595412",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:20595412"
-    },
-    {
-      "relation": "basiert_auf_studie",
       "target": "studie-12019049",
       "direction": "outgoing",
       "confidence": 0.9,
@@ -48,10 +41,35 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-12062105",
+      "target": "studie-19821403",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:12062105"
+      "source": "pmid:19821403",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-12420702",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:12420702",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-27727432",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27727432",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-38423354",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38423354",
+      "evidence_level": "meta_analysis"
     }
   ]
 }

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 10
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -31,13 +31,13 @@ key_studies:
         Übersicht zu Bedarf, Lebensmitteln, Sicherheit und Mangel. Supplemente sind bei normaler Ernährung meist nicht nötig.
       en: >-
         Overview of requirements, food sources, safety, and deficiency. Supplements are usually unnecessary with a normal, mixed diet.
-  - ref: pmid-22004061
+  - ref: pmid-38187802
     targets: [energie]
     finding:
       de: >-
-        Review: Klassische Mängel einzelner Vitamine sind bei gemischter Ernährung selten; der Nutzen von B5-Supplementen bei Gesunden ist kaum untersucht.
+        Übersicht für die nordischen Ernährungsempfehlungen: Pantothensäure ist in Lebensmitteln weit verbreitet, ein Mangel ist selten. Hinweise auf gesundheitliche Probleme durch zu geringe Zufuhr fanden sich in den nordischen und baltischen Ländern nicht.
       en: >-
-        Review: Classical single vitamin deficiencies are rare with a mixed diet; the benefit of B5 supplements in healthy individuals is poorly studied.
+        Scoping review for the Nordic Nutrition Recommendations: pantothenic acid is widespread in foods and deficiency is rare. No health concerns related to the vitamin were identified in the Nordic and Baltic countries.
 
 locales:
   de:
@@ -160,7 +160,7 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-22004061
+    target: studie-38187802
     direction: outgoing
     confidence: 0.9
-    source: "pmid:17119255"
+    source: "pmid:38187802"

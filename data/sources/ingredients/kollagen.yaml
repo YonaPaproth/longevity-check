@@ -19,7 +19,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 10000
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -32,23 +32,30 @@ key_studies:
     targets: [haut]
     finding:
       de: >-
-        RCT (n=69): 2,5–5 g hydrolysiertes Kollagen/Tag über 8 Wochen verbesserte Hautelastizität und Feuchtigkeit signifikant gegenüber Placebo.
+        RCT mit 69 Frauen (35 bis 55 Jahre): 2,5 g oder 5 g Kollagenhydrolysat pro Tag über 8 Wochen verbesserten die Hautelastizität signifikant gegenüber Placebo. Bei der Hautfeuchtigkeit war der Unterschied nicht statistisch signifikant.
       en: >-
-        RCT (n=69): 2.5–5 g hydrolyzed collagen/day for 8 weeks significantly improved skin elasticity and moisture compared to placebo.
+        RCT in 69 women (aged 35 to 55): 2.5 g or 5 g collagen hydrolysate a day for 8 weeks significantly improved skin elasticity compared with placebo. For skin moisture, the difference was not statistically significant.
   - ref: pmid-32436266
     targets: [haut]
     finding:
       de: >-
-        Systematischer Review von 11 RCTs: Konsistente positive Effekte auf Hautelastizität und Feuchtigkeit. Studienqualität insgesamt moderat.
+        Systematischer Review von 10 Arbeiten mit Schwerpunkt auf möglichen Mechanismen. Fast alle berichten Verbesserungen der Haut.
       en: >-
-        Systematic review of 11 RCTs: Consistent positive effects on skin elasticity and moisture. Overall study quality was rated moderate.
+        Systematic review of 10 publications that focuses on possible mechanisms. Almost all report improvements in the skin.
+  - ref: pmid-40324552
+    targets: [haut]
+    finding:
+      de: >-
+        Meta-Analyse von 23 RCTs mit 1.474 Personen: Insgesamt besserten sich Feuchtigkeit, Elastizität und Falten. In Studien ohne Geld von Herstellern und in Studien hoher Qualität zeigte sich kein signifikanter Effekt. Die Autoren sehen derzeit keinen klinischen Beleg für Kollagen gegen Hautalterung.
+      en: >-
+        Meta-analysis of 23 RCTs with 1,474 people: overall, hydration, elasticity and wrinkles improved. Studies without company funding and high-quality studies showed no significant effect. The authors see no clinical evidence at present for collagen against skin ageing.
 
 locales:
   de:
     summary: >-
-      Kollagen ist eines der bekanntesten Supplements. Für Haut und Gelenkmarker gibt es Humanstudien; weitergehende Verjüngungsversprechen sind nicht belegt.
+      Zu Haut und Gelenken gibt es Humanstudien; Studien ohne Herstellergeld zeigten bei der Haut keinen signifikanten Effekt. Weitergehende Verjüngungsversprechen sind nicht belegt.
     evidenceSummary: >-
-      Mehrere kleine bis mittelgroße RCTs zeigen Verbesserungen bei Hautelastizität und Gelenkschmerzen. Die Effekte sind real, aber moderat. Ob aufgenommene Kollagenpeptide tatsächlich im Zielgewebe ankommen, ist biochemisch noch diskutiert. Lebensverlängernde Effekte: nicht untersucht.
+      RCTs zeigen insgesamt Verbesserungen der Haut. In Studien ohne Geld von Herstellern und in Studien hoher Qualität war der Effekt laut einer Meta-Analyse von 2025 aber nicht signifikant. Bei Gelenkschmerzen gibt es Hinweise. Lebensverlängernde Effekte wurden nicht untersucht.
     body: |
       ## Warum Kollagen so populär ist
       
@@ -61,10 +68,10 @@ locales:
       ## Was ist belegt?
       
       ### Haut
-      Die stärkste Evidenz liegt für Hautelastizität vor. Mehrere RCTs zeigen moderate, aber konsistente Verbesserungen mit 2,5–10 g hydrolysiertem Kollagen täglich.
+      Eine Meta-Analyse von 23 RCTs fand insgesamt Verbesserungen bei Feuchtigkeit, Elastizität und Falten. In Studien ohne Geld von Herstellern und in Studien hoher Qualität zeigte sich dagegen kein signifikanter Effekt. Die Autoren sehen derzeit keinen klinischen Beleg für Kollagen gegen Hautalterung.
       
       ### Gelenke
-      Bei Gelenkschmerzen (besonders Knie) zeigen Studien moderate Schmerzreduktion. Die Evidenz ist weniger stark als für Haut, aber vorhanden.
+      In einem 24-wöchigen RCT mit Sportlern und belastungsabhängigen Gelenkschmerzen gingen mehrere Schmerzwerte mit 10 g pro Tag stärker zurück als mit Placebo. Von 147 Personen konnten nur 97 ausgewertet werden.
       
       ### Was nicht belegt ist
       - Lebensverlängerung
@@ -91,9 +98,9 @@ locales:
 
   en:
     summary: >-
-      Collagen is one of the most popular supplements. Human trials support benefits for skin elasticity and joint markers; broader anti-aging claims remain unproven.
+      Collagen is one of the most popular supplements. Trials report skin and joint improvements, but studies without company funding found no significant skin effect. Anti-aging claims are unproven.
     evidenceSummary: >-
-      Several small-to-medium RCTs demonstrate improvements in skin elasticity and joint pain. Effects are real but modest. Whether ingested collagen peptides actually reach target tissues remains biochemically debated. Life-extension effects have not been studied.
+      Overall, RCTs show improvements in the skin. According to a 2025 meta-analysis, however, studies without company funding and high-quality studies showed no significant effect. There are signals for joint pain. Whether ingested collagen peptides actually reach target tissues remains biochemically debated. Life-extension effects have not been studied.
     body: |
       ## Why Collagen Has Become So Popular
 
@@ -111,13 +118,13 @@ locales:
 
       ### Skin
 
-      The strongest evidence concerns skin elasticity. Proksch et al. (2014, PMID 24401291) conducted a double-blind RCT in 69 women aged 35–55. Participants received 2.5 g or 5 g of hydrolyzed collagen (Verisol) daily for 8 weeks. Both doses significantly improved skin elasticity compared to placebo; the 2.5 g dose performed comparably to 5 g. Skin moisture also improved significantly.
+      Proksch et al. (2014, PMID 23949208) conducted a double-blind RCT in 69 women aged 35–55. Participants received 2.5 g or 5 g of collagen hydrolysate or placebo daily for 8 weeks. Both doses significantly improved skin elasticity compared to placebo. For skin moisture, the difference was not statistically significant.
 
-      A 2020 systematic review by Barati et al. (PMID 32436266) pooled 11 RCTs and found consistent positive effects on skin elasticity and hydration across studies. The authors rated overall study quality as moderate — most trials were industry-funded and used proprietary hydrolysate formulations, making it difficult to generalize results to all collagen products.
+      A 2020 systematic review by Barati et al. (PMID 32436266) included 10 publications, almost all of which reported skin improvements. A 2025 meta-analysis of 23 RCTs (Myung & Park, PMID 40324552) also found overall improvements in hydration, elasticity and wrinkles. But studies without company funding and high-quality studies showed no significant effect. The authors conclude that there is currently no clinical evidence to support collagen supplements against skin aging.
 
       ### Joints
 
-      Shaw et al. (2017, PMID 27852613) ran a 24-week RCT in athletes with knee pain. Participants received 10 g/day collagen hydrolysate or placebo. The collagen group reported significantly reduced pain at rest and during activity. This is one of the better-designed joint trials, with an active population and a clinically relevant endpoint.
+      Clark et al. (2008, PMID 18416885) ran a 24-week RCT in athletes with activity-related joint pain. Participants received 10 g/day collagen hydrolysate or placebo. Several pain scores fell more with collagen, including pain at rest and when walking. Of 147 participants, only 97 could be evaluated.
 
       Several other trials in osteoarthritis populations show modest but consistent pain reductions. The effect sizes are meaningful enough to matter to patients, but not dramatic enough to replace pharmaceutical pain management in moderate-to-severe cases.
 
@@ -153,11 +160,11 @@ locales:
 
       ## Regulatory Status
 
-      EFSA has rejected health claims for collagen relating to skin and joint health on the grounds that the causal evidence was insufficient at the time of evaluation. This does not mean the evidence is non-existent — it means it did not meet EFSA's demanding standard for a claim that can be made on a product label. The post-2014 literature has strengthened the case for skin effects in particular, but no new EFSA claim has been approved.
+      EFSA has rejected health claims for collagen relating to skin and joint health on the grounds that the causal evidence was insufficient at the time of evaluation. This does not mean the evidence is non-existent — it means it did not meet EFSA's demanding standard for a claim that can be made on a product label. Later studies have not settled the question.
 
       ## Bottom Line
 
-      Collagen supplementation has a more credible evidence base than most beauty supplements. The skin elasticity data is consistent across multiple independent trials; the joint pain data is promising but less robust. The mechanism is plausible but not fully elucidated. For people specifically seeking skin or joint benefits, hydrolyzed collagen at 2.5–10 g/day is a reasonable choice — provided they select a quality product and maintain realistic expectations. It is not a longevity drug and should not be marketed as one.
+      Collagen has been studied more than most beauty supplements, but the skin benefits were not confirmed in studies without company funding or in high-quality studies. The joint pain data is limited. The mechanism is plausible but not fully elucidated. Trials used 2.5–10 g/day of hydrolyzed collagen; anyone trying it should keep expectations low. It is not a longevity drug and should not be marketed as one.
 
 relations:
   - relation: hat_interaktion_mit
@@ -202,3 +209,8 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:32436266"
+  - relation: basiert_auf_studie
+    target: studie-40324552
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:40324552"
