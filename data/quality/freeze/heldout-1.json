@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "sample": "heldout-1",
+ "status": "frozen",
+ "prepared_at": "2026-12-31",
+ "workflow_sha256": "e1881f77d72b5c6edcc5c1bc36af0e52d6f4566232779dda13283ee52df6da8e",
+ "config_sha256": "b582f7fbcc4723402cb9e8f2d6d4c2a7bf0ccafd22f77c637e9669a142015e7d",
+ "code_sha256": "a9791111e88fd342a2d8ae02db2fbc6bb44e0cd621fb43e4a71c00792d4ba57a",
+ "rules_sha256": "b3b9c89cbfd7c6663ff213d1c5ee6fa47fbf1942579672cefccc835cb47a95c0",
+ "exclusions_sha256": "f0105d7edf40a4abce6ad56aa03bef66916416a98407a9802f9843f8ce9f67db",
+ "candidates": [
+  "zai/glm-5.4",
+  "deepseek/deepseek-v4.1-flash-1214"
+ ],
+ "repeats": 2,
+ "note": "Takes effect when a person merges it. Rules: docs/qa-heldout.md."
+}

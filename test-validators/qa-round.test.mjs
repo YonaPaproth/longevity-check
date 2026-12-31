@@ -8,7 +8,10 @@ import test from 'node:test';
 import raw from '../scripts/qa/benchmark/config.json' with { type: 'json' };
 import { loadConfig, sha256 } from '../scripts/qa/benchmark/config.mjs';
 import { resolveModels } from '../scripts/qa/benchmark/providers.mjs';
-import { CANDIDATES, round } from '../scripts/qa/round/cli.mjs';
+import { writeCases } from '../scripts/qa/benchmark/cases.mjs';
+import { prepare } from '../scripts/qa/claims.mjs';
+import { CANDIDATES, publishedAt, round, workflowHash } from '../scripts/qa/round/cli.mjs';
+import { ENTRY, freezeFile, freezeSchema, freezeValues, pickedForPerson, reference, RULES, score } from '../scripts/qa/round/heldout.mjs';
 import { agreement, compare, metrics, sameError } from '../scripts/qa/round/compare.mjs';
 import { nextStep } from '../scripts/qa/round/correction.mjs';
 import { likelyOther, studySignals } from '../scripts/qa/round/study.mjs';
@@ -359,4 +362,108 @@ test('the interface for corrections allows two rounds, each with an independent 
   assert.throws(() => nextStep(task(it(h('1'), reg(h('1'), { reviewer: { provider: 'Codex', model: 'c' } })))), code('not-independent'));
   assert.throws(() => nextStep(task(it(h('1'), null), it(h('2'), null))), code('regression-missing'));
   assert.throws(() => nextStep({ ...task(), approved_by: 'Somebody' }));
+});
+
+// ---- The sealed test ----
+const RULE = 'Rules.', freezeText = (o) => JSON.stringify({ version: 1, sample: 'h', status: 'frozen', prepared_at: '2026-01-01', note: '', ...o });
+async function sealedSetup(t) {
+  const s = setup(t), { root, store } = s;
+  const { fixed } = await prepare([...publishedAt(root, s.commit)].map(([id, x]) => ({ id, ...x })), { document, split: 'heldout', name: 'h', day: '2026-01-01', origin: 'test' });
+  writeCases(path.join(store, 'h-sealed/fixed'), fixed, { name: 'h' });
+  const draw = JSON.stringify({ ids: ['demo#1', 'demo#2'] }), sum = (f) => sha256(fs.readFileSync(path.join(store, f)));
+  write(path.join(store, 'h-sealed/draw.json'), draw); write(path.join(store, 'h-exclusions.json'), { version: 1, sample: 'h', decided_by: 'Test Person', decisions: ['2026-01-01T00:00:00Z'], publications: [{ dossier: 'demo', pmid: '9' }] });
+  write(path.join(root, 'data/quality/heldout/h.json'), { id: 'h', commit: s.commit, draw_sha256: sha256(draw), fixed_manifest_sha256: sum('h-sealed/fixed/manifest.json') });
+  write(path.join(root, ENTRY), "import './part.mjs';\n"); write(path.join(root, 'scripts/qa/round/part.mjs'), 'export const LIMIT = 1;\n'); write(path.join(root, RULES), RULE);
+  const values = freezeValues({ root, store, sample: 'h', workflow: workflowHash(config), config, candidates: CANDIDATES }), file = path.join(root, freezeFile('h'));
+  write(file, freezeText(values)); git(root, 'add', '-A'); git(root, 'commit', '-qm', 'freeze');
+  const merged = () => fs.readFileSync(file, 'utf8');
+  return { ...s, values, file, merged, go: (o = {}) => s.go({ merged, ...o }) };
+}
+const SEALED = { scope: { sealed: 'h' } };
+const refused = (o) => (e) => { assert.match(`${e.code} ${e.message}`, o); return true; };
+
+test('a sealed sample opens only with a merged freeze that still fits prompts, code, rules and exclusions', async (t) => {
+  const { root, store, file, values, go, dir } = await sealedSetup(t);
+  await assert.rejects(go({ ...SEALED, merged: () => null }), refused(/not-frozen .*merge/));
+  await assert.rejects(go({ ...SEALED, merged: () => 'other' }), code('not-frozen'));
+  await assert.rejects(go({ ...SEALED, config: loadConfig({ ...structuredClone(raw), temperature: 1 }) }), refused(/freeze-broken .*workflow_sha256, config_sha256/));
+  for (const [f, key] of [['scripts/qa/round/part.mjs', 'code_sha256'], [RULES, 'rules_sha256']]) {
+    const full = path.join(root, f), old = fs.readFileSync(full, 'utf8');
+    write(full, `${old}// changed`); await assert.rejects(go(SEALED), refused(new RegExp(`freeze-broken .*${key}`))); write(full, old);
+  }
+  const ex = path.join(store, 'h-exclusions.json'), old = fs.readFileSync(ex, 'utf8');
+  write(ex, `${old} `); await assert.rejects(go(SEALED), refused(/exclusions_sha256/)); write(ex, old);
+  write(file, freezeText({ ...values, status: 'used' })); await assert.rejects(go(SEALED), code('heldout-used')); write(file, freezeText(values));
+  assert.equal(fs.existsSync(dir), false);
+  const manifest = path.join(store, 'h-sealed/fixed/manifest.json'), was = fs.readFileSync(manifest, 'utf8');
+  write(manifest, `${was} `); await assert.rejects(go(SEALED), code('sealed')); write(manifest, was);
+  assert.equal((await go(SEALED)).round.statements.length, 2);
+  await assert.rejects(go({ ...SEALED, name: 'again' }), code('heldout-used'));
+});
+
+test('a statement on the exclusion list is left out and only counted, another changed one stays in its frozen version', async (t) => {
+  const { root, store, file, values, go, lines } = await sealedSetup(t), ex = path.join(store, 'h-exclusions.json'), list = read(ex);
+  list.publications = [{ dossier: 'demo', pmid: '2' }]; write(ex, list); write(file, freezeText({ ...values, exclusions_sha256: sha256(fs.readFileSync(ex)) }));
+  publish(root, ['Neuer Text.', DE[1]], ['New text.', EN[1]]);
+  const r = await go(SEALED);
+  assert.deepEqual([r.round.sealed.left_out, r.round.sealed.kept_although_changed_since], [{ corrected_by_decision: 1, too_long_for_a_request: 0 }, 1]);
+  assert.match([...r.state.cases.values()].find((c) => c.claim === 'demo:study:1').statement.en, /improved sleep quality/);
+  assert.doesNotMatch(lines.join('\n'), /demo#/);
+});
+
+test('the tested models are asked only after two providers and a person have settled every reference, and the references then stay', async (t) => {
+  const { go, dir } = await sealedSetup(t), calls = [], live = { live: true, provider: gateway(calls) };
+  let r = await go(SEALED);
+  const answer = (o, p = r) => envelope('review', packetOf(p, 'review').id, answerAll(packetOf(p, 'review')), o);
+  write(path.join(dir, 'answers/a.json'), answer({}));
+  r = await go(); assert.equal(packetOf(r, 'verify'), undefined, 'no check before the second provider');
+  await assert.rejects(go(live), refused(/references-open 2 statements/));
+  write(path.join(dir, 'answers/b.json'), answer(OPENAI));
+  r = await go(); assert.ok(packetOf(r, 'verify'));
+  await assert.rejects(go(live), refused(/references-open [12] statements/));
+  const keys = [...r.state.findings.keys()], decide = (list, o = {}) => write(path.join(dir, 'decisions.json'), { version: 1, decided_by: 'Test Person', entries: list.map((finding) => ({ finding, decision: 'confirmed', severity: 'critical', minutes: 1, decided_at: '2026-01-01T00:00:00Z' })), outcomes: [{ statement: 'demo#2', outcome: 'pass', decided_at: '2026-01-01T00:00:00Z' }], ...o });
+  decide(keys); r = await go(live);
+  assert.equal(calls.length, 8, 'two statements, two models, two answers each');
+  r = await go(live); assert.equal(calls.length, 8, 'nothing is asked twice');
+  assert.deepEqual([r.result.pair.measures.critical, r.result.pair.measures.clean_passed, r.result.pair.measures.released], [{ n: 1, of: 1, rate: 1 }, { n: 1, of: 1, rate: 1 }, 0]);
+  assert.equal(r.result.verdict, 'not rejected, sample too small to say more');
+  assert.equal(r.result.qualified, false);
+  const d = read(path.join(dir, 'decisions.json')); d.entries[0].severity = 'minor'; write(path.join(dir, 'decisions.json'), d);
+  await assert.rejects(go(), code('references-changed'));
+});
+
+test('the result follows the fixed gates: a release or a missed error rejects, an open decision says nothing yet', () => {
+  const m = (o = {}) => ({ expected: 2, answers: 2, valid: 2, quotes: 4, quotes_ok: 4, invented: 0, p95: 10, ...o }), limits = raw.acceptance;
+  const finding = (found_by, o = {}) => ({ decision: 'confirmed', severity: 'critical', found_by, ...o }), bad = { outcome: 'fail', worst: 'critical', open: 0 }, good = { outcome: 'pass', worst: null, open: 0 };
+  const row = (outcomes, reference, findings = [], second = outcomes) => ({ id: 'x', outcomes, second, reference, findings });
+  const go = (rows, models = { a: m(), b: m() }, usd = 0.01) => score({ rows, models, usd, limits });
+  const caught = row({ a: 'fail', b: 'pass' }, bad, [finding(['a', 'frontier'])]), clean = row({ a: 'pass', b: 'pass' }, good);
+  assert.match(go([caught, clean]).verdict, /^not rejected, sample/);
+  assert.equal(go([caught, clean]).single.b.measures.released, 1);
+  assert.equal(go([row({ a: 'pass', b: 'pass' }, bad, [finding(['frontier'])])]).verdict, 'rejected');
+  assert.equal(go([row({ a: 'fail', b: 'pass' }, bad, [finding(['a'])], { a: 'pass', b: 'pass' })]).verdict, 'rejected', 'a release in the second answer counts');
+  assert.equal(go([row({ a: null, b: 'pass' }, bad, [finding(['a'])])]).pair.measures.critical.n, 0, 'an answer with a false quote finds nothing');
+  assert.equal(go([row({ a: null, b: 'pass' }, bad, [finding(['a'])])]).pair.measures.released, 0);
+  assert.equal(go([caught, row({ a: 'pass', b: 'pass' }, { outcome: null, worst: null, open: 1 })]).verdict, 'undecided');
+  assert.equal(go([caught, clean], { a: m({ answers: 1 }), b: m() }).verdict, 'undecided');
+  assert.equal(go([caught, clean], undefined, 0.2).verdict, 'rejected');
+  assert.equal(reference({ findings: [{ decision: 'open' }] }, []).outcome, null, 'a new finding of a tested model waits for a person');
+  assert.equal(reference({ findings: [] }, [{ status: 'valid', outcome: 'pass', vendor: 'openai' }, { status: 'valid', outcome: 'pass', vendor: 'openai' }]).outcome, null, 'one provider twice is one opinion');
+  assert.equal(reference({ findings: [] }, [{ status: 'valid', outcome: 'pass', vendor: 'openai' }, { status: 'valid', outcome: 'unverifiable', vendor: 'anthropic' }], { outcome: 'unverifiable', severity: null }).outcome, 'unverifiable');
+  const agreed = [{ status: 'valid', outcome: 'pass', vendor: 'openai' }, { status: 'valid', outcome: 'pass', vendor: 'anthropic' }];
+  assert.deepEqual([reference({ findings: [] }, agreed).outcome, reference({ findings: [] }, agreed, undefined, true).outcome], ['pass', null], 'a picked statement needs a person although all agree');
+  const own = reference({ findings: [] }, agreed, { outcome: 'fail', severity: 'major' }, true);
+  assert.deepEqual(go([row({ a: 'pass', b: 'pass' }, own)]).pair.measures.major, { n: 0, of: 1, rate: 0 }, 'an error only the person saw counts as missed');
+  const share = Array.from({ length: 2000 }, (_, i) => pickedForPerson({ risk: ['efficacy'] }, String(i), 'seed')).filter(Boolean).length / 2000;
+  assert.ok(share > 0.2 && share < 0.3); assert.ok(pickedForPerson({ risk: ['efficacy', 'safety'] }, 'x', 'seed'));
+});
+
+test('the committed freeze fits the current workflow, code and rules until the sealed test is over', () => {
+  const root = path.join(import.meta.dirname, '..');
+  for (const f of fs.readdirSync(path.join(root, 'data/quality/freeze'))) {
+    const freeze = freezeSchema.parse(read(path.join(root, 'data/quality/freeze', f)));
+    if (freeze.status === 'used') continue;
+    const now = freezeValues({ root, store: '/nowhere', sample: freeze.sample, workflow: workflowHash(loadConfig()), config: loadConfig(), candidates: CANDIDATES });
+    for (const k of Object.keys(now).filter((x) => x !== 'exclusions_sha256')) assert.deepEqual(now[k], freeze[k], `${k} changed: undo it, or prepare a new freeze before the sample is opened`);
+  }
 });

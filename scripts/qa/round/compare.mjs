@@ -48,7 +48,8 @@ export function group(item, findings, verdicts) {
 export function compare({ id, item, reviews }, verdicts, decisions) {
   const all = reviews.flatMap((r) => r.findings), readers = reviews.filter((r) => r.status === 'valid').map((r) => r.reviewer);
   const own = verdicts.filter((v) => all.some((f) => f.key === v.finding));
-  const rows = group(item, all, own).map((g) => {
+  const joined = [...decisions].filter(([, d]) => d.same_as).map(([finding, d]) => ({ finding, same_as: d.same_as })); // a person may join two groups as well
+  const rows = group(item, all, [...own, ...joined]).map((g) => {
     const checks = own.filter((v) => g.some((f) => f.key === v.finding)), human = g.map((f) => decisions.get(f.key)).filter(Boolean);
     const by = [...new Set(g.map((f) => f.reviewer))], severities = Object.fromEntries(by.map((r) => [r, worst(g.filter((f) => f.reviewer === r).map((f) => f.severity))]));
     const said = new Set(checks.map((v) => v.verdict)), decided = new Set(human.map((d) => d.decision));
