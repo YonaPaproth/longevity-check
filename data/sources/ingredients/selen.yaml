@@ -63,7 +63,7 @@ locales:
     body: |
       ## Was ist Selen?
 
-      Selen ist ein **essenzielles Spurenelement**, das struktureller Bestandteil von **25 Selenoproteinen** ist – darunter die **Glutathionperoxidasen** (GPx1–4), die wichtigste Familie antioxidativer Enzyme im Körper, und die **Jodthyronin-Deiodinasen**, die für die Aktivierung von Schilddrüsenhormonen (T4 → T3) verantwortlich sind.
+      Selen ist ein **essenzielles Spurenelement**, das struktureller Bestandteil von **25 Selenoproteinen** ist – darunter die **Glutathionperoxidasen** (GPx1–4), die wichtigste Familie antioxidativer Enzyme im Körper, und die **Jodthyronin-Deiodinasen**, die Schilddrüsenhormone umwandeln: D1 und D2 bilden aus T4 das aktive T3, D3 macht T4 und T3 inaktiv ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23874007/)).
 
       ## Selenversorgung in Europa
 
@@ -118,7 +118,7 @@ locales:
     body: |
       ## What Is Selenium?
 
-      Selenium is an **essential trace element** that forms the structural backbone of **25 selenoproteins** – including the **glutathione peroxidases** (GPx1–4), the body's primary family of antioxidant enzymes, and the **iodothyronine deiodinases**, which are responsible for activating thyroid hormones (T4 → T3). Without adequate selenium, these proteins cannot be synthesized, and their functions fail silently.
+      Selenium is an **essential trace element** that forms the structural backbone of **25 selenoproteins** – including the **glutathione peroxidases** (GPx1–4), the body's primary family of antioxidant enzymes, and the **iodothyronine deiodinases**, which convert thyroid hormones: D1 and D2 turn T4 into active T3, while D3 inactivates T4 and T3 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23874007/)). Without adequate selenium, these proteins cannot be synthesized, and their functions fail silently.
 
       Selenium operates at the intersection of three critical systems: antioxidant defense, immune function, and thyroid metabolism. This makes it simultaneously one of the most important micronutrients and one of the most misunderstood.
 
@@ -130,7 +130,7 @@ locales:
 
       ### Definitively Established (EFSA-authorized claims)
       - **Antioxidant defense**: Selenium is a prosthetic group in glutathione peroxidases, which neutralize hydrogen peroxide and lipid hydroperoxides before they can damage cells. This is not theoretical – it is measurable via GPx activity assays.
-      - **Normal thyroid function**: The three iodothyronine deiodinases (D1, D2, D3) require selenium cofactors to convert T4 (the hormone the thyroid produces) into T3 (the active form tissues use). Without selenium, this conversion stalls, leading to functional hypothyroidism even when TSH and free T4 appear normal.
+      - **Normal thyroid function**: The three iodothyronine deiodinases are selenoproteins. D1 and D2 convert T4 (the hormone the thyroid mainly produces) into T3 (the active form). D3 does the opposite: it inactivates T4 and T3.
       - **Normal immune function**: Multiple selenoproteins (selenoprotein P, thioredoxin reductase) are required for T-cell and B-cell maturation. Selenium deficiency depresses both cellular and humoral immunity.
       - **Spermatogenesis and motility**: Glutathione peroxidase 4 (GPx4) is concentrated in testicular tissue and is essential for sperm development and mitochondrial integrity. Severe selenium deficiency impairs male fertility.
 
@@ -200,10 +200,6 @@ relations:
     target: antioxidative-abwehr
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: kontraindiziert_bei
     target: kontra-schilddruesenerkrankung
     direction: outgoing

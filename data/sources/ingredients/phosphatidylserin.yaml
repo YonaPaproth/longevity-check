@@ -156,10 +156,6 @@ relations:
     target: stress
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: kontraindiziert_bei
     target: kontra-blutgerinnungsstoerung
     direction: outgoing

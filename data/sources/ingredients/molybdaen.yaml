@@ -25,42 +25,42 @@ efsa_notes:
     In the EU, molybdenum has an approved health claim for normal metabolism of sulfur-containing amino acids. This is biochemically correct but of limited practical relevance for most people.
 
 key_studies:
-  - ref: study-molybdaen-ods-nih-2022
+  - ref: pmid-38187804
     finding:
       de: >-
-        Übersicht des NIH (Stand 30. März 2021): Molybdän wird für vier Enzyme gebraucht. Ein Mangel ist selten; berichtet wurde er bei einem seltenen Gendefekt und einmal bei einer Person, die über die Vene ohne Molybdän ernährt wurde.
+        Übersichtsarbeit für die nordischen Ernährungsempfehlungen: Molybdän wird beim Menschen für vier Enzyme gebraucht. Ein ernährungsbedingter Mangel ist bei sonst gesunden Menschen nicht berichtet. Beschrieben sind ein seltener Gendefekt und ein einzelner Fall unter künstlicher Ernährung ohne Molybdän.
       en: >-
-        NIH overview (updated 30 March 2021): molybdenum is needed for four enzymes. Deficiency is rare; it has been reported in people with a rare genetic defect and once in a person fed intravenously without molybdenum.
+        Review for the Nordic Nutrition Recommendations: in humans, molybdenum is needed for four enzymes. No dietary deficiency has been reported in otherwise healthy people. Described are a rare genetic defect and a single case during intravenous nutrition without molybdenum.
 
 locales:
   de:
     summary: >-
       Molybdän ist ein essenzielles Spurenelement für bestimmte Enzyme. Mangel ist selten, und für Extra-Supplemente gibt es meist keinen guten Grund.
     evidenceSummary: >-
-      Molybdän ist essenziell für einige Enzyme, unter anderem im Schwefel- und Purinstoffwechsel. Klinische Mängel sind selten. Eine Studie, die bei gesunden Erwachsenen einen Nutzen von Präparaten zeigt, haben wir nicht verlinkt.
+      Molybdän ist essenziell für einige Enzyme, unter anderem im Schwefel- und Purinstoffwechsel. Ein ernährungsbedingter Mangel ist bei sonst gesunden Menschen nicht berichtet. Eine Studie, die bei gesunden Erwachsenen einen Nutzen von Präparaten zeigt, haben wir nicht verlinkt.
     body: |
       ## Was ist Molybdän?
-      
+
       Molybdän ist ein Spurenelement, das als Cofaktor für einige Enzyme gebraucht wird, etwa im Abbau schwefelhaltiger Aminosäuren.
-      
+
       ## Praxisrelevanz
-      
+
       Biologisch wichtig? Ja.
       Als Supplement für die meisten Menschen spannend? Eher nein.
 
       ## Obergrenzen
 
       Die europäische obere tolerierbare Zufuhr für Erwachsene, auch in Schwangerschaft und Stillzeit, liegt bei **600 µg pro Tag** aus allen Quellen ([EFSA-Übersicht](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Für Nahrungsergänzungsmittel empfiehlt das BfR höchstens **80 µg pro Tagesdosis** eines Produkts ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-molybdaen-in-lebensmitteln-inklusive-nahrungsergaenzungsmittel.pdf)).
-      
+
       ## Fazit
-      
+
       Molybdän ist ein **Basis-Spurenelement ohne großen Hype-Wert**. Für MikroScore eher der Typ „der Vollständigkeit halber relevant“.
 
   en:
     summary: >-
       Molybdenum is an essential trace element for certain enzymes. Deficiency is rare, and there is usually little reason for supplementation.
     evidenceSummary: >-
-      Molybdenum is essential for several enzymes involved in sulfur and purine metabolism. Clinical deficiencies are rare. We link no trial that shows a benefit of supplements in healthy adults.
+      Molybdenum is essential for several enzymes involved in sulfur and purine metabolism. No dietary deficiency has been reported in otherwise healthy people. We link no trial that shows a benefit of supplements in healthy adults.
     body: |
       ## What is Molybdenum?
 
@@ -83,21 +83,21 @@ locales:
 
       ## Dietary Sources and Typical Intake
 
-      Molybdenum is distributed widely in foods, particularly in legumes, whole grains, nuts, and organ meats. A US study from 1984 estimated food intakes of about 109 micrograms per day in men and 76 in women, above the US recommended intake of 45 micrograms for adults ([NIH](https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/)).
+      Molybdenum is distributed widely in foods, mainly in cereal products, vegetables and dairy products. Studies from several European countries estimated average intakes between 58 and 172 micrograms per day. EFSA considers 65 micrograms per day adequate for adults, and the US recommendation is 45 micrograms ([Oskarsson & Kippler 2023](https://doi.org/10.29219/fnr.v67.10326)).
 
-      The soil molybdenum content varies geographically, meaning that foods grown in molybdenum-poor regions may contain less. However, even in such regions, dietary deficiency is extraordinarily rare in humans because the RDA is so modest and because many foods contain it.
+      The molybdenum content of plants depends on the soil. Even so, no dietary deficiency has been reported in otherwise healthy people.
 
       ## Recommended Intake and Toxicity Threshold
 
       Two values need to be kept apart. The European tolerable upper intake level for adults, including pregnant and breastfeeding women, is **600 micrograms (0.6 mg) per day** from all sources ([EFSA overview](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). For food supplements, Germany's BfR recommends no more than **80 micrograms per daily dose** of a product ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-molybdaen-in-lebensmitteln-inklusive-nahrungsergaenzungsmittel.pdf), in German). The US upper level of 2,000 micrograms is more than three times the European one; we follow the European value.
 
-      Toxicity from molybdenum is extraordinarily rare in humans and occurs primarily in occupational settings involving molybdenum mining or processing. In an area of Armenia, people with very high dietary intakes of 10 to 15 mg a day had joint pain, gout-like symptoms and high uric acid levels ([NIH](https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/)). This underscores that while molybdenum is essential at normal levels, excessive exposure can trigger problems—but reaching such amounts through a normal diet is very unlikely.
+      Few data are available on molybdenum toxicity in humans. In an area with high molybdenum levels in the soil, where people took in 10 to 15 mg a day, raised uric acid levels and gout-like symptoms were reported ([Oskarsson & Kippler 2023](https://doi.org/10.29219/fnr.v67.10326)). This underscores that while molybdenum is essential at normal levels, excessive exposure can trigger problems—but reaching such amounts through a normal diet is very unlikely.
 
       ## Evidence for Deficiency and Supplementation
 
-      Molybdenum deficiency is rare. According to the [NIH](https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/), it has been reported in people with a genetic defect that stops them from using molybdenum. One acquired case was reported in 1981, in a patient fed intravenously without molybdenum; the symptoms resolved once molybdenum was given.
+      No dietary deficiency has been reported in otherwise healthy people. A rare genetic defect stops the body from using molybdenum. A single acquired case was described in a patient with Crohn's disease who was fed intravenously without molybdenum for 12 months; the symptoms improved once molybdenum was given ([Oskarsson & Kippler 2023](https://doi.org/10.29219/fnr.v67.10326)).
 
-      For supplementation in otherwise healthy individuals, the evidence is minimal. We link no trial that shows a health benefit of molybdenum supplements in people with adequate intake. While molybdenum plays essential biochemical roles, the gap between dietary intake and the RDA in most populations is so wide that supplementation addresses no clear unmet need.
+      For supplementation in otherwise healthy individuals, the evidence is minimal. We link no trial that shows a health benefit of molybdenum supplements in people with adequate intake.
 
       ## Safety Profile
 
@@ -112,11 +112,12 @@ locales:
       The takeaway: molybdenum is not a supplement for self-optimization. It is a background player in essential metabolism, already present in sufficient quantity in the diets of virtually everyone reading this.
 
 relations:
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: hat_regulatorischen_status
     target: efsa-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-38187804
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38187804"

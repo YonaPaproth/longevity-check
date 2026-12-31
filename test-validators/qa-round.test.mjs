@@ -220,7 +220,14 @@ test('a real quote is not enough: the reading of all five aspects has to be comp
   assert.match(errors(answer({ reading: reading(1, DIFFERS).slice(1) })), /reading/);
   assert.match(errors(answer({ reading: [...reading(1, DIFFERS).slice(1), reading(1, DIFFERS)[1]] })), /exactly once/);
   assert.match(errors(answer({ findings: [defect({ aspects: ['endpoint'] })] })), /statistics: differs, but no finding names it/);
-  assert.match(errors(answer({ findings: [defect({ aspects: ['statistics', 'intervention'] })] })), /intervention is called a match/);
+  const both = checkReview(answer({ findings: [defect({ aspects: ['statistics', 'intervention'] })] }), item);
+  assert.deepEqual(both.errors, [], 'a located finding is never lost because one aspect is right in part');
+  assert.match(both.warnings.join(), /intervention is called a match/);
+  const none = { ...item, sources: [{ id: 'page:citation', title: 'T', access: 'metadata-only', passages: [] }] }, only = (relation, o = {}) => entry('endpoint', relation, { statement_quote: 'sleep quality', source: 'page:citation', ...o });
+  const open = (e) => checkReview(answer({ outcome: 'unverifiable', findings: [], unverifiable: [{ statement_quote: 'sleep quality', reason: 'No text.' }], reading: reading(1, { intervention: entry('intervention', 'not_in_statement'), endpoint: e }) }), none);
+  assert.deepEqual(open(only('not_in_source')).errors, []);
+  assert.deepEqual([open(only('match')).errors, open(only('match')).warnings.length], [[], 1]);
+  assert.match(open(only('match', { passage: 'P1', source_quote: 'an invented passage of text' })).errors.join(), /not in the named passage/);
   assert.match(errors(answer({ findings: [defect({ source_quote: 'was much better than placebo' })] })), /not in the named passage/);
   assert.match(errors(answer({ findings: [defect({ passage: 'P2' })] })), /not in the named passage/);
   const absent = (o) => errors(answer({ reading: reading(1, { ...DIFFERS, endpoint: entry('endpoint', 'not_in_source', { statement_quote: 'sleep quality', ...o }) }) }));

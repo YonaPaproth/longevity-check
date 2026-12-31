@@ -2,16 +2,18 @@
   "entity": "molybdaen",
   "relations": [
     {
-      "relation": "benoetigt_biomarker_check",
-      "target": "leberwerte",
-      "direction": "outgoing",
-      "confidence": 0.6
-    },
-    {
       "relation": "hat_regulatorischen_status",
       "target": "efsa-zugelassen",
       "direction": "outgoing",
       "confidence": 1
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-38187804",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38187804",
+      "evidence_level": "expert_review"
     }
   ]
 }

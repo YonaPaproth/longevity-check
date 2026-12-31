@@ -81,9 +81,9 @@ locales:
 
       The credibility of luteolin's mechanisms rests almost entirely on preclinical work. Animal studies in rodents do suggest some in vivo effects—for example, luteolin has been reported to improve cognitive performance in aged mice and to reduce neuroinflammatory markers in brain tissue after experimental insults. These findings are encouraging and justify further investigation. However, they do not constitute proof of human benefit, for several reasons:
 
-      - **Pharmacokinetics**: Luteolin has modest oral bioavailability in humans (studies suggest 3–7% absorption as the aglycone form), and it is rapidly metabolized and glucuronidated in the liver. Blood concentrations after standard supplement doses are often in the micromolar range—substantially lower than the concentrations used in many in vitro experiments.
+      - **Pharmacokinetics**: Cell experiments apply luteolin directly to cells. We link no study that measured how much of a swallowed dose reaches the blood or tissues in people, so results from the laboratory cannot be transferred to a supplement dose.
 
-      - **Lack of Robust Clinical Trials**: As of 2026, there are no large, well-designed, double-blind, placebo-controlled trials of luteolin supplementation in cognitively normal adults or in patients with neurodegenerative disease. Published human studies are sparse, often of poor methodological quality, and typically involve small sample sizes.
+      - **No Linked Clinical Trials**: We link no controlled trial of luteolin alone in people, either in healthy adults or in patients.
 
       - **Specificity and Off-Target Effects**: In complex biological systems, compounds rarely act on only one target. Luteolin's effects on mast cells, microglia, and antioxidant enzymes occur simultaneously, and their relative contributions to any net health outcome are unclear. The specific question—"Does oral luteolin supplementation prevent cognitive decline or reduce inflammation-driven disease in humans?"—remains unanswered.
 
@@ -108,10 +108,6 @@ relations:
     target: entzuendung
     direction: outgoing
     confidence: 0.7
-  - relation: benoetigt_biomarker_check
-    target: leberwerte
-    direction: outgoing
-    confidence: 0.6
   - relation: hat_regulatorischen_status
     target: efsa-nicht-zugelassen
     direction: outgoing
