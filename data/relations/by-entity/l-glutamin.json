@@ -6,16 +6,16 @@
       "target": "immunsystem",
       "direction": "outgoing",
       "confidence": 0.65,
-      "evidence_strength": "moderat",
-      "note": "Immunfunktion vor allem bei physiologischem Stress belegt; bei Gesunden schwächer"
+      "evidence_strength": "niedrig",
+      "note": "Klinikstudien zu Infektionen bei Schwerkranken sind widersprüchlich; kein Beleg für orale Präparate bei Gesunden"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "verdauung",
       "direction": "outgoing",
       "confidence": 0.7,
-      "evidence_strength": "moderat",
-      "note": "Primäres Brennstoffsubstrat für Enterozyten; Darmbarriere-Effekte in kleineren Studien"
+      "evidence_strength": "niedrig",
+      "note": "Energiequelle der Darmzellen; keine geprüfte Studie zu oralen Präparaten verlinkt"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -23,15 +23,7 @@
       "direction": "outgoing",
       "confidence": 0.4,
       "evidence_strength": "niedrig",
-      "note": "Marketing-Claim; RCT-Evidenz für orale Einnahme bei Gesunden schwach"
-    },
-    {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "entzuendung",
-      "direction": "outgoing",
-      "confidence": 0.55,
-      "evidence_strength": "moderat",
-      "note": "Anti-inflammatorische Effekte bei Intensivpatienten belegt; bei Gesunden unklar"
+      "note": "Werbeaussage; eine Studie mit 6 Männern fand keinen Effekt"
     },
     {
       "relation": "wirkt_ueber",
@@ -41,10 +33,44 @@
       "note": "Glutathion-Vorläufer zusammen mit Glycin und Cystein"
     },
     {
-      "relation": "hat_regulatorischen_status",
-      "target": "efsa-nicht-zugelassen",
+      "relation": "basiert_auf_studie",
+      "target": "studie-23196117",
       "direction": "outgoing",
-      "confidence": 1
+      "confidence": 0.9,
+      "source": "pmid:23196117",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-11834123",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:11834123",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-12352035",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:12352035",
+      "evidence_level": "systematic_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-2080048",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:2080048",
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-23594003",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23594003",
+      "evidence_level": "human_rct"
     }
   ]
 }

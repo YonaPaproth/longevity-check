@@ -1,6 +1,6 @@
 {
   "type": "wird_eingesetzt_fuer",
-  "count": 505,
+  "count": 497,
   "relations": [
     {
       "subject": "5-htp",
@@ -1221,29 +1221,22 @@
       "subject": "l-glutamin",
       "target": "immunsystem",
       "confidence": 0.65,
-      "evidence_strength": "moderat",
-      "note": "Immunfunktion vor allem bei physiologischem Stress belegt; bei Gesunden schwächer"
+      "evidence_strength": "niedrig",
+      "note": "Klinikstudien zu Infektionen bei Schwerkranken sind widersprüchlich; kein Beleg für orale Präparate bei Gesunden"
     },
     {
       "subject": "l-glutamin",
       "target": "verdauung",
       "confidence": 0.7,
-      "evidence_strength": "moderat",
-      "note": "Primäres Brennstoffsubstrat für Enterozyten; Darmbarriere-Effekte in kleineren Studien"
+      "evidence_strength": "niedrig",
+      "note": "Energiequelle der Darmzellen; keine geprüfte Studie zu oralen Präparaten verlinkt"
     },
     {
       "subject": "l-glutamin",
       "target": "muskel",
       "confidence": 0.4,
       "evidence_strength": "niedrig",
-      "note": "Marketing-Claim; RCT-Evidenz für orale Einnahme bei Gesunden schwach"
-    },
-    {
-      "subject": "l-glutamin",
-      "target": "entzuendung",
-      "confidence": 0.55,
-      "evidence_strength": "moderat",
-      "note": "Anti-inflammatorische Effekte bei Intensivpatienten belegt; bei Gesunden unklar"
+      "note": "Werbeaussage; eine Studie mit 6 Männern fand keinen Effekt"
     },
     {
       "subject": "l-reuteri-6475",
@@ -1378,11 +1371,6 @@
       "confidence": 0.7
     },
     {
-      "subject": "maca",
-      "target": "fertilitat",
-      "confidence": 0.5
-    },
-    {
       "subject": "magnesium",
       "target": "schlaf",
       "confidence": 0.7
@@ -1486,11 +1474,6 @@
     },
     {
       "subject": "melatonin",
-      "target": "oxidativer-stress",
-      "confidence": 0.7
-    },
-    {
-      "subject": "molybdaen",
       "target": "oxidativer-stress",
       "confidence": 0.7
     },
@@ -1666,16 +1649,6 @@
     {
       "subject": "phosphatidylserin",
       "target": "stress",
-      "confidence": 0.7
-    },
-    {
-      "subject": "phosphatidylserin",
-      "target": "verdauung",
-      "confidence": 0.7
-    },
-    {
-      "subject": "phosphatidylserin",
-      "target": "neuroprotektiv",
       "confidence": 0.7
     },
     {
@@ -2007,16 +1980,6 @@
     },
     {
       "subject": "selen",
-      "target": "stress",
-      "confidence": 0.7
-    },
-    {
-      "subject": "selen",
-      "target": "herz-kreislauf",
-      "confidence": 0.7
-    },
-    {
-      "subject": "selen",
       "target": "oxidativer-stress",
       "confidence": 0.7
     },
@@ -2029,13 +1992,6 @@
       "subject": "selen",
       "target": "fertilitat",
       "confidence": 0.7
-    },
-    {
-      "subject": "selen",
-      "target": "prostata",
-      "confidence": 0.6,
-      "evidence_strength": "moderat",
-      "note": "Prospektive Studien zeigen inverse Assoziation zwischen Selenstatus und BPH-Risiko"
     },
     {
       "subject": "shilajit",
