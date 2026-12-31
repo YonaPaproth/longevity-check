@@ -81,7 +81,23 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:36139790",
-      "evidence_level": "expert_review"
+      "evidence_level": "human_observational"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-39544014",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:39544014",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-31672783",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31672783",
+      "evidence_level": "human_observational"
     },
     {
       "relation": "basiert_auf_studie",

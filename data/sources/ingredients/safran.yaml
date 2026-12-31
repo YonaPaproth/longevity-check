@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 30
   publishedAt: "2026-06-01"
-  updatedAt: "2026-07-04"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -43,23 +43,23 @@ key_studies:
     targets: [depression, verdauung]
     finding:
       de: >-
-        Safran war in den eingeschlossenen Studien meist gut verträglich und zeigte gegenüber Placebo Vorteile bei depressiven Symptomen.
+        Meta-Analyse von 12 Studien: Safran schnitt bei depressiven Symptomen besser ab als Placebo und ähnlich wie Antidepressiva. Nebenwirkungen waren nicht signifikant häufiger. Die Autoren fordern größere und längere Studien.
       en: >-
-        Saffron was generally well tolerated in included trials and showed advantages over placebo for depressive symptoms.
+        Meta-analysis of 12 studies: saffron did better than placebo for depressive symptoms and about as well as antidepressants. Adverse effects were not significantly more frequent. The authors call for larger and longer trials.
   - ref: pmid-34419735
     targets: [depression, verdauung]
     finding:
       de: >-
-        Breiter Überblick: Für Stimmung gibt es das stärkste Signal; für viele andere Outcomes ist die Evidenz deutlich schwächer oder zu vorläufig.
+        Übersicht über 19 Meta-Analysen: Safran verbesserte im Vergleich zu Kontrollen mehrere Werte, darunter depressive Symptome, Kognition, sexuelle Funktionsstörungen, Nüchternblutzucker und Cholesterin. Die Ergebnisse waren uneinheitlich, und die Autoren bemängeln die Qualität der Übersichtsarbeiten.
       en: >-
-        Broad overview: mood-related outcomes show the strongest signal; for many other outcomes the evidence is much weaker or still too preliminary.
+        Overview of 19 meta-analyses: compared with controls, saffron improved several outcomes, including depressive symptoms, cognition, sexual dysfunction, fasting glucose and cholesterol. Results were heterogeneous, and the authors criticise the quality of the reviews.
   - ref: pmid-22552758
     targets: [depression, fertilitat]
     finding:
       de: >-
-        RCT (n=36): 30 mg Safran/Tag verbesserte SSRI-induzierte sexuelle Dysfunktion bei Männern signifikant gegenüber Placebo (IIEF-Scores für Erektion, Orgasmus und Zufriedenheit). Eine der wenigen pflanzlichen Interventionen mit positiven RCT-Daten zu diesem Endpunkt.
+        RCT (36 Männer, 4 Wochen): Bei sexuellen Problemen unter dem Antidepressivum Fluoxetin verbesserten 30 mg Safran pro Tag die Erektion und die Zufriedenheit mit dem Geschlechtsverkehr. Bei Orgasmus, sexuellem Verlangen und allgemeiner Zufriedenheit gab es keinen signifikanten Unterschied zu Placebo.
       en: >-
-        RCT (n=36): 30 mg/day saffron significantly improved SSRI-induced sexual dysfunction in men vs placebo (IIEF scores for erection, orgasm, and satisfaction). One of few herbal interventions with positive RCT data for this endpoint.
+        RCT (36 men, 4 weeks): in men with sexual problems on the antidepressant fluoxetine, 30 mg saffron a day improved erectile function and intercourse satisfaction. For orgasm, sexual desire and overall satisfaction there was no significant difference from placebo.
 
 locales:
   de:
@@ -88,7 +88,7 @@ locales:
       
       ### SSRI-induzierte sexuelle Dysfunktion
       
-      Ein überraschendes Ergebnis: In einem RCT (Modabbernia 2012, n=36) verbesserte 30 mg Safran/Tag die sexuelle Funktion bei Männern, die unter SSRI-bedingter sexueller Dysfunktion litten — signifikant gegenüber Placebo. Auch eine Studie an Frauen (Kashani 2013) zeigte ähnliche Ergebnisse. Das ist bemerkenswert, weil SSRI-induzierte sexuelle Dysfunktion ein häufiges Problem ist und es wenige evidenzbasierte Lösungen gibt. Die Studien sind allerdings klein.
+      Ein überraschendes Ergebnis: In einem RCT (Modabbernia 2012, n=36) verbesserten 30 mg Safran/Tag die Erektionsfähigkeit bei Männern mit SSRI-bedingter sexueller Dysfunktion signifikant gegenüber Placebo, nicht aber Orgasmus und sexuelles Verlangen. Auch eine Studie an Frauen (Kashani 2013) zeigte ähnliche Ergebnisse. Das ist bemerkenswert, weil SSRI-induzierte sexuelle Dysfunktion ein häufiges Problem ist und es wenige evidenzbasierte Lösungen gibt. Die Studien sind allerdings klein.
       
       ### Stress, Angst, Schlaf, PMS
       
@@ -135,7 +135,7 @@ locales:
       
       ### SSRI-induced sexual dysfunction
       
-      A surprising finding: in an RCT (Modabbernia 2012, n=36), 30 mg/day of saffron significantly improved sexual function in men suffering from SSRI-induced sexual dysfunction compared to placebo. A separate study in women (Kashani 2013) showed similar results. This is noteworthy because SSRI-induced sexual dysfunction is common and evidence-based solutions are scarce. However, both trials were small.
+      A surprising finding: in an RCT (Modabbernia 2012, n=36), 30 mg/day of saffron significantly improved erectile function in men with SSRI-induced sexual dysfunction compared to placebo, but not orgasm or sexual desire. A separate study in women (Kashani 2013) showed similar results. This is noteworthy because SSRI-induced sexual dysfunction is common and evidence-based solutions are scarce. However, both trials were small.
       
       ### Stress, anxiety, sleep, PMS
       
@@ -183,6 +183,10 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: wird_eingesetzt_fuer
+    target: sexuelle-dysfunktion
+    direction: outgoing
+    confidence: 0.6
   - relation: basiert_auf_studie
     target: studie-24299602
     direction: outgoing
@@ -201,9 +205,10 @@ relations:
   - relation: basiert_auf_studie
     target: studie-34419735
     direction: outgoing
-    confidence: 0.8
+    confidence: 0.9
     source: "pmid:34419735"
-  - relation: wird_eingesetzt_fuer
-    target: sexuelle-dysfunktion
+  - relation: basiert_auf_studie
+    target: studie-22552758
     direction: outgoing
-    confidence: 0.6
+    confidence: 0.9
+    source: "pmid:22552758"

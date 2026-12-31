@@ -3,21 +3,15 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 59,
-    "new": 63
+    "modified": 46,
+    "new": 59
   },
   "entries": [
     {
-      "fingerprint": "modified|data/index.json|0e2354ce6292dbdb",
+      "fingerprint": "modified|data/index.json|0bdb79f6d101522e",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 55
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/egcg.json|f961c69f77ca9507",
-      "kind": "modified",
-      "file": "data/relations/by-entity/egcg.json",
-      "changedLines": 14
+      "changedLines": 52
     },
     {
       "fingerprint": "modified|data/relations/by-entity/ginseng.json|bdd68941a38e388c",
@@ -48,12 +42,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/reishi.json",
       "changedLines": 14
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/safran.json|c2a54e9d4f7941a6",
-      "kind": "modified",
-      "file": "data/relations/by-entity/safran.json",
-      "changedLines": 8
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-11953940.json|e6ac2fb55d07f973",
@@ -92,18 +80,6 @@
       "changedLines": 8
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-21715508.json|5fbdd9e9f61cacf3",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-21715508.json",
-      "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-22552758.json|e418103f7d3b7bd7",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-22552758.json",
-      "changedLines": 16
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-22971603.json|af39431ea1666012",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-22971603.json",
@@ -120,12 +96,6 @@
       "kind": "modified",
       "file": "data/relations/by-entity/studie-23525894.json",
       "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-24299602.json|38c542955e3aaf29",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-24299602.json",
-      "changedLines": 8
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-26781281.json|5b667431393df074",
@@ -146,34 +116,10 @@
       "changedLines": 8
     },
     {
-      "fingerprint": "modified|data/relations/by-entity/studie-29684494.json|c85fa78c9da058d4",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-29684494.json",
-      "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-32221179.json|bda13618636e43a8",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-32221179.json",
-      "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-34419735.json|d86bf4aa2951748f",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-34419735.json",
-      "changedLines": 16
-    },
-    {
       "fingerprint": "modified|data/relations/by-entity/studie-37289866.json|e6eceff4382808b3",
       "kind": "modified",
       "file": "data/relations/by-entity/studie-37289866.json",
       "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-41693488.json|4cc714f3031597e7",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-41693488.json",
-      "changedLines": 16
     },
     {
       "fingerprint": "modified|data/relations/by-entity/studie-8644688.json|59c2b19889eb9ed7",
@@ -206,34 +152,28 @@
       "changedLines": 7
     },
     {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|572a8a1a065e7457",
+      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|062bb812554f16af",
       "kind": "modified",
       "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 92
+      "changedLines": 74
     },
     {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|0567d61273c4861b",
+      "fingerprint": "modified|data/relations/by-type/untersucht.json|d87f232e40fedf90",
       "kind": "modified",
       "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 332
+      "changedLines": 242
     },
     {
-      "fingerprint": "modified|data/study-index.csv|edfe406aa6082624",
+      "fingerprint": "modified|data/study-index.csv|4a988ca458b73df2",
       "kind": "modified",
       "file": "data/study-index.csv",
-      "changedLines": 22
+      "changedLines": 18
     },
     {
-      "fingerprint": "modified|data/study-index.json|1463cbd1afe316ab",
+      "fingerprint": "modified|data/study-index.json|11d0f333cf2a3192",
       "kind": "modified",
       "file": "data/study-index.json",
-      "changedLines": 46
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/egcg.mdx|809ccb306c479009",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/egcg.mdx",
-      "changedLines": 10
+      "changedLines": 38
     },
     {
       "fingerprint": "modified|src/content/en/ingredients/ginseng.mdx|bfd234e7dfd9f4b8",
@@ -266,12 +206,6 @@
       "changedLines": 10
     },
     {
-      "fingerprint": "modified|src/content/en/ingredients/safran.mdx|4625ae7307db6bd6",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/safran.mdx",
-      "changedLines": 2
-    },
-    {
       "fingerprint": "modified|src/content/en/ingredients/taurin.mdx|23b378f82dc174ae",
       "kind": "modified",
       "file": "src/content/en/ingredients/taurin.mdx",
@@ -294,12 +228,6 @@
       "kind": "modified",
       "file": "src/content/en/ingredients/vitamin-k2.mdx",
       "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/egcg.mdx|0a4bf495acc4864e",
-      "kind": "modified",
-      "file": "src/content/ingredients/egcg.mdx",
-      "changedLines": 10
     },
     {
       "fingerprint": "modified|src/content/ingredients/ginseng.mdx|bfd234e7dfd9f4b8",
@@ -330,12 +258,6 @@
       "kind": "modified",
       "file": "src/content/ingredients/reishi.mdx",
       "changedLines": 10
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/safran.mdx|4625ae7307db6bd6",
-      "kind": "modified",
-      "file": "src/content/ingredients/safran.mdx",
-      "changedLines": 2
     },
     {
       "fingerprint": "modified|src/content/ingredients/taurin.mdx|23b378f82dc174ae",
@@ -398,12 +320,6 @@
       "changedLines": 0
     },
     {
-      "fingerprint": "new|data/entities/studies/studie-22552758.json|f98d6adda6c5fe9f",
-      "kind": "new",
-      "file": "data/entities/studies/studie-22552758.json",
-      "changedLines": 0
-    },
-    {
       "fingerprint": "new|data/entities/studies/studie-22971603.json|87698677915b206a",
       "kind": "new",
       "file": "data/entities/studies/studie-22971603.json",
@@ -413,12 +329,6 @@
       "fingerprint": "new|data/entities/studies/studie-27144639.json|a3846125d35dd80d",
       "kind": "new",
       "file": "data/entities/studies/studie-27144639.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-29684494.json|165f72ef9ee56452",
-      "kind": "new",
-      "file": "data/entities/studies/studie-29684494.json",
       "changedLines": 0
     },
     {
@@ -437,12 +347,6 @@
       "fingerprint": "new|data/entities/studies/studie-41911022.json|f20684dd18b1a2a5",
       "kind": "new",
       "file": "data/entities/studies/studie-41911022.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-41933624.json|7a1b0447090c0ace",
-      "kind": "new",
-      "file": "data/entities/studies/studie-41933624.json",
       "changedLines": 0
     },
     {
@@ -731,12 +635,6 @@
       "fingerprint": "new|data/relations/by-entity/studie-28756183.json|02366c9706c10a7d",
       "kind": "new",
       "file": "data/relations/by-entity/studie-28756183.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-32635492.json|f1d5862512988a0f",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-32635492.json",
       "changedLines": 0
     }
   ]

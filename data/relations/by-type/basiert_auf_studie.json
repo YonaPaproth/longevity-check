@@ -1,6 +1,6 @@
 {
   "type": "basiert_auf_studie",
-  "count": 408,
+  "count": 419,
   "relations": [
     {
       "subject": "5-htp",
@@ -41,15 +41,21 @@
     },
     {
       "subject": "akkermansia",
-      "target": "studie-36085529",
+      "target": "studie-27892954",
       "confidence": 0.9,
-      "source": "pmid:36085529"
+      "source": "pmid:27892954"
     },
     {
       "subject": "akkermansia",
       "target": "studie-31263284",
       "confidence": 0.9,
       "source": "pmid:31263284"
+    },
+    {
+      "subject": "akkermansia",
+      "target": "studie-39879980",
+      "confidence": 0.9,
+      "source": "pmid:39879980"
     },
     {
       "subject": "akkermansia",
@@ -229,29 +235,37 @@
       "subject": "berberine",
       "target": "studie-15531889",
       "confidence": 0.9,
-      "source": "pmid:15531889",
-      "note": "LDL-Cholesterin -25% via LDLR-Stabilisierung, Statin-unabhängiger Mechanismus"
+      "source": "pmid:15531889"
     },
     {
       "subject": "berberine",
       "target": "studie-18442638",
       "confidence": 0.9,
-      "source": "pmid:18442638",
-      "note": "RCT n=116: HbA1c -2,0PP, Nüchternblutzucker -3,5 mmol/L vs. Metformin"
+      "source": "pmid:18442638"
+    },
+    {
+      "subject": "berberine",
+      "target": "studie-18397984",
+      "confidence": 0.9,
+      "source": "pmid:18397984"
     },
     {
       "subject": "berberine",
       "target": "studie-23118793",
       "confidence": 0.9,
-      "source": "pmid:23118793",
-      "note": "Meta-Analyse 14 RCTs n=1.068: Blutzucker und HbA1c Senkung bei T2DM"
+      "source": "pmid:23118793"
     },
     {
       "subject": "berberine",
-      "target": "studie-41505913",
-      "confidence": 0.85,
-      "source": "pmid:41505913",
-      "note": "AMPK-Aktivierung Mechanismus, Insulinsensitivität in Tiermodell"
+      "target": "studie-36941490",
+      "confidence": 0.9,
+      "source": "pmid:36941490"
+    },
+    {
+      "subject": "berberine",
+      "target": "studie-18285556",
+      "confidence": 0.9,
+      "source": "pmid:18285556"
     },
     {
       "subject": "beta-alanin",
@@ -531,21 +545,21 @@
     },
     {
       "subject": "egcg",
-      "target": "studie-19007524",
-      "confidence": 0.9,
-      "source": "pmid:19007524"
-    },
-    {
-      "subject": "egcg",
       "target": "studie-21715508",
       "confidence": 0.9,
       "source": "pmid:21715508"
     },
     {
       "subject": "egcg",
-      "target": "studie-29684494",
+      "target": "studie-21366839",
       "confidence": 0.9,
-      "source": "pmid:29684494"
+      "source": "pmid:21366839"
+    },
+    {
+      "subject": "egcg",
+      "target": "studie-16968850",
+      "confidence": 0.9,
+      "source": "pmid:16968850"
     },
     {
       "subject": "eisen",
@@ -582,6 +596,18 @@
       "target": "studie-36139790",
       "confidence": 0.9,
       "source": "pmid:36139790"
+    },
+    {
+      "subject": "ergothionein",
+      "target": "studie-39544014",
+      "confidence": 0.9,
+      "source": "pmid:39544014"
+    },
+    {
+      "subject": "ergothionein",
+      "target": "studie-31672783",
+      "confidence": 0.9,
+      "source": "pmid:31672783"
     },
     {
       "subject": "ergothionein",
@@ -951,9 +977,15 @@
     },
     {
       "subject": "koffein",
-      "target": "studie-42371142",
+      "target": "studie-24459154",
       "confidence": 0.9,
-      "source": "pmid:42371142"
+      "source": "pmid:24459154"
+    },
+    {
+      "subject": "koffein",
+      "target": "studie-27612937",
+      "confidence": 0.9,
+      "source": "pmid:27612937"
     },
     {
       "subject": "kollagen",
@@ -984,6 +1016,18 @@
       "target": "studie-17828627",
       "confidence": 0.9,
       "source": "pmid:17828627"
+    },
+    {
+      "subject": "kreatin",
+      "target": "studie-39564533",
+      "confidence": 0.9,
+      "source": "pmid:39564533"
+    },
+    {
+      "subject": "kreatin",
+      "target": "studie-35984306",
+      "confidence": 0.9,
+      "source": "pmid:35984306"
     },
     {
       "subject": "kreatin",
@@ -1635,15 +1679,21 @@
     },
     {
       "subject": "pterostilben",
-      "target": "studie-28662290",
+      "target": "studie-21116625",
       "confidence": 0.9,
-      "source": "pmid:28662290"
+      "source": "pmid:21116625"
     },
     {
       "subject": "pterostilben",
-      "target": "studie-40411697",
+      "target": "studie-25057276",
       "confidence": 0.9,
-      "source": "pmid:40411697"
+      "source": "pmid:25057276"
+    },
+    {
+      "subject": "pterostilben",
+      "target": "studie-23431291",
+      "confidence": 0.9,
+      "source": "pmid:23431291"
     },
     {
       "subject": "quercetin",
@@ -1666,7 +1716,7 @@
     {
       "subject": "rapamycin",
       "target": "studie-19587680",
-      "confidence": 0.95,
+      "confidence": 0.9,
       "source": "pmid:19587680"
     },
     {
@@ -1677,8 +1727,14 @@
     },
     {
       "subject": "rapamycin",
+      "target": "studie-40188830",
+      "confidence": 0.9,
+      "source": "pmid:40188830"
+    },
+    {
+      "subject": "rapamycin",
       "target": "studie-31316753",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "source": "pmid:31316753"
     },
     {
@@ -1835,7 +1891,7 @@
     {
       "subject": "safran",
       "target": "studie-34419735",
-      "confidence": 0.8,
+      "confidence": 0.9,
       "source": "pmid:34419735"
     },
     {
@@ -2227,6 +2283,12 @@
       "target": "studie-9484373",
       "confidence": 0.9,
       "source": "pmid:9484373"
+    },
+    {
+      "subject": "vitamin-b2",
+      "target": "studie-33779525",
+      "confidence": 0.9,
+      "source": "pmid:33779525"
     },
     {
       "subject": "vitamin-b2",

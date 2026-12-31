@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 5
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -26,26 +26,39 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-34958679
-    targets: [verdauung]
     finding:
       de: >-
-        Ergothionein hat einzigartige Transportmechanismen (OCTN1) im Körper und reichert sich in mitochondrienreichen Geweben an – Hinweis auf biologische Relevanz.
+        Review: Zellen nehmen Ergothionein praktisch nur über einen eigenen Transporter auf (ETT, früher OCTN1). Viel davon haben vor allem bestimmte weiße Blutkörperchen und Vorläufer der roten Blutkörperchen. Einen Nutzen von Präparaten belegt das nicht.
       en: >-
-        Ergothioneine possesses unique transport mechanisms (OCTN1) in the body and accumulates in mitochondria-rich tissues—indicating biological significance.
+        Review: cells take up ergothioneine practically only through a dedicated transporter (ETT, formerly OCTN1). It is found mainly in certain white blood cells and in precursors of red blood cells. This does not establish a benefit of supplements.
   - ref: pmid-36139790
-    targets: [kognition, schlaf]
+    targets: [kognition]
     finding:
       de: >-
-        Niedrige Ergothionein-Plasmaspiegel korrelieren mit schlechterem kognitivem Status und Frailty bei älteren Menschen (Beobachtungsstudie).
+        Beobachtungsstudie mit 470 älteren Personen aus Gedächtnissprechstunden in Singapur: Niedrige Ergothionein-Werte im Blut hingen mit schlechterer Kognition und schnellerem Abbau von Kognition und Alltagsfunktion zusammen. Eine Ursache ist damit nicht belegt.
       en: >-
-        Low plasma ergothioneine levels correlate with poorer cognitive status and frailty in older adults (observational study).
+        Observational study in 470 older people attending memory clinics in Singapore: low blood levels of ergothioneine were associated with poorer cognition and faster decline in cognition and daily function. This does not establish cause.
+  - ref: pmid-39544014
+    targets: [kognition]
+    finding:
+      de: >-
+        Kleiner RCT mit 19 Personen mit leichter kognitiver Beeinträchtigung: 25 mg 3-mal pro Woche über ein Jahr. Ein Lerntest fiel besser aus als zu Beginn, mit Placebo nicht. Blut-, Leber- und Nierenwerte blieben unauffällig. Für sichere Aussagen ist die Studie zu klein.
+      en: >-
+        Small RCT in 19 people with mild cognitive impairment: 25 mg three times a week for one year. Performance in a learning test improved, but not with placebo. Blood, liver and kidney values stayed normal. The trial is too small for firm conclusions.
+  - ref: pmid-31672783
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Beobachtungsstudie aus Malmö mit 3.236 Personen über rund 21 Jahre: Höhere Ergothionein-Werte hingen mit geringerer Sterblichkeit und weniger koronarer Herzkrankheit zusammen. Der Wert spiegelte auch eine gesündere Ernährung wider.
+      en: >-
+        Observational study from Malmö with 3,236 people over about 21 years: higher ergothioneine levels were associated with lower mortality and less coronary disease. The level also reflected a healthier diet.
   - ref: pmid-40696819
     targets: [neuroprotektiv]
     finding:
       de: >-
-        In einem Maus-Parkinson-Modell reduzierte Ergothionein neuronale Schäden signifikant.
+        Labor- und Tierstudie: In Fruchtfliegen, Mäusen (6-OHDA) und menschlichen Nervenzellen schützte Ergothionein vor Schäden in Parkinson-Modellen. Belege beim Menschen sind das nicht.
       en: >-
-        In a mouse Parkinson's disease model, ergothioneine significantly reduced neuronal damage.
+        Laboratory and animal study: in fruit flies, mice (6-OHDA) and human nerve cells, ergothioneine protected against damage in Parkinson models. This is not evidence in humans.
 
 locales:
   de:
@@ -58,17 +71,17 @@ locales:
       
       Ergothionein (ERGO) ist eine schwefelhaltige Aminosäure, die Menschen nicht selbst synthetisieren können – sie muss über die Nahrung aufgenommen werden. Hauptquellen sind **Pilze**, sowie in kleineren Mengen Leber, Nieren und manche Bohnen.
       
-      Was Ergothionein besonders macht: Der Körper hat einen **spezifischen Transporter** (OCTN1) der ausschließlich für diesen Stoff da ist – ein starkes Indiz, dass er biologisch bedeutsam ist. Ergothionein reichert sich besonders in Organen mit hohem oxidativem Stress an: Leber, Nieren, rote Blutkörperchen, Linse des Auges.
+      Was Ergothionein besonders macht: Der Körper hat einen **spezifischen Transporter** (OCTN1) der ausschließlich für diesen Stoff da ist – ein starkes Indiz, dass er biologisch bedeutsam ist. Hohe Mengen erreichen nur Zellen mit diesem Transporter, etwa bestimmte weiße Blutkörperchen und Vorläufer der roten Blutkörperchen.
       
       ## Was sagen die Studien wirklich?
       
       ### Das Positive
-      - Niedrige Ergothionein-Spiegel im Blut korrelieren mit war mit höheren Werten verbundenem Risiko für kognitive Störungen, kardiovaskuläre Erkrankungen und Frailty
+      - Niedrige Ergothionein-Spiegel im Blut hängen in Beobachtungsstudien mit schlechterer Kognition und mehr Herz-Kreislauf-Erkrankungen zusammen
       - Starke antioxidative und entzündungshemmende Wirkung in Zell- und Tiermodellen
       - Der dedizierte Transporter OCTN1 deutet auf evolutionäre Wichtigkeit hin
       
       ### Das Problem
-      - Kaum kontrollierte Humanstudien (RCTs) vorhanden
+      - Kaum kontrollierte Humanstudien (RCTs): Ein Pilot-RCT hatte nur 19 Teilnehmende
       - Korrelation ≠ Kausalität: Wer mehr Pilze isst, hat ohnehin gesündere Ernährungsgewohnheiten
       - Optimale Dosierung für Supplements unklar
       
@@ -90,7 +103,7 @@ locales:
 
       What makes ergothioneine particularly interesting is that your cells have evolved a dedicated transporter protein specifically for this molecule: OCTN1 (also known as SLC22A4). This is not a generic amino acid transporter—it exists primarily to move ergothioneine across cell membranes and concentrate it where it's needed most. The evolutionary investment in this dedicated machinery strongly suggests that ergothioneine serves a critical biological function, even if we haven't fully elucidated what that function is in humans.
 
-      Once inside cells, ergothioneine accumulates preferentially in tissues with high mitochondrial density and oxidative metabolism: the liver, kidneys, red blood cells, the lens of the eye, and the brain. This selective concentration pattern offers another clue about its biological role—it positions itself exactly where cellular oxidative damage is most likely to occur.
+      Once inside cells, ergothioneine can reach high concentrations, but only in cells that carry the transporter, for example certain white blood cells and developing red blood cells. How much of the transporter the brain has is still debated.
 
       ## How Does It Work?
 
@@ -98,7 +111,7 @@ locales:
 
       **Antioxidant Activity:** Ergothioneine can donate electrons to neutralize free radicals, a classic antioxidant mechanism. However, it also appears to work differently from common antioxidants like vitamin C or vitamin E. Some evidence suggests it acts as a "scavenger" specifically for highly reactive hydroxyl radicals and hypochlorous acid—oxidative species that are particularly damaging to mitochondria and DNA.
 
-      **Mitochondrial Protection:** Because ergothioneine accumulates in mitochondria, it may preferentially protect the energy-generating machinery of the cell. This is significant because mitochondrial dysfunction is implicated in virtually every age-related disease, from neurodegenerative conditions to cardiovascular disease.
+      **Mitochondrial protection:** In fruit flies with a genetic Parkinson's disease model, ergothioneine helped preserve the mitochondria (PMID 40696819). Whether this happens in humans is unknown.
 
       **Metal Chelation:** Preliminary evidence suggests ergothioneine can bind to heavy metals and iron, potentially reducing their ability to generate reactive oxygen species through the Fenton reaction. This may be especially relevant in the brain, where iron accumulation is associated with Parkinson's disease and Alzheimer's disease.
 
@@ -108,13 +121,11 @@ locales:
 
       ### The Positive Signals
 
-      **Plasma Levels and Aging:** A 2023 observational study published in *The American Journal of Clinical Nutrition* (Cheah et al., PMID 36856787) examined plasma ergothioneine levels in 4,659 older adults and found that those with higher baseline levels had better cognitive function, higher grip strength, and lower incidence of frailty over follow-up. The association remained statistically significant even after adjusting for diet quality and other confounders. This is the most human-relevant evidence available.
+      **Blood levels and cognition:** A 2022 observational study (Wu et al., PMID 36139790) followed 470 older people attending memory clinics in Singapore for up to five years. Lower ergothioneine levels were associated with poorer cognition at the start and with faster decline in cognition and daily function. Much of the association was explained by blood vessel damage and brain shrinkage. In a Swedish cohort of 3,236 people (Smith et al. 2020, PMID 31672783), higher levels were associated with lower mortality and less coronary disease.
 
-      The same research group documented that ergothioneine bioavailability varies among individuals—some people accumulate dietary ergothioneine more efficiently than others, possibly due to genetic variation in the OCTN1 transporter. This suggests that supplementation might be more beneficial for low "accumulators" than for high responders.
+      **Neuroprotection in models:** In a 2025 study (Tng et al., PMID 40696819), ergothioneine protected fruit flies, mice treated with the nerve toxin 6-OHDA and human nerve cells in Parkinson's disease models. The effect was lost in mice without the transporter. This is not evidence in humans.
 
-      **Neuroprotection in Models:** Ergothioneine shows robust neuroprotective effects in animal models. The 2011 MPTP Parkinson's model (Koh et al., PMID 21347875) demonstrated that mice given ergothioneine before MPTP exposure had significantly less dopamine neuron loss compared to controls. The treated animals also performed better on motor tasks. Similar protective effects appear in models of stroke, traumatic brain injury, and age-related neuroinflammation.
-
-      **Mechanism Validation:** The Paul Snyder group at Johns Hopkins (PMID 20308112) showed that ergothioneine has a unique tissue distribution pattern mediated specifically by the OCTN1 transporter. This work provided the mechanistic foundation for understanding why evolution "chose" to maintain this dedicated uptake system.
+      **Transporter:** A 2022 review (Gründemann et al., PMID 34958679) concludes that uptake of ergothioneine in humans depends mainly on this one transporter. It is prominent in certain white blood cells and in developing red blood cells.
 
       **Anti-inflammatory Activity:** Cell-based studies consistently show ergothioneine reduces production of inflammatory cytokines (IL-6, TNF-α) in response to inflammatory stimuli, and this effect is often stronger than comparison antioxidants.
 
@@ -122,7 +133,7 @@ locales:
 
       **Correlation ≠ Causation:** The observational data associating high ergothioneine levels with healthy aging is compelling but not proof of causation. Individuals who consume plenty of mushrooms likely also eat more vegetables, have higher physical activity, and follow more health-conscious dietary patterns overall. The ergothioneine association could be a marker of these healthier lifestyles rather than a cause of better aging.
 
-      **Almost No Human RCTs:** This is the elephant in the room. There are virtually no randomized controlled trials of ergothioneine supplementation in humans. Without RCT data, we cannot determine:
+      **Almost No Human RCTs:** This is the elephant in the room. A one-year pilot RCT (Yau et al. 2024, PMID 39544014) included only 19 people with mild cognitive impairment. A learning test improved with 25 mg three times a week, but the trial is too small for firm conclusions. Open questions are:
       - Whether supplemental ergothioneine actually improves cognition, physical function, or lifespan in humans
       - What the optimal dose is
       - Which populations benefit most
@@ -146,7 +157,7 @@ locales:
 
       Emerging ergothioneine supplements typically provide 5–10 mg per dose, pitched toward older adults and those concerned with cognitive aging. The research supporting this application is suggestive but not yet conclusive.
 
-      > **Bottom Line:** Ergothioneine is one of the more intriguing candidates in the longevity supplement space—the mechanism is sound, the animal evidence is encouraging, and the safety is excellent. However, the human evidence remains correlational rather than causal, and we lack RCT data to confirm efficacy or determine optimal dosing. Regular mushroom consumption is a well-supported, low-risk way to ensure adequate intake; supplementation remains experimental pending human trial data.
+      > **Bottom Line:** Ergothioneine is one of the more intriguing candidates in the longevity supplement space—the mechanism is sound, the animal evidence is encouraging, and the safety is excellent. However, the human evidence remains correlational rather than causal, and one pilot RCT with 19 people is not enough to confirm efficacy or determine optimal dosing. Regular mushroom consumption is a well-supported, low-risk way to ensure adequate intake; supplementation remains experimental pending human trial data.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -202,7 +213,17 @@ relations:
     target: studie-36139790
     direction: outgoing
     confidence: 0.9
-    source: "pmid:36856787"
+    source: "pmid:36139790"
+  - relation: basiert_auf_studie
+    target: studie-39544014
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:39544014"
+  - relation: basiert_auf_studie
+    target: studie-31672783
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31672783"
   - relation: basiert_auf_studie
     target: studie-40696819
     direction: outgoing

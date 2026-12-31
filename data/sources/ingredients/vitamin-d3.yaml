@@ -28,16 +28,16 @@ key_studies:
     targets: [immunsystem]
     finding:
       de: >-
-        Cochrane-Metaanalyse (n=11.321): Vitamin D reduzierte akute Atemwegsinfektionen moderat (aOR 0,88; 95%-CI 0,81–0,96). Nutzen größer bei Ausgangsmangel unter 25 nmol/L.
+        Meta-Analyse mit Einzeldaten aus 25 RCTs (n=11.321, BMJ 2017): Vitamin D verringerte akute Atemwegsinfektionen leicht (aOR 0,88; 95%-KI 0,81–0,96). Der Effekt zeigte sich bei täglicher oder wöchentlicher Einnahme, nicht bei hohen Einzeldosen, und war bei Werten unter 25 nmol/L am größten.
       en: >-
-        Cochrane meta-analysis (n=11,321): vitamin D moderately reduced acute respiratory infections (aOR 0.88; 95% CI 0.81–0.96). Benefit greater with baseline deficiency below 25 nmol/L.
+        Meta-analysis of individual data from 25 RCTs (n=11,321, BMJ 2017): vitamin D slightly reduced acute respiratory infections (aOR 0.88; 95% CI 0.81–0.96). The effect was seen with daily or weekly use, not with large single doses, and was greatest at levels below 25 nmol/L.
   - ref: pmid-36287374
     targets: [knochen]
     finding:
       de: >-
-        Umfassender Review: Klare Evidenz für Knochen und Mangelkontext; deutlich schwächer für diffuse Claims ohne nachgewiesenen Mangel.
+        Konsenspapier zu älteren Menschen: Ein schwerer Vitamin-D-Mangel schadet den Knochen eindeutig. Bei leichtem Mangel ist das weniger klar, und bei ausreichender Versorgung ist kein Nutzen für die Knochen zu erwarten.
       en: >-
-        Comprehensive review: clear evidence for bone in deficiency contexts; substantially weaker for broad claims in the absence of confirmed deficiency.
+        Consensus paper on older people: severe vitamin D deficiency clearly harms bone. For mild deficiency this is less clear, and with adequate levels no benefit for bone is to be expected.
   - ref: pmid-30415629
     targets: [herz-kreislauf]
     finding:
@@ -49,9 +49,9 @@ key_studies:
     targets: [knochen]
     finding:
       de: >-
-        Gepoolte Analyse (11 RCTs, n=31.022): Vitamin D mind. 800 IU/Tag reduzierte Hüftfrakturen bei Personen ab 65 J. um ca. 30% gegenüber Placebo.
+        Gepoolte Analyse (11 RCTs, n=31.022, ab 65 Jahren): Insgesamt sank das Risiko für Hüftbrüche nicht signifikant (HR 0,90; 95%-KI 0,80–1,01). Nur in der Gruppe mit der höchsten tatsächlichen Einnahme (792 bis 2.000 IE pro Tag) lag es 30 % niedriger.
       en: >-
-        Pooled analysis (11 RCTs, n=31,022): vitamin D at least 800 IU/day reduced hip fractures in people aged 65+ by ~30% vs. placebo.
+        Pooled analysis (11 RCTs, n=31,022, aged 65 and over): overall, the risk of hip fracture did not fall significantly (HR 0.90; 95% CI 0.80–1.01). Only in the group with the highest actual intake (792 to 2,000 IU a day) was it 30% lower.
   - ref: pmid-17846391
     targets: [alterung]
     finding:
@@ -94,9 +94,9 @@ locales:
       
       ### Klar belegt
       
-      **Knochen und Frakturen:** Vitamin D ist essenziell für die intestinale Calciumabsorption. Eine gepoolte Analyse von 11 RCTs (Bischoff-Ferrari et al. 2012, n=31.022) zeigte: Vitamin D mind. **800 IU/Tag reduzierte Hüftfrakturen bei Personen ab 65 Jahren um ca. 30%** gegenüber Placebo – allerdings nur in Kombination mit ausreichender Calciumzufuhr.
+      **Knochen und Frakturen:** Vitamin D ist essenziell für die intestinale Calciumabsorption. Eine gepoolte Analyse von 11 RCTs (Bischoff-Ferrari et al. 2012, PMID 22762317, n=31.022, ab 65 Jahren) fand insgesamt **keinen signifikanten Rückgang der Hüftbrüche** (HR 0,90; 95%-KI 0,80–1,01). Nur bei der höchsten tatsächlichen Einnahme (792 bis 2.000 IU pro Tag) waren sie 30 % seltener.
       
-      **Atemwegsinfektionen:** Die Cochrane-Metaanalyse von Martineau et al. (2017, n=11.321) zeigte eine moderate Schutzwirkung vor akuten Atemwegsinfektionen (aOR 0,88; 95%-CI 0,81–0,96). Der Effekt war am deutlichsten bei Personen mit schwerem Ausgangsmangel (Spiegel unter 25 nmol/L).
+      **Atemwegsinfektionen:** Die Meta-Analyse von Martineau et al. (2017, n=11.321) zeigte eine moderate Schutzwirkung vor akuten Atemwegsinfektionen (aOR 0,88; 95%-CI 0,81–0,96). Der Effekt war am deutlichsten bei Personen mit schwerem Ausgangsmangel (Spiegel unter 25 nmol/L).
       
       **Muskelkraft und Sturzprävention:** Mehrere Metaanalysen zeigen bei Personen ab 65 Jahren eine **Reduktion von Stürzen um ca. 10–20%** bei täglicher Einnahme von mind. 800 IU. Das ist einer der konsistentesten Effekte in der Vitamin-D-Forschung.
       
@@ -175,9 +175,9 @@ locales:
       
       ### Clearly established
       
-      **Bone and fractures:** Vitamin D is essential for intestinal calcium absorption. A pooled analysis of 11 RCTs (Bischoff-Ferrari et al. 2012, n=31,022) showed: vitamin D at least **800 IU/day reduced hip fractures in people aged 65+ by ~30%** vs. placebo — but only in combination with adequate calcium intake.
+      **Bone and fractures:** Vitamin D is essential for intestinal calcium absorption. A pooled analysis of 11 RCTs (Bischoff-Ferrari et al. 2012, PMID 22762317, n=31,022, aged 65+) found **no significant overall reduction in hip fractures** (HR 0.90; 95% CI 0.80–1.01). Only with the highest actual intake (792 to 2,000 IU a day) were they 30% less frequent.
       
-      **Respiratory infections:** The Cochrane meta-analysis by Martineau et al. (2017, n=11,321) showed moderate protection against acute respiratory infections (aOR 0.88; 95% CI 0.81–0.96). Effect was strongest in people with severe baseline deficiency (levels below 25 nmol/L).
+      **Respiratory infections:** The meta-analysis by Martineau et al. (2017, n=11,321) showed moderate protection against acute respiratory infections (aOR 0.88; 95% CI 0.81–0.96). Effect was strongest in people with severe baseline deficiency (levels below 25 nmol/L).
       
       **Muscle strength and fall prevention:** Multiple meta-analyses show a **~10–20% reduction in falls** in people aged 65+ with daily supplementation of at least 800 IU. This is one of the most consistent effects in vitamin D research.
       
@@ -296,7 +296,7 @@ relations:
     target: studie-36287374
     direction: outgoing
     confidence: 0.9
-    source: "pmid:30611908"
+    source: "pmid:36287374"
   - relation: basiert_auf_studie
     target: studie-30415629
     direction: outgoing

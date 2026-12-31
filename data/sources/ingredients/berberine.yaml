@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-19"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -38,53 +38,47 @@ key_studies:
     targets: [herz-kreislauf, leber, verdauung]
     finding:
       de: >-
-        Berberin senkte LDL-Cholesterin um ~25-31 % über post-transkriptionelle
-        Stabilisierung der LDLR-mRNA in Leberzellen — ein Statin-unabhängiger
-        Mechanismus. Erstbeschreibung des LDLR-Stabilisierungs-Weges.
+        Bei 32 Personen mit erhöhtem Cholesterin sank das LDL-Cholesterin nach 3 Monaten mit Berberin um 25 %. In separaten Versuchen mit menschlichen Leberkrebszellen stabilisierte Berberin die mRNA des LDL-Rezeptors, ein anderer Weg als bei Statinen.
       en: >-
-        Berberine reduced LDL-cholesterol by ~25-31% via post-transcriptional
-        stabilisation of LDLR mRNA in hepatocytes — a statin-independent
-        mechanism. First description of the LDLR stabilisation pathway.
+        In 32 people with raised cholesterol, LDL cholesterol fell by 25% after 3 months of berberine. In separate experiments with human liver cancer cells, berberine stabilised the mRNA of the LDL receptor, a different route from statins.
 
   - ref: pmid-18442638
     targets: [blutzucker, herz-kreislauf]
     finding:
       de: >-
-        RCT (n=116): Berberin 500 mg 3x täglich senkte HbA1c um 2,0 Prozentpunkte
-        (9,5 % → 7,5 %), Nüchternblutzucker um 3,5 mmol/L und Triglyceride um 35,9 % —
-        vergleichbar mit Metformin. Wichtigste Humanstudie zum Typ-2-Diabetes-Einsatz.
+        Pilotstudie mit Typ-2-Diabetes: Im RCT-Teil mit 36 Personen (Berberin oder Metformin, je 3-mal täglich 500 mg, 3 Monate) sank der HbA1c mit Berberin von 9,5 % auf 7,5 %, ähnlich wie mit Metformin. Eine Placebogruppe gab es nicht.
       en: >-
-        RCT (n=116): Berberine 500 mg three times daily reduced HbA1c by 2.0 percentage
-        points (9.5% to 7.5%), fasting blood glucose by 3.5 mmol/L, and triglycerides
-        by 35.9% — comparable to metformin. The pivotal human study for type 2 diabetes.
+        Pilot study in type 2 diabetes: in the RCT part with 36 people (berberine or metformin, each 500 mg three times a day, 3 months), HbA1c fell from 9.5% to 7.5% with berberine, similar to metformin. There was no placebo group.
+  - ref: pmid-18397984
+    targets: [blutzucker, herz-kreislauf]
+    finding:
+      de: >-
+        RCT mit 116 Personen mit Typ-2-Diabetes und Fettstoffwechselstörung: 1 g Berberin pro Tag über 3 Monate senkte den HbA1c von 7,5 % auf 6,6 %, dazu LDL-Cholesterin und Triglyzeride, jeweils signifikant gegenüber Placebo.
+      en: >-
+        RCT in 116 people with type 2 diabetes and dyslipidaemia: 1 g berberine a day for 3 months lowered HbA1c from 7.5% to 6.6%, as well as LDL cholesterol and triglycerides, each significantly compared with placebo.
 
   - ref: pmid-23118793
     targets: [blutzucker]
     finding:
       de: >-
-        Meta-Analyse (14 RCTs, n=1.068): Berberin senkte Nüchternblutzucker um
-        1,04 mmol/L (95%-KI: 0,74–1,33), HbA1c um 0,72 Prozentpunkte
-        (KI: 0,46–0,98) und postprandialen Blutzucker um 1,51 mmol/L. Studienqualität
-        heterogen; fast alle Studien an Typ-2-Diabetikern.
+        Meta-Analyse (14 RCTs, n=1.068): Zusätzlich zu Lebensstilmaßnahmen senkte Berberin den Nüchternblutzucker um 0,87 mmol/L (95%-KI 0,54–1,20) und den HbA1c um 0,72 Prozentpunkte (0,47–0,97). Gegenüber blutzuckersenkenden Tabletten war es nicht signifikant besser. Die Studienqualität war überwiegend niedrig.
       en: >-
-        Meta-analysis (14 RCTs, n=1,068): Berberine reduced fasting blood glucose by
-        1.04 mmol/L (95% CI: 0.74–1.33), HbA1c by 0.72 percentage points
-        (CI: 0.46–0.98), and postprandial glucose by 1.51 mmol/L. Study quality
-        was heterogeneous; almost all trials enrolled patients with type 2 diabetes.
-
-  - ref: pmid-41505913
-    targets: [blutzucker, herz-kreislauf]
+        Meta-analysis (14 RCTs, n=1,068): added to lifestyle changes, berberine lowered fasting blood glucose by 0.87 mmol/L (95% CI 0.54–1.20) and HbA1c by 0.72 percentage points (0.47–0.97). Compared with oral glucose-lowering drugs it was not significantly better. Study quality was generally low.
+  - ref: pmid-36941490
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Tier- und Zellstudie: Berberin aktiviert AMPK über Hemmung von
-        Komplex I der mitochondrialen Atmungskette und verbesserte Insulinsensitivität
-        sowie Lipidstoffwechsel in adipösen Mäusen. Mechanistische Grundlage
-        für den Metformin-Vergleich.
+        Meta-Analyse von 18 placebokontrollierten RCTs (n=1.788): LDL-Cholesterin sank um 0,46 mmol/L (95%-KI 0,30–0,62), Triglyzeride um 0,34 mmol/L. Die Studien dauerten 4 bis 24 Wochen und stammten überwiegend aus China. Herzinfarkte und Schlaganfälle wurden nicht als Ergebnis ausgewertet.
       en: >-
-        Animal and cell study: Berberine activates AMPK via inhibition of
-        mitochondrial complex I and improved insulin sensitivity and lipid metabolism
-        in diet-induced obese mice. Provides mechanistic basis for the
-        metformin comparison.
+        Meta-analysis of 18 placebo-controlled RCTs (n=1,788): LDL cholesterol fell by 0.46 mmol/L (95% CI 0.30–0.62), triglycerides by 0.34 mmol/L. Trials lasted 4 to 24 weeks and came mainly from China. Heart attacks and strokes were not analysed as outcomes.
+
+  - ref: pmid-18285556
+    targets: [blutzucker]
+    finding:
+      de: >-
+        Zell- und Tierstudie: Berberin hemmte Komplex I der Atmungskette in Muskelzellen, ähnlich wie Metformin, und aktivierte AMPK. In Nagetieren mit fettreichem Futter wurde ein Abkömmling (Dihydroberberin) geprüft, nicht der Nutzen beim Menschen.
+      en: >-
+        Cell and animal study: berberine inhibited complex I of the respiratory chain in muscle cells, similar to metformin, and activated AMPK. In rodents on a high-fat diet, a derivative (dihydroberberine) was tested, not the benefit in humans.
 
 locales:
   de:
@@ -110,7 +104,7 @@ locales:
 
       **AMPK-Aktivierung:** Berberin hemmt Komplex I der mitochondrialen Atmungskette, was das ATP/AMP-Verhältnis absenkt und AMPK aktiviert. Das ist mechanistisch ähnlich zu Metformin, jedoch am anderen Eintrittspunkt der Atmungskette.
 
-      **LDLR-Hochregulation:** Berberin stabilisiert post-transkriptionell die mRNA des LDL-Rezeptors (LDLR), was zu mehr LDL-Rezeptorproteinen auf Leberzellen und damit rascherem LDL-Abbau führt — ein Statin-unabhängiger Mechanismus (Kong et al. 2004, PMID 15531889). Dieser Weg unterscheidet Berberin mechanistisch von Statinen und ist theoretisch relevant für Personen mit Statin-Unverträglichkeit.
+      **LDLR-Hochregulation:** In Leberkrebszellen stabilisierte Berberin die mRNA des LDL-Rezeptors (LDLR), was zu mehr LDL-Rezeptorproteinen auf Leberzellen und damit rascherem LDL-Abbau führt — ein Statin-unabhängiger Mechanismus (Kong et al. 2004, PMID 15531889). Dieser Weg unterscheidet Berberin mechanistisch von Statinen und ist theoretisch relevant für Personen mit Statin-Unverträglichkeit.
 
       **Darmmikrobiom:** Berberin wird systemisch schlecht resorbiert (Bioverfügbarkeit &lt;5 %), wirkt aber konzentriert im Darm auf die mikrobielle Zusammensetzung. Tierstudien zeigen Verschiebungen hin zu butyratproduzierenden Bakterien; ob diese Effekte die metabolischen Outcomes beim Menschen erklären, ist noch nicht belegt.
 
@@ -120,15 +114,15 @@ locales:
 
       ### Typ-2-Diabetes: Klinisch relevante Effekte, aber mit wichtigen Einschränkungen
 
-      Die wichtigste Einzelstudie ist Yin et al. 2008 (PMID 19800084): Ein 3-Monats-RCT mit 116 Personen mit Typ-2-Diabetes verglich Berberin 500 mg dreimal täglich mit Metformin. Berberin senkte HbA1c um **2,0 Prozentpunkte** (von 9,5 % auf 7,5 %), Nüchternblutzucker um **3,5 mmol/L** und Triglyceride um **35,9 %** — vergleichbar mit Metformin. Für ein pflanzliches Supplement sind das außergewöhnlich große Effekte.
+      Zwei Studien von 2008 sind hier wichtig. Zhang et al. (PMID 18397984) verglichen bei 116 Personen 1 g Berberin pro Tag mit Placebo: Der HbA1c sank von 7,5 % auf 6,6 %, der Nüchternblutzucker von 7,0 auf 5,6 mmol/L. Yin et al. (PMID 18442638) verglichen bei 36 Personen Berberin mit Metformin, ohne Placebogruppe: Der HbA1c sank mit Berberin von **9,5 % auf 7,5 %**, ähnlich wie mit Metformin.
 
-      Die Meta-Analyse von Dong et al. 2012 (PMID 23118793) fasste 14 RCTs mit insgesamt 1.068 Teilnehmern zusammen. Ergebnisse: Nüchternblutzucker –1,04 mmol/L (95%-KI: 0,74–1,33), HbA1c –0,72 Prozentpunkte (95%-KI: 0,46–0,98), postprandialer Blutzucker –1,51 mmol/L. Alles statistisch signifikant, Effektgrößen im klinisch relevanten Bereich.
+      Die Meta-Analyse von Dong et al. 2012 (PMID 23118793) umfasst 14 RCTs mit 1.068 Personen. Zusätzlich zu Lebensstilmaßnahmen senkte Berberin den Nüchternblutzucker um 0,87 mmol/L (95%-KI 0,54–1,20), den HbA1c um 0,72 Prozentpunkte (0,47–0,97) und den Blutzucker nach dem Essen um 1,72 mmol/L. Gegenüber blutzuckersenkenden Tabletten war Berberin nicht signifikant besser. Die Autoren bewerten die Studienqualität überwiegend als niedrig.
 
       **Kritische Einordnung:** Die Studien wurden fast ausschließlich an Personen mit Typ-2-Diabetes oder metabolischem Syndrom durchgeführt. Kurze Laufzeiten (meist 8–16 Wochen), heterogene Qualität, viele Studien aus China mit möglichen Publikations-Bias. Transferierbarkeit auf gesunde Erwachsene ohne Glukosestoffwechselstörung: **nicht belegt**.
 
       ### LDL-Cholesterin: Einzigartiger Mechanismus, begrenzte kardiovaskuläre Daten
 
-      Kong et al. 2004 identifizierten den LDLR-Stabilisierungs-Mechanismus (s. oben). Humanstudien bestätigen LDL-Senkungen von **15–25 %** bei erhöhten Ausgangswerten. Für Personen mit Statin-Unverträglichkeit theoretisch interessant — allerdings existieren keine RCTs zu kardiovaskulären Endpunkten (Herzinfarkt, Schlaganfall, Mortalität). Damit bleibt der klinische Nutzen spekulativ.
+      Kong et al. 2004 beschrieben den LDLR-Mechanismus in Zellen (s. oben) und bei 32 Personen eine LDL-Senkung um 25 %. Eine Meta-Analyse placebokontrollierter RCTs (Blais et al. 2023, PMID 36941490) fand im Mittel **0,46 mmol/L** weniger LDL-Cholesterin. Für Personen mit Statin-Unverträglichkeit theoretisch interessant — allerdings existieren keine RCTs zu kardiovaskulären Endpunkten (Herzinfarkt, Schlaganfall, Mortalität). Damit bleibt der klinische Nutzen spekulativ.
 
       ### Das „Natur-Ozempic"-Narrativ: Weitgehend Marketing
 
@@ -184,7 +178,7 @@ locales:
 
       ## Fazit
 
-      Berberin hat für ein pflanzliches Supplement eine bemerkenswert solide Evidenzbasis — allerdings fast ausschließlich bei Personen mit Typ-2-Diabetes oder metabolischem Syndrom. Die blutzucker- und LDL-senkenden Effekte sind in mehreren RCTs und einer Meta-Analyse reproduziert worden und erreichen klinisch relevante Effektgrößen, die in einem direkten Vergleich mit Metformin mithalten konnten.
+      Berberin ist für ein pflanzliches Supplement vergleichsweise viel untersucht — allerdings meist in Studien niedriger Qualität und fast ausschließlich bei Personen mit Typ-2-Diabetes oder metabolischem Syndrom. Die blutzucker- und LDL-senkenden Effekte sind in mehreren RCTs und einer Meta-Analyse reproduziert worden und erreichen klinisch relevante Effektgrößen, die in einer Studie mit 36 Personen ähnlich groß waren wie mit Metformin.
 
       Die populären Vergleiche mit Metformin in der Laienpresse gehen über die tatsächliche Studienlage hinaus — und der „Natur-Ozempic"-Vergleich entbehrt jeder validen Grundlage. Das Sicherheitsprofil gibt Anlass zur Vorsicht: Wechselwirkungen über CYP450 sind klinisch dokumentiert und können gefährlich sein, besonders bei Antikoagulantien und Immunsuppressiva. Der ungeklärte EU-Status ist ein zusätzlicher Unsicherheitsfaktor.
 
@@ -219,7 +213,7 @@ locales:
 
       **AMPK Activation:** Berberine inhibits complex I of the mitochondrial electron transport chain, causing a drop in the ATP/AMP ratio that activates AMPK. This is mechanistically similar to metformin, but targets a different entry point in the respiratory chain.
 
-      **LDLR Upregulation:** Berberine post-transcriptionally stabilises the mRNA of the LDL receptor (LDLR), increasing LDL receptor density on hepatocytes and accelerating LDL clearance — a statin-independent mechanism (Kong et al. 2004, PMID 15531889). This pathway distinguishes berberine mechanistically from statins and is theoretically relevant for statin-intolerant patients.
+      **LDLR Upregulation:** In human liver cancer cells, berberine stabilised the mRNA of the LDL receptor (LDLR), increasing LDL receptor density on hepatocytes and accelerating LDL clearance — a statin-independent mechanism (Kong et al. 2004, PMID 15531889). This pathway distinguishes berberine mechanistically from statins and is theoretically relevant for statin-intolerant patients.
 
       **Gut Microbiome Modulation:** Berberine is poorly absorbed systemically (bioavailability &lt;5%), but acts locally in the gut, shifting microbial composition toward butyrate-producing bacteria in animal models. Whether these microbiome effects explain any of the metabolic outcomes observed in humans has not been established.
 
@@ -229,15 +223,15 @@ locales:
 
       ### Type 2 Diabetes: Clinically Relevant Effects — With Important Limitations
 
-      The pivotal individual study is Yin et al. 2008 (PMID 19800084): a 3-month RCT (n=116) comparing berberine 500 mg three times daily with metformin in patients with type 2 diabetes. Berberine reduced HbA1c by **2.0 percentage points** (from 9.5% to 7.5%), fasting blood glucose by **3.5 mmol/L**, and triglycerides by **35.9%** — comparable to metformin. For a botanical supplement, these are remarkable effect sizes.
+      Two studies from 2008 matter here. Zhang et al. (PMID 18397984) compared 1 g berberine a day with placebo in 116 people: HbA1c fell from 7.5% to 6.6% and fasting blood glucose from 7.0 to 5.6 mmol/L. Yin et al. (PMID 18442638) compared berberine with metformin in 36 people, without a placebo group: HbA1c fell from **9.5% to 7.5%** with berberine, similar to metformin.
 
-      The meta-analysis by Dong et al. 2012 (PMID 23118793) pooled 14 RCTs with 1,068 total participants. Results: fasting blood glucose –1.04 mmol/L (95% CI: 0.74–1.33), HbA1c –0.72 percentage points (CI: 0.46–0.98), postprandial glucose –1.51 mmol/L. All statistically significant, effect sizes in the clinically meaningful range.
+      The meta-analysis by Dong et al. 2012 (PMID 23118793) covers 14 RCTs with 1,068 people. Added to lifestyle changes, berberine lowered fasting blood glucose by 0.87 mmol/L (95% CI 0.54–1.20), HbA1c by 0.72 percentage points (0.47–0.97) and post-meal glucose by 1.72 mmol/L. Compared with oral glucose-lowering drugs, berberine was not significantly better. The authors rate the study quality as generally low.
 
       **Critical limitations:** Studies were conducted almost exclusively in patients with type 2 diabetes or metabolic syndrome. Short study durations (typically 8–16 weeks), heterogeneous quality, and a heavy reliance on Chinese trials with potential publication bias. Generalisability to healthy adults without glucose dysregulation: **not established**.
 
       ### LDL Cholesterol: Unique Mechanism, Limited Cardiovascular Data
 
-      Kong et al. 2004 identified the LDLR stabilisation mechanism (see above). Human trials confirm LDL reductions of **15–25%** in patients with elevated baseline levels. Theoretically interesting for statin-intolerant patients — but no RCTs exist on cardiovascular endpoints (myocardial infarction, stroke, mortality). The clinical benefit therefore remains speculative.
+      Kong et al. 2004 described the LDLR mechanism in cells (see above) and a 25% fall in LDL in 32 people. A meta-analysis of placebo-controlled RCTs (Blais et al. 2023, PMID 36941490) found an average reduction in LDL cholesterol of **0.46 mmol/L**. Theoretically interesting for statin-intolerant patients — but no RCTs exist on cardiovascular endpoints (myocardial infarction, stroke, mortality). The clinical benefit therefore remains speculative.
 
       ### The "Nature's Ozempic" Narrative: Largely Marketing
 
@@ -293,7 +287,7 @@ locales:
 
       ## Summary
 
-      Berberine has a remarkably solid evidence base for a botanical supplement — but almost exclusively in patients with type 2 diabetes or metabolic syndrome. Blood glucose– and LDL-lowering effects have been reproduced across multiple RCTs and a meta-analysis, reaching clinically relevant effect sizes that held up against metformin in direct comparison.
+      Berberine has been studied comparatively often for a botanical supplement — but mostly in low-quality trials and almost exclusively in patients with type 2 diabetes or metabolic syndrome. Blood glucose– and LDL-lowering effects have been reproduced across multiple RCTs and a meta-analysis, reaching clinically relevant effect sizes that were similar to metformin in one trial with 36 people.
 
       The popular metformin comparisons overstate what the evidence shows — and the "nature's Ozempic" framing has no valid basis. The safety profile warrants caution: CYP450-mediated drug interactions are clinically documented and can be serious, particularly with anticoagulants and immunosuppressants. The unresolved EU regulatory status adds further uncertainty.
 
@@ -311,15 +305,15 @@ relations:
     direction: outgoing
     confidence: 0.85
     evidence_strength: hoch
-    source: "pmid:19800084"
-    note: "RCT (n=116): HbA1c -2,0 PP, Nüchternblutzucker -3,5 mmol/L, vergleichbar mit Metformin"
+    source: "pmid:18397984"
+    note: "RCT (n=116, Placebo): HbA1c von 7,5 auf 6,6 %"
 
   - relation: wird_eingesetzt_fuer
     target: herz-kreislauf
     direction: outgoing
     confidence: 0.6
     evidence_strength: moderat
-    note: "LDL-Senkung 15-25% in Humanstudien via LDLR-Mechanismus; keine kardiovaskulären Endpunktstudien"
+    note: "LDL-Senkung im Mittel 0,46 mmol/L in placebokontrollierten RCTs (pmid:36941490); keine kardiovaskulären Endpunktstudien"
 
   - relation: wird_eingesetzt_fuer
     target: verdauung
@@ -332,7 +326,7 @@ relations:
     target: ampk-aktivierung
     direction: outgoing
     confidence: 0.9
-    source: "pmid:20150526"
+    source: "pmid:18285556"
     note: "Hemmung von Komplex I der Atmungskette → ATP/AMP-Abfall → AMPK-Aktivierung"
 
   - relation: wirkt_ueber
@@ -405,7 +399,7 @@ relations:
     target: nüchternblutzucker
     direction: outgoing
     confidence: 0.85
-    source: "pmid:19800084"
+    source: "pmid:18397984"
     note: "Primärer Endpunkt in Berberinsstudien; monitoring bei Diabetikern"
 
   - relation: benoetigt_biomarker_check
@@ -424,32 +418,34 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1.0
-
   - relation: basiert_auf_studie
     target: studie-15531889
     direction: outgoing
     confidence: 0.9
     source: "pmid:15531889"
-    note: "LDL-Cholesterin -25% via LDLR-Stabilisierung, Statin-unabhängiger Mechanismus"
-
   - relation: basiert_auf_studie
     target: studie-18442638
     direction: outgoing
     confidence: 0.9
-    source: "pmid:19800084"
-    note: "RCT n=116: HbA1c -2,0PP, Nüchternblutzucker -3,5 mmol/L vs. Metformin"
-
+    source: "pmid:18442638"
+  - relation: basiert_auf_studie
+    target: studie-18397984
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18397984"
   - relation: basiert_auf_studie
     target: studie-23118793
     direction: outgoing
     confidence: 0.9
     source: "pmid:23118793"
-    note: "Meta-Analyse 14 RCTs n=1.068: Blutzucker und HbA1c Senkung bei T2DM"
-
   - relation: basiert_auf_studie
-    target: studie-41505913
+    target: studie-36941490
     direction: outgoing
-    confidence: 0.85
-    source: "pmid:20150526"
-    note: "AMPK-Aktivierung Mechanismus, Insulinsensitivität in Tiermodell"
+    confidence: 0.9
+    source: "pmid:36941490"
+  - relation: basiert_auf_studie
+    target: studie-18285556
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18285556"
 ---

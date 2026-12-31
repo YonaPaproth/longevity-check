@@ -1,0 +1,20 @@
+{
+  "entity": "studie-16968850",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "egcg",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:16968850"
+    },
+    {
+      "relation": "untersucht",
+      "target": "herz-kreislauf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:16968850",
+      "evidence_level": "human_observational"
+    }
+  ]
+}

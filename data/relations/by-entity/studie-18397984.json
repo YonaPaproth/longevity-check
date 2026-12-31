@@ -1,0 +1,21 @@
+{
+  "entity": "studie-18397984",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "blutzucker",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:18397984",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "herz-kreislauf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:18397984",
+      "evidence_level": "human_rct"
+    }
+  ]
+}

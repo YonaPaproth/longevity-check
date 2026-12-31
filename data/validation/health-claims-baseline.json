@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1339,
-    "high": 575,
-    "medium": 764
+    "total": 1331,
+    "high": 571,
+    "medium": 760
   },
   "entries": [
     {
@@ -143,6 +143,22 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Schlaf",
       "excerpt": "Safran ist das getrocknete Narbengewebe von *Crocus sativus*. Als Gewürz ist er extrem teuer; als Supplement wird meist standardisierter Extrakt eingesetzt. In der Forschung geht …"
+    },
+    {
+      "fingerprint": "03046debe7443390",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/rapamycin.mdx",
+      "match": "verbessert",
+      "excerpt": "218 Personen über 65 erhielten niedrig dosierten Everolimus (ein Rapamycin-Analogon). Nach 6 Wochen war die **Immunantwort auf eine Grippeimpfung um ~20 % verbessert**. Die Autore…"
+    },
+    {
+      "fingerprint": "030f2ee403dee1d7",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/berberine.mdx",
+      "match": "Diabetes",
+      "excerpt": "finding: \"Pilotstudie mit Typ-2-Diabetes: Im RCT-Teil mit 36 Personen (Berberin oder Metformin, je 3-mal täglich 500 mg, 3 Monate) sank der HbA1c mit Berberin von 9,5 % auf 7,5 %,…"
     },
     {
       "fingerprint": "031c637c2b4cf4d2",
@@ -1353,28 +1369,20 @@
       "excerpt": "- **Effects of Astaxanthin Supplementation on Anthropometric Indices, Lipid Profile, Inflammatory Markers, and Oxidative Stress in Adults: A Systematic Review and Meta-Analysis of…"
     },
     {
+      "fingerprint": "1a8844f03d2e8a4e",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/zink.mdx",
+      "match": "stress",
+      "excerpt": "finding: \"Comprehensive review: zinc deficiency impairs T-cell function and is associated in humans with higher markers of oxidative stress and inflammation. Supplementation norma…"
+    },
+    {
       "fingerprint": "1ab4a5b8b5ad8cf5",
       "severity": "high",
       "rule": "disease-treatment",
       "file": "src/content/en/claims/saffron-worth-the-price-for-health.mdx",
       "match": "depression",
       "excerpt": "- label: \"Marx et al. 2019 — Meta-analysis on saffron for mild to moderate depression\""
-    },
-    {
-      "fingerprint": "1ac096cf3ebf4711",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/pterostilben.mdx",
-      "match": "sicher",
-      "excerpt": "Bei 50–125 mg/Tag gilt es als **wahrscheinlich sicher**. Der LDL-Anstieg bei höheren Dosen ist ein echtes Signal – daher bei kardiovaskulärem Risikoprofil vorsichtig und mit Blutb…"
-    },
-    {
-      "fingerprint": "1aeb2d585094d28e",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/ergothionein.mdx",
-      "match": "neurodegenerative",
-      "excerpt": "**Mitochondrial Protection:** Because ergothioneine accumulates in mitochondria, it may preferentially protect the energy-generating machinery of the cell. This is significant bec…"
     },
     {
       "fingerprint": "1b73ba27bc150ffe",
@@ -2321,14 +2329,6 @@
       "excerpt": "1 capsule in the morning before breakfast. Under high stress, a second capsule before early afternoon; do not take late in the evening."
     },
     {
-      "fingerprint": "30eab4c63d96fb4d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/ergothionein.mdx",
-      "match": "Stress",
-      "excerpt": "Was Ergothionein besonders macht: Der Körper hat einen **spezifischen Transporter** (OCTN1) der ausschließlich für diesen Stoff da ist – ein starkes Indiz, dass er biologisch bede…"
-    },
-    {
       "fingerprint": "310d6c41c9f4b9c1",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2711,6 +2711,14 @@
       "file": "src/pages/produkte/kategorie/[category].astro",
       "match": "Allheilmittel",
       "excerpt": "description: 'Antioxidantien fangen freie Radikale ab oder aktivieren körpereigene Schutzsysteme wie Nrf2. Sie sind kein Allheilmittel, können aber oxidativen Stress bei spezifisc…"
+    },
+    {
+      "fingerprint": "3cf599131d786e6d",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/berberine.mdx",
+      "match": "diabetes",
+      "excerpt": "finding: \"Pilot study in type 2 diabetes: in the RCT part with 36 people (berberine or metformin, each 500 mg three times a day, 3 months), HbA1c fell from 9.5% to 7.5% with berbe…"
     },
     {
       "fingerprint": "3d488fdc55869065",
@@ -3849,14 +3857,6 @@
       "excerpt": "verdictNote: \"Ashwagandha reduces cortisol and perceived stress in RCTs — but effects are modest, temporary, and disappear when supplementation stops. 'Permanently' and 'eliminate…"
     },
     {
-      "fingerprint": "578f432dd3915f87",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/rapamycin.mdx",
-      "match": "Longevity",
-      "excerpt": "Der erste dedizierte Longevity-RCT mit Rapamycin am Menschen. 40 gesunde Erwachsene (55–85 Jahre) erhielten **5 mg Rapamycin wöchentlich** oder Placebo über 8 Wochen."
-    },
-    {
       "fingerprint": "579df54fec47c6a6",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -4201,14 +4201,6 @@
       "excerpt": "The methodologically strongest paper in this edition is an **umbrella review with meta-analysis** on the effects of resveratrol on glycemic markers and lipid profiles in type 2 di…"
     },
     {
-      "fingerprint": "619376a5be221829",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/zink.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Review: zinc deficiency increases with age, correlates with immunosenescence, inflammation, and oxidative stress. Supplementation in older adults improved immune paramet…"
-    },
-    {
       "fingerprint": "61c77facf68ce4d7",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4231,22 +4223,6 @@
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "Depression",
       "excerpt": "Die stärkste Evidenz dieser Woche kommt von **Safran**: In *Nutritional Neuroscience* erschien eine **GRADE-bewertete systematische Review und Meta-Analyse von 34 randomisierten k…"
-    },
-    {
-      "fingerprint": "622e162a2fe9b9f1",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/berberine.mdx",
-      "match": "Diabetes",
-      "excerpt": "Berberin hat für ein pflanzliches Supplement eine bemerkenswert solide Evidenzbasis — allerdings fast ausschließlich bei Personen mit Typ-2-Diabetes oder metabolischem Syndrom. Di…"
-    },
-    {
-      "fingerprint": "625fed437eaf1a11",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/koffein.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Large cohort study (NHS, >100,000 participants): moderate coffee consumption was associated with lower type 2 diabetes risk — confounded by other coffee constituents; ef…"
     },
     {
       "fingerprint": "62b73fbb8028c76d",
@@ -4889,14 +4865,6 @@
       "excerpt": "- **Bisphosphonate** (Osteoporose-Medikamente): Nicht gleichzeitig einnehmen"
     },
     {
-      "fingerprint": "730544433e569dc9",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/berberine.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"RCT (n=116): Berberine 500 mg three times daily reduced HbA1c by 2.0 percentage points (9.5% to 7.5%), fasting blood glucose by 3.5 mmol/L, and triglycerides by 35.9% — …"
-    },
-    {
       "fingerprint": "7305b0bc00de4a98",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5119,6 +5087,14 @@
       "file": "src/content/en/ingredients/vitamin-e.mdx",
       "match": "Longevity",
       "excerpt": "evidenceSummary: \"Essential antioxidant function and EFSA-approved claims are well-documented. High-dose supplementation (400+ IU) showed increased prostate cancer risk in SELECT …"
+    },
+    {
+      "fingerprint": "7a0047fe399e62aa",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/berberine.mdx",
+      "match": "Diabetes",
+      "excerpt": "finding: \"RCT mit 116 Personen mit Typ-2-Diabetes und Fettstoffwechselstörung: 1 g Berberin pro Tag über 3 Monate senkte den HbA1c von 7,5 % auf 6,6 %, dazu LDL-Cholesterin und Tr…"
     },
     {
       "fingerprint": "7a2b67158c48ccba",
@@ -5961,14 +5937,6 @@
       "excerpt": "- Triglyceridform verbessert Bioverfügbarkeit"
     },
     {
-      "fingerprint": "8f3d000eb2d5094e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/rapamycin.mdx",
-      "match": "longevity",
-      "excerpt": "The first dedicated longevity RCT with rapamycin in humans. 40 healthy adults (ages 55–85) received **5 mg rapamycin weekly** or placebo for 8 weeks."
-    },
-    {
       "fingerprint": "9001f5ba1d088463",
       "severity": "high",
       "rule": "disease-treatment",
@@ -6273,14 +6241,6 @@
       "excerpt": "In Traditional Chinese Medicine (TCM), Reishi has been prescribed to extend lifespan, calm the spirit (shen), and strengthen the body's defensive qi (wei qi—roughly equivalent to …"
     },
     {
-      "fingerprint": "96133abfe72cae81",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/rapamycin.mdx",
-      "match": "verbessert",
-      "excerpt": "218 Personen über 65 erhielten niedrig dosierten Everolimus (ein Rapamycin-Analogon). Nach 6 Wochen war die **Immunantwort auf eine Grippeimpfung um ~20 % verbessert** — ein direk…"
-    },
-    {
       "fingerprint": "963d4ddcc9e485dc",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6303,6 +6263,14 @@
       "file": "src/content/research-review/2026-07-18.mdx",
       "match": "Therapie",
       "excerpt": "Der erste RCT (*Scientific Reports*, 2026) untersuchte adjunktes Vitamin D3 bei Frauen unter Dienogest-Therapie (orales Gestagen) gegen **Endometriose**. Das Design ist methodisch…"
+    },
+    {
+      "fingerprint": "97db1ccdccff9fd6",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/berberine.mdx",
+      "match": "diabetes",
+      "excerpt": "Berberine has been studied comparatively often for a botanical supplement — but mostly in low-quality trials and almost exclusively in patients with type 2 diabetes or metabolic s…"
     },
     {
       "fingerprint": "980cad757a79e2c1",
@@ -7553,14 +7521,6 @@
       "excerpt": "explanation: \"SAMe hat gute Daten bei Stimmung und Leberwerten, insbesondere bei 400–1600 mg.\""
     },
     {
-      "fingerprint": "b5ab630942078565",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/berberine.mdx",
-      "match": "diabetes",
-      "excerpt": "Berberine has a remarkably solid evidence base for a botanical supplement — but almost exclusively in patients with type 2 diabetes or metabolic syndrome. Blood glucose– and LDL-l…"
-    },
-    {
       "fingerprint": "b5e6ccb6529016ed",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -7831,14 +7791,6 @@
       "file": "src/content/en/ingredients/reishi.mdx",
       "match": "longevity",
       "excerpt": "Reishi (Ganoderma lucidum) is perhaps the most iconic medicinal mushroom in traditional Asian medicine, with a history spanning thousands of years. Known in Chinese as \"Lingzhi\" (…"
-    },
-    {
-      "fingerprint": "ba6d3d4c22a6991d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/kreatin.mdx",
-      "match": "stress",
-      "excerpt": "- Cognitive effects are primarily established in stress-exposed or sleep-deprived individuals and vegetarians — not suitable as an everyday stimulant"
     },
     {
       "fingerprint": "ba708730e659b7e0",
@@ -8343,6 +8295,14 @@
       "file": "src/content/en/ingredients/reishi.mdx",
       "match": "longevity",
       "excerpt": "In Traditional Chinese Medicine (TCM), Reishi has been prescribed to extend lifespan, calm the spirit (shen), and strengthen the body's defensive qi (wei qi—roughly equivalent to …"
+    },
+    {
+      "fingerprint": "c6b227ab1784301a",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/koffein.mdx",
+      "match": "diabetes",
+      "excerpt": "finding: \"Meta-analysis of 28 observational studies (about 1.1 million people): people who drank more coffee developed type 2 diabetes less often. This was also true for decaffein…"
     },
     {
       "fingerprint": "c6c88466d990600b",
@@ -8961,14 +8921,6 @@
       "excerpt": "These effects explain why mTOR inhibition extends lifespan across so many organisms. It is essentially a pharmacological equivalent of caloric restriction — the other robust longe…"
     },
     {
-      "fingerprint": "d6f76472537898e0",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/berberine.mdx",
-      "match": "Diabetes",
-      "excerpt": "Die wichtigste Einzelstudie ist Yin et al. 2008 (PMID 19800084): Ein 3-Monats-RCT mit 116 Personen mit Typ-2-Diabetes verglich Berberin 500 mg dreimal täglich mit Metformin. Berbe…"
-    },
-    {
       "fingerprint": "d734a93d3613f74f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9111,14 +9063,6 @@
       "file": "src/pages/wirkstoffe/kategorie/index.astro",
       "match": "Longevity",
       "excerpt": "description=\"Finde Supplements nach Gesundheitsziel: Kognition, Schlaf, Herz, Immunsystem, Longevity und mehr — evidenzbasiert sortiert.\""
-    },
-    {
-      "fingerprint": "d8ea92dd05fe5bfa",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/safran.mdx",
-      "match": "Stimmung",
-      "excerpt": "finding: \"Breiter Überblick: Für Stimmung gibt es das stärkste Signal; für viele andere Outcomes ist die Evidenz deutlich schwächer oder zu vorläufig.\""
     },
     {
       "fingerprint": "d90cabf355fa9c43",
@@ -9489,14 +9433,6 @@
       "excerpt": "finding: \"Cochrane review (29 RCTs): regular vitamin C intake shortened cold duration by ~8% (adults) to 14% (children). Prevention of colds was only shown under extreme physical …"
     },
     {
-      "fingerprint": "e19da2e22da42321",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/berberine.mdx",
-      "match": "Diabetes",
-      "excerpt": "finding: \"RCT (n=116): Berberin 500 mg 3x täglich senkte HbA1c um 2,0 Prozentpunkte (9,5 % → 7,5 %), Nüchternblutzucker um 3,5 mmol/L und Triglyceride um 35,9 % — vergleichbar mit…"
-    },
-    {
       "fingerprint": "e19f0d2ef2ae4f05",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9705,6 +9641,14 @@
       "excerpt": "## Ist Vitamin K2 sicher?"
     },
     {
+      "fingerprint": "e6575a3f06fa14a7",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/berberine.mdx",
+      "match": "Diabetes",
+      "excerpt": "Berberin ist für ein pflanzliches Supplement vergleichsweise viel untersucht — allerdings meist in Studien niedriger Qualität und fast ausschließlich bei Personen mit Typ-2-Diabet…"
+    },
+    {
       "fingerprint": "e678497086ff159d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -9767,14 +9711,6 @@
       "file": "src/content/ingredients/melatonin.mdx",
       "match": "Stress",
       "excerpt": "Mit dem Alter sinken die Melatonin-Spiegel deutlich: Im Alter von 60–70 Jahren produzieren Menschen oft nur noch 50 % der Menge wie Jüngere. Das trägt zu schlechterem Schlaf, gest…"
-    },
-    {
-      "fingerprint": "e87a89320298d546",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/berberine.mdx",
-      "match": "diabetes",
-      "excerpt": "The pivotal individual study is Yin et al. 2008 (PMID 19800084): a 3-month RCT (n=116) comparing berberine 500 mg three times daily with metformin in patients with type 2 diabetes…"
     },
     {
       "fingerprint": "e8cd20f5ee46198e",
@@ -10289,14 +10225,6 @@
       "excerpt": "Journal: *Diabetes Obes Metab*"
     },
     {
-      "fingerprint": "f56ac783e341d467",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/berberine.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Meta-analysis (14 RCTs, n=1,068): Berberine reduced fasting blood glucose by 1.04 mmol/L (95% CI: 0.74–1.33), HbA1c by 0.72 percentage points (CI: 0.46–0.98), and postpr…"
-    },
-    {
       "fingerprint": "f57db9707db2f4d9",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10631,6 +10559,14 @@
       "file": "src/content/research-review/2026-06-20.mdx",
       "match": "wirksam",
       "excerpt": "Für das rote Meereskarotinoid gibt es diese Woche einen **8-wöchigen RCT** aus dem Iran (Sci Rep), der Astaxanthin bei Patienten mit **manifester Herzinsuffizienz** (Stadium C/D, …"
+    },
+    {
+      "fingerprint": "fc177c2fe703235f",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/berberine.mdx",
+      "match": "diabetes",
+      "excerpt": "finding: \"RCT in 116 people with type 2 diabetes and dyslipidaemia: 1 g berberine a day for 3 months lowered HbA1c from 7.5% to 6.6%, as well as LDL cholesterol and triglycerides,…"
     },
     {
       "fingerprint": "fc1c9b645862f070",

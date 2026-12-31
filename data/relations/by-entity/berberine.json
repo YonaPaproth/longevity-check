@@ -7,8 +7,8 @@
       "direction": "outgoing",
       "confidence": 0.85,
       "evidence_strength": "hoch",
-      "source": "pmid:19800084",
-      "note": "RCT (n=116): HbA1c -2,0 PP, Nüchternblutzucker -3,5 mmol/L, vergleichbar mit Metformin"
+      "source": "pmid:18397984",
+      "note": "RCT (n=116, Placebo): HbA1c von 7,5 auf 6,6 %"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -16,7 +16,7 @@
       "direction": "outgoing",
       "confidence": 0.6,
       "evidence_strength": "moderat",
-      "note": "LDL-Senkung 15-25% in Humanstudien via LDLR-Mechanismus; keine kardiovaskulären Endpunktstudien"
+      "note": "LDL-Senkung im Mittel 0,46 mmol/L in placebokontrollierten RCTs (pmid:36941490); keine kardiovaskulären Endpunktstudien"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -31,7 +31,7 @@
       "target": "ampk-aktivierung",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:20150526",
+      "source": "pmid:18285556",
       "note": "Hemmung von Komplex I der Atmungskette → ATP/AMP-Abfall → AMPK-Aktivierung"
     },
     {
@@ -116,7 +116,7 @@
       "target": "nüchternblutzucker",
       "direction": "outgoing",
       "confidence": 0.85,
-      "source": "pmid:19800084",
+      "source": "pmid:18397984",
       "note": "Primärer Endpunkt in Berberinsstudien; monitoring bei Diabetikern"
     },
     {
@@ -145,7 +145,6 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:15531889",
-      "note": "LDL-Cholesterin -25% via LDLR-Stabilisierung, Statin-unabhängiger Mechanismus",
       "evidence_level": "human_trial"
     },
     {
@@ -154,7 +153,14 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:18442638",
-      "note": "RCT n=116: HbA1c -2,0PP, Nüchternblutzucker -3,5 mmol/L vs. Metformin",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-18397984",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:18397984",
       "evidence_level": "human_rct"
     },
     {
@@ -163,17 +169,23 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:23118793",
-      "note": "Meta-Analyse 14 RCTs n=1.068: Blutzucker und HbA1c Senkung bei T2DM",
       "evidence_level": "expert_review"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-41505913",
+      "target": "studie-36941490",
       "direction": "outgoing",
-      "confidence": 0.85,
-      "source": "pmid:41505913",
-      "note": "AMPK-Aktivierung Mechanismus, Insulinsensitivität in Tiermodell",
-      "evidence_level": "human_rct"
+      "confidence": 0.9,
+      "source": "pmid:36941490",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-18285556",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:18285556",
+      "evidence_level": "expert_review"
     }
   ]
 }

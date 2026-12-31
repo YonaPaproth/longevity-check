@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 200
   publishedAt: "2026-05-23"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -37,16 +37,23 @@ key_studies:
     targets: [kognition, energie]
     finding:
       de: >-
-        Cochrane Review: Koffein reduzierte Fehlerrate und war mit weniger Schläfrigkeit in Schichtarbeit-Settings verbunden.
+        Cochrane-Review, 13 Studien: In zwei Studien machten Teilnehmende mit Koffein weniger Fehler als mit Placebo; in anderen besserten sich Gedächtnis und Aufmerksamkeit. Verletzungen wurden nicht untersucht. Es waren meist junge Menschen unter simulierten Bedingungen. Ob das für echte Schichtarbeit gilt, ist unklar.
       en: >-
-        Cochrane review: caffeine reduced error rates and was associated with less drowsiness in shift-work settings.
-  - ref: pmid-42371142
-    targets: [blutzucker, schlaf]
+        Cochrane review, 13 trials: in two trials, participants made fewer errors with caffeine than with placebo; in others, memory and attention improved. No trial measured injuries. Most participants were young people under simulated conditions. Whether this applies to real shift work is unclear.
+  - ref: pmid-24459154
+    targets: [blutzucker]
     finding:
       de: >-
-        Große Kohortenstudie (NHS, >100.000 Personen): Moderater Kaffeekonsum war mit geringerem T2D-Risiko assoziiert – konfundiert durch weitere Kaffeeinhaltsstoffe, nicht isoliert auf Koffein zurückführbar.
+        Meta-Analyse von 28 Beobachtungsstudien (rund 1,1 Millionen Personen): Wer mehr Kaffee trank, bekam seltener Typ-2-Diabetes. Das galt auch für entkoffeinierten Kaffee und lässt sich daher nicht auf Koffein zurückführen. Eine Ursache ist nicht belegt.
       en: >-
-        Large cohort study (NHS, >100,000 participants): moderate coffee consumption was associated with lower type 2 diabetes risk — confounded by other coffee constituents; effect cannot be attributed to caffeine alone.
+        Meta-analysis of 28 observational studies (about 1.1 million people): people who drank more coffee developed type 2 diabetes less often. This was also true for decaffeinated coffee, so it cannot be attributed to caffeine. It does not establish cause.
+  - ref: pmid-27612937
+    targets: [kognition, energie]
+    finding:
+      de: >-
+        Übersichtsarbeit: Rund 40 bis 300 mg Koffein verbesserten Wachheit, Aufmerksamkeit und Reaktionszeit. Bei Gedächtnis und Entscheidungen waren die Effekte weniger einheitlich. Vorteile bei körperlicher Leistung zeigten sich ab etwa 200 mg.
+      en: >-
+        Review: about 40 to 300 mg caffeine improved alertness, attention and reaction time. Effects on memory and decision making were less consistent. Benefits for physical performance appeared above about 200 mg.
 
 locales:
   de:
@@ -195,7 +202,7 @@ locales:
 
       ### Well-established (hundreds of RCTs, multiple meta-analyses)
 
-      - **Alertness, vigilance, and reaction time:** Caffeine reliably reduces subjective sleepiness and improves vigilance in controlled studies — most pronounced under sleep deprivation or during extended shifts. A systematic review by McLellan et al. (2016) covering >120 studies found consistent benefits across military and occupational populations.
+      - **Alertness, vigilance, and reaction time:** Caffeine reliably reduces subjective sleepiness and improves vigilance in controlled studies — most pronounced under sleep deprivation or during extended shifts. A review by McLellan et al. (2016, PMID 27612937) reports better alertness, attention and reaction time, but less consistent effects on memory and decision making.
       - **Endurance performance:** Meta-analyses report consistent improvements in running, cycling, and rowing tasks (~1–4% time trial improvement; SMD ~0.3–0.4). A 2020 meta-analysis by Grgic et al. (>300 studies) confirms endurance as the most robustly affected domain.
       - **Strength and power output:** Moderate effects on maximal strength and sprint power; more consistent for upper-body exercises. Effect sizes are smaller than for endurance (SMD ~0.2–0.3).
       - **Cognition:** Improved processing speed, working memory, and sustained attention — more pronounced under fatigue or sleep restriction. Benefits in fully rested individuals are smaller.
@@ -378,17 +385,22 @@ relations:
     target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
-  - relation: basiert_auf_studie
-    target: studie-20464765
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:20091547"
-  - relation: basiert_auf_studie
-    target: studie-42371142
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:24832163"
   - relation: hat_interaktion_mit
     target: l-theanin
     direction: incoming
     confidence: 0.7
+  - relation: basiert_auf_studie
+    target: studie-20464765
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20464765"
+  - relation: basiert_auf_studie
+    target: studie-24459154
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:24459154"
+  - relation: basiert_auf_studie
+    target: studie-27612937
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27612937"

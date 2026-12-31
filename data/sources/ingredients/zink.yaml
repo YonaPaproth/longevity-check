@@ -34,19 +34,19 @@ key_studies:
       en: >-
         Comprehensive review: zinc deficiency impairs T-cell function and is associated in humans with higher markers of oxidative stress and inflammation. Supplementation normalises immune function in deficiency.
   - ref: pmid-8875519
-    targets: [verdauung]
+    targets: [fertilitat]
     finding:
       de: >-
-        Bei zinkmangelnden älteren Männern: Supplementierung war mit höheren Werten verbundene Testosteron von 8,3 auf 16,0 nmol/L. Kein Effekt bei gut versorgten Männern.
+        Kleine Studie, Vorher-nachher-Vergleich ohne beschriebene Kontrollgruppe: Bei 9 älteren Männern mit leichtem Zinkmangel stieg das Testosteron nach 6 Monaten mit Zink von 8,3 auf 16,0 nmol/L. Gut versorgte Männer bekamen in dieser Studie kein Zink.
       en: >-
-        In zinc-deficient older men: supplementation raised testosterone from 8.3 to 16.0 nmol/L. No effect in adequately nourished men.
+        Small study, before-and-after comparison with no control group described: in 9 older men with marginal zinc deficiency, testosterone rose from 8.3 to 16.0 nmol/L after 6 months of zinc. Well-nourished men were not given zinc in this study.
   - ref: pmid-24388876
     targets: [immunsystem, alterung, entzuendung]
     finding:
       de: >-
-        Review: Zinkmangel nimmt mit dem Alter zu, korreliert mit Immunseneszenz, Entzündung und war mit höheren Werten verbundenem Oxidationsstress. Supplementierung bei Älteren war mit Veränderungen verbunden Immunparameter.
+        Systematischer Review zu Zink, Kupfer und Selen im Alter: Er beschreibt, wie diese Spurenelemente mit Genen für Immunabwehr und Entzündung zusammenspielen. Ein Nutzen von Zinkpräparaten für alle älteren Menschen folgt daraus nicht.
       en: >-
-        Review: zinc deficiency increases with age, correlates with immunosenescence, inflammation, and oxidative stress. Supplementation in older adults improved immune parameters.
+        Systematic review of zinc, copper and selenium in ageing: it describes how these trace elements interact with genes for immune defence and inflammation. It does not establish a benefit of zinc supplements for all older people.
 
 locales:
   de:
@@ -77,14 +77,13 @@ locales:
       - **Immunfunktion**: T-Zell-Proliferation, NK-Zell-Aktivität, Antikörperproduktion
       - **DNA-Synthese und Zellschutz**: Cofaktor für DNA-Polymerasen und Reparaturenzyme
       - **Wundheilung**: Kollagensynthese und Epithelregeneration
-      - **Testosteron**: Bei Mangel normalisiert Supplementierung den Spiegel
       
       ### Vergleichsweise gut untersucht
       - Reduktion der Erkältungsdauer (~33 % kürzer bei Zink-Lutschtabletten innerhalb 24h nach Symptombeginn)
       - Untersuchung im Kontext altersabhängiger Augenmarker (AREDS2-Studie: Zink + Antioxidantien)
       
-      ### Wichtig: Kein Effekt bei ausreichender Versorgung
-      Testosteron-Effekte, Immunboosts und Hormonverbesserungen treten **nur bei echtem Mangel** auf. Für gut versorgte Menschen bringt Mehrkonsum keinen Zusatznutzen und birgt Risiken.
+      ### Wichtig: Kein belegter Zusatznutzen bei ausreichender Versorgung
+      Höhere Testosteronwerte unter Zink zeigte eine kleine Studie von 1996 bei 9 älteren Männern **mit leichtem Zinkmangel** (PMID 8875519, ohne beschriebene Kontrollgruppe). Für gut versorgte Menschen ist ein Zusatznutzen nicht belegt, und hohe Mengen bergen Risiken.
       
       ## Überdosierung: das Kupfer-Problem
       
@@ -135,14 +134,13 @@ locales:
       - **Immune function**: T-cell proliferation, NK cell activity, antibody production
       - **DNA synthesis and cell protection**: cofactor for DNA polymerases and repair enzymes
       - **Wound healing**: collagen synthesis and epithelial regeneration
-      - **Testosterone**: in deficiency, supplementation normalises levels
       
       ### Comparatively well studied
       - Reduction in cold duration (~33% shorter with zinc lozenges within 24 hours of symptom onset)
       - Investigated in the context of age-related macular changes (AREDS2 study: zinc + antioxidants)
       
-      ### Important: No effect in adequately nourished individuals
-      Testosterone effects, immune boosts, and hormone improvements occur **only in genuine deficiency**. For adequately nourished people, additional intake provides no benefit and carries risks.
+      ### Important: No established extra benefit in adequately nourished individuals
+      A small 1996 study found higher testosterone with zinc in 9 older men **with marginal zinc deficiency** (PMID 8875519, no control group described). For adequately nourished people an extra benefit has not been established, and high amounts carry risks.
       
       ## Overdose: The Copper Problem
       
@@ -228,6 +226,12 @@ relations:
     target: fertilitat
     direction: outgoing
     confidence: 0.7
+  - relation: wird_eingesetzt_fuer
+    target: prostata
+    direction: outgoing
+    confidence: 0.6
+    evidence_strength: moderat
+    note: "Prostatagewebe hat hohe Zinkkonzentration; Supplementierung bei Mangel relevant fuer Prostatagesundheit"
   - relation: basiert_auf_studie
     target: studie-31174269
     direction: outgoing
@@ -243,9 +247,3 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:24388876"
-  - relation: wird_eingesetzt_fuer
-    target: prostata
-    direction: outgoing
-    confidence: 0.6
-    evidence_strength: moderat
-    note: "Prostatagewebe hat hohe Zinkkonzentration; Supplementierung bei Mangel relevant fuer Prostatagesundheit"

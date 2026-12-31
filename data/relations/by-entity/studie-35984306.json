@@ -1,0 +1,20 @@
+{
+  "entity": "studie-35984306",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "kreatin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:35984306"
+    },
+    {
+      "relation": "untersucht",
+      "target": "kognition",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:35984306",
+      "evidence_level": "meta_analysis"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 100
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-31"
 
 efsa_notes:
   de: >-
@@ -25,44 +25,48 @@ efsa_notes:
     No EFSA health claims authorized for pterostilbene. Available as a dietary supplement in the EU. No novel food classification required, as it occurs naturally in blueberries. Regulatory status similar to resveratrol.
 
 key_studies:
-  - ref: pmid-28662290
-    targets: [oxidativer-stress]
+  - ref: pmid-21116625
     finding:
       de: >-
-        Review: Pterostilben hat eine orale Bioverfügbarkeit von ~80 % vs. ~20 % für Resveratrol. Aktiviert SIRT1, AMPK und Nrf2. Längere Halbwertszeit durch Methylgruppen statt Hydroxylgruppen.
+        Studie an Ratten: Die orale Bioverfügbarkeit lag bei etwa 80 % für Pterostilben und 20 % für Resveratrol. Auf den Menschen lassen sich diese Werte nicht direkt übertragen.
       en: >-
-        Review: Pterostilbene exhibits ~80% oral bioavailability versus ~20% for resveratrol. Activates SIRT1, AMPK, and Nrf2. Longer half-life due to methyl groups rather than hydroxyl groups.
-  - ref: pmid-40411697
-    targets: [oxidativer-stress]
+        Study in rats: oral bioavailability was about 80% for pterostilbene and 20% for resveratrol. These values cannot be transferred directly to humans.
+  - ref: pmid-25057276
+    targets: [blutdruck, herz-kreislauf]
     finding:
       de: >-
-        Pharmakokinetische Studie: Pterostilben erreicht 4-fach höhere Plasma-Spiegel als Resveratrol bei gleicher Dosis, mit längerer Halbwertszeit und war mit Veränderungen verbundener Gewebeaufnahme.
+        RCT mit 80 Personen mit erhöhtem Cholesterin, 6 bis 8 Wochen: LDL-Cholesterin stieg mit Pterostilben allein um 17 mg/dl, unabhängig von der Dosis (100 oder 250 mg pro Tag). Mit 250 mg pro Tag sank der Blutdruck um etwa 8/7 mmHg.
       en: >-
-        Pharmacokinetic study: Pterostilbene achieves 4-fold higher plasma levels than resveratrol at identical doses, with prolonged half-life and enhanced tissue distribution.
+        RCT in 80 people with raised cholesterol, 6 to 8 weeks: LDL cholesterol rose by 17 mg/dL with pterostilbene alone, regardless of dose (100 or 250 mg a day). With 250 mg a day, blood pressure fell by about 8/7 mmHg.
+  - ref: pmid-23431291
+    finding:
+      de: >-
+        Sicherheitsauswertung desselben RCT: Bis 250 mg pro Tag über 6 bis 8 Wochen zeigten sich keine Auffälligkeiten bei Leber-, Nieren- und Blutzuckerwerten. Längere Einnahme wurde nicht geprüft.
+      en: >-
+        Safety analysis of the same RCT: up to 250 mg a day for 6 to 8 weeks, there were no abnormalities in liver, kidney or glucose values. Longer use was not tested.
 
 locales:
   de:
     summary: >-
-      Pterostilben ist ein Resveratrol-Analogon aus Blaubeeren mit deutlich besserer Bioverfügbarkeit. Ähnliche Mechanismen (SIRT1, AMPK), aber bisher weniger Humanstudien.
+      Pterostilben ist ein Resveratrol-Analogon aus Blaubeeren mit höherer Bioverfügbarkeit bei Ratten. In einem RCT sank der Blutdruck, das LDL-Cholesterin stieg aber.
     evidenceSummary: >-
-      Kleine RCTs zeigen Effekte auf Blutdruck, Cholesterin und Blutzucker. Bioverfügbarkeit 4× höher als Resveratrol. SIRT1-Aktivierung und AMPK präklinisch vergleichsweise gut untersucht. Direkter Vergleich zu Resveratrol in Humanstudien noch begrenzt.
+      Es gibt nur wenige Humanstudien. In einem RCT mit 80 Personen sank der Blutdruck mit 250 mg pro Tag, das LDL-Cholesterin stieg aber bei beiden geprüften Dosen. Die höhere Bioverfügbarkeit gegenüber Resveratrol stammt aus einer Studie an Ratten.
     body: |
       ## Was ist Pterostilben?
       
       Pterostilben ist ein **natürlich vorkommendes Stilbenoid** – chemisch eng verwandt mit Resveratrol, aber mit zwei **Methylgruppen** statt Hydroxylgruppen. Diese kleine strukturelle Änderung macht einen großen Unterschied in der Pharmacokinetik.
       
-      Pterostilben kommt vor allem in **Blaubeeren** (hauptsächlich Pterocarya fraxinifolia), Trauben und bestimmten Holzarten vor – in der Nahrung aber in so geringen Mengen, dass therapeutische Dosen nur durch Supplementierung erreichbar sind.
+      Pterostilben kommt vor allem in **Blaubeeren**, Trauben und bestimmten Holzarten vor – in der Nahrung aber in so geringen Mengen, dass therapeutische Dosen nur durch Supplementierung erreichbar sind.
       
       ## Pterostilben vs. Resveratrol: der entscheidende Unterschied
       
       | Eigenschaft | Resveratrol | Pterostilben |
       |---|---|---|
-      | Orale Bioverfügbarkeit | ~20 % | ~80 % |
-      | Halbwertszeit | ~14 min | ~105 min |
+      | Orale Bioverfügbarkeit (Ratten) | ~20 % | ~80 % |
       | Lipophilie | Niedrig | Hoch (besser Zellmembran) |
       | Metabolismus | Schnell konjugiert | Langsamer abgebaut |
       
-      Das bedeutet: Gleiche Dosis → 4× höhere Plasmaspiegel, deutlich längere Wirkdauer. Pterostilben ist quasi **Resveratrol mit Bioverfügbarkeits-Fix**.
+      Die Werte zur Bioverfügbarkeit stammen aus einer Studie an Ratten (Kapetanovic et al. 2011, PMID 21116625). Ob beim Menschen ein Vorteil entsteht, ist nicht belegt.
       
       ## Wirkmechanismen (ähnlich wie Resveratrol)
       
@@ -73,13 +77,12 @@ locales:
       
       ## Was sagen die Studien wirklich?
       
-      ### Belegte Effekte (kleine RCTs)
-      - Blutdrucksenkung: ~8 mmHg systolisch bei 125 mg/Tag
-      - Blutzucker: Verbesserungen in kleinen Studien bei metabolischem Syndrom
-      - Entzündungsmarker: CRP, TNF-α sinken in einigen Studien
+      ### Ergebnisse aus einem kleinen RCT
+      - Blutdruck: etwa −8/−7 mmHg bei 2-mal täglich 125 mg (250 mg pro Tag)
+      - Blutzucker, Leber- und Nierenwerte: keine Auffälligkeiten über 6 bis 8 Wochen
       
       ### Wichtiger Vorbehalt: LDL-Anstieg
-      Die Riche-et-al.-Studie zeigte bei 250 mg/Tag einen unerwarteten **LDL-Anstieg** – nicht bei 125 mg. Das ist ein klinisch relevanter Befund, der beim Dosieren beachtet werden sollte.
+      Im RCT von Riche et al. (2014, PMID 25057276; 80 Personen) stieg das **LDL-Cholesterin** mit Pterostilben allein um 17 mg/dl, und zwar **unabhängig von der Dosis** (100 oder 250 mg pro Tag). Zusammen mit Traubenextrakt war der Anstieg nicht signifikant.
       
       ### Nicht belegt
       - Überlegenheit gegenüber Resveratrol in klinischen Endpunkten (wegen fehlender direkter Vergleichsstudien)
@@ -87,30 +90,29 @@ locales:
       
       ## Ist Pterostilben sicher?
       
-      Bei 50–125 mg/Tag gilt es als **wahrscheinlich sicher**. Der LDL-Anstieg bei höheren Dosen ist ein echtes Signal – daher bei kardiovaskulärem Risikoprofil vorsichtig und mit Blutbild-Monitoring. Nicht zusammen mit Blutverdünnern einsetzen.
+      In einem RCT wurden bis 250 mg pro Tag über 6 bis 8 Wochen vertragen. Das LDL-Cholesterin stieg aber schon bei 100 mg pro Tag. Eine Dosis ohne diesen Effekt ist nicht bekannt. Bei erhöhtem Cholesterin oder Herz-Kreislauf-Risiko nur nach ärztlicher Rücksprache und mit Kontrolle der Blutfette. Nicht zusammen mit Blutverdünnern einsetzen.
 
   en:
     summary: >-
-      Pterostilbene is a resveratrol analogue from blueberries with superior bioavailability (~80% vs 20%). Similar mechanisms (SIRT1, AMPK) but fewer human studies to date.
+      Pterostilbene is a resveratrol analogue from blueberries with higher bioavailability in rats. In one RCT blood pressure fell, but LDL cholesterol rose.
     evidenceSummary: >-
-      Small RCTs show effects on blood pressure, cholesterol, and glucose. Bioavailability 4× superior to resveratrol. SIRT1 activation and AMPK well characterized preclinically. Direct human comparison with resveratrol remains limited. LDL elevation at higher doses (250 mg) requires caution.
+      There are few human studies. In an RCT with 80 people, blood pressure fell with 250 mg a day, but LDL cholesterol rose at both doses tested. The higher bioavailability compared with resveratrol comes from a study in rats.
     body: |
       ## What is Pterostilbene?
 
       Pterostilbene is a **naturally occurring stilbenoid** – chemically closely related to resveratrol but with two **methyl groups** instead of hydroxyl groups. This small structural modification creates a substantial difference in pharmacokinetics and bioavailability.
 
-      Pterostilbene occurs primarily in **blueberries** (especially Pterocarya fraxinifolia), grapes, and certain types of wood. However, dietary concentrations are too low for therapeutic effects, making supplementation the only practical approach to achieve clinically relevant doses.
+      Pterostilbene occurs primarily in **blueberries**, grapes, and certain types of wood. However, dietary concentrations are too low for therapeutic effects, making supplementation the only practical approach to achieve clinically relevant doses.
 
       ## Pterostilbene vs. Resveratrol: The Crucial Difference
 
       | Property | Resveratrol | Pterostilbene |
       |---|---|---|
-      | Oral bioavailability | ~20% | ~80% |
-      | Half-life | ~14 min | ~105 min |
+      | Oral bioavailability (rats) | ~20% | ~80% |
       | Lipophilicity | Low | High (better membrane penetration) |
       | Metabolism | Rapid conjugation | Slower degradation |
 
-      The practical implication: **same dose yields 4× higher plasma levels with 7× longer circulation time**. Pterostilbene is essentially resveratrol with a bioavailability fix built in.
+      The bioavailability figures come from a study in rats (Kapetanovic et al. 2011, PMID 21116625). Whether this is an advantage in humans has not been established.
 
       ## Mechanisms of Action (Similar to Resveratrol)
 
@@ -123,39 +125,37 @@ locales:
 
       ## What Do the Human Studies Actually Show?
 
-      ### Demonstrated Effects (Small RCTs)
-      The evidence base for pterostilbene in humans is modest compared to resveratrol. However, small randomized controlled trials have shown:
+      ### Results from One Small RCT
+      The evidence base for pterostilbene in humans is modest compared to resveratrol. The main randomized trial (Riche et al., 80 people, 6–8 weeks) showed:
 
-      - **Blood pressure**: ~8 mmHg systolic reduction at 125 mg/day in a controlled trial
-      - **Glucose and lipids**: Improvements in metabolic parameters observed in small studies with metabolic syndrome subjects
-      - **Inflammation markers**: CRP and TNF-α reductions noted in some (but not all) trials
+      - **Blood pressure**: about −8/−7 mmHg with 125 mg twice a day (250 mg a day)
+      - **Glucose, liver and kidney values**: no abnormalities
 
-      These effects are consistent with the proposed mechanisms, but sample sizes have been small (typically n=40–80).
+      The trial was small and short.
 
       ### The Critical Safety Signal: LDL Elevation
 
-      A significant and unexpected finding emerged in the Riche et al. (2013) RCT: at **250 mg/day, pterostilbene raised LDL cholesterol** – but this effect did **not occur at 125 mg**. This is not a trivial finding. For someone with cardiovascular risk factors or existing dyslipidemia, this represents a genuine clinical trade-off. Higher doses may reduce blood pressure but at the cost of an unfavorable lipid shift.
+      In the same RCT (Riche et al. 2014, PMID 25057276), **LDL cholesterol rose by 17 mg/dL with pterostilbene alone, regardless of dose** (100 or 250 mg a day). Combined with grape extract, the rise was not significant. For someone with cardiovascular risk factors or raised cholesterol, this is a genuine trade-off: blood pressure may fall, but at the cost of an unfavorable lipid shift.
 
       ### What Remains Unproven
 
       - **Superiority over resveratrol in clinical outcomes**: There are no head-to-head human trials comparing pterostilbene directly to resveratrol in terms of cardiovascular or longevity outcomes
       - **Lifespan effects in humans**: All longevity data comes from animal models or cell culture
       - **Optimal dosing**: Whether 50 mg, 100 mg, or 150 mg is the "sweet spot" remains unclear
-      - **Long-term safety**: Most human trials have been short-term (8–16 weeks)
+      - **Long-term safety**: The main human trial lasted only 6–8 weeks
 
       ## Is Pterostilbene Safe?
 
-      At **50–125 mg/day, pterostilbene is considered likely safe** based on available evidence. No serious adverse events have been reported in human studies. However, the LDL elevation at 250 mg serves as a reminder: **more is not always better**.
+      In one RCT, up to 250 mg a day was tolerated for 6–8 weeks, without serious adverse events. However, LDL cholesterol already rose at 100 mg a day, and **no dose without this effect is known**.
 
       **Key precautions:**
-      - Start at lower doses (50–100 mg/day) to assess individual response
-      - If you have dyslipidemia or cardiovascular disease, monitor lipid panels after starting
+      - If you have dyslipidemia or cardiovascular disease, ask your doctor first and have your blood lipids checked
       - Do not combine with anticoagulants (warfarin, direct oral anticoagulants) without medical supervision – stilbenoids may potentiate antiplatelet activity
       - Pregnant and nursing women should avoid (insufficient safety data)
 
       ## Practical Takeaway
 
-      Pterostilbene's superior bioavailability compared to resveratrol is genuine and well-documented. Whether this translates to greater clinical benefit remains an open question – the human evidence is too limited to claim superiority. It is a reasonable choice for someone interested in SIRT1 and AMPK activation, particularly if they tolerated resveratrol poorly or prefer a longer half-life. However, it is not a proven life-extension agent. Start conservatively (50–125 mg/day), monitor response, and reassess. The LDL signal at higher doses warrants respect.
+      Pterostilbene is absorbed better than resveratrol in rats. Whether this leads to a benefit in humans is an open question; the human evidence is too limited to claim superiority. It is not a proven life-extension agent. The rise in LDL cholesterol was seen at both doses tested and should be taken seriously.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -255,12 +255,17 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-28662290
+    target: studie-21116625
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28662290"
+    source: "pmid:21116625"
   - relation: basiert_auf_studie
-    target: studie-40411697
+    target: studie-25057276
     direction: outgoing
     confidence: 0.9
-    source: "pmid:40411697"
+    source: "pmid:25057276"
+  - relation: basiert_auf_studie
+    target: studie-23431291
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23431291"
