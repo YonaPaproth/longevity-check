@@ -1,0 +1,31 @@
+---
+/**
+ * Link to the Evidence Assurance page on dossier and product pages. It states the general scope only.
+ * It is not a review label: a label for a page needs a stored review record (see issue #44).
+ */
+interface Props {
+  locale: 'de' | 'en';
+  context: 'ingredient' | 'product';
+}
+const { locale, context } = Astro.props;
+
+const text = {
+  de: {
+    ingredient: 'Wir führen eine schrittweise Prüfung unserer Studienangaben ein. Noch nicht alle Aussagen haben sie durchlaufen, und der Stand einzelner Seiten ist noch nicht ausgewiesen.',
+    product: 'Unsere neue Evidenzprüfung betrifft bisher Zusammenfassungen von Studien, nicht Produktangaben wie Dosis, Packungsgröße und Preis. Noch nicht alle Aussagen haben sie durchlaufen.',
+    link: 'So finden und prüfen wir Evidenz',
+    href: '/evidenzpruefung',
+  },
+  en: {
+    ingredient: 'We are introducing step-by-step checks of what we say about studies. Not every statement has completed them, and we do not yet show the status of individual pages.',
+    product: 'Our new evidence checks so far cover summaries of studies, not product details such as dose, pack size and price. Not every statement has completed them.',
+    link: 'How we find and check evidence',
+    href: '/en/evidence-review',
+  },
+}[locale];
+---
+
+<aside class="border border-slate-200 rounded-xl p-4 my-6 text-xs text-slate-600 leading-5" data-evidence-assurance={context}>
+  {text[context]}
+  <a href={text.href} class="text-teal-700 font-medium underline">{text.link}</a>
+</aside>

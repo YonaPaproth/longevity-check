@@ -4,6 +4,7 @@ import RatingBar from '../../components/RatingBar.astro';
 import SafetyCap from '../../components/SafetyCap.astro';
 import VerdictBadge from '../../components/VerdictBadge.astro';
 import EvidenceBadge from '../../components/EvidenceBadge.astro';
+import EvidenceAssuranceNote from '../../components/EvidenceAssuranceNote.astro';
 import LegalNotice from '../../components/LegalNotice.astro';
 import ProductTransparencyIllustration from '../../components/illustrations/ProductTransparencyIllustration.astro';
 import { getCollection, render } from 'astro:content';
@@ -417,6 +418,8 @@ const faqSchema = d.faq && d.faq.length > 0 ? {
         </div>
       </div>
     )}
+
+    <EvidenceAssuranceNote locale="de" context="product" />
 
     <!-- Legal notice – always last -->
     <div class="mt-4">

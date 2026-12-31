@@ -10,6 +10,7 @@ const PAGES: [de: string, en: string][] = [
   ['/', '/en/'],
   ['/claims/', '/en/claims/'],
   ['/ernaehrungs-check/', '/en/nutrient-check/'],
+  ['/evidenzpruefung/', '/en/evidence-review/'],
   ['/graph/', '/en/graph/'],
   ['/methodik/', '/en/methodology/'],
   ['/produkte/', '/en/products/'],
