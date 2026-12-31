@@ -62,3 +62,15 @@ test('the English methodology page shows the verdict limits of the scoring code'
     expect(autoVerdict(limit - 0.1)).toBe('nicht-empfehlenswert');
   }
 });
+
+test('evidence and transparency pages say that products are not tested by us', async ({ page }) => {
+  for (const [url, text] of [
+    ['/evidenzpruefung/', 'Wir testen keine Produkte selbst.'],
+    ['/transparenz/', 'Wir testen keine Produkte selbst.'],
+    ['/en/evidence-review/', 'We do not test physical products ourselves.'],
+    ['/en/transparency/', 'We do not test physical products ourselves.'],
+  ]) {
+    await page.goto(url);
+    await expect(page.getByText(text), url).toBeVisible();
+  }
+});
