@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1421,
-    "high": 599,
-    "medium": 822
+    "total": 1389,
+    "high": 586,
+    "medium": 803
   },
   "entries": [
     {
@@ -263,14 +263,6 @@
       "file": "src/content/research-review/2026-07-11.mdx",
       "match": "Diabetes",
       "excerpt": "- **Resveratrol** mit der stärksten Arbeit im Set: einer **Umbrella-Review plus Meta-Analyse** bei Typ-2-Diabetes"
-    },
-    {
-      "fingerprint": "04f04aed5819a3fa",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"Meta-Analyse (17 RCTs): Melatonin verkürzte Einschlafzeit signifikant (-7,2 min) und verbesserte die Schlafqualität. Effekte bescheiden, aber konsistent.\""
     },
     {
       "fingerprint": "0513e72af56aaa8b",
@@ -1337,14 +1329,6 @@
       "excerpt": "finding: \"RCT (n=420): CoQ10 300 mg/Tag über 2 Jahre reduzierte schwere kardiovaskuläre Ereignisse (14% vs. 25% im Placebo, p=0,003) und Gesamtmortalität bei chronischer Herzinsuf…"
     },
     {
-      "fingerprint": "18acb40081b02f10",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "longevity",
-      "excerpt": "NAC has a solid foundation as a glutathione precursor with decades of established clinical use. The GlyNAC research is the most exciting development in the longevity context, but …"
-    },
-    {
       "fingerprint": "18b159c03db2aacf",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1999,14 +1983,6 @@
       "file": "src/content/en/ingredients/berberine.mdx",
       "match": "diabetes",
       "excerpt": "**Takeaway:** No effect in PCOS is claimed here. The type 2 diabetes statements are not directly affected by this review, but they should be checked regularly for registration and…"
-    },
-    {
-      "fingerprint": "2797714f73588d5d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glycin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Follow-up RCT: GlyNAC was associated with improvements in 8 of 9 measured hallmarks of aging, including oxidative stress, inflammation, mitochondrial function, body comp…"
     },
     {
       "fingerprint": "27b1c8a71e29156a",
@@ -2751,14 +2727,6 @@
       "file": "src/content/en/ingredients/5-htp.mdx",
       "match": "Depression",
       "excerpt": "- **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled; results vary widely between studies (…"
-    },
-    {
-      "fingerprint": "38787ed54967333d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Longevity",
-      "excerpt": "NAC hat eine solide Grundlage als Glutathion-Vorläufer mit etablierter klinischer Nutzung. Die GlyNAC-Forschung ist der spannendste Ansatz im Longevity-Kontext, aber noch früh und…"
     },
     {
       "fingerprint": "3a396379810c467c",
@@ -3729,14 +3697,6 @@
       "excerpt": "A growing number of longevity physicians (mainly in the US) prescribe rapamycin off-label at low doses (typically 3–6 mg once weekly). This practice is based on animal evidence an…"
     },
     {
-      "fingerprint": "4df6812675025774",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"RCT (n=24, Ältere): GlyNAC (Glycin+NAC) war mit Veränderungen verbundene Glutathion, oxidativen Stress, Mitochondrienfunktion und Körperzusammensetzung signifikant.\""
-    },
-    {
       "fingerprint": "4e039815052065e3",
       "severity": "high",
       "rule": "disease-treatment",
@@ -3825,14 +3785,6 @@
       "excerpt": "summary: \"L-Tryptophan ist die Vorstufe von Serotonin und Melatonin. Für Schlaf- und Stimmungsfragen biologisch plausibel, aber die direkte Wirkung als Supplement bleibt begrenzt.\""
     },
     {
-      "fingerprint": "50ee62df799bdbaa",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Schlaflatenz –22 min vs. Placebo, Angst-Score reduziert.\""
-    },
-    {
       "fingerprint": "510e4da5f1d101f3",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3847,14 +3799,6 @@
       "file": "src/content/ingredients/vitamin-e.mdx",
       "match": "sicher",
       "excerpt": "- Bei Nahrungsmengen: **sicher**"
-    },
-    {
-      "fingerprint": "517ece7f332f8c2d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "evidenceSummary: \"Vergleichsweise gut untersuchte Wirkung auf Schlafqualität (RCT). Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, …"
     },
     {
       "fingerprint": "5226acd2c0551a5c",
@@ -4015,22 +3959,6 @@
       "file": "src/content/products/jarrow-glutathione-500.mdx",
       "match": "Fokus",
       "excerpt": "summary: \"500 mg Setria-Glutathion pro Kapsel, Jarrow legt Fokus auf Preis-Leistung und Reinheit.\""
-    },
-    {
-      "fingerprint": "568195f599237718",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "The clearest human evidence comes from metabolic intervention trials. Müller et al. (2012) conducted a randomized controlled trial in obese subjects, providing Gynostemma tea for …"
-    },
-    {
-      "fingerprint": "568195f599237718",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "The clearest human evidence comes from metabolic intervention trials. Müller et al. (2012) conducted a randomized controlled trial in obese subjects, providing Gynostemma tea for …"
     },
     {
       "fingerprint": "56f595988e3be5c3",
@@ -4345,30 +4273,6 @@
       "excerpt": "MegaFood Blood Builder ist eines der bekannteren Eisenprodukte im US-Markt. Der Reiz liegt weniger in puristischer Formulierungslogik als in der **kompletten Blutaufbau-Erzählung*…"
     },
     {
-      "fingerprint": "5f39f15e6da70bab",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
-    },
-    {
-      "fingerprint": "5f39f15e6da70bab",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Diabetes",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
-    },
-    {
-      "fingerprint": "5f39f15e6da70bab",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
-    },
-    {
       "fingerprint": "6024f398f2828526",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4415,14 +4319,6 @@
       "file": "src/content/ingredients/ashwagandha.mdx",
       "match": "Stressreduktion",
       "excerpt": "### Klar belegter Haupteffekt: Stressreduktion"
-    },
-    {
-      "fingerprint": "60e66c68cfb928ca",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"RCT (n=24, older adults): GlyNAC (glycine + NAC) significantly improved glutathione levels, oxidative stress markers, mitochondrial function, and body composition.\""
     },
     {
       "fingerprint": "611972ad528550b8",
@@ -4513,14 +4409,6 @@
       "excerpt": "## Ist Melatonin sicher?"
     },
     {
-      "fingerprint": "61e5858c8866e87e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "verbessert",
-      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Schlaflatenz um ca. 22 Minuten verkürzt, Schlafdauer verlängert. Effekte repliziert in einer weiter…"
-    },
-    {
       "fingerprint": "61e69911bc5b2d03",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4535,14 +4423,6 @@
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "Depression",
       "excerpt": "Die stärkste Evidenz dieser Woche kommt von **Safran**: In *Nutritional Neuroscience* erschien eine **GRADE-bewertete systematische Review und Meta-Analyse von 34 randomisierten k…"
-    },
-    {
-      "fingerprint": "622709278983b33e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "verbessert",
-      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Schlaflatenz –22 min vs. Placebo, Angst-Score reduziert.\""
     },
     {
       "fingerprint": "622e162a2fe9b9f1",
@@ -4881,14 +4761,6 @@
       "excerpt": "summary: \"Standardisierter Heidelbeerextrakt mit hoher Anthocyan-Konzentration, fokussiert auf Augen- und Gefäßgesundheit.\""
     },
     {
-      "fingerprint": "6ab5a2f4cf9fee9d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/zink.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Umfassender Review: Zinkmangel beeinträchtigt T-Zell-Funktion, war mit höheren Werten verbunden oxidativen Stress und Entzündungsmarker. Supplementierung normalisiert Im…"
-    },
-    {
       "fingerprint": "6ad1137853a9cca5",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4903,14 +4775,6 @@
       "file": "src/content/en/ingredients/eisen.mdx",
       "match": "stress",
       "excerpt": "- **Oxidative stress:** Free (non-transferrin-bound) iron catalyses reactive oxygen species via the Fenton reaction — oxidative damage to DNA, lipids, and proteins"
-    },
-    {
-      "fingerprint": "6b29566c83be3899",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Well-studied clinically as an antidote and mucolytic. GlyNAC (glycine + NAC) RCTs in older adults show improvements in oxidative stress, mitochondrial function, …"
     },
     {
       "fingerprint": "6b53288842d292d2",
@@ -5385,14 +5249,6 @@
       "excerpt": "Die Tabletten enthalten getrocknetes Kelp-Pulver, das pro Portion 325 mcg Jod liefert. Ideal für Personen, die wenig Meeresfrüchte essen, aber natürliche Quellen bevorzugen."
     },
     {
-      "fingerprint": "7603d8a6907cb1fc",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/bacopa.mdx",
-      "match": "stress",
-      "excerpt": "Bacopa monnieri is a solid mid-to-high-tier herbal nootropic with better evidence than most plant-derived supplements. If you're seeking modest, real memory and cognitive improvem…"
-    },
-    {
       "fingerprint": "7608915cc8392a88",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5561,14 +5417,6 @@
       "excerpt": "Die meisten Supplement-Nutzer nehmen mehrere Produkte — eins für Magnesium, eins für Omega-3, ein weiteres für Vitamin D. Aber viele Supplements enthalten mehr als einen Wirkstoff…"
     },
     {
-      "fingerprint": "7ba922fa6a2222eb",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Vergleichsweise gut untersuchte Wirkung auf Schlafqualität (RCT). Als GlyNAC kombiniert mit NAC zeigen kleinere RCTs signifikante Verbesserungen bei Glutathion, …"
-    },
-    {
       "fingerprint": "7bd33cb33d9e6171",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5639,22 +5487,6 @@
       "file": "src/content/en/products/jarrow-ideal-bowel-support.mdx",
       "match": "Ideal",
       "excerpt": "Ideal Bowel Support delivers 10 billion CFU of Lactobacillus plantarum 299v per capsule. The strain comes from Swedish biotech company Probi and is encapsulated in acid-resistant …"
-    },
-    {
-      "fingerprint": "7d3303c85a193d0c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "- **Kumar et al. (2021, n=24 older adults):** GlyNAC supplementation (NAC 600 mg + glycine 600 mg, twice daily) for 16 weeks normalized glutathione to young-adult levels, improved…"
-    },
-    {
-      "fingerprint": "7d407456dac5d5c1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/probiotika.mdx",
-      "match": "gut belegt",
-      "excerpt": "evidenceSummary: \"Stammspezifische Wirkung für definierte Indikationen gut belegt: Antibiotika-Diarrhö (RR 0,58), IBS-Symptome (NNT ~7). EFSA lehnte alle generischen Probiotika-Cl…"
     },
     {
       "fingerprint": "7d4f173acdd10e1b",
@@ -6071,14 +5903,6 @@
       "file": "src/content/products/thorne-alpha-lipoic-acid-300.mdx",
       "match": "sicher",
       "excerpt": "verdictNote: \"Für Athlet:innen oder Nutzer:innen, die ALA hochdosiert und doping-sicher suchen, eine solide Kombination aus Preis und Qualität.\""
-    },
-    {
-      "fingerprint": "88945f4c66eba80b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/glycin.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Well-documented effect on sleep quality (RCT). As GlyNAC combined with NAC, smaller RCTs show significant improvements in glutathione status, oxidative stress, a…"
     },
     {
       "fingerprint": "8908b755043238e2",
@@ -6809,6 +6633,14 @@
       "excerpt": "That makes it interesting for MikroScore because it pulls resveratrol out of the vague anti-aging bucket and into a concrete clinical context. Even if generalizability is limited,…"
     },
     {
+      "fingerprint": "98dcbbd15ce64878",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verbessert",
+      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Einschlafzeit nach 10 Wochen etwa 5 Minuten kürzer als mit Placebo, Schlafdauer verlängert. Effekte…"
+    },
+    {
       "fingerprint": "98f2aaa9c6636b5a",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7057,22 +6889,6 @@
       "excerpt": "L-Citrullin ist ein interessanter Wirkstoff mit plausiblem Mechanismus und soliden Kurzzeitstudiendaten. Für Sportler, die hochintensive Belastungen absolvieren und ihre Ausdauer …"
     },
     {
-      "fingerprint": "9e06f3efd5101951",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/zink.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Comprehensive review: zinc deficiency impairs T-cell function, increases oxidative stress and inflammatory markers. Supplementation normalises immune function in deficie…"
-    },
-    {
-      "fingerprint": "9e0903cc67498034",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/glycin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"RCT (n=11): 3 g Glycin vor dem Schlafen war mit Veränderungen verbundene Schlafqualität, Tagesmüdigkeit und kognitive Funktion am nächsten Morgen.\""
-    },
-    {
       "fingerprint": "9e13c6833d743492",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7183,14 +6999,6 @@
       "file": "src/content/research-review/2026-06-27.mdx",
       "match": "Arthrose",
       "excerpt": "## Curcumin (II) + MSM: Knie-Arthrose"
-    },
-    {
-      "fingerprint": "a0b896effabb7c37",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "summary: \"Gynostemma (Jiaogulan) is an adaptogenic herb from Southeast Asia that activates AMPK like metformin, and is associated with longevity in Chinese populations.\""
     },
     {
       "fingerprint": "a0b9a4a344d1bff5",
@@ -7481,14 +7289,6 @@
       "excerpt": "Journal: *J Diabetes Metab Disord*"
     },
     {
-      "fingerprint": "a5e979053cec6b8e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "What makes Gynostemma interesting is that it appears to activate AMPK through natural botanical compounds, without requiring prescription drugs or extreme lifestyle interventions.…"
-    },
-    {
       "fingerprint": "a5f405fbc79f1247",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7535,14 +7335,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Schlaf",
       "excerpt": "### Stress, Angst, Schlaf, PMS"
-    },
-    {
-      "fingerprint": "a77260d0a73cf116",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Systematische Review und Meta-Analyse bei Prädiabetes: orale Magnesiumsupplementierung verbesserte glykämische und kardiometabolische Parameter in einer Population mit h…"
     },
     {
       "fingerprint": "a7af8f2a052e425e",
@@ -7623,6 +7415,14 @@
       "file": "src/content/en/ingredients/pqq.mdx",
       "match": "neurodegenerative",
       "excerpt": "**Healthy vs. Diseased Populations:** Nearly all existing PQQ studies involve healthy volunteers. Efficacy in patients with confirmed mitochondrial disease, neurodegenerative cond…"
+    },
+    {
+      "fingerprint": "a9df0ed68219f249",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verbessert",
+      "excerpt": "finding: \"RCT, n=60, 300 mg 2× täglich, 10 Wochen: Schlafqualität (PSQI-Score) signifikant verbessert, Einschlafzeit etwa 5 Minuten kürzer als mit Placebo (29,0 vs. 33,9 min; p = …"
     },
     {
       "fingerprint": "a9ef7e7c16093818",
@@ -8641,14 +8441,6 @@
       "excerpt": "explanation: \"Ashwagandha (KSM-66) has multiple RCTs on stress reduction and testosterone levels. Evidence is solid, but effect sizes are moderate.\""
     },
     {
-      "fingerprint": "c018b25ad3855874",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Stress",
-      "excerpt": "evidenceSummary: \"Klinisch vergleichsweise gut untersucht als Antidot und Schleimhautlöser. In RCTs mit älteren Menschen (kombiniert mit Glycin als GlyNAC) zeigen sich Verbesserun…"
-    },
-    {
       "fingerprint": "c01fc46e6163a8da",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9121,14 +8913,6 @@
       "excerpt": "For individuals seeking targeted serotonergic or melatonergic support, 5-HTP or melatonin are typically more reliable choices. L-tryptophan remains a reasonable option for those w…"
     },
     {
-      "fingerprint": "ca6d05b28759064b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/nac.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Comprehensive review: NAC consistently raised glutathione levels and reduced oxidative stress markers. Well-established clinical use in respiratory diseases as a mucolyt…"
-    },
-    {
       "fingerprint": "ca87d7c9d7ef8c27",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -9151,14 +8935,6 @@
       "file": "src/content/ingredients/selen.mdx",
       "match": "Stress",
       "excerpt": "- Schutz der Zellen vor oxidativem Stress (via GPx-Enzyme)"
-    },
-    {
-      "fingerprint": "cb0436eaa7645cae",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Wundermittel",
-      "excerpt": "**Prädiabetes — neues Meta-Signal 2026:** Eine systematische Review mit Meta-Analyse (PMID 41641401) verdichtet die Human-Datenlage genau an der Stelle, an der Magnesium klinisch …"
     },
     {
       "fingerprint": "cb9037c39c74bb41",
@@ -9977,14 +9753,6 @@
       "excerpt": "- **Dosierung:** Für maximale Stressreduktion empfehlen Studien 600 mg täglich — mit einer Kapsel kommt man auf die Hälfte"
     },
     {
-      "fingerprint": "dffd3ec54b3b3540",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/gynostemma.mdx",
-      "match": "longevity",
-      "excerpt": "evidenceSummary: \"Gynostemma activates AMPK in animal and cell studies. Human studies show positive effects on blood lipids, blood glucose, and inflammatory markers. No human long…"
-    },
-    {
       "fingerprint": "e01b47a1fb6b45ad",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10143,6 +9911,14 @@
       "file": "src/content/en/ingredients/ginseng.mdx",
       "match": "longevity",
       "excerpt": "The ingredient is not \"proven\" for cognitive enhancement, longevity, or broad stress resilience, and EU regulators have declined to authorize such claims. If you choose to use it,…"
+    },
+    {
+      "fingerprint": "e2b89a064afc0589",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/ashwagandha.mdx",
+      "match": "verlängert",
+      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Einschlafzeit nach 10 Wochen etwa 5 Minuten kürzer als mit Placebo, Schlafdauer verlängert. Effekte…"
     },
     {
       "fingerprint": "e30234ef4269e197",
@@ -10561,22 +10337,6 @@
       "excerpt": "finding: \"Review: Astaxanthin crosses the blood-brain barrier and protects neurons from oxidative stress. In vitro antioxidant capacity is 6,000× higher than vitamin C (ORAC assay…"
     },
     {
-      "fingerprint": "ed5fa5444f54ccb9",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/ashwagandha.mdx",
-      "match": "verlängert",
-      "excerpt": "RCT Langade et al. (n=60, 10 Wochen, 300 mg 2× täglich): PSQI-Score verbessert, Schlaflatenz um ca. 22 Minuten verkürzt, Schlafdauer verlängert. Effekte repliziert in einer weiter…"
-    },
-    {
-      "fingerprint": "ed9188dd6370dc76",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/nac.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Umfassender Review: NAC war mit höheren Werten verbunden konsistent Glutathion-Spiegel und reduziert oxidativen Stress. Vergleichsweise gut untersuchte klinische Anwendu…"
-    },
-    {
       "fingerprint": "edb7b1b476651edf",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -10807,22 +10567,6 @@
       "file": "src/content/en/research-review/2026-07-04.mdx",
       "match": "depression",
       "excerpt": "- **Effect of saffron on depression, anxiety and mood disorder: a GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials.**"
-    },
-    {
-      "fingerprint": "f29118cf1856ee8f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/bacopa.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Bacopa is studied for memory, attention, and stress in multiple human trials. Evidence is notably stronger than many plant-derived nootropics, but effects remain…"
-    },
-    {
-      "fingerprint": "f2b702b645862cb7",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/magnesium.mdx",
-      "match": "diabetes",
-      "excerpt": "**Prediabetes — new 2026 meta-level signal:** A systematic review and meta-analysis (PMID 41641401) consolidates the human evidence at the point where magnesium is most clinically…"
     },
     {
       "fingerprint": "f2cd8da44d76e12a",

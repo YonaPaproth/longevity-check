@@ -218,6 +218,38 @@
       "target": "curcumin",
       "direction": "incoming",
       "confidence": 0.7
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-21990298",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:21990298",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-21428901",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:21428901",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-35975308",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:35975308",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "studie-24787454",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:24787454",
+      "evidence_level": "expert_review"
     }
   ]
 }

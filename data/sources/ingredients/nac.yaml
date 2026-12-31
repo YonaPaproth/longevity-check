@@ -27,33 +27,40 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-24787454
-    targets: [oxidativer-stress, stress, verdauung]
+    targets: [oxidativer-stress]
     finding:
       de: >-
-        Umfassender Review: NAC war mit höheren Werten verbunden konsistent Glutathion-Spiegel und reduziert oxidativen Stress. Vergleichsweise gut untersuchte klinische Anwendung bei Atemwegserkrankungen.
+        Review zu NAC bei Atemwegserkrankungen, vor allem COPD: NAC ist eine Vorstufe von Glutathion mit schleimlösenden und antioxidativen Eigenschaften. Mehrere klinische Studien deuten darauf hin, dass NAC als Ergänzung zur Standardtherapie die Zahl der COPD-Exazerbationen senken kann.
       en: >-
-        Comprehensive review: NAC consistently raised glutathione levels and reduced oxidative stress markers. Well-established clinical use in respiratory diseases as a mucolytic.
-  - ref: pmid-33587619
-    targets: [oxidativer-stress, stress]
+        Review of NAC in respiratory disease, mainly COPD: NAC is a glutathione precursor with mucolytic and antioxidant effects. Several clinical trials indicate that NAC, added to standard therapy, may reduce the rate of COPD exacerbations.
+  - ref: pmid-33783984
+    targets: [entzuendung, kognition, muskel]
     finding:
       de: >-
-        RCT (n=24, Ältere): GlyNAC (Glycin+NAC) war mit Veränderungen verbundene Glutathion, oxidativen Stress, Mitochondrienfunktion und Körperzusammensetzung signifikant.
+        Offene Pilotstudie ohne Placebogruppe (8 ältere Erwachsene, 24 Wochen GlyNAC, danach 12 Wochen Pause): Glutathionmangel, oxidativer Stress, Mitochondrienfunktion, Kraft, Gehgeschwindigkeit und Kognition besserten sich gegenüber dem Ausgangswert. Nach dem Absetzen gingen die Verbesserungen zurück.
       en: >-
-        RCT (n=24, older adults): GlyNAC (glycine + NAC) significantly improved glutathione levels, oxidative stress markers, mitochondrial function, and body composition.
+        Open-label pilot trial without a placebo group (8 older adults, 24 weeks of GlyNAC, then 12 weeks without it): glutathione deficiency, oxidative stress, mitochondrial function, strength, gait speed and cognition improved from baseline. The benefits declined after stopping.
   - ref: pmid-35975308
-    targets: [alterung, verdauung]
+    targets: [energie, oxidativer-stress, entzuendung]
     finding:
       de: >-
-        Follow-up RCT mit älteren Probanden: GlyNAC war mit Veränderungen verbundene 8 von 9 Hallmarks of Alterung in 24 Wochen. Noch kleine Stichprobe (n=24).
+        RCT (24 ältere Erwachsene, je 12 mit GlyNAC oder Placebo, 16 Wochen): Mit GlyNAC, nicht mit Placebo, besserten sich unter anderem Glutathionmangel, oxidativer Stress, Mitochondrienfunktion und körperliche Funktion. Die Autoren berichten Verbesserungen bei 7 Alterungsmerkmalen; diese wurden erst nach Studienende als explorative Endpunkte ergänzt. Geprüft wurde die Kombination aus Glycin und NAC, nicht NAC allein.
       en: >-
-        Follow-up RCT in older adults: GlyNAC improved 8 of 9 hallmarks of aging within 24 weeks. Still a small sample (n=24), single research group.
+        RCT (24 older adults, 12 each on GlyNAC or placebo, 16 weeks): with GlyNAC, but not with placebo, glutathione deficiency, oxidative stress, mitochondrial function and physical function improved, among others. The authors report improvements in 7 aging hallmarks; these were added as exploratory outcomes after trial completion. The trial tested the combination of glycine and NAC, not NAC alone.
+  - ref: pmid-23369637
+    targets: [neuroprotektiv]
+    finding:
+      de: >-
+        Review zu NAC in der Neuropsychiatrie, unter anderem bei Suchterkrankungen und zwanghaftem Verhalten: Es gibt positive Studien, viele davon sind methodisch vorläufig und müssen wiederholt werden.
+      en: >-
+        Review of NAC in neuropsychiatry, including addiction and compulsive disorders: there are positive trials, but many are methodologically preliminary and require replication.
 
 locales:
   de:
     summary: >-
       NAC ist ein Glutathion-Vorläufer mit etablierter medizinischer Nutzung. Als gesundes Altern-Supplement wird es diskutiert, die Evidenz bei gesunden Menschen bleibt aber begrenzt.
     evidenceSummary: >-
-      Klinisch vergleichsweise gut untersucht als Antidot und Schleimhautlöser. In RCTs mit älteren Menschen (kombiniert mit Glycin als GlyNAC) zeigen sich Verbesserungen bei oxidativem Stress, Mitochondrienfunktion und Muskelmasse. Langzeitstudien fehlen.
+      Klinisch vergleichsweise gut untersucht als Antidot und Schleimhautlöser. In einem kleinen RCT mit 24 älteren Menschen (16 Wochen, kombiniert mit Glycin als GlyNAC) besserten sich oxidativer Stress, Mitochondrienfunktion und körperliche Funktion. Langzeitstudien fehlen.
     body: |
       ## Was ist NAC?
 
@@ -65,12 +72,13 @@ locales:
 
       Mit dem Alter sinken Glutathion-Spiegel deutlich. Die Ursache ist nicht nur Cysteinmangel, sondern auch Glycinmangel – beides wird für die Glutathionsynthese benötigt. Die Kombination GlyNAC adressiert beide Engpässe gleichzeitig.
 
-      Die Arbeitsgruppe von **Rajagopal Sekhar** (Baylor College of Medicine) führte bisher die interessantesten Humanstudien durch:
-      - Glutathion-Spiegel normalisiert (auf das Niveau junger Erwachsener)
-      - Verbesserungen bei Mitochondrienfunktion, Körperfett, Muskelkraft, Gehleistung
-      - Verbesserungen bei oxidativen Stressmarkern, Entzündung und Insulinsensitivität
+      Zwei Humanstudien der Arbeitsgruppe von **Rajagopal Sekhar** (Baylor College of Medicine) sind hier ausgewertet:
+      - **Pilotstudie (Kumar et al. 2021):** 8 ältere Erwachsene nahmen 24 Wochen lang GlyNAC, offen und ohne Placebogruppe. Glutathionmangel, oxidativer Stress, Mitochondrienfunktion, Kraft, Gehgeschwindigkeit und Kognition besserten sich. 12 Wochen nach dem Absetzen gingen die Verbesserungen zurück.
+      - **RCT (Kumar et al. 2023):** 24 ältere Erwachsene, je 12 mit GlyNAC oder Placebo, 16 Wochen. Mit GlyNAC, nicht mit Placebo, besserten sich unter anderem Glutathionmangel, oxidativer Stress, Mitochondrienfunktion, Entzündung, Insulinresistenz und körperliche Funktion. Der Taillenumfang sank; Fettmasse und Magermasse änderten sich nicht signifikant.
 
-      **Einschränkung:** Alle Studien sind klein (n=24) und dauerten max. 24 Wochen. Unabhängige Replikationen fehlen noch.
+      Die Autoren des RCT berichten außerdem Verbesserungen bei 7 Alterungsmerkmalen („Hallmarks of Aging“). Diese Endpunkte waren **explorativ**: Sie wurden erst nach Studienende ergänzt und können Hinweise liefern, aber keinen Nachweis.
+
+      **Einschränkung:** Beide Studien sind klein (8 und 24 ältere Teilnehmende), stammen aus derselben Arbeitsgruppe und dauerten höchstens 24 Wochen. Geprüft wurde nur die Kombination, nicht NAC oder Glycin allein.
 
       ## Was sagen die Studien wirklich?
 
@@ -80,8 +88,8 @@ locales:
       - Wirksamkeit bei Paracetamol-Überdosierung (Goldstandard)
 
       ### Vielversprechend, aber früh
-      - GlyNAC-Effekte auf Aging-Hallmarks (kleine Studien, ein Labor)
-      - Verbesserungen bei Muskelmasse und Kraft bei Älteren
+      - GlyNAC-Effekte auf Aging-Hallmarks (explorative Endpunkte, kleine Studien, ein Labor)
+      - Verbesserungen der körperlichen Funktion bei Älteren mit GlyNAC
       - Neuroprotektive Effekte (Alzheimer-Tiermodelle)
 
       ### Nicht belegt
@@ -90,7 +98,7 @@ locales:
 
       ## Psychiatrische Anwendungen
 
-      NAC zeigt in RCTs moderate Effekte bei psychiatrischen Erkrankungen, darunter depressive Symptome, Zwangsstörungen und Suchtverhalten. Der Mechanismus umfasst sowohl glutamaterge Modulation als auch antioxidative Effekte im Gehirn. Die Evidenz ist vielversprechend, aber Studiengrößen sind oft begrenzt.
+      Zu NAC gibt es positive Studien bei psychiatrischen Erkrankungen, darunter Suchterkrankungen und zwanghaftes Verhalten (Berk et al. 2013). Als Mechanismen werden unter anderem glutamaterge und antioxidative Effekte diskutiert. Viele dieser Studien sind methodisch vorläufig und müssen wiederholt werden.
 
       ## Ist NAC sicher?
 
@@ -98,17 +106,17 @@ locales:
 
       ## Praktischer Hinweis
 
-      NAC alleine reicht für optimale Glutathionbildung oft nicht. **GlyNAC (700–1.000 mg NAC + gleiche Menge Glycin)** ist nach aktueller Datenlage sinnvoller als NAC einzeln.
+      Ein festes GlyNAC-Einnahmeschema lässt sich aus den Studien nicht ableiten. Im RCT wurde **nach Körpergewicht dosiert: je 100 mg Glycin und NAC pro kg und Tag**. Rechnerisch sind das bei 70 kg etwa 7 g von jeder Substanz, also deutlich mehr als die oben genannten 600–1.200 mg NAC. Das ist eine Studiendosis und keine Einnahmeempfehlung. Ob GlyNAC NAC allein überlegen ist, wurde in diesen Studien nicht geprüft.
 
       ## Fazit
 
-      NAC hat eine solide Grundlage als Glutathion-Vorläufer mit etablierter klinischer Nutzung. Die GlyNAC-Forschung ist der spannendste Ansatz im Longevity-Kontext, aber noch früh und nicht unabhängig repliziert. Als Einzelsupplement bei Gesunden ohne spezifische Indikation ist der Nutzen nicht gesichert.
+      NAC hat eine solide Grundlage als Glutathion-Vorläufer mit etablierter klinischer Nutzung. Die GlyNAC-Forschung zum gesunden Altern steht noch am Anfang: Die beiden hier ausgewerteten Studien sind klein und stammen aus einer Arbeitsgruppe. Als Einzelsupplement bei Gesunden ohne spezifische Indikation ist der Nutzen nicht gesichert.
 
   en:
     summary: >-
       NAC is a glutathione precursor with established medical use. As a longevity supplement (especially as GlyNAC), early human data is promising but limited.
     evidenceSummary: >-
-      Well-studied clinically as an antidote and mucolytic. GlyNAC (glycine + NAC) RCTs in older adults show improvements in oxidative stress, mitochondrial function, and body composition. All aging studies are from one lab (n=24). Long-term data absent.
+      Well-studied clinically as an antidote and mucolytic. In one small RCT in 24 older adults (16 weeks), GlyNAC (glycine + NAC) improved oxidative stress, mitochondrial function and physical function. Long-term data are absent.
     body: |
       ## What Is NAC?
 
@@ -120,25 +128,27 @@ locales:
 
       Glutathione levels decline substantially with age. The cause is not only cysteine deficiency but also **glycine depletion**—both amino acids are required for glutathione synthesis. GlyNAC addresses both bottlenecks simultaneously.
 
-      The research group of **Rajagopal Sekhar** at Baylor College of Medicine has conducted the most compelling human studies to date:
+      Two human studies from the research group of **Rajagopal Sekhar** at Baylor College of Medicine are assessed here:
 
-      - **Kumar et al. (2021, n=24 older adults):** GlyNAC supplementation (NAC 600 mg + glycine 600 mg, twice daily) for 16 weeks normalized glutathione to young-adult levels, improved mitochondrial function (measured by fatty acid oxidation), reduced oxidative stress (TBARS, F2-isoprostanes), and improved body composition (reduced waist circumference).
-      - **Sekhar (2022, n=24):** Follow-up RCT showed improvements in 8 of 9 hallmarks of aging over 24 weeks, including genomic damage, mitochondrial dysfunction, inflammation, and insulin resistance.
+      - **Pilot trial (Kumar et al. 2021):** 8 older adults took GlyNAC for 24 weeks, open-label and without a placebo group. Glutathione deficiency, oxidative stress, mitochondrial function, strength, gait speed and cognition improved. The benefits declined in the 12 weeks after stopping.
+      - **RCT (Kumar et al. 2023):** 24 older adults, 12 each on GlyNAC or placebo, for 16 weeks. With GlyNAC, but not with placebo, glutathione deficiency, oxidative stress, mitochondrial function, inflammation, insulin resistance and physical function improved, among others. Waist circumference decreased; fat mass and lean mass did not change significantly.
+
+      The authors of the RCT also report improvements in 7 hallmarks of aging. These outcomes were **exploratory**: they were added after trial completion, so they can suggest effects but not prove them.
 
       **Critical limitations:**
-      - All human aging studies come from **one research group** (Sekhar lab, Baylor). No independent replication exists.
-      - Sample sizes are **very small** (n=24 per trial).
-      - Maximum study duration is **24 weeks**. Long-term safety and efficacy are unknown.
-      - Studies compared GlyNAC to placebo, not to NAC alone or glycine alone—making it difficult to attribute effects to either component.
+      - Both trials come from **one research group** (Sekhar lab, Baylor).
+      - Sample sizes are **very small** (8 and 24 older adults).
+      - The longest supplementation period was **24 weeks**. Long-term safety and efficacy are unknown.
+      - The trials tested only the combination, not NAC alone or glycine alone, so effects cannot be attributed to either component.
 
       ## Beyond Aging: Established and Emerging Uses
 
       ### Gold-standard clinical use
       - **Acetaminophen overdose:** NAC is the definitive treatment, used in emergency medicine worldwide. Efficacy is unquestioned.
-      - **Mucolytic (respiratory):** Oral NAC 600 mg/day reduces mucus viscosity; meta-analyses show reduced exacerbation frequency in chronic bronchitis (Mokhtari et al. 2017).
+      - **Mucolytic (respiratory):** NAC reduces mucus viscosity; several clinical trials indicate that it may reduce the rate of COPD exacerbations when added to standard therapy (Santus et al. 2014).
 
       ### Psychiatric applications
-      NAC shows moderate effects in RCTs for psychiatric conditions, including depressive symptoms, OCD, and addictive behaviors. The mechanism involves both glutamatergic modulation and antioxidant effects in the brain (Berk et al. 2013). Evidence is promising but study sizes are often limited.
+      There are positive trials of NAC in psychiatric conditions, including addiction and compulsive disorders (Berk et al. 2013). Proposed mechanisms include glutamatergic and antioxidant effects. Many of these trials are methodologically preliminary and require replication.
 
       ### Glutathione repletion
       Oral NAC (600–1,200 mg/day) reliably increases plasma glutathione levels. This is the most robust and reproducible biochemical effect across multiple populations.
@@ -163,17 +173,17 @@ locales:
       ## Dosage and Practical Use
 
       - **Standard supplementation:** 600 mg once or twice daily
-      - **GlyNAC protocol (Sekhar studies):** 600 mg NAC + 600 mg glycine, twice daily (1,200 mg each per day)
+      - **GlyNAC in the RCT (Kumar et al. 2023):** dosed by body weight, 100 mg/kg per day each of glycine and NAC. For a 70 kg person this works out at about 7 g of each per day, far above the usual NAC supplement dose. This is a trial dose, not a recommendation
       - **Mucolytic use:** 600 mg/day, well-established dose
       - **Take on empty stomach or with food:** Both approaches used in studies; no strong evidence favoring either
 
       ## Practical Note
 
-      NAC alone is often insufficient for optimal glutathione synthesis. **GlyNAC (NAC + glycine in equal amounts)** is more effective than NAC alone based on current data—the dual-precursor approach addresses both rate-limiting amino acids.
+      GlyNAC supplies both glutathione precursors, cysteine (from NAC) and glycine. Whether it works better than NAC alone was not tested in these trials, and they do not support a fixed GlyNAC dose for everyone.
 
       ## Summary
 
-      NAC has a solid foundation as a glutathione precursor with decades of established clinical use. The GlyNAC research is the most exciting development in the longevity context, but it remains early-stage: small samples, one lab, no independent replication, maximum 24-week follow-up. As a standalone supplement in healthy individuals without specific indications, the benefit is not established. For older adults interested in glutathione optimization, GlyNAC appears more rational than NAC alone—but with the clear caveat that the evidence base is preliminary.
+      NAC has a solid foundation as a glutathione precursor with decades of established clinical use. GlyNAC research on healthy aging is still at an early stage: the two trials assessed here are small, come from one lab and lasted no more than 24 weeks. As a standalone supplement in healthy individuals without specific indications, the benefit is not established. Whether GlyNAC is better than NAC alone for older adults has not been shown.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -276,9 +286,19 @@ relations:
     target: studie-24787454
     direction: outgoing
     confidence: 0.9
-    source: "pmid:19621836"
+    source: "pmid:24787454"
   - relation: basiert_auf_studie
-    target: studie-33587619
+    target: studie-33783984
     direction: outgoing
     confidence: 0.9
-    source: "pmid:33587619"
+    source: "pmid:33783984"
+  - relation: basiert_auf_studie
+    target: studie-35975308
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:35975308"
+  - relation: basiert_auf_studie
+    target: studie-23369637
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23369637"

@@ -25,13 +25,20 @@ efsa_notes:
     EFSA has approved health claims for melatonin: 'Melatonin contributes to the reduction of time taken to fall asleep' (0.5 mg before bedtime) and 'Melatonin helps alleviate the subjective feeling of jet lag' (0.5 mg). Notably, in Germany melatonin is prescription-only above 0.5 mg per daily dose — a regulatory special case within the EU.
 
 key_studies:
-  - ref: pmid-16473858
-    targets: [oxidativer-stress, schlaf]
+  - ref: pmid-15649737
+    targets: [schlaf]
     finding:
       de: >-
-        Meta-Analyse (17 RCTs): Melatonin verkürzte Einschlafzeit signifikant (-7,2 min) und verbesserte die Schlafqualität. Effekte bescheiden, aber konsistent.
+        Meta-Analyse (17 Studien, 284 Teilnehmende): Mit Melatonin war die Einschlafzeit um 4,0 Minuten kürzer als mit Placebo (95-%-KI 2,5 bis 5,4), die Schlafdauer um 12,8 Minuten länger (2,9 bis 22,8) und die Schlafeffizienz um 2,2 % höher (0,2 bis 4,2). Die Autoren beschreiben die vorhandenen Studien als sehr uneinheitlich.
       en: >-
-        Meta-analysis (17 RCTs): Melatonin significantly reduced sleep onset latency (−7.2 min) and improved sleep quality. Effect sizes were modest but consistent across trials.
+        Meta-analysis (17 studies, 284 participants): with melatonin, sleep onset latency was 4.0 minutes shorter than with placebo (95% CI 2.5 to 5.4), total sleep 12.8 minutes longer (2.9 to 22.8) and sleep efficiency 2.2% higher (0.2 to 4.2). The authors describe the existing studies as highly heterogeneous.
+  - ref: pmid-16473858
+    targets: [schlaf]
+    finding:
+      de: >-
+        Meta-Analyse: keine Belege dafür, dass Melatonin die Einschlafzeit bei sekundären Schlafstörungen (6 RCTs, 97 Teilnehmende; -13,2 min, 95-%-KI -27,3 bis 0,9) oder bei Schlafstörungen durch Schlafeinschränkung wie Jetlag und Schichtarbeit (9 RCTs, 427 Teilnehmende; -1,0 min, -2,3 bis 0,3) verändert. In 17 RCTs mit 651 Teilnehmenden gab es bei Anwendung bis zu drei Monaten keine Hinweise auf unerwünschte Wirkungen.
+      en: >-
+        Meta-analysis: no evidence that melatonin changed sleep onset latency in secondary sleep disorders (6 RCTs, 97 participants; -13.2 min, 95% CI -27.3 to 0.9) or in sleep disorders accompanying sleep restriction such as jet lag and shift work (9 RCTs, 427 participants; -1.0 min, -2.3 to 0.3). In 17 RCTs with 651 participants, there was no evidence of adverse effects with use of up to three months.
 
 locales:
   de:
@@ -106,7 +113,7 @@ locales:
       - **Reduced time to fall asleep** — substantiated across multiple RCTs; 0.5 mg is the minimum effective dose
       - **Jet lag relief** — reduces subjective jet lag symptoms when crossing ≥3 time zones
 
-      A 2005 meta-analysis of 17 RCTs (Brzezinski et al., PMID: 15691787) found melatonin reduced sleep onset latency by a mean of **7.2 minutes** and improved overall sleep quality. The effects were modest but consistent, with an excellent tolerability profile.
+      A 2005 meta-analysis of 17 studies with 284 participants (Brzezinski et al., PMID: 15649737) found that melatonin shortened sleep onset latency by a mean of **4.0 minutes** compared with placebo. A 2006 meta-analysis (Buscemi et al., PMID: 16473858) found no evidence of an effect on sleep onset latency in secondary sleep disorders or in sleep disorders accompanying sleep restriction, such as jet lag and shift work.
 
       ### Comparatively Well-Studied
 
@@ -214,6 +221,11 @@ relations:
     target: efsa-zugelassen
     direction: outgoing
     confidence: 1
+  - relation: basiert_auf_studie
+    target: studie-15649737
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:15649737"
   - relation: basiert_auf_studie
     target: studie-16473858
     direction: outgoing

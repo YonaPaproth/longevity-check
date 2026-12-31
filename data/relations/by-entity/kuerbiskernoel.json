@@ -29,8 +29,33 @@
       "relation": "basiert_auf_studie",
       "target": "studie-25196580",
       "direction": "outgoing",
-      "confidence": 0.8,
-      "source": "pmid:25196580"
+      "confidence": 0.9,
+      "source": "pmid:25196580",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-20098586",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:20098586",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-24872936",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24872936",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-34666728",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:34666728",
+      "evidence_level": "human_rct"
     }
   ]
 }

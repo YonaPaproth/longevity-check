@@ -1,0 +1,21 @@
+{
+  "entity": "studie-15649737",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "melatonin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:15649737",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "untersucht",
+      "target": "schlaf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:15649737",
+      "evidence_level": "meta_analysis"
+    }
+  ]
+}

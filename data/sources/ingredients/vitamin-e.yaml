@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 100
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -27,13 +27,13 @@ efsa_notes:
     EFSA has approved health claims for Vitamin E: protection of cells against oxidative stress. Daily requirement: 13 mg (men), 11 mg (women). Upper tolerable intake: 300 mg/day. EFSA does not distinguish between synthetic and natural forms in claims, but bioavailability differs significantly.
 
 key_studies:
-  - ref: pmid-29376219
+  - ref: pmid-21990298
     targets: [oxidativer-stress, prostata]
     finding:
       de: >-
-        RCT (n=35.533): 400 IE synthetisches Vitamin E/Tag war mit höheren Werten verbundene Prostatakrebsrisiko um 17 % signifikant. Studie vorzeitig abgebrochen. Wichtigstes Sicherheitssignal der letzten Jahrzehnte für Vitamin E.
+        RCT (SELECT, 35.533 Männer): 400 IE synthetisches Vitamin E pro Tag erhöhten das Risiko für Prostatakrebs um 17 % (HR 1,17; 99%-KI 1,004–1,36).
       en: >-
-        RCT (n=35,533): 400 IU synthetic vitamin E/day was significantly associated with 17% increased prostate cancer risk. Trial stopped early. Most important vitamin E safety signal in recent decades.
+        RCT (SELECT, 35,533 men): 400 IU of synthetic vitamin E per day raised the risk of prostate cancer by 17% (HR 1.17; 99% CI 1.004–1.36).
   - ref: pmid-15537682
     targets: [verdauung]
     finding:
@@ -54,7 +54,7 @@ locales:
     summary: >-
       Vitamin E ist an Schutzmechanismen gegen Oxidation beteiligt. Natürliche gemischte Tocopherole gelten meist als unauffällig; synthetisches Alpha-Tocopherol in hohen Dosen war in einer großen…
     evidenceSummary: >-
-      Essenzielle Antioxidansfunktion und EFSA-Claims vergleichsweise gut untersucht. Hochdosis-Supplementierung (400+ IE) zeigte in SELECT-Studie war mit höheren Werten verbundenes Prostatakrebsrisiko. Gemischte Tocopherole und Tocotrienole haben besseres Sicherheitsprofil. gesundes Altern-Endpunkte nicht belegt.
+      Essenzielle Antioxidansfunktion und EFSA-Claims vergleichsweise gut untersucht. Hochdosis-Supplementierung (400+ IE) führte in der SELECT-Studie zu einem höheren Prostatakrebsrisiko. Gemischte Tocopherole und Tocotrienole haben besseres Sicherheitsprofil. gesundes Altern-Endpunkte nicht belegt.
     body: |
       ## Was ist Vitamin E?
       
@@ -66,7 +66,7 @@ locales:
       
       | Form | Beispiele | Sicherheitsprofil |
       |---|---|---|
-      | **Synthetisches dl-Alpha-Tocopherol** | Die meisten günstigen Supplements | SELECT-Studie: Krebsrisiko war mit höheren Werten verbunden |
+      | **Synthetisches dl-Alpha-Tocopherol** | Die meisten günstigen Supplements | SELECT-Studie: höheres Prostatakrebsrisiko |
       | **Natürliches d-Alpha-Tocopherol** | Hochwertige Supplements | Besser bioverfügbar, weniger Daten zu Risiken |
       | **Gemischte Tocopherole** | Natur-identisch | Besseres Profil als isoliertes Alpha |
       | **Tocotrienole** | Palmöl, Annatto | Möglicherweise überlegene gesundes-Alten-Effekte |
@@ -76,9 +76,10 @@ locales:
       ## Das SELECT-Warnsignal
       
       Die **SELECT-Studie** (Selenium and Vitamin E Cancer Prevention Trial) ist eine der wichtigsten Supplement-Negativ-Studien:
-      - 35.533 gesunde Männer, 400 IE synthetisches Vitamin E/Tag
-      - Ergebnis: **17 % war mit höheren Werten verbundenes Prostatakrebsrisiko** – signifikant
-      - Studie vorzeitig abgebrochen
+      - 35.533 weitgehend gesunde Männer, zugelost auf vier Gruppen: 400 IE synthetisches Vitamin E pro Tag, Selen, beides oder Placebo
+      - Ergebnis: **17 % höheres Prostatakrebsrisiko** mit Vitamin E allein gegenüber Placebo (HR 1,17; 99%-KI 1,004–1,36)
+      - In absoluten Zahlen: 1,6 zusätzliche Fälle pro 1.000 Personenjahre
+      - Vitamin E zusammen mit Selen: kein signifikanter Unterschied (HR 1,05; 99%-KI 0,89–1,22)
       
       Das betrifft spezifisch hochdosiertes, synthetisches Alpha-Tocopherol als Einzelwirkstoff. Ob natürliche gemischte Tocopherole das gleiche Risiko tragen, ist nicht belegt.
       
@@ -123,7 +124,7 @@ locales:
 
       | Form | Examples | Safety Profile |
       |---|---|---|
-      | **Synthetic dl-Alpha-Tocopherol** | Most budget supplements | SELECT trial: increased prostate cancer risk |
+      | **Synthetic dl-Alpha-Tocopherol** | Most budget supplements | SELECT trial: higher prostate cancer risk |
       | **Natural d-Alpha-Tocopherol** | Premium supplements | Better bioavailable, fewer risk data |
       | **Mixed Tocopherols** | Nature-identical blends | Superior profile to isolated alpha |
       | **Tocotrienols** | Palm oil, annatto | Potentially superior for healthy ageing |
@@ -134,9 +135,9 @@ locales:
 
       ## The SELECT Trial: A Major Safety Signal
 
-      The **SELECT trial** (Selenium and Vitamin E Cancer Prevention Trial) is one of the most important negative supplement studies ever conducted. Published in 2011, it followed 35,533 healthy men aged 50+ over 5+ years. Half received 400 IU of synthetic vitamin E daily; half received placebo.
+      The **SELECT trial** (Selenium and Vitamin E Cancer Prevention Trial) is one of the most important negative supplement studies ever conducted. It randomized 35,533 relatively healthy men to four groups: 400 IU of synthetic vitamin E daily, selenium, both, or placebo. The long-term results were published in 2011.
 
-      The result: **17% increased prostate cancer risk** in the vitamin E group—a statistically significant finding that led to early termination of that arm of the study. The trial was carefully designed, well-powered, and conducted in a modern health-care setting. This is not a small pilot study or a questionable meta-analysis; this is robust evidence of harm.
+      The result: **17% increased prostate cancer risk** with vitamin E alone compared with placebo (HR 1.17; 99% CI 1.004–1.36). In absolute terms, that was 1.6 additional cases per 1,000 person-years. Vitamin E combined with selenium showed no significant difference (HR 1.05; 99% CI 0.89–1.22).
 
       Importantly, the SELECT signal applies specifically to **high-dose (400 IU+), synthetic alpha-tocopherol taken as a standalone supplement**. Whether natural mixed tocopherols carry the same risk is unproven and unlikely, but the distinction matters enormously for supplement selection.
 
@@ -219,10 +220,10 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-29376219
+    target: studie-21990298
     direction: outgoing
     confidence: 0.9
-    source: "pmid:29376219"
+    source: "pmid:21990298"
   - relation: basiert_auf_studie
     target: studie-15537682
     direction: outgoing

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 10
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -26,12 +26,11 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-9619120
-    targets: [schlaf]
     finding:
       de: >-
-        Klassische Studie: Piperin kann die Bioverfügbarkeit von Curcumin stark mit höheren Werten in Verbindung bringen.
+        Klassische Studie: 20 mg Piperin zu 2 g Curcumin erhöhten beim Menschen die Bioverfügbarkeit um 2000 %, bei Ratten um 154 %. Ohne Piperin waren die Blutwerte beim Menschen kaum messbar. Ein gesundheitlicher Nutzen wurde nicht untersucht.
       en: >-
-        Landmark study: 20 mg piperine increased curcumin AUC by ~2000% and peak plasma concentration by ~154%, but the compound's clinical relevance remains limited by curcumin's intrinsic poor absorption and metabolism.
+        Classic study: in people, 20 mg of piperine with 2 g of curcumin raised bioavailability by 2000%, in rats by 154%. Without piperine, blood levels in people were barely measurable. Health benefits were not studied.
   - ref: pmid-3917507
     targets: [verdauung]
     finding:
@@ -39,20 +38,20 @@ key_studies:
         Piperin beeinflusst Enzymsysteme und Transporter – nützlich, aber potenziell interaktionsrelevant.
       en: >-
         Piperine modulates P-glycoprotein and CYP enzyme activity in intestinal tissue, which enhances absorption of co-administered compounds but also increases risk of drug–supplement interactions with substrates of these systems.
-  - ref: pmid-17619763
+  - ref: pmid-17987447
     targets: [verdauung]
     finding:
       de: >-
-        Piperin ist funktional interessant, aber nicht einfach nur ein harmloser Verstärker.
+        Übersichtsarbeit: Piperin hemmt den Abbau von Arzneistoffen in Leber und Darm und kann so die Bioverfügbarkeit von Medikamenten und Pflanzenstoffen erhöhen.
       en: >-
-        Comprehensive review confirms piperine's bioenhancing properties but emphasizes its broad pharmacokinetic effects mean it functions as a systemic modifier rather than an inert absorption helper, with implications for safety monitoring.
+        Review: piperine inhibits the breakdown of drugs in the liver and intestine and can thereby raise the bioavailability of medicines and plant compounds.
 
 locales:
   de:
     summary: >-
       Piperin ist vor allem ein Bioverfügbarkeits-Booster. Praktisch nützlich, aber nicht harmlos, weil genau diese Wirkung auch Interaktionen verstärken kann.
     evidenceSummary: >-
-      Piperin ist gut bekannt dafür, die Aufnahme bestimmter Stoffe zu mit höheren Werten in Verbindung bringen, etwa Curcumin. Genau daraus ergeben sich aber auch Interaktionsfragen mit Medikamenten und anderen Wirkstoffen. Als eigenständiger gesundes Altern-Wirkstoff ist Piperin wenig überzeugend.
+      Piperin ist gut bekannt dafür, die Aufnahme bestimmter Stoffe zu erhöhen, etwa von Curcumin. Genau daraus ergeben sich aber auch Interaktionsfragen mit Medikamenten und anderen Wirkstoffen. Als eigenständiger gesundes Altern-Wirkstoff ist Piperin wenig überzeugend.
     body: |
       ## Was ist Piperin?
       
@@ -80,7 +79,7 @@ locales:
 
       ## The Core Story: A Bioavailability Booster
 
-      Piperine's primary value in supplements lies in its ability to enhance the absorption and systemic exposure of other compounds. The landmark 1998 study by Shoba and colleagues administered curcumin alone or with piperine to 20 human subjects. The results were striking: piperine increased curcumin's bioavailability by approximately 2000%, with area under the curve (AUC) rising roughly 20-fold and peak plasma concentrations increasing by ~154%. This was the study that essentially launched piperine into the supplement world as a "bioenhancer."
+      Piperine's primary value in supplements lies in its ability to enhance the absorption and systemic exposure of other compounds. The 1998 study by Shoba and colleagues gave curcumin alone or with piperine to rats and healthy volunteers. In people, 20 mg of piperine with 2 g of curcumin raised bioavailability by 2000%; in rats the increase was 154%. Without piperine, blood levels in people were undetectable or very low. The study measured blood levels, not health benefits. This was the study that essentially launched piperine into the supplement world as a "bioenhancer."
 
       The mechanism is well-understood: piperine inhibits P-glycoprotein, an efflux transporter responsible for pumping certain compounds back out of intestinal cells. It also modulates cytochrome P450 enzyme activity, particularly CYP3A4, which metabolizes many compounds. By doing this, piperine keeps absorbed molecules inside the body longer and prevents them from being rapidly metabolized and eliminated. Theoretically clever; practically important for poorly absorbed substances like curcumin.
 
@@ -154,4 +153,9 @@ relations:
     target: studie-3917507
     direction: outgoing
     confidence: 0.9
-    source: "pmid:3984604"
+    source: "pmid:3917507"
+  - relation: basiert_auf_studie
+    target: studie-17987447
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:17987447"

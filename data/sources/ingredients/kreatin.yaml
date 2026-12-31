@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 3000
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2026-12-30"
 
 efsa_notes:
   de: >-
@@ -44,16 +44,16 @@ key_studies:
     targets: [muskel]
     finding:
       de: >-
-        Meta-Analyse: Kreatin steigert Muskelkraft um ~8% und Muskelmasse signifikant in Kombination mit Krafttraining. Effekt bei Älteren vergleichbar mit Jüngeren.
+        Meta-Analyse (53 Studien): Kreatin verbesserte die Kraft der oberen Extremitäten bei Belastungen unter 3 Minuten stärker als Placebo (Effektstärke 0,317; 95%-KI 0,185–0,449). Muskelmasse war kein Endpunkt.
       en: >-
-        Meta-analysis: creatine increases muscle strength by ~8% and muscle mass significantly in combination with resistance training. Effect in older adults comparable to younger individuals.
-  - ref: pmid-34107512
+        Meta-analysis (53 studies): creatine improved upper-limb strength in exercise shorter than 3 minutes more than placebo (effect size 0.317; 95% CI 0.185–0.449). Muscle mass was not an outcome.
+  - ref: pmid-29138605
     targets: [muskel]
     finding:
       de: >-
-        Meta-Analyse (22 RCTs, ältere Erwachsene): Kreatin + Krafttraining führte zu signifikant mehr fettfreier Masse (+1,37 kg) und Kraft vs. Training allein. Effektgröße klinisch relevant.
+        Meta-Analyse (22 RCTs, 721 ältere Erwachsene mit Krafttraining): Kreatin erhöhte die fettfreie Masse um 1,37 kg mehr als Placebo (95%-KI 0,97–1,76) und steigerte die Kraft beim Brust- und Beindrücken.
       en: >-
-        Meta-analysis (22 RCTs, older adults): creatine + resistance training led to significantly more lean mass (+1.37 kg) and strength vs. training alone. Effect size is clinically meaningful.
+        Meta-analysis (22 RCTs, 721 older adults doing resistance training): creatine increased lean tissue mass by 1.37 kg more than placebo (95% CI 0.97–1.76) and raised chest press and leg press strength.
 
 locales:
   de:
@@ -78,7 +78,7 @@ locales:
       
       ### Klar belegt: Kraft und Leistung
       
-      - **Muskelkraft:** Meta-Analysen (100+ RCTs) zeigen konsistent +5–15% Kraftzuwachs vs. Placebo in Kombination mit Widerstandstraining. Eine Meta-Analyse (Lanhers 2017) berichtet ~8% Steigerung.
+      - **Muskelkraft:** Meta-Analysen (100+ RCTs) zeigen konsistent +5–15% Kraftzuwachs vs. Placebo in Kombination mit Widerstandstraining. Eine Meta-Analyse von 53 Studien (Lanhers 2017) fand für die oberen Extremitäten eine Effektstärke von 0,317.
       - **Wiederholende Schnellkraftleistung:** Sprints, Hochintensitätsintervalle — hier ist die Datenlage am stärksten, direkt durch den Phosphokreatin-Mechanismus erklärbar.
       - **Muskelmasse:** Kreatin + Krafttraining führt in mehrwöchigen Protokollen zu signifikant mehr fettfreier Körpermasse vs. Training allein. Teils durch Wassereinlagerung in Muskeln, teils durch verstärkte Proteinbiosynthese.
       
@@ -150,7 +150,7 @@ locales:
       
       ### Clearly established: strength and performance
       
-      - **Muscle strength:** Meta-analyses (100+ RCTs) consistently show +5–15% strength gains vs. placebo in combination with resistance training. One meta-analysis (Lanhers 2017) reports ~8% improvement.
+      - **Muscle strength:** Meta-analyses (100+ RCTs) consistently show +5–15% strength gains vs. placebo in combination with resistance training. One meta-analysis of 53 studies (Lanhers 2017) found an effect size of 0.317 for upper-limb strength.
       - **Repeated high-intensity performance:** Sprints, high-intensity intervals — this is where the evidence is strongest, directly explained by the phosphocreatine mechanism.
       - **Lean mass:** Creatine + resistance training leads to significantly more lean body mass vs. training alone over multi-week protocols. Partly from intramuscular water retention, partly from enhanced protein synthesis.
       
@@ -281,7 +281,7 @@ relations:
     confidence: 0.9
     source: "pmid:27328852"
   - relation: basiert_auf_studie
-    target: studie-34107512
+    target: studie-29138605
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28994648"
+    source: "pmid:29138605"

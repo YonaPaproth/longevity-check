@@ -1,0 +1,21 @@
+{
+  "entity": "studie-23369637",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "nac",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:23369637",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "untersucht",
+      "target": "neuroprotektiv",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23369637",
+      "evidence_level": "expert_review"
+    }
+  ]
+}

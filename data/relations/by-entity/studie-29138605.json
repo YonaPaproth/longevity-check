@@ -1,0 +1,21 @@
+{
+  "entity": "studie-29138605",
+  "relations": [
+    {
+      "relation": "basiert_auf_studie",
+      "target": "kreatin",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "source": "pmid:29138605",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "untersucht",
+      "target": "muskel",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:29138605",
+      "evidence_level": "meta_analysis"
+    }
+  ]
+}
