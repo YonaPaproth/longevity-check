@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 0
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-31"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -56,53 +56,53 @@ locales:
       Vergleichsweise gute Datenlage: Folsäuremangel in der Schwangerschaft verursacht Neuralrohrdefekte (präventiv vergleichsweise gut untersucht). EFSA-Claims zugelassen. Homocystein-Senkung konsistent; in einer Meta-Analyse gab es etwas weniger Schlaganfälle, aber nicht weniger koronare Herzkrankheit.
     body: |
       ## Was ist Folsäure?
-      
+
       Folsäure (Vitamin B9) ist ein wasserlösliches B-Vitamin, das als **Methyl-Donor** im **One-Carbon-Metabolismus** fungiert – einem zentralen biochemischen Netzwerk, das DNA-Synthese, DNA-Reparatur, DNA-Methylierung und Homocysteinabbau koordiniert.
-      
+
       Natürliches Folat kommt in Lebensmitteln vor (Hülsenfrüchte, grünes Blattgemüse, Leber). Synthetische **Folsäure** in Supplements und angereicherten Lebensmitteln wird im Körper zunächst in die aktive Form **5-Methyltetrahydrofolat (5-MTHF)** umgewandelt.
-      
+
       ## Schwangerschaft: klare Pflichtempfehlung
-      
+
       Die Empfehlung für Frauen mit Kinderwunsch und in der Frühschwangerschaft ist eine der stärksten und konsistentesten in der Nutritionsmedizin:
-      
+
       - **400 µg/Tag** mindestens 4 Wochen vor der Empfängnis und bis zum Ende des ersten Trimesters
       - Reduziert Neuralrohrdefekte (Spina bifida, Anenzephalie) um 50–70 %
       - Empfehlung: BfR, WHO, EFSA, RKI – global konsensiert
-      
+
       ## Der One-Carbon-Metabolismus
-      
+
       Folat sitzt im Zentrum des methylierungsrelevantesten Stoffwechselwegs:
-      
+
       1. Folat aktiviert → 5-MTHF
       2. 5-MTHF überträgt Methylgruppe auf Homocystein → Methionin
       3. Methionin → S-Adenosylmethionin (SAM) – der universelle Methylspender
       4. SAM methyliert DNA, RNA, Proteine, Neurotransmitter
-      
+
       Folat-Mangel → Homocystein-Anstieg → war mit höheren Werten verbundenes Risiko für Gefäßschäden, kognitive Störungen und gestörte Epigenetik.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Klar belegt (EFSA-Claims)
       - Neuralrohrdefekte-Prävention (Schwangerschaft)
       - Normale Blutbildung (mit B12)
       - Homocystein-Senkung: konsistent in RCTs
-      
+
       ### Umstritten
       - Herz und Gefäße: Eine Meta-Analyse von 30 RCTs fand etwas weniger Schlaganfälle (RR 0,90), vor allem bei niedrigen Folatwerten, aber keinen signifikanten Unterschied bei koronarer Herzkrankheit ([Li 2016](https://doi.org/10.1161/JAHA.116.003768))
       - Krebsprävention: komplexes Bild – normaler Bedarf protektiv, Hochdosen bei bestehendem Krebsrisiko möglicherweise kontraproduktiv
-      
+
       ### Nicht belegt
       - Alterungsforschung-Wirkung über normalen Bedarf hinaus
-      
+
       ## Folsäure vs. L-Methylfolat: wer braucht was?
-      
+
       Der Körper wandelt synthetische Folsäure in die aktive Form 5-MTHF um. Beim **MTHFR-C677T-Polymorphismus** arbeitet ein daran beteiligtes Enzym langsamer.
-      
+
       **L-Methylfolat (5-MTHF)** ist bereits die aktive Form. Dass es Trägern dieser Variante gesundheitlich mehr nützt als Folsäure, ist mit den hier verlinkten Studien nicht belegt. Die große Studie zu Neuralrohrdefekten wurde mit Folsäure durchgeführt (MRC 1991). Bei Kinderwunsch und in der Schwangerschaft deshalb nur nach ärztlichem Rat auf L-Methylfolat wechseln.
-      
+
       ## Ist Folsäure sicher?
-      
-      Bei 200–400 µg/Tag: **wahrscheinlich sicher** für alle. Obere tolerierbare Zufuhrmenge (EFSA): 1.000 µg/Tag synthetische Folsäure (keine Obergrenze für natürliches Folat). Hauptrisiko bei Hochdosen: Maskierung eines Vitamin-B12-Mangels (neurologische Schäden können fortschreiten, während Anämie korrigiert wird). Daher: B12-Spiegel immer mitprüfen.
+
+      Für Erwachsene gelten 200–400 µg/Tag als **wahrscheinlich sicher**. Die EFSA-Obergrenze ([2023](https://doi.org/10.2903/j.efsa.2023.8353)) liegt für Erwachsene bei 1.000 µg Folsäure am Tag, L-Methylfolat eingerechnet. Für Kinder ist sie deutlich niedriger: 200 µg von 1 bis 3 Jahren, 300 µg von 4 bis 6 Jahren, 400 µg von 7 bis 10 Jahren. 400 µg sind für kleine Kinder also zu viel. Für natürliches Folat gibt es keine Obergrenze. Hauptrisiko bei Hochdosen: Maskierung eines Vitamin-B12-Mangels (neurologische Schäden können fortschreiten, während Anämie korrigiert wird). Daher: B12-Spiegel immer mitprüfen.
 
   en:
     summary: >-
@@ -163,9 +163,9 @@ locales:
 
       ## Safety Profile
 
-      At physiological doses (200–400 µg/day), folic acid is **well-tolerated and safe** across all population groups except in specific contexts:
+      For adults, folic acid at 200–400 µg/day is **likely safe**. For small children, 400 µg is too much. Key points:
 
-      - **Upper tolerable intake:** EFSA sets 1,000 µg/day synthetic folic acid; no upper limit for natural folate (excess is poorly absorbed)
+      - **Upper level (EFSA, [2023](https://doi.org/10.2903/j.efsa.2023.8353)):** 1,000 µg of folic acid a day for adults, including L-methylfolate. It is much lower for children: 200 µg at ages 1 to 3, 300 µg at ages 4 to 6, 400 µg at ages 7 to 10. There is no upper level for natural folate
       - **Primary concern:** High-dose folic acid can **mask vitamin B12 deficiency**. Folate corrects the anemia associated with B12 deficiency, but neurological damage (subacute combined degeneration, peripheral neuropathy, cognitive decline) continues silently. Therefore, B12 status must always be checked alongside folate.
       - **Drug interactions:** Some anticonvulsants (phenytoin, phenobarbital) impair folate metabolism; supplementation may be warranted with medical oversight
       - **Mild side effects:** Rare at standard doses; high doses can cause insomnia, irritability, or nausea in sensitive individuals

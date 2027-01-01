@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 100
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-30"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -38,9 +38,9 @@ key_studies:
     targets: [verdauung]
     finding:
       de: >-
-        Meta-Analyse: Hochdosiertes Vitamin E (>400 IE/Tag) assoziiert mit leicht war mit höheren Werten verbundener Gesamtmortalität. Methodisch umstritten, aber wichtiges Signal.
+        Metaanalyse (19 Studien, 135.967 Personen): In Studien mit mindestens 400 IE Vitamin E pro Tag starben 39 von 10.000 Personen mehr als in den Kontrollgruppen (95%-KI 3–74). Viele dieser Studien waren klein und umfassten chronisch Kranke.
       en: >-
-        Meta-analysis: High-dose vitamin E (>400 IU/day) associated with slightly elevated all-cause mortality. Methodologically contested, but an important signal warranting caution.
+        Meta-analysis (19 trials, 135,967 people): in trials with at least 400 IU of vitamin E per day, 39 more deaths per 10,000 people occurred than in the control groups (95% CI 3–74). Many of these trials were small and included people with chronic diseases.
   - ref: pmid-17628176
     targets: [neuroprotektiv, verdauung]
     finding:
@@ -57,55 +57,55 @@ locales:
       Essenzielle Antioxidansfunktion und EFSA-Claims vergleichsweise gut untersucht. Hochdosis-Supplementierung (400+ IE) führte in der SELECT-Studie zu einem höheren Prostatakrebsrisiko. Gemischte Tocopherole und Tocotrienole haben besseres Sicherheitsprofil. gesundes Altern-Endpunkte nicht belegt.
     body: |
       ## Was ist Vitamin E?
-      
+
       „Vitamin E" ist kein einzelner Stoff, sondern eine Familie von **8 verwandten Molekülen**: 4 Tocopherole (Alpha, Beta, Gamma, Delta) und 4 Tocotrienole (Alpha, Beta, Gamma, Delta).
-      
+
       Alle sind fettlösliche Antioxidantien, die **Zellmembranen vor Lipidperoxidation** schützen – also die mehrfach ungesättigten Fettsäuren in Membranen vor Sauerstoffradikalen. Diese Funktion ist biologisch essenziell und erklärt den EFSA-zugelassenen Claim für zellulären Oxidationsschutz.
-      
+
       ## Die wichtige Unterscheidung
-      
+
       | Form | Beispiele | Sicherheitsprofil |
       |---|---|---|
       | **Synthetisches dl-Alpha-Tocopherol** | Die meisten günstigen Supplements | SELECT-Studie: höheres Prostatakrebsrisiko |
       | **Natürliches d-Alpha-Tocopherol** | Hochwertige Supplements | Besser bioverfügbar, weniger Daten zu Risiken |
       | **Gemischte Tocopherole** | Natur-identisch | Besseres Profil als isoliertes Alpha |
       | **Tocotrienole** | Palmöl, Annatto | Möglicherweise überlegene gesundes-Alten-Effekte |
-      
+
       Das Problem vieler Vitamin-E-Supplements: Sie enthalten nur **synthetisches dl-Alpha-Tocopherol** – die Hälfte davon ist biologisch inaktiv. Gleichzeitig verdrängt hochdosiertes Alpha-Tocopherol andere Tocopherole (besonders Gamma) aus dem Körper, was möglicherweise netto nachteilig ist.
-      
+
       ## Das SELECT-Warnsignal
-      
+
       Die **SELECT-Studie** (Selenium and Vitamin E Cancer Prevention Trial) ist eine der wichtigsten Supplement-Negativ-Studien:
       - 35.533 weitgehend gesunde Männer, zugelost auf vier Gruppen: 400 IE synthetisches Vitamin E pro Tag, Selen, beides oder Placebo
       - Ergebnis: **17 % höheres Prostatakrebsrisiko** mit Vitamin E allein gegenüber Placebo (HR 1,17; 99%-KI 1,004–1,36)
       - In absoluten Zahlen: 1,6 zusätzliche Fälle pro 1.000 Personenjahre
       - Vitamin E zusammen mit Selen: kein signifikanter Unterschied (HR 1,05; 99%-KI 0,89–1,22)
-      
+
       Das betrifft spezifisch hochdosiertes, synthetisches Alpha-Tocopherol als Einzelwirkstoff. Ob natürliche gemischte Tocopherole das gleiche Risiko tragen, ist nicht belegt.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Klar belegt (EFSA-zugelassen)
       - Schutz der Zellen vor oxidativem Stress bei ausreichender Versorgung
-      
+
       ### Umstritten bis negativ
-      - Hochdosis-Supplementierung (>400 IE Alpha-Tocopherol): Erhöhte Krebsmortalität und Prostatakrebsrisiko
+      - Hohe Dosen ab 400 IE pro Tag: mehr Prostatakrebs in der SELECT-Studie (genau 400 IE, synthetisch) und eine etwas höhere Gesamtsterblichkeit in einer Metaanalyse
       - Herzerkrankungen: Große RCTs (HOPE, GISSI) zeigten keinen Schutz
-      
+
       ### Vielversprechend (Tocotrienole)
       - Neuroprotektive Effekte (Schlaganfall, Kognition)
       - Antikanzerogene Eigenschaften (präklinisch stark, human früh)
       - Kardiovaskuläre Marker
-      
+
       ## Nahrungsquellen vs. Supplement
-      
+
       Der tägliche Bedarf (11–13 mg) ist leicht aus Lebensmitteln deckbar: Weizenkeimöl (150 mg/100 g), Sonnenblumenöl, Mandeln, Haselnüsse, Avocado. **Für gut ernährte Menschen ist kein Vitamin-E-Supplement nötig.**
-      
+
       ## Ist Vitamin E sicher?
-      
+
       - Bei Nahrungsmengen: **sicher**
       - Bei 15–100 mg/Tag natürlich: **wahrscheinlich sicher**
-      - Bei >400 IE/Tag synthetisch: **Vorsicht** – SELECT-Signal, nicht empfohlen
+      - Ab 400 IE/Tag: **Vorsicht**, nicht empfohlen. In der SELECT-Studie trat das höhere Prostatakrebsrisiko bei genau 400 IE synthetischem Vitamin E auf
       - Wechselwirkung mit Blutverdünnern (Warfarin): Vitamin E kann die antikoagulante Wirkung beeinflussen – bei entsprechender Medikation ärztlich abklären
 
   en:
@@ -143,7 +143,7 @@ locales:
 
       ## Additional Safety Concerns
 
-      A 2005 meta-analysis by Miller and colleagues found that vitamin E supplementation at doses above 400 IU daily was associated with a small but consistent elevation in all-cause mortality. The pooled analysis suggested approximately 1 additional death per 1,000 people per year at high doses. While methodologically debated (heterogeneity among trials, publication bias concerns), this finding corroborates the SELECT signal and reinforces caution.
+      A 2005 meta-analysis by Miller and colleagues found slightly higher all-cause mortality in trials with 400 IU of vitamin E daily or more: 39 additional deaths per 10,000 people (95% CI 3 to 74). Many of these trials were small and included people with chronic diseases. While methodologically debated (heterogeneity among trials, publication bias concerns), this finding corroborates the SELECT signal and reinforces caution.
 
       Interaction with blood thinners: Vitamin E has mild anticoagulant properties. If you take warfarin, clopidogrel, or aspirin at therapeutic doses, high-dose vitamin E supplementation could potentiate bleeding risk. Discuss with your physician if you're taking both.
 
@@ -173,7 +173,7 @@ locales:
 
       - **Food-based amounts**: Safe
       - **15–100 mg daily from natural mixed tocopherols**: Likely safe
-      - **>400 IU daily of synthetic alpha-tocopherol**: Caution—SELECT trial signal, not recommended
+      - **400 IU daily or more**: Caution, not recommended. In the SELECT trial, the higher risk of prostate cancer occurred at exactly 400 IU of synthetic vitamin E
       - **With anticoagulant medications**: Discuss with your doctor; may increase bleeding risk
 
       Vitamin E is a textbook case where biochemical plausibility (antioxidation) does not translate to human benefit, and where high-dose supplementation paradoxically increases harm. Ensure adequate intake through diet; supplement cautiously if at all.

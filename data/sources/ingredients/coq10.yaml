@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 200
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-30"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -45,16 +45,16 @@ key_studies:
     targets: [muskel, schmerz]
     finding:
       de: >-
-        RCT: CoQ10 100 mg/Tag über 30 Tage reduzierte Muskelschwäche und -schmerzen bei Statin-assozierter Myopathie signifikant gegenüber Placebo.
+        Metaanalyse (12 RCTs, 575 Personen unter Statinen): Muskelschmerzen, Muskelschwäche, Krämpfe und Müdigkeit der Muskeln nahmen mit CoQ10 stärker ab als mit Placebo. Der Muskelwert Kreatinkinase im Blut veränderte sich nicht.
       en: >-
-        RCT: CoQ10 100 mg/day for 30 days significantly reduced muscle weakness and pain in statin-associated myopathy vs. placebo.
+        Meta-analysis (12 RCTs, 575 people on statins): muscle pain, weakness, cramps and tiredness decreased more with CoQ10 than with placebo. The muscle enzyme creatine kinase in the blood did not change.
   - ref: pmid-40495903
     targets: [blutdruck]
     finding:
       de: >-
-        Metaanalyse (12 RCTs): CoQ10 reduzierte systolischen Blutdruck um durchschnittlich 16,6 mmHg und diastolischen um 8,2 mmHg. Effekte in kleineren Studien; größere Replikationen stehen aus.
+        Metaanalyse (45 RCTs, 2025): CoQ10 ging mit einem im Mittel 3,4 mmHg niedrigeren systolischen Blutdruck einher (95%-KI 1,6–5,1). Beim diastolischen Blutdruck zeigte sich kein signifikanter Unterschied.
       en: >-
-        Meta-analysis (12 RCTs): CoQ10 reduced systolic blood pressure by an average of 16.6 mmHg and diastolic by 8.2 mmHg. Effects observed in smaller trials; larger replication studies pending.
+        Meta-analysis (45 RCTs, 2025): CoQ10 was associated with a systolic blood pressure 3.4 mmHg lower on average (95% CI 1.6–5.1). There was no significant difference in diastolic blood pressure.
   - ref: pmid-19017509
     targets: [herz-kreislauf, verdauung]
     finding:
@@ -97,7 +97,7 @@ locales:
 
       ## Blutdruck
 
-      Eine Metaanalyse von 12 RCTs (Rosenfeldt 2007) zeigte eine Blutdrucksenkung durch CoQ10 von durchschnittlich **16,6 mmHg systolisch und 8,2 mmHg diastolisch**. Diese Effektgröße ist beträchtlich – größer als bei Magnesium. Allerdings waren die Einzelstudien klein; robuste Phase-III-Daten fehlen.
+      Eine Metaanalyse von 45 RCTs ([Karimi 2025](https://pubmed.ncbi.nlm.nih.gov/40495903/)) fand mit CoQ10 einen im Mittel **3,4 mmHg niedrigeren systolischen Blutdruck**. Beim diastolischen Wert zeigte sich kein signifikanter Unterschied. Der Effekt ist klein. Wer Blutdruckmedikamente nimmt, sollte sie wegen CoQ10 nicht absetzen.
 
       ## Ubiquinon vs. Ubiquinol: Welche Form wählen?
 
@@ -109,7 +109,7 @@ locales:
       |---|---|---|---|
       | Statin-assoziierte Myopathie | 100–200 mg/Tag | 4–8 Wochen | Ubiquinol bevorzugt; parallel zum Statin |
       | Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur unter ärztlicher Überwachung (Q-SYMBIO: 2 Jahre) |
-      | Blutdruckunterstützung | 100–200 mg/Tag | 12 Wochen | Keine First-Line-Therapie; adjuvant zu etablierten Verfahren |
+      | Systolischer Blutdruck | 100–200 mg/Tag | 12 Wochen | Keine First-Line-Therapie; adjuvant zu etablierten Verfahren |
       | Allgemeine Supplement | 100–200 mg/Tag | langfristig | Ubiquinol ab 40 Jahren; mit Mahlzeit |
 
       ## Limitationen und kritische Punkte
@@ -122,7 +122,7 @@ locales:
 
       4. **Ubiquinol vs. Ubiquinon: Direkter Vergleich fehlt.** Für klinische Endpunkte gibt es keine RCTs, die die beiden Formen direkt vergleichen.
 
-      5. **Blutdruck-Effekte sind moderat und variabel.** Die Meta-Analyse zeigt im Mittel 16,6 mmHg Senkung – aber einzelne Studien sind heterogen.
+      5. **Der Effekt auf den Blutdruck ist klein.** Im Mittel sind es 3,4 mmHg beim systolischen Wert; beim diastolischen Wert ist kein Unterschied gezeigt.
 
       ## Für wen ist CoQ10 sinnvoll?
 
@@ -174,7 +174,7 @@ locales:
 
       ## Blood Pressure
 
-      A meta-analysis of 12 RCTs (Rosenfeldt 2007) showed blood pressure reduction with CoQ10 of approximately **16.6 mmHg systolic and 8.2 mmHg diastolic**. This effect size is substantial—larger than typical for magnesium. However, individual studies were small; robust Phase III data are lacking.
+      A meta-analysis of 45 RCTs ([Karimi 2025](https://pubmed.ncbi.nlm.nih.gov/40495903/)) found a **systolic blood pressure 3.4 mmHg lower** on average with CoQ10. There was no significant difference in diastolic pressure. The effect is small and does not replace blood pressure medication.
 
       ## Ubiquinone vs. Ubiquinol: Which Form?
 
@@ -186,7 +186,7 @@ locales:
       |---|---|---|---|
       | Statin-induced myopathy | 100–200 mg/day | 4–8 weeks | Ubiquinol preferred; concurrent with statin |
       | Heart failure | 300 mg/day | Long-term | Only under medical supervision (Q-SYMBIO: 2 years) |
-      | Blood pressure support | 100–200 mg/day | 12 weeks | Not first-line; adjunctive to established therapy |
+      | Systolic blood pressure | 100–200 mg/day | 12 weeks | Not first-line; adjunctive to established therapy |
       | General supplement | 100–200 mg/day | Long-term | Ubiquinol after age 40; take with food |
 
       ## Key Limitations and Critical Points
@@ -199,7 +199,7 @@ locales:
 
       4. **Ubiquinol vs. ubiquinone: head-to-head comparison missing.** No RCTs directly compare the two forms for clinical endpoints.
 
-      5. **Blood pressure effects are modest and variable.** The meta-analysis shows 16.6 mmHg reduction on average—but individual studies are heterogeneous.
+      5. **The effect on blood pressure is small.** On average it is 3.4 mmHg for systolic pressure; no difference has been shown for diastolic pressure.
 
       ## For Whom Is CoQ10 Reasonable?
 
@@ -322,4 +322,4 @@ relations:
     target: studie-19017509
     direction: outgoing
     confidence: 0.85
-    source: "pmid:18926930"
+    source: "pmid:19017509"
