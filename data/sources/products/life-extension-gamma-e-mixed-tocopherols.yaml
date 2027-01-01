@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 7
     explanation:
-      de: "Gemischte Tocopherole bieten ein breiteres Antioxidans-Spektrum als reines Alpha-Tocopherol. Gamma-Tocopherol hat eigene entzündungshemmende Eigenschaften."
-      en: "Mixed tocopherols provide a broader antioxidant spectrum than alpha-tocopherol alone. Gamma-tocopherol has its own anti-inflammatory properties."
+      de: "Gamma-Tocopherol hat im Labor andere Eigenschaften als Alpha-Tocopherol. Ein gesundheitlicher Vorteil gemischter Tocopherole ist beim Menschen nicht gezeigt."
+      en: "In the laboratory, gamma-tocopherol has properties that differ from alpha-tocopherol. A health advantage of mixed tocopherols has not been shown in humans."
   valueForMoney:
     score: 7
     explanation:
@@ -53,33 +53,33 @@ ratings:
 
 locales:
   de:
-    summary: "Gemischte Tocopherole mit Schwerpunkt auf Gamma-Tocopherol — das vollständigere Vitamin-E-Spektrum."
-    verdictNote: "Intelligentere Vitamin-E-Supplementierung als rein Alpha-Tocopherol. Gamma-E adressiert das Tocopherol-Ungleichgewicht."
+    summary: "Gemischte Tocopherole mit Schwerpunkt auf Gamma-Tocopherol — ein Vorteil gegenüber Alpha-Tocopherol ist nicht gezeigt."
+    verdictNote: "Gemischte Tocopherole für alle, die kein reines Alpha-Tocopherol möchten. Ob sie besser oder sicherer sind, ist nicht gezeigt."
     body:
-      description: "Während die meisten Vitamin-E-Supplements nur Alpha-Tocopherol enthalten, setzt Life Extension auf das volle Spektrum mit Schwerpunkt auf Gamma-Tocopherol. Gamma-E hat eigene entzündungshemmende Eigenschaften und wird durch hochdosiertes Alpha-Tocopherol sogar verdrängt — ein Argument für gemischte Tocopherole."
+      description: "Während die meisten Vitamin-E-Supplements nur Alpha-Tocopherol enthalten, setzt Life Extension auf das volle Spektrum mit Schwerpunkt auf Gamma-Tocopherol. Ob das beim Menschen Vorteile bringt, ist offen."
       pros:
         - "Alle vier Tocopherol-Formen statt nur Alpha"
         - "Gamma-Tocopherol als Hauptkomponente — oft vernachlässigt"
-        - "Adressiert das Problem der Alpha-Tocopherol-Monosupplementierung"
+        - "Alternative zu reinem Alpha-Tocopherol"
         - "Life Extension Qualitätsstandard"
       cons:
         - "Teurer als einfaches Vitamin E"
         - "Die klinische Relevanz von Gamma vs. Alpha ist noch nicht abschließend geklärt"
         - "60 Softgels = 2 Monate"
-      usage: "1 Softgel täglich zu einer fetthaltigen Mahlzeit. Nicht gleichzeitig mit Antikoagulanzien ohne ärztliche Rücksprache."
+      usage: "1 Softgel täglich zu einer fetthaltigen Mahlzeit. Nicht ohne ärztliche Rücksprache bei Blutverdünnern oder Plättchenhemmern (z. B. ASS), nach Herzinfarkt oder Schlaganfall oder bei gestörter Vitamin-K-Aufnahme: Für diese Personen gilt die EFSA-Obergrenze nicht."
   en:
-    summary: "Mixed tocopherols with a focus on gamma-tocopherol — a more complete vitamin E spectrum."
-    verdictNote: "Smarter vitamin E supplementation than alpha-tocopherol alone. Gamma-E addresses the tocopherol imbalance problem."
+    summary: "Mixed tocopherols with a focus on gamma-tocopherol — no advantage over alpha-tocopherol has been shown."
+    verdictNote: "Mixed tocopherols for those who do not want alpha-tocopherol alone. Whether they are better or safer has not been shown."
     body:
-      description: "While most vitamin E supplements contain only alpha-tocopherol, Life Extension delivers the full spectrum with an emphasis on gamma-tocopherol. Gamma-E has its own anti-inflammatory properties and is actually displaced by high-dose alpha-tocopherol — a key argument for mixed tocopherols."
+      description: "While most vitamin E supplements contain only alpha-tocopherol, Life Extension delivers the full spectrum with an emphasis on gamma-tocopherol. Whether this brings advantages in humans is open."
       pros:
         - "All four tocopherol forms, not just alpha"
         - "Gamma-tocopherol as the main component — often overlooked"
-        - "Addresses the problem of alpha-tocopherol-only supplementation"
+        - "Alternative to alpha-tocopherol alone"
         - "Life Extension quality standard"
       cons:
         - "More expensive than basic vitamin E"
         - "Clinical relevance of gamma vs. alpha is not yet fully established"
         - "60 softgels = 2 months supply"
-      usage: "1 softgel daily with a fatty meal. Do not take alongside anticoagulants without medical advice."
+      usage: "1 softgel daily with a fatty meal. Not without medical advice if you take anticoagulants or antiplatelet drugs (e.g. aspirin), have had a heart attack or stroke, or absorb vitamin K poorly: the EFSA upper level does not apply to these people."
 ---

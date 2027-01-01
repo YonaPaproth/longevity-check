@@ -22,9 +22,9 @@ meta:
 
 efsa_notes:
   de: >-
-    EFSA hat Health Claims für Vitamin E zugelassen: Schutz der Zellen vor oxidativem Stress. Tagesbedarf: 13 mg (Männer), 11 mg (Frauen). Obere tolerierbare Zufuhr: 300 mg/Tag. Die EFSA unterscheidet nicht zwischen synthetischer und natürlicher Form in Claims, aber Bioverfügbarkeit unterscheidet sich.
+    EFSA hat Health Claims für Vitamin E zugelassen: Schutz der Zellen vor oxidativem Stress. Tagesbedarf: 13 mg (Männer), 11 mg (Frauen). Obere tolerierbare Zufuhr: 300 mg/Tag. Diese Obergrenze gilt nur für Alpha-Tocopherol aus allen Quellen und nicht für Personen, die Blutverdünner oder Plättchenhemmer (z. B. ASS) nehmen, die schon eine Herz-Kreislauf-Erkrankung haben oder Vitamin K schlecht aufnehmen (PMID 39099617).
   en: >-
-    EFSA has approved health claims for Vitamin E: protection of cells against oxidative stress. Daily requirement: 13 mg (men), 11 mg (women). Upper tolerable intake: 300 mg/day. EFSA does not distinguish between synthetic and natural forms in claims, but bioavailability differs significantly.
+    EFSA has approved health claims for Vitamin E: protection of cells against oxidative stress. Daily requirement: 13 mg (men), 11 mg (women). Upper tolerable intake: 300 mg/day. This upper level covers only alpha-tocopherol from all sources and does not apply to people who take anticoagulants or antiplatelet drugs (e.g. aspirin), who already have cardiovascular disease, or who absorb vitamin K poorly (PMID 39099617).
 
 key_studies:
   - ref: pmid-21990298
@@ -45,16 +45,16 @@ key_studies:
     targets: [neuroprotektiv, verdauung]
     finding:
       de: >-
-        Review: Tocotrienole (besonders Delta- und Gamma-) zeigen präklinisch neurobiologisch interessante, antikanzerogene und kardioprotektive Effekte, die Alpha-Tocopherol nicht hat. Möglicherweise überlegene gesundes Altern-Kandidaten.
+        Review vor allem zu Labor- und Tierdaten: Alpha- und Delta-Tocotrienol sowie Gamma-Tocopherol haben andere Funktionen als Alpha-Tocopherol, zum Beispiel an Nervenzellen und im Cholesterinstoffwechsel. Ein Vorteil für gesundes Altern beim Menschen ist nicht gezeigt.
       en: >-
-        Review: Tocotrienols (especially delta- and gamma-forms) demonstrate preclinically interesting neuroprotective, anticarcinogenic and cardioprotective effects absent in alpha-tocopherol. Potentially superior candidates for healthy ageing.
+        Review mainly of laboratory and animal data: alpha- and delta-tocotrienol and gamma-tocopherol have functions distinct from alpha-tocopherol, for example in nerve cells and cholesterol metabolism. An advantage for healthy ageing in humans has not been shown.
 
 locales:
   de:
     summary: >-
-      Vitamin E ist an Schutzmechanismen gegen Oxidation beteiligt. Natürliche gemischte Tocopherole gelten meist als unauffällig; synthetisches Alpha-Tocopherol in hohen Dosen war in einer großen…
+      Vitamin E ist ein essenzielles Antioxidans. Ein Präparat ist bei normaler Ernährung selten nötig. 400 IE synthetisches Alpha-Tocopherol pro Tag führten bei Männern zu mehr Prostatakrebs.
     evidenceSummary: >-
-      Essenzielle Antioxidansfunktion und EFSA-Claims vergleichsweise gut untersucht. Hochdosis-Supplementierung (400+ IE) führte in der SELECT-Studie zu einem höheren Prostatakrebsrisiko. Gemischte Tocopherole und Tocotrienole haben besseres Sicherheitsprofil. gesundes Altern-Endpunkte nicht belegt.
+      Die Funktion als Antioxidans und die EU-Angabe zum Zellschutz sind gesichert. In der SELECT-Studie führten 400 IE synthetisches Vitamin E pro Tag bei Männern zu mehr Prostatakrebs. Ob gemischte Tocopherole und Tocotrienole sicherer sind, ist nicht gezeigt. Ein Nutzen für gesundes Altern ist nicht belegt.
     body: |
       ## Was ist Vitamin E?
 
@@ -68,8 +68,8 @@ locales:
       |---|---|---|
       | **Synthetisches dl-Alpha-Tocopherol** | Die meisten günstigen Supplements | SELECT-Studie: höheres Prostatakrebsrisiko |
       | **Natürliches d-Alpha-Tocopherol** | Hochwertige Supplements | Besser bioverfügbar, weniger Daten zu Risiken |
-      | **Gemischte Tocopherole** | Natur-identisch | Besseres Profil als isoliertes Alpha |
-      | **Tocotrienole** | Palmöl, Annatto | Möglicherweise überlegene gesundes-Alten-Effekte |
+      | **Gemischte Tocopherole** | Natur-identisch | Wenig untersucht; ein Vorteil gegenüber Alpha-Tocopherol ist nicht gezeigt |
+      | **Tocotrienole** | Palmöl, Annatto | Vor allem Labor- und Tierdaten; Nutzen und Sicherheit beim Menschen offen |
 
       Das Problem vieler Vitamin-E-Supplements: Sie enthalten nur **synthetisches dl-Alpha-Tocopherol** – die Hälfte davon ist biologisch inaktiv. Gleichzeitig verdrängt hochdosiertes Alpha-Tocopherol andere Tocopherole (besonders Gamma) aus dem Körper, was möglicherweise netto nachteilig ist.
 
@@ -81,7 +81,7 @@ locales:
       - In absoluten Zahlen: 1,6 zusätzliche Fälle pro 1.000 Personenjahre
       - Vitamin E zusammen mit Selen: kein signifikanter Unterschied (HR 1,05; 99%-KI 0,89–1,22)
 
-      Das betrifft spezifisch hochdosiertes, synthetisches Alpha-Tocopherol als Einzelwirkstoff. Ob natürliche gemischte Tocopherole das gleiche Risiko tragen, ist nicht belegt.
+      Das betrifft spezifisch hochdosiertes, synthetisches Alpha-Tocopherol als Einzelwirkstoff. Ob natürliche gemischte Tocopherole das gleiche Risiko tragen, ist nicht untersucht.
 
       ## Was sagen die Studien wirklich?
 
@@ -90,12 +90,12 @@ locales:
 
       ### Umstritten bis negativ
       - Hohe Dosen ab 400 IE pro Tag: mehr Prostatakrebs in der SELECT-Studie (genau 400 IE, synthetisch) und eine etwas höhere Gesamtsterblichkeit in einer Metaanalyse
-      - Herzerkrankungen: Große RCTs (HOPE, GISSI) zeigten keinen Schutz
+      - Herzerkrankungen: Große RCTs ([HOPE](https://pubmed.ncbi.nlm.nih.gov/10639540/), [GISSI](https://pubmed.ncbi.nlm.nih.gov/10465168/)) zeigten keinen Nutzen
 
-      ### Vielversprechend (Tocotrienole)
-      - Neuroprotektive Effekte (Schlaganfall, Kognition)
-      - Antikanzerogene Eigenschaften (präklinisch stark, human früh)
-      - Kardiovaskuläre Marker
+      ### Nur Labor- und Tierdaten (Tocotrienole)
+      - Effekte an Nervenzellen
+      - Effekte auf Tumorzellen, beim Menschen nicht gezeigt
+      - Cholesterin als Laborwert; das ist kein Beleg für weniger Herzkrankheiten
 
       ## Nahrungsquellen vs. Supplement
 
@@ -104,15 +104,15 @@ locales:
       ## Ist Vitamin E sicher?
 
       - Bei Nahrungsmengen: **sicher**
-      - Bei 15–100 mg/Tag natürlich: **wahrscheinlich sicher**
+      - EFSA-Obergrenze für Alpha-Tocopherol: **300 mg/Tag** für Erwachsene aus allen Quellen. Sie gilt nicht bei Blutverdünnern oder Plättchenhemmern, bei bestehender Herz-Kreislauf-Erkrankung oder gestörter Vitamin-K-Aufnahme (PMID 39099617)
       - Ab 400 IE/Tag: **Vorsicht**, nicht empfohlen. In der SELECT-Studie trat das höhere Prostatakrebsrisiko bei genau 400 IE synthetischem Vitamin E auf
       - Wechselwirkung mit Blutverdünnern (Warfarin): Vitamin E kann die antikoagulante Wirkung beeinflussen – bei entsprechender Medikation ärztlich abklären
 
   en:
     summary: >-
-      Vitamin E: 8 lipid-soluble antioxidants protecting cell membranes. Natural mixed tocopherols are generally safe; high-dose synthetic forms carry risks documented in the SELECT trial.
+      Vitamin E is an essential antioxidant. With a normal diet a supplement is rarely needed. In men, 400 IU of synthetic alpha-tocopherol a day led to more prostate cancer.
     evidenceSummary: >-
-      Essential antioxidant function and EFSA-approved claims are well-documented. High-dose supplementation (400+ IU) showed increased prostate cancer risk in SELECT trial. Mixed tocopherols and tocotrienols have better safety profiles. Longevity endpoints remain unproven.
+      The antioxidant function and the EU claim on cell protection are established. In the SELECT trial, 400 IU of synthetic vitamin E a day led to more prostate cancer in men. Whether mixed tocopherols and tocotrienols are safer has not been shown. A benefit for healthy ageing has not been established.
     body: |
       ## What is Vitamin E?
 
@@ -126,8 +126,8 @@ locales:
       |---|---|---|
       | **Synthetic dl-Alpha-Tocopherol** | Most budget supplements | SELECT trial: higher prostate cancer risk |
       | **Natural d-Alpha-Tocopherol** | Premium supplements | Better bioavailable, fewer risk data |
-      | **Mixed Tocopherols** | Nature-identical blends | Superior profile to isolated alpha |
-      | **Tocotrienols** | Palm oil, annatto | Potentially superior for healthy ageing |
+      | **Mixed Tocopherols** | Nature-identical blends | Little studied; no advantage over alpha-tocopherol has been shown |
+      | **Tocotrienols** | Palm oil, annatto | Mainly laboratory and animal data; benefit and safety in humans are open |
 
       The fundamental problem: most vitamin E supplements contain **synthetic dl-alpha-tocopherol**. This synthetic form is a racemic mixture—50% is the biologically active d-form, and 50% is the inactive l-form that your body simply discards. This means you're buying an expensive supplement where half is wasted.
 
@@ -139,11 +139,11 @@ locales:
 
       The result: **17% increased prostate cancer risk** with vitamin E alone compared with placebo (HR 1.17; 99% CI 1.004–1.36). In absolute terms, that was 1.6 additional cases per 1,000 person-years. Vitamin E combined with selenium showed no significant difference (HR 1.05; 99% CI 0.89–1.22).
 
-      Importantly, the SELECT signal applies specifically to **high-dose (400 IU+), synthetic alpha-tocopherol taken as a standalone supplement**. Whether natural mixed tocopherols carry the same risk is unproven and unlikely, but the distinction matters enormously for supplement selection.
+      Importantly, the SELECT signal applies specifically to **400 IU of synthetic alpha-tocopherol a day, taken on its own**. Whether natural mixed tocopherols carry the same risk has not been studied.
 
       ## Additional Safety Concerns
 
-      A 2005 meta-analysis by Miller and colleagues found slightly higher all-cause mortality in trials with 400 IU of vitamin E daily or more: 39 additional deaths per 10,000 people (95% CI 3 to 74). Many of these trials were small and included people with chronic diseases. While methodologically debated (heterogeneity among trials, publication bias concerns), this finding corroborates the SELECT signal and reinforces caution.
+      A 2005 meta-analysis by Miller and colleagues found slightly higher all-cause mortality in trials with 400 IU of vitamin E daily or more: 39 additional deaths per 10,000 people (95% CI 3 to 74). Many of these trials were small and included people with chronic diseases. It is uncertain whether this applies to healthy adults. The authors still advise avoiding doses of 400 IU a day or more. This concerns deaths from all causes and does not confirm the prostate cancer result.
 
       Interaction with blood thinners: Vitamin E has mild anticoagulant properties. If you take warfarin, clopidogrel, or aspirin at therapeutic doses, high-dose vitamin E supplementation could potentiate bleeding risk. Discuss with your physician if you're taking both.
 
@@ -153,30 +153,30 @@ locales:
       - **Cellular protection against oxidative stress**: This is well-documented and the basis for the approved health claim. Adequate vitamin E intake is genuinely important for this function.
 
       ### Unproven or Negative for High-Dose Supplementation
-      - **Cardiovascular protection**: Major RCTs (HOPE, GISSI) found no meaningful benefit of high-dose vitamin E on heart disease or stroke
-      - **Cancer prevention (except prostate)**: Large trials found no protective benefit; SELECT found increased prostate cancer risk
+      - **Cardiovascular protection**: Large RCTs ([HOPE](https://pubmed.ncbi.nlm.nih.gov/10639540/), [GISSI](https://pubmed.ncbi.nlm.nih.gov/10465168/)) found no benefit of vitamin E on cardiovascular events
+      - **Cancer**: SELECT found more prostate cancer with 400 IU a day; we cite no trial showing a protective effect
       - **Cognitive decline or dementia**: Some observational data, but no convincing RCT evidence
       - **Longevity or healthy ageing**: Despite theoretical appeal, unproven in humans
 
-      ### Promising but Early-Stage Evidence (Tocotrienols)
-      - **Neuroprotection**: Preclinical evidence for stroke and neurodegenerative disease
-      - **Anticarcinogenic properties**: Interesting mechanisms in cell culture and animal models, but human data scarce
-      - **Cardiovascular markers**: Some data on lipid improvement and arterial flexibility
+      ### Laboratory and Animal Data Only (Tocotrienols)
+      - **Nerve cells**: effects in the laboratory and in animals; not shown in humans
+      - **Tumour cells**: effects in cell culture and animal models; not shown in humans
+      - **Cholesterol**: a laboratory value; this does not show less heart disease
 
       ## Food vs. Supplements
 
       Daily vitamin E requirements (11–13 mg) are straightforward to meet through food. Excellent sources include walnuts, almonds, sunflower oil, wheat germ oil, avocado, and leafy greens. A small handful of almonds or a tablespoon of sunflower oil covers a full day's need.
 
-      **For well-nourished individuals, vitamin E supplementation is not necessary** and carries documented risks at high doses. The exception might be mixed tocopherols or tocotrienols at modest doses (20–50 mg daily) as a longevity strategy, but the evidence is speculative.
+      **For well-nourished individuals, vitamin E supplementation is not necessary** and carries documented risks at high doses. A benefit of mixed tocopherols or tocotrienols for healthy ageing has not been shown.
 
       ## Safety Assessment
 
       - **Food-based amounts**: Safe
-      - **15–100 mg daily from natural mixed tocopherols**: Likely safe
+      - **EFSA upper level for alpha-tocopherol**: 300 mg a day for adults from all sources. It does not apply with anticoagulants or antiplatelet drugs, existing cardiovascular disease or impaired vitamin K absorption (PMID 39099617)
       - **400 IU daily or more**: Caution, not recommended. In the SELECT trial, the higher risk of prostate cancer occurred at exactly 400 IU of synthetic vitamin E
       - **With anticoagulant medications**: Discuss with your doctor; may increase bleeding risk
 
-      Vitamin E is a textbook case where biochemical plausibility (antioxidation) does not translate to human benefit, and where high-dose supplementation paradoxically increases harm. Ensure adequate intake through diet; supplement cautiously if at all.
+      Vitamin E is essential, but more is not better: in trials, high-dose supplements showed no added benefit for well-nourished people, and harm is possible. Ensure adequate intake through diet.
 
 relations:
   - relation: hat_interaktion_mit

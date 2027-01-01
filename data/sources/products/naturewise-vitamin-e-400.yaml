@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 6
     explanation:
-      de: "Vitamin E hat moderate Evidenz als Antioxidans. Hochdosierte Langzeit-Supplementierung ist umstritten (SELECT-Studie)."
-      en: "Vitamin E has moderate evidence as an antioxidant. High-dose long-term supplementation is controversial (SELECT trial)."
+      de: "Vitamin E trägt zum Schutz der Zellen vor oxidativem Stress bei (zugelassene EU-Angabe). 400 IE pro Tag sind die Menge, von der eine Meta-Analyse abrät (PMID 15537682)."
+      en: "Vitamin E contributes to the protection of cells from oxidative stress (authorised EU claim). 400 IU a day is the amount a meta-analysis advises against (PMID 15537682)."
   valueForMoney:
     score: 9
     explanation:
@@ -54,32 +54,32 @@ ratings:
 locales:
   de:
     summary: "Natürliches d-alpha-Tocopherol (400 IU) aus Sonnenblumenöl, gentechnikfrei, 120 Softgels."
-    verdictNote: "Günstiges natürliches Vitamin E in guter Form. Aber: Hochdosierte Langzeit-Einnahme nur nach Rücksprache (SELECT-Studie beachten)."
+    verdictNote: "Günstiges natürliches Vitamin E in guter Form. Aber: 400 IE pro Tag nur nach ärztlicher Rücksprache (siehe SELECT-Studie)."
     body:
       description: "NatureWise verwendet natürliches d-alpha-Tocopherol aus Sonnenblumenöl — die bioverfügbarere Form gegenüber synthetischem dl-alpha-Tocopherol. 400 IU (268 mg) pro Softgel, sojafrei."
       pros:
-        - "Natürliches d-alpha-Tocopherol (doppelte Bioverfügbarkeit vs. synthetisch)"
+        - "Natürliches d-alpha-Tocopherol (besser verfügbar als die synthetische Form)"
         - "Aus Sonnenblumenöl, sojafrei"
         - "120 Softgels = 4 Monate"
         - "Sehr günstiger Preis"
       cons:
         - "Nur alpha-Tocopherol — kein gemischtes Tocopherol-Spektrum (gamma, delta)"
-        - "Die SELECT-Studie zeigte erhöhtes Prostatakrebsrisiko bei hochdosierter Langzeiteinnahme"
-        - "400 IU (268 mg) liegen nur knapp unter der EFSA-Obergrenze von 300 mg pro Tag für Erwachsene"
-      usage: "1 Softgel täglich zu einer fetthaltigen Mahlzeit. Nicht langfristig hochdosiert ohne ärztliche Indikation einnehmen. Bei Blutgerinnungsstörungen oder Antikoagulanzien-Einnahme vorher mit dem Arzt sprechen."
+        - "In der SELECT-Studie trat mit 400 IE synthetischem Vitamin E pro Tag mehr Prostatakrebs auf; zur natürlichen Form fehlen solche Daten"
+        - "400 IU (268 mg) liegen nur knapp unter der EFSA-Obergrenze von 300 mg pro Tag für Erwachsene, die auch Vitamin E aus der Nahrung einschließt und nicht bei Blutverdünnern gilt"
+      usage: "Der Hersteller nennt 1 Softgel täglich. Eine Meta-Analyse rät von 400 IE oder mehr pro Tag ab, daher nur nach ärztlicher Rücksprache. Nicht bei Blutgerinnungsstörungen. Nicht ohne ärztliche Rücksprache bei Blutverdünnern oder Plättchenhemmern (z. B. ASS), nach Herzinfarkt oder Schlaganfall oder bei gestörter Vitamin-K-Aufnahme: Für diese Personen gilt die EFSA-Obergrenze nicht."
   en:
     summary: "Natural d-alpha-tocopherol 400 IU from sunflower oil, Non-GMO, 120 softgels."
-    verdictNote: "Affordable natural vitamin E in a good form. Note: prolonged high-dose use should be discussed with a doctor (see SELECT trial)."
+    verdictNote: "Affordable natural vitamin E in a good form. Note: take 400 IU a day only on medical advice (see SELECT trial)."
     body:
       description: "NatureWise uses natural d-alpha-tocopherol from sunflower oil — more bioavailable than synthetic dl-alpha-tocopherol. 400 IU (268 mg) per softgel, soy-free."
       pros:
-        - "Natural d-alpha-tocopherol (roughly twice the bioavailability of synthetic)"
+        - "Natural d-alpha-tocopherol (more bioavailable than the synthetic form)"
         - "From sunflower oil, soy-free"
         - "120 softgels = 4 months' supply"
         - "Very affordable price"
       cons:
         - "Alpha-tocopherol only — no mixed tocopherol spectrum (gamma, delta)"
-        - "The SELECT trial showed increased prostate cancer risk with long-term high-dose use"
-        - "400 IU (268 mg) is only just below the EFSA upper level of 300 mg per day for adults"
-      usage: "1 softgel daily with a fatty meal. Do not take high doses long-term without medical guidance. Consult a doctor if you take anticoagulants or have a bleeding disorder."
+        - "In the SELECT trial, 400 IU of synthetic vitamin E a day led to more prostate cancer; such data are missing for the natural form"
+        - "400 IU (268 mg) is only just below the EFSA upper level of 300 mg per day for adults, which includes vitamin E from food and does not apply to people on anticoagulants"
+      usage: "The manufacturer states 1 softgel daily. A meta-analysis advises against 400 IU a day or more, so take it only on medical advice. Not with a bleeding disorder. Not without medical advice if you take anticoagulants or antiplatelet drugs (e.g. aspirin), have had a heart attack or stroke, or absorb vitamin K poorly: the EFSA upper level does not apply to these people."
 ---
