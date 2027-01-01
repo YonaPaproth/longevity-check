@@ -176,6 +176,38 @@
       "confidence": 0.9,
       "source": "pmid:28471731",
       "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-23439798",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23439798",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-36017529",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:36017529",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-40746175",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:40746175",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-32818573",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:32818573",
+      "evidence_level": "human_rct"
     }
   ]
 }

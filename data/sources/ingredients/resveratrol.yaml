@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -39,50 +39,23 @@ key_studies:
     targets: [leber, verdauung]
     finding:
       de: >-
-        RCT, n=6: Oral verabreichtes Resveratrol (25 mg) wurde zu ~70 % absorbiert,
-        aber durch extensiven First-Pass-Metabolismus in Leber und Darmwand rasch
-        konjugiert. Bioverfügbarkeit als freies Trans-Resveratrol &lt;1 %. Halbwertszeit
-        im Plasma ~2 Stunden. Metabolite (Sulfate, Glucuronide) akkumulieren stärker,
-        deren biologische Aktivität ist aber unklar.
+        Review zur Aufnahme beim Menschen: Etwa 75 % einer oralen Dosis werden aufgenommen, aber in Darm und Leber stark umgebaut. Unverändert verfügbar sind deutlich weniger als 1 %; höhere oder wiederholte Dosen ändern daran wenig.
       en: >-
-        RCT, n=6: Oral resveratrol (25 mg) was approximately 70% absorbed from the
-        gut but underwent extensive first-pass metabolism (sulfation and glucuronidation
-        in intestinal wall and liver), rendering it nearly inactive systemically.
-        Bioavailability as free trans-resveratrol &lt;1%. Plasma half-life approximately
-        2 hours. Conjugated metabolites accumulate at higher concentrations but their
-        biological activity does not replicate that of the parent compound.
-
+        Review of absorption in humans: about 75% of an oral dose is absorbed but extensively metabolised in the gut and liver. Considerably less than 1% is available unchanged; higher or repeated doses change little.
   - ref: pmid-42471257
-    targets: [herz-kreislauf, blutzucker]
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Meta-Analyse (11 RCTs): Resveratrol reduzierte Triglyceride signifikant um ~6,5 mg/dL
-        und Nüchternblutzucker um ~4,4 mg/dL. LDL, HDL, CRP und Blutdruck zeigten keine
-        signifikante Veränderung. Effekte waren am stärksten bei Diabetikern und metabolisch
-        Kranken. Bei gesunden Erwachsenen kein Effekt auf kardiovaskuläre Marker.
+        Meta-Analyse (7 RCTs): Resveratrol veränderte die Blutfett-Transporteiweiße Apolipoprotein B und A-I nicht signifikant. Andere Werte wie Triglyceride oder Blutzucker sind nicht Gegenstand der Arbeit.
       en: >-
-        Meta-analysis (11 RCTs): Resveratrol significantly reduced triglycerides by
-        approximately 6.5 mg/dL and fasting glucose by 4.4 mg/dL. LDL, HDL, CRP, and
-        blood pressure showed no significant change. Effects were driven almost entirely
-        by trials in patients with type 2 diabetes or metabolic syndrome; in healthy
-        normoglycaemic adults, no cardiovascular effects were observed.
-
+        Meta-analysis (7 RCTs): resveratrol did not significantly change the lipid transport proteins apolipoprotein B and A-I. Other values such as triglycerides or blood glucose are not covered by this paper.
   - ref: pmid-38433010
-    targets: [kognition, schlaf]
+    targets: [kognition]
     finding:
       de: >-
-        Systematischer Review (6 RCTs, n&lt;500): Resveratrol zeigte inkonsistente Effekte
-        auf kognitive Endpunkte. Eine Studie fand Verbesserungen in Gedächtnisaufgaben bei
-        postmenopausalen Frauen; andere Studien zeigten keine signifikante
-        Kognitionsverbesserung. Zu geringe Fallzahlen und kurze Laufzeiten für
-        Schlussfolgerungen.
+        Systematischer Review (10 RCTs mit älteren Erwachsenen): gemischte Ergebnisse. Zusammen mit Training besserte sich die Muskelfunktion, bei Übergewicht die Kognition. Bei Diabetes und Durchblutungsstörungen der Beine war Resveratrol nicht besser als Placebo. Hohe Dosen erhöhten einige Herz-Kreislauf-Risikomarker.
       en: >-
-        Systematic review (6 RCTs, n&lt;500): Resveratrol showed inconsistent effects on
-        cognitive endpoints. One trial found improvements in verbal memory tasks in
-        postmenopausal women (n=80, 75–150 mg/day, 14 weeks); remaining trials showed
-        no significant effect. Small sample sizes (minimum n=12), short durations
-        (8–52 weeks), and variable dosing preclude reliable conclusions.
-
+        Systematic review (10 RCTs in older adults): mixed results. Together with exercise, muscle function improved; in people with overweight, cognition improved. In diabetes and peripheral artery disease, resveratrol was no better than placebo. High doses raised some cardiovascular risk markers.
   - ref: pmid-42268476
     targets: [blutzucker, herz-kreislauf, oxidativer-stress]
     finding:
@@ -101,22 +74,41 @@ key_studies:
         n≥500 and at least 10 constituent studies. Heterogeneity was high across all
         endpoints. Authors conclude resveratrol cannot be considered an effective adjunct
         to diabetes therapy.
-
   - ref: pmid-40553215
-    targets: [alterung, schlaf]
+    targets: [alterung]
     finding:
       de: >-
-        Mechanistischer Review: Resveratrol aktiviert SIRT1 (möglicherweise indirekt via
-        AMPK), PGC-1α und beeinflusst mTOR. In Tiermodellen verlängerte es die Lebensspanne
-        bei kalorienreicher Diät. Kritische Einschätzung der Autoren: Transfer auf gesunde,
-        normalgewichtige Menschen nicht belegt. Dosierung für Human-Effekte unklar —
-        möglicherweise deutlich höher als kommerziell erhältlich.
+        Review zu Stoffen, die eine Kalorienreduktion nachahmen sollen: Resveratrol wird als Aktivator von AMPK und Einflussfaktor auf Sirtuine und FOXO beschrieben. Das sind Mechanismen, kein Nachweis eines Nutzens beim Menschen.
       en: >-
-        Mechanistic review by resveratrol's most prominent proponent: Resveratrol activates
-        SIRT1 (likely indirectly via AMPK), PGC-1α, and influences mTOR. In rodent models
-        it extended lifespan under high-calorie conditions. The authors themselves acknowledge
-        that translation to healthy humans remains unestablished, and that effective human
-        doses may substantially exceed commercially available amounts.
+        Review of compounds meant to mimic calorie restriction: resveratrol is described as an activator of AMPK that influences sirtuins and FOXO. These are mechanisms, not proof of a benefit in humans.
+  - ref: pmid-15333514
+    targets: [leber]
+    finding:
+      de: >-
+        Studie mit 6 Personen: Nach 25 mg oral wurden mindestens 70 % aufgenommen, im Blut fanden sich aber nur Spuren von unverändertem Resveratrol (unter 5 ng/ml).
+      en: >-
+        Study in 6 people: after 25 mg by mouth, at least 70% was absorbed, but only traces of unchanged resveratrol were found in the blood (below 5 ng/ml).
+  - ref: pmid-28054939
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT mit 80 Frauen nach den Wechseljahren, 14 Wochen: verbales Gedächtnis (p = 0,041) und kognitive Gesamtleistung (p = 0,020) besser als mit Placebo.
+      en: >-
+        RCT in 80 postmenopausal women, 14 weeks: verbal memory (p = 0.041) and overall cognitive performance (p = 0.020) better than with placebo.
+  - ref: pmid-23878368
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        RCT mit 27 inaktiven Männern um 65 Jahre, 250 mg/Tag plus intensives Training, 8 Wochen: Die maximale Sauerstoffaufnahme stieg mit Placebo 45 % stärker als mit Resveratrol, der Blutdruck sank nur mit Placebo.
+      en: >-
+        RCT in 27 inactive men aged about 65, 250 mg/day plus high-intensity training, 8 weeks: maximal oxygen uptake rose 45% more with placebo than with resveratrol, and blood pressure fell only with placebo.
+  - ref: pmid-12939617
+    targets: [alterung]
+    finding:
+      de: >-
+        Labor- und Hefestudie: Resveratrol aktivierte das Enzym SIRT1 im Test und verlängerte die Lebensspanne von Hefe. Keine Daten am Menschen.
+      en: >-
+        Laboratory and yeast study: resveratrol activated the enzyme SIRT1 in the test and extended the lifespan of yeast. No human data.
 
 locales:
   de:
@@ -124,13 +116,7 @@ locales:
       Als Rotwein-Inhaltsstoff und Sirtuin-Aktivator bekannt. Beeindruckende Tierstudien —
       Humanstudien zeigen inkonsistente Ergebnisse; Bioverfügbarkeit ist das Kernproblem.
     evidenceSummary: >-
-      Tierstudien zeigen eindrucksvolle Effekte auf Sirtuine, Stoffwechsel und Lebensspanne.
-      Humanstudien sind bislang enttäuschend: Bioverfügbarkeit nach oraler Einnahme &lt;1 %,
-      Halbwertszeit ~2 Stunden. Mehrere RCTs und Meta-Analysen bei kardiovaskulären Endpunkten
-      zeigten keine konsistenten Effekte. Eine Umbrella-Review 2026 (10 Meta-Analysen)
-      bestätigte: bei Typ-2-Diabetes kein überzeugender Gesamteffekt auf Blutzucker, HbA1c,
-      Insulin, HOMA-IR oder Lipide — lediglich LDL-C-Senkung und Insulin-Reduktion bei
-      großen Stichproben. EFSA hat keine Health Claims zugelassen.
+      Tierstudien zeigen Effekte auf Sirtuine, Stoffwechsel und Lebensspanne. Beim Menschen sind die Ergebnisse gemischt: Nach oraler Einnahme ist deutlich weniger als 1 % unverändert verfügbar. Eine Meta-Analyse fand keinen Effekt auf die Apolipoproteine B und A-I. Eine Umbrella-Review 2026 (10 Meta-Analysen) fand bei Typ-2-Diabetes keinen überzeugenden Gesamteffekt auf Blutzucker, HbA1c, Insulin oder Blutfette, in einer Teilauswertung aber niedrigeres LDL-Cholesterin. Eine RCT mit 80 Frauen nach den Wechseljahren fand ein besseres verbales Gedächtnis. EFSA hat keine Health Claims zugelassen.
     body: |
       ## Was ist Resveratrol?
 
@@ -155,7 +141,7 @@ locales:
 
       Resveratrol soll den Deacetylase SIRT1 aktivieren — ein Enzym, das in der Kalorienrestriktions-Forschung als Schlüsselmolekül für Lebensspannenverlängerung gilt. Der genaue Mechanismus ist umstritten:
 
-      - **Direkte Aktivierung**: Frühe Studien (Howitz et al. 2003) berichteten direkte Bindung an SIRT1; später als Artefakt des Fluoreszenz-Assays kritisiert
+      - **Direkte Aktivierung**: Frühe Studien (Howitz et al. 2003, PMID 12939617) berichteten direkte Bindung an SIRT1; später als Artefakt des Fluoreszenz-Assays kritisiert
       - **Indirekte Aktivierung via AMPK**: Neuere Daten legen nahe, dass Resveratrol eher über PDE4-Hemmung → cAMP-Erhöhung → AMPK-Aktivierung → SIRT1-Deacetylierung wirkt
       - **PGC-1α und Mitochondrien**: Resveratrol erhöht in Tiermodellen die mitochondriale Biogenese und oxidative Kapazität
 
@@ -163,9 +149,9 @@ locales:
 
       Der entscheidende Haken: **Oral aufgenommenes Resveratrol erreicht systemisch kaum biologisch aktive Konzentrationen.**
 
-      Walle et al. (PMID 25905295) klärten dies auf: Nach 25 mg oraler Einnahme wurde Resveratrol zwar zu ~70 % aus dem Darm absorbiert — aber durch massiven First-Pass-Metabolismus (Sulfatierung und Glucuronidierung in Darmwand und Leber) fast vollständig deaktiviert. Die Bioverfügbarkeit als **freies Trans-Resveratrol im Blut beträgt &lt;1 %**. Die Halbwertszeit im Plasma: ~2 Stunden.
+      Walle et al. (2004, PMID 15333514) gaben 6 Personen 25 mg Resveratrol: Mindestens 70 % wurden aufgenommen, im Blut fanden sich aber nur Spuren der unveränderten Substanz. Der Grund ist der schnelle Umbau in Darmwand und Leber (Sulfatierung und Glucuronidierung). Ein Review (Walle 2011, PMID 21261636) beziffert die Bioverfügbarkeit auf **deutlich unter 1 %**.
 
-      Metabolite akkumulieren in höheren Konzentrationen — ihre biologische Aktivität entspricht aber nicht derjenigen des Muttersubstrats. Dieses Problem erklärt, warum beeindruckende In-vitro- und Tierdaten nicht auf den Menschen übertragbar sind.
+      Die Umbauprodukte erreichen höhere Konzentrationen. Ob sie im Körper etwas bewirken, ist nicht geklärt. Die geringe Verfügbarkeit ist ein möglicher Grund, warum sich Labor- und Tierdaten beim Menschen oft nicht bestätigen.
 
       ---
 
@@ -173,19 +159,19 @@ locales:
 
       ### Kardiovaskuläre Endpunkte
 
-      **Meta-Analyse Sahebkar et al. 2016 (PMID 26975060):** Auswertung von 11 RCTs. Resveratrol reduzierte **Triglyceride um durchschnittlich 6,5 mg/dL** und **Nüchternblutzucker um 4,4 mg/dL** — statistisch signifikant, klinisch moderat. LDL-Cholesterin, HDL, CRP und Blutdruck zeigten **keine signifikante Veränderung**.
+      **Meta-Analyse Simental-Mendía et al. (2027, PMID 42471257):** In 7 RCTs veränderte Resveratrol die Blutfett-Transporteiweiße Apolipoprotein B und Apolipoprotein A-I nicht signifikant.
 
-      Kritisch: Die positiven Effekte auf Triglyceride und Blutzucker traten fast ausschließlich bei Personen mit **Diabetes mellitus Typ 2 oder metabolischem Syndrom** auf. Bei gesunden, normoglykämischen Erwachsenen zeigte Resveratrol in dieser Auswertung keinen Effekt auf kardiovaskuläre Marker.
+      **Training (Gliemann et al. 2013, PMID 23878368):** Bei 27 inaktiven Männern um 65 Jahre schwächte Resveratrol (250 mg/Tag) den Nutzen eines 8-wöchigen Trainings ab, siehe unten bei Sicherheit.
 
-      **Update 2026 — Umbrella-Review Ghalichi et al. (PMID 42268476):** Eine Überblicksarbeit über 10 bestehende Meta-Analysen bestätigte dieses nüchterne Bild und verschärfte es sogar: Bei Typ-2-Diabetikern fand sich über alle ausgewerteten Endpunkte — Nüchternblutzucker, HbA1c, Insulin, HOMA-IR, HDL, Triglyceride, Gesamtcholesterin — **kein signifikanter Effekt**. Einzig die LDL-C-Senkung war in der SMD-Analyse statistisch signifikant, und eine Insulin-Reduktion zeigte sich nur in Subgruppen mit besonders großen Stichproben (n≥500). Die Heterogenität zwischen den Studien war durchgehend hoch. Die Autoren schlussfolgern explizit, dass Resveratrol nicht als wirksame Ergänzung zur Diabetestherapie angesehen werden kann.
+      **Update 2026 — Umbrella-Review Ghalichi et al. (PMID 42268476):** Eine Überblicksarbeit über 10 bestehende Meta-Analysen kommt zu einem ähnlichen Bild: Bei Typ-2-Diabetikern fand sich über alle ausgewerteten Endpunkte — Nüchternblutzucker, HbA1c, Insulin, HOMA-IR, HDL, Triglyceride, Gesamtcholesterin — **kein signifikanter Effekt**. Einzig die LDL-C-Senkung war in der SMD-Analyse statistisch signifikant, und eine Insulin-Reduktion zeigte sich nur in Subgruppen mit besonders großen Stichproben (n≥500). Die Heterogenität zwischen den Studien war durchgehend hoch. Die Autoren schlussfolgern explizit, dass Resveratrol nicht als wirksame Ergänzung zur Diabetestherapie angesehen werden kann.
 
       ### Kognition
 
-      **Evans et al. 2017 (PMID 27789331):** Systematischer Review über 6 RCTs. Das Bild ist inkonsistent: Eine Studie fand Verbesserungen in verbalen Gedächtnisaufgaben bei postmenopausalen Frauen (n=80, 75–150 mg/Tag, 14 Wochen). Die übrigen Studien zeigten keine signifikante Wirkung. Zu geringe Fallzahlen (kleinste Studie n=12), kurze Laufzeiten (8–52 Wochen) und unterschiedliche Dosierungen erlauben keine Schlussfolgerungen.
+      **Evans et al. 2017 (PMID 28054939):** RCT mit 80 Frauen nach den Wechseljahren über 14 Wochen. Das verbale Gedächtnis und die kognitive Gesamtleistung waren mit Resveratrol besser als mit Placebo. Ein systematischer Review von 10 RCTs mit älteren Erwachsenen (Yadegar 2024, PMID 38433010) berichtet eine bessere Kognition bei Übergewicht, aber insgesamt gemischte Ergebnisse. Ob der Effekt über längere Zeit anhält oder für andere Gruppen gilt, ist offen.
 
       ### Mechanistischer Hintergrund
 
-      **Baur & Sinclair 2017 (PMID 28359099):** Selbstkritischer Review des prominentesten Resveratrol-Forschers. Sinclair räumt ein: Die molekularen Targets sind real (SIRT1, AMPK, PGC-1α), aber der Transfer auf gesunde Menschen bleibt unbelegt. Die in Tiermodellen eingesetzten Dosen (mg/kg-Äquivalent) wären beim Menschen kaum zu erreichen. Und: Übergewichtige Mäuse mit kalorienreicher Diät profitieren von Resveratrol — ob das auf schlanke, aktive Menschen übertragbar ist, ist ungeklärt.
+      **Chaudhary et al. 2025 (PMID 40553215):** Dieser Review ordnet Resveratrol unter die Stoffe ein, die eine Kalorienreduktion nachahmen sollen. Beschrieben werden Einflüsse auf AMPK, Sirtuine und FOXO. Ein Nutzen für gesunde Menschen folgt daraus nicht.
 
       ---
 
@@ -237,7 +223,7 @@ locales:
       - **CYP3A4-Substrate**: Theoretische Interaktion; klinische Relevanz unklar
       - **Östrogensensitive Erkrankungen**: Resveratrol hat schwache phytoöstrogene Eigenschaften — Vorsicht bei östrogenabhängigen Tumoren
 
-      **Theoretischer Vorbehalt:** Resveratrol hemmt in hohen Konzentrationen die mitochondriale Funktion und kann paradoxerweise Trainingsanpassungen abschwächen (Gliemann et al. 2013 zeigte, dass Resveratrol bei älteren Männern die positiven kardiovaskulären Trainingseffekte blockierte — ein kontraintuitiver Befund).
+      **Theoretischer Vorbehalt:** Resveratrol hemmt in hohen Konzentrationen die mitochondriale Funktion und kann Trainingsanpassungen abschwächen: Bei 27 älteren Männern fiel der Zugewinn durch das Training mit 250 mg/Tag geringer aus als mit Placebo (Gliemann et al. 2013, PMID 23878368). Ein Review (PMID 38433010) berichtet dagegen auch bessere Trainingsanpassungen.
 
       ---
 
@@ -255,12 +241,7 @@ locales:
       form) translates poorly to humans; a 2026 umbrella review found no convincing metabolic
       effects even in diabetics.
     evidenceSummary: >-
-      Animal models show impressive effects on sirtuins, metabolism, and lifespan. Human trials
-      are consistently disappointing: oral bioavailability of free trans-resveratrol is &lt;1%,
-      plasma half-life approximately 2 hours. Multiple RCTs and meta-analyses showed no
-      consistent cardiovascular effects. A 2026 umbrella review (10 meta-analyses) found no
-      significant effects on fasting glucose, HbA1c, insulin, HOMA-IR, or lipids in type 2
-      diabetes patients. EFSA has approved no health claims.
+      Animal studies show effects on sirtuins, metabolism and lifespan. In humans, results are mixed: after oral intake, considerably less than 1% is available unchanged. A meta-analysis found no effect on apolipoproteins B and A-I. A 2026 umbrella review (10 meta-analyses) found no convincing overall effect on blood glucose, HbA1c, insulin or blood lipids in type 2 diabetes, but lower LDL cholesterol in one sub-analysis. An RCT in 80 postmenopausal women found better verbal memory. EFSA has approved no health claims.
     body: |
       ## What Is Resveratrol?
 
@@ -285,7 +266,7 @@ locales:
 
       Resveratrol is best known for purportedly activating SIRT1, a NAD⁺-dependent deacetylase positioned as a key regulator of lifespan extension under caloric restriction. The mechanistic picture has grown more complicated since early reports:
 
-      - **Direct activation**: Early studies (Howitz et al. 2003) reported direct binding to SIRT1; these findings were subsequently criticised as artifacts of the fluorescence-based assay system used
+      - **Direct activation**: Early studies (Howitz et al. 2003, PMID 12939617) reported direct binding to SIRT1; these findings were subsequently criticised as artifacts of the fluorescence-based assay system used
       - **Indirect activation via AMPK**: More recent data suggest resveratrol acts primarily through PDE4 inhibition → cAMP elevation → AMPK activation → SIRT1 deacetylation
       - **PGC-1α and mitochondrial biogenesis**: In animal models, resveratrol increases mitochondrial density and oxidative capacity, consistent with caloric restriction mimicry
 
@@ -293,9 +274,9 @@ locales:
 
       Here lies the central limitation of oral resveratrol supplementation. **Orally ingested resveratrol barely reaches systemic circulation at biologically active concentrations.**
 
-      Walle et al. (PMID 25905295) characterised this in humans: after 25 mg oral administration, approximately 70% of resveratrol was absorbed from the gut — but underwent extensive first-pass metabolism (sulfation and glucuronidation in the intestinal wall and liver), rendering it almost entirely inactive. Bioavailability as **free trans-resveratrol in plasma is &lt;1%**. Plasma half-life: approximately 2 hours.
+      Walle et al. (2004, PMID 15333514) gave 6 people 25 mg of resveratrol: at least 70% was absorbed, but only traces of the unchanged compound were found in the blood. The reason is rapid metabolism in the gut wall and liver (sulfation and glucuronidation). A review (Walle 2011, PMID 21261636) puts bioavailability at **considerably less than 1%**.
 
-      Conjugated metabolites (sulfates and glucuronides) accumulate at higher concentrations than the parent compound, but their biological activity does not replicate that of free resveratrol. This mismatch is the principal reason why impressive in vitro and rodent findings have consistently failed to translate to humans.
+      The metabolites (sulfates and glucuronides) reach higher concentrations. Whether they have an effect in the body is not settled. The low availability is one possible reason why laboratory and animal findings are often not confirmed in humans.
 
       ---
 
@@ -303,17 +284,17 @@ locales:
 
       ### Cardiovascular Risk Markers
 
-      **Sahebkar et al. 2016 meta-analysis (PMID 26975060)** — 11 RCTs: Resveratrol produced statistically significant reductions in **triglycerides of approximately 6.5 mg/dL** and **fasting glucose of 4.4 mg/dL**. LDL cholesterol, HDL, CRP, and blood pressure showed **no significant change**. The triglyceride and glucose effects were driven almost entirely by trials enrolling patients with type 2 diabetes or metabolic syndrome; in healthy, normoglycaemic adults, no significant cardiovascular effects were observed.
+      **Meta-analysis Simental-Mendía et al. (2027, PMID 42471257):** In 7 RCTs, resveratrol did not significantly change the lipid transport proteins apolipoprotein B and apolipoprotein A-I.
 
       **2026 Umbrella Review — Ghalichi et al. (PMID 42268476)**: This review pooled results from 10 meta-analyses examining resveratrol in type 2 diabetes patients. The findings are sobering: across all endpoints — fasting glucose, HbA1c, insulin, HOMA-IR, HDL, triglycerides, and total cholesterol — **no significant effects were found**. The only statistically significant finding was a modest LDL-C reduction (SMD analysis), and insulin reduction was limited to subgroups with very large samples (n ≥ 500 and at least 10 constituent trials). Heterogeneity across studies was uniformly high. The authors explicitly conclude that resveratrol cannot be considered an effective adjunct to diabetes therapy.
 
       ### Cognitive Function
 
-      **Evans et al. 2017 (PMID 27789331)** — systematic review of 6 RCTs: The picture is inconsistent. One trial found improvements in verbal memory tasks in postmenopausal women (n=80, 75–150 mg/day, 14 weeks). The remaining trials showed no significant effect on cognitive outcomes. Sample sizes were small (the smallest had n=12), study durations ranged from 8 to 52 weeks, and dosing protocols varied substantially. No reliable conclusions can be drawn.
+      **Evans et al. 2017 (PMID 28054939):** RCT in 80 postmenopausal women over 14 weeks. Verbal memory and overall cognitive performance were better with resveratrol than with placebo. A systematic review of 10 RCTs in older adults (Yadegar 2024, PMID 38433010) reports better cognition in people with overweight but mixed results overall. Whether the effect lasts or applies to other groups is open.
 
       ### Mechanistic Perspective
 
-      **Baur & Sinclair 2017 (PMID 28359099)** — a self-critical review by resveratrol's most prominent proponent: Sinclair acknowledges that while the molecular targets are real (SIRT1, AMPK, PGC-1α, mTOR), translation to healthy humans remains unestablished. The doses used in animal longevity models, when extrapolated to human body weight, would substantially exceed what is commercially available. The most consistent rodent benefits are observed in obese animals on high-fat diets — whether these findings apply to lean, active humans is unknown.
+      **Chaudhary et al. 2025 (PMID 40553215):** This review places resveratrol among the compounds meant to mimic calorie restriction. It describes influences on AMPK, sirtuins and FOXO. This does not imply a benefit for healthy people.
 
       ---
 
@@ -345,7 +326,7 @@ locales:
       - **CYP3A4 substrates**: Theoretical interaction; clinical relevance uncertain at typical supplemental doses
       - **Oestrogen-sensitive conditions**: Resveratrol has weak phytoestrogenic properties — caution with oestrogen-dependent tumours or hormone-sensitive conditions
 
-      **Important**: At high concentrations, resveratrol may paradoxically blunt exercise-induced cardiovascular adaptations. Gliemann et al. (2013) found that resveratrol supplementation attenuated favourable training adaptations in older men — a counterintuitive finding relevant for active individuals.
+      **Important**: At high concentrations, resveratrol may paradoxically blunt exercise-induced cardiovascular adaptations. In 27 older men, gains from training were smaller with 250 mg/day than with placebo (Gliemann et al. 2013, PMID 23878368). A review (PMID 38433010), on the other hand, also reports better training adaptations.
 
       ---
 
@@ -388,7 +369,7 @@ relations:
     target: kognition
     direction: outgoing
     confidence: 0.7
-    note: "Inkonsistente RCT-Daten; eine Studie fand Gedächtnisverbesserung bei postmenopausalen Frauen (Evans 2017)"
+    note: "RCT mit 80 Frauen nach den Wechseljahren: besseres verbales Gedächtnis (Evans 2017); insgesamt gemischte Ergebnisse"
 
   - relation: wird_eingesetzt_fuer
     target: immunsystem
@@ -400,19 +381,19 @@ relations:
     target: blutdruck
     direction: outgoing
     confidence: 0.7
-    note: "Keine signifikante Blutdrucksenkung in Meta-Analyse Sahebkar 2016 (11 RCTs)"
+    note: "Kein gesicherter Effekt; in einer RCT mit Training sank der Blutdruck nur mit Placebo (Gliemann 2013)"
 
   - relation: wird_eingesetzt_fuer
     target: blutzucker
     direction: outgoing
     confidence: 0.7
-    note: "Fasting glucose -4,4 mg/dL in Meta-Analyse 2016; kein Effekt in Umbrella-Review 2026"
+    note: "Kein signifikanter Effekt bei Typ-2-Diabetes in der Umbrella-Review 2026"
 
   - relation: wird_eingesetzt_fuer
     target: herz-kreislauf
     direction: outgoing
     confidence: 0.7
-    note: "Triglyceride -6,5 mg/dL (11 RCTs); keine konsistenten kardiovaskulären Endpunktdaten"
+    note: "Kein Effekt auf Apolipoprotein B und A-I in einer Meta-Analyse von 7 RCTs"
 
   - relation: wird_eingesetzt_fuer
     target: verdauung
@@ -466,7 +447,7 @@ relations:
     target: crp
     direction: outgoing
     confidence: 0.6
-    note: "CRP kein signifikanter Effekt in Meta-Analyse 2016; Entzündungsmarker-Monitoring bei Langzeitanwendung sinnvoll"
+    note: "Entzündungsmarker bei Langzeitanwendung beobachten"
 
   - relation: benoetigt_biomarker_check
     target: tsh
@@ -490,7 +471,7 @@ relations:
     target: nüchternblutzucker
     direction: outgoing
     confidence: 0.6
-    note: "Fasting glucose moderat gesenkt in Studien mit Diabetikern; kein Effekt in Umbrella-Review 2026"
+    note: "Kein signifikanter Effekt in der Umbrella-Review 2026"
 
   - relation: hat_interaktion_mit
     target: nac
@@ -526,21 +507,21 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:21261636"
-    note: "RCT n=6: Bioverfügbarkeit freies Trans-Resveratrol &lt;1%, Halbwertszeit ~2h, First-Pass-Metabolismus"
+    note: "Review: Aufnahme etwa 75 %, Bioverfügbarkeit deutlich unter 1 %"
 
   - relation: basiert_auf_studie
     target: studie-42471257
     direction: outgoing
     confidence: 0.9
-    source: "pmid:26975060"
-    note: "Meta-Analyse 11 RCTs: TG -6,5 mg/dL, Glucose -4,4 mg/dL; kein Effekt auf LDL, HDL, CRP, Blutdruck"
+    source: "pmid:42471257"
+    note: "Meta-Analyse 7 RCTs: kein Effekt auf Apolipoprotein B und A-I"
 
   - relation: basiert_auf_studie
     target: studie-38433010
     direction: outgoing
     confidence: 0.9
     source: "pmid:38433010"
-    note: "Systematischer Review 6 RCTs: inkonsistente kognitive Effekte, unzureichende Fallzahlen"
+    note: "Systematischer Review, 10 RCTs mit älteren Erwachsenen: gemischte Ergebnisse"
 
   - relation: basiert_auf_studie
     target: studie-42268476
@@ -553,6 +534,26 @@ relations:
     target: studie-40553215
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28359099"
-    note: "Mechanistischer Review Sinclair: SIRT1/AMPK/PGC-1α Targets real; Human-Transfer unbelegt"
+    source: "pmid:40553215"
+    note: "Review zu Mechanismen (AMPK, Sirtuine, FOXO); kein Nachweis eines Nutzens beim Menschen"
+  - relation: basiert_auf_studie
+    target: studie-15333514
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:15333514"
+  - relation: basiert_auf_studie
+    target: studie-28054939
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:28054939"
+  - relation: basiert_auf_studie
+    target: studie-23878368
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23878368"
+  - relation: basiert_auf_studie
+    target: studie-12939617
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:12939617"
 ---

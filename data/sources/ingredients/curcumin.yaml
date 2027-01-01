@@ -19,7 +19,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -39,16 +39,16 @@ key_studies:
     targets: [entzuendung]
     finding:
       de: >-
-        Meta-Analyse (15 RCTs): Signifikante Reduktion von CRP (SMD -0,64), IL-6 und TNF-α. Effektgröße moderat; Studienqualität variierend.
+        Meta-Analyse (9 Studien zu CRP, 23 zu hs-CRP) bei Menschen mit entzündlichen Erkrankungen: CRP sank gegenüber Placebo um 3,67 mg/L (95-%-KI 0,38 bis 6,96), auch hs-CRP war niedriger. Andere Entzündungsmarker wurden nicht ausgewertet.
       en: >-
-        Meta-analysis (15 RCTs): Significant reduction in CRP (SMD −0.64), IL-6, and TNF-α. Moderate effect size; study quality variable.
+        Meta-analysis (9 studies on CRP, 23 on hs-CRP) in people with inflammatory conditions: CRP fell by 3.67 mg/L compared with placebo (95% CI 0.38 to 6.96), and hs-CRP was also lower. Other inflammatory markers were not analysed.
   - ref: pmid-27533649
     targets: [gelenke, schmerz]
     finding:
       de: >-
-        Systematischer Review und Meta-Analyse (8 RCTs): Curcumin-Extrakte reduzierten Gelenkschmerzen (VAS -19 mm, WOMAC-Score signifikant verbessert) vs. Placebo. Methodische Qualität mehrerer Studien eingeschränkt.
+        Meta-Analyse (8 RCTs eingeschlossen): Gegenüber Placebo sanken die Schmerzwerte (PVAS, 3 RCTs) um 2,04 Punkte und der WOMAC-Wert (4 Studien) um 15,36 Punkte. Laut Autoren reichen Zahl, Größe und Qualität der Studien nicht für endgültige Schlüsse.
       en: >-
-        Systematic review and meta-analysis (8 RCTs): Curcumin extracts reduced joint pain (VAS −19 mm, WOMAC score significantly improved) vs. placebo. Methodological quality of several studies limited.
+        Meta-analysis (8 RCTs included): compared with placebo, pain scores (PVAS, 3 RCTs) fell by 2.04 points and the WOMAC score (4 studies) by 15.36 points. According to the authors, the number, size and quality of the trials do not allow definitive conclusions.
   - ref: pmid-22407780
     targets: [schmerz, gelenke]
     finding:
@@ -57,12 +57,12 @@ key_studies:
       en: >-
         Pilot RCT, n=45: Curcumin group (500 mg/day) showed superior pain reduction vs. diclofenac sodium. Limited by small sample size and short duration (8 weeks).
   - ref: pmid-36649934
-    targets: [blutzucker, herz-kreislauf]
+    targets: [herz-kreislauf]
     finding:
       de: >-
-        Systematischer Review: 1.500 mg Curcumin/Tag war mit niedrigeren Triglycerid- und Blutfettwerten sowie verbesserten Nüchternblutzucker-Werten assoziiert. Studienqualität variiert.
+        Meta-Analyse zu Curcumin plus Piperin bei metabolischem Syndrom und verwandten Störungen: Gesamt- und LDL-Cholesterin sanken, die Triglyceride änderten sich nicht signifikant. Das Ergebnis hing nicht von der Dosis ab. Blutzucker wurde nicht ausgewertet.
       en: >-
-        Systematic review: 1,500 mg curcumin/day was associated with lower triglycerides, reduced blood lipids, and improved fasting glucose. Study quality variable.
+        Meta-analysis of curcumin plus piperine in metabolic syndrome and related disorders: total and LDL cholesterol fell, triglycerides did not change significantly. The result did not depend on the dose. Blood glucose was not analysed.
   - ref: pmid-42247029
     targets: [prostata]
     finding:
@@ -70,13 +70,20 @@ key_studies:
         Systematische Review und Meta-Analyse bei benigner Prostatahyperplasie: Curcumin zeigte klinisch interessante Signale in einer klar umrissenen urologischen Nische. Relevanter als diffuse Allzweck-Claims, aber noch kein Grund für überzogene Schlüsse über Curcumin als universelle Intervention.
       en: >-
         Systematic review and meta-analysis in benign prostatic hyperplasia: curcumin showed clinically interesting signals in a clearly defined urological niche. More relevant than diffuse all-purpose claims, but not a reason for inflated conclusions about curcumin as a universal intervention.
+  - ref: pmid-24672232
+    targets: [gelenke, schmerz]
+    finding:
+      de: >-
+        RCT mit 367 Personen mit Kniearthrose, 4 Wochen: 1.500 mg Kurkuma-Extrakt pro Tag waren bei Schmerz und Funktion (WOMAC) 1.200 mg Ibuprofen nicht unterlegen, bei der Steifigkeit war das nicht gesichert. Bauchschmerzen waren mit Ibuprofen häufiger.
+      en: >-
+        RCT in 367 people with knee osteoarthritis, 4 weeks: 1,500 mg of turmeric extract per day was non-inferior to 1,200 mg of ibuprofen for pain and function (WOMAC); for stiffness this was not established. Abdominal pain was more frequent with ibuprofen.
 
 locales:
   de:
     summary: >-
       Curcumin beeinflusst verschiedene Entzündungs- und Oxidationswege. Hauptproblem bleibt die Bioverfügbarkeit; positive Daten stammen meist aus speziellen Formulierungen.
     evidenceSummary: >-
-      RCTs zeigen moderate Reduktion von CRP, IL-6 und TNF-α sowie Effekte auf Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Longevity-Evidenz beim Menschen fehlt; Bioverfügbarkeit bleibt die zentrale Einschränkung.
+      RCTs zeigen eine Senkung des Entzündungsmarkers CRP und weniger Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Longevity-Evidenz beim Menschen fehlt; Bioverfügbarkeit bleibt die zentrale Einschränkung.
     body: |
       ## Was ist Curcumin?
 
@@ -104,11 +111,11 @@ locales:
 
       ### Entzündungsmarker (vergleichsweise gut untersucht)
 
-      Meta-Analyse Sahebkar et al. (2016, 15 RCTs): Curcumin senkte CRP (SMD -0,64), IL-6 und TNF-α signifikant vs. Placebo. Effektgröße moderat. Wichtig: Fast alle positiven Studien verwendeten verbesserte Formulierungen (Meriva, BCM-95, Theracurmin) oder Piperin-Zusatz.
+      Meta-Analyse Gorabi et al. (2022, PMID 34586711): In 9 Studien bei Menschen mit entzündlichen Erkrankungen sank CRP gegenüber Placebo um 3,67 mg/L (95-%-KI 0,38 bis 6,96). In 23 Studien war auch hs-CRP niedriger. Andere Entzündungsmarker wertete die Arbeit nicht aus.
 
       ### Gelenkschmerzen und Arthrose
 
-      Die Meta-Analyse von Daily et al. (2016, 8 RCTs): Curcumin-Extrakte reduzierten Gelenkschmerzen auf der VAS-Skala im Mittel um ca. 19 mm und verbesserten WOMAC-Scores signifikant vs. Placebo. Ein direkter Vergleich mit Ibuprofen (1.200 mg/Tag) in einer Pilot-RCT ergab vergleichbare Schmerzreduktion bei weniger gastrointestinalen Nebenwirkungen — diese Studie war jedoch klein (n=45) und hat methodische Einschränkungen.
+      Meta-Analyse Daily et al. (2016, PMID 27533649): Gegenüber Placebo sanken die Schmerzwerte (PVAS) in 3 RCTs um 2,04 Punkte, der WOMAC-Wert in 4 Studien um 15,36 Punkte. Die Autoren halten Zahl, Größe und Qualität der Studien nicht für ausreichend, um endgültige Schlüsse zu ziehen. Ein direkter Vergleich (Kuptniratsaikul et al. 2014, PMID 24672232) mit 367 Personen mit Kniearthrose lief über 4 Wochen: 1.500 mg Kurkuma-Extrakt pro Tag waren bei Schmerz und Funktion 1.200 mg Ibuprofen nicht unterlegen, Bauchschmerzen traten seltener auf. In einer Pilotstudie mit 45 Personen mit rheumatoider Arthritis (PMID 22407780) schnitt Curcumin besser ab als Diclofenac.
 
       ### Benigne Prostatahyperplasie (BPH)
 
@@ -116,7 +123,7 @@ locales:
 
       ### Metabolische Marker
 
-      Systematischer Review (Panahi 2015): Höhere Curcumin-Dosen (1.500 mg/Tag) waren mit niedrigeren Triglyceriden, reduzierten Nüchternblutzuckerwerten und verbesserten Lipidprofilen assoziiert. Die Studienqualität war jedoch variabel, und die Effektgröße für Nüchternblutzucker war moderat.
+      Meta-Analyse zu Curcumin plus Piperin bei metabolischem Syndrom und verwandten Störungen (Hosseini et al. 2023, PMID 36649934): Gesamt- und LDL-Cholesterin sanken, die Triglyceride änderten sich nicht signifikant. Das Ergebnis hing nicht von der Curcumin-Dosis ab. Blutzucker wertete die Arbeit nicht aus.
 
       ### Kognition und Neuroinflammation
 
@@ -145,9 +152,9 @@ locales:
 
   en:
     summary: >-
-      Curcumin modulates inflammatory and oxidative pathways; moderate effects on CRP, IL-6, and joint pain—but only with enhanced formulations. Bioavailability is the limiting factor.
+      Curcumin modulates inflammatory and oxidative pathways; trials show effects on CRP and joint pain. Bioavailability is the limiting factor.
     evidenceSummary: >-
-      RCTs demonstrate moderate reductions in CRP, IL-6, and TNF-α; benefits on joint pain are well-documented. Efficacy is strongly formulation-dependent (BCM-95, Meriva, Theracurmin). Human longevity data absent; bioavailability is the critical bottleneck.
+      RCTs show a reduction in the inflammatory marker CRP and less joint pain. Efficacy is strongly formulation-dependent (BCM-95, Meriva, Theracurmin). Human longevity data absent; bioavailability is the critical bottleneck.
     body: |
       ## What Is Curcumin?
 
@@ -164,7 +171,7 @@ locales:
       Plain curcumin is poorly absorbed in the gastrointestinal tract. Oral bioavailability is &lt;1% under standard conditions. The compound is rapidly conjugated in the intestinal wall and glucuronidated in the liver. After standard curcumin capsules, only trace amounts are detectable in plasma.
 
       **Solutions with clinical support:**
-      - **Piperine** (black pepper extract, 20 mg): Increases curcumin bioavailability up to 2,000-fold via CYP3A4 and P-glycoprotein inhibition. **Caveat:** This also enhances absorption of other drugs (warfarin, statins, anticonvulsants)—must be discussed with a physician if taking regular medications.
+      - **Piperine** (black pepper extract, 20 mg): Increases curcumin bioavailability by up to 2,000% via CYP3A4 and P-glycoprotein inhibition. **Caveat:** This also enhances absorption of other drugs (warfarin, statins, anticonvulsants)—must be discussed with a physician if taking regular medications.
       - **Meriva** (phosphatidylcholine complex): ~29-fold higher absorption vs. standard extract in head-to-head comparison
       - **BCM-95** (curcumin + essential oil): ~6-fold higher bioavailability, well-documented in RCTs
       - **Theracurmin** (colloidal submicron particles): Highest plasma levels in direct comparison studies
@@ -175,11 +182,11 @@ locales:
 
       ### Inflammatory Markers
 
-      **Meta-analysis (Sahebkar et al., 2016; 15 RCTs):** Curcumin reduced CRP (SMD −0.64), IL-6, and TNF-α significantly vs. placebo. The effect size is moderate. Importantly, nearly all positive trials used enhanced formulations (Meriva, BCM-95, Theracurmin) or piperine co-administration.
+      **Meta-analysis (Gorabi et al., 2022, PMID 34586711):** In 9 studies in people with inflammatory conditions, CRP fell by 3.67 mg/L compared with placebo (95% CI 0.38 to 6.96). In 23 studies, hs-CRP was also lower. The analysis did not cover other inflammatory markers.
 
       ### Joint Pain and Osteoarthritis
 
-      **Meta-analysis (Daily et al., 2016; 8 RCTs):** Curcumin extracts reduced joint pain on the visual analog scale (VAS) by approximately 19 mm on average and improved WOMAC scores significantly vs. placebo. One small pilot RCT (n=45) found curcumin 500 mg/day to be comparable to ibuprofen 1,200 mg/day for pain relief, with fewer gastrointestinal side effects—but this study was underpowered and has methodological limitations.
+      **Meta-analysis (Daily et al., 2016, PMID 27533649):** Compared with placebo, pain scores (PVAS) fell by 2.04 points in 3 RCTs and the WOMAC score by 15.36 points in 4 studies. The authors consider the number, size and quality of the trials insufficient for definitive conclusions. A direct comparison (Kuptniratsaikul et al. 2014, PMID 24672232) in 367 people with knee osteoarthritis ran for 4 weeks: 1,500 mg of turmeric extract per day was non-inferior to 1,200 mg of ibuprofen for pain and function, and abdominal pain was less frequent. In a pilot study in 45 people with rheumatoid arthritis (PMID 22407780), curcumin did better than diclofenac.
 
       ### Benign Prostatic Hyperplasia (BPH)
 
@@ -187,7 +194,7 @@ locales:
 
       ### Metabolic Markers
 
-      **Systematic review (Panahi et al., 2015):** Higher curcumin doses (1,500 mg/day) were associated with lower triglycerides, improved fasting glucose, and better lipid profiles. However, study quality was variable and effect sizes for glucose were modest.
+      **Meta-analysis of curcumin plus piperine in metabolic syndrome and related disorders (Hosseini et al., 2023, PMID 36649934):** Total and LDL cholesterol fell, triglycerides did not change significantly. The result did not depend on the curcumin dose. The analysis did not cover blood glucose.
 
       ### Cognition and Neuroinflammation
 
@@ -349,12 +356,12 @@ relations:
     target: studie-29065496
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28925728"
+    source: "pmid:29065496"
   - relation: basiert_auf_studie
     target: studie-34586711
     direction: outgoing
     confidence: 0.9
-    source: "pmid:26975974"
+    source: "pmid:34586711"
   - relation: basiert_auf_studie
     target: studie-27533649
     direction: outgoing
@@ -381,3 +388,8 @@ relations:
     confidence: 0.7
     evidence_strength: moderat
     note: "Meta-Analysen zeigen moderate Schmerzreduktion bei Arthrose und chronischen Schmerzen"
+  - relation: basiert_auf_studie
+    target: studie-24672232
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:24672232"

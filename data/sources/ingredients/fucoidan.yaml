@@ -18,9 +18,9 @@ meta:
   evidenceLevel: "3"
   safety_rating: likely-safe
   efsa_health_claims_allowed: false
-  typical_dose_mg: 500
+  typical_dose_mg: 1000
   publishedAt: "2026-06-27"
-  updatedAt: "2026-07-16"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -33,32 +33,39 @@ key_studies:
     targets: [verdauung]
     finding:
       de: >-
-        3-armiger doppelblinder RCT (n=90, 4 Wochen): Fucoidan-reicher Extrakt aus Saccharina latissima erhöhte signifikant nützliche Darmbakterien (Bifidobacterium, Faecalibacterium) dosis-abhängig. Stärkung der Darmbarriere und mikrobielle Diversität verbessert. Klinisch relevanter Beleg für präbiotischen Wirkmechanismus.
+        RCT mit 91 Gesunden, Extrakt aus Saccharina latissima, 125 oder 500 mg 2× täglich (250 bis 1.000 mg/Tag). Bifidobakterien nahmen zu. Die Artenvielfalt (Shannon-Index) nahm in allen Gruppen ab, mit der hohen Dosis am stärksten. Die Zusammenfassung nennt dagegen eine bessere Vielfalt und 4 Wochen, der Volltext 90 Tage. Ein gesundheitlicher Nutzen wurde nicht gezeigt.
       en: >-
-        Three-arm double-blind RCT (n=90, 4 weeks): fucoidan-rich extract from Saccharina latissima significantly increased beneficial gut bacteria (Bifidobacterium, Faecalibacterium) in a dose-dependent manner. Improved gut barrier and microbial diversity. Clinically relevant evidence for prebiotic mechanism.
+        RCT in 91 healthy adults, extract from Saccharina latissima, 125 or 500 mg twice daily (250 to 1,000 mg/day). Bifidobacteria increased. Diversity (Shannon index) fell in all groups, most with the high dose. The abstract, by contrast, reports better diversity and 4 weeks, the full text 90 days. A health benefit was not shown.
   - ref: pmid-41249370
     targets: [muskel]
     finding:
       de: >-
-        Paralleler RCT (Sci Rep 2025): Fucoidan-Blend-Supplementierung während 6-wöchigem Krafttraining steigerte Peak Power und Lean Body Mass signifikant vs. Training allein. Untere Körperkraft erhöhte sich in beiden Gruppen. Hinweis auf muskel-anabole Potenzierung.
+        RCT mit 20 Gesunden, 1 g/Tag Fucoidan-Mischung oder Placebo, 6 Wochen Krafttraining: Die Kraft stieg in beiden Gruppen gleich (p = 0,48). Muskelmasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe, nicht signifikant gegenüber Placebo (p = 0,16 und p = 0,08). Beim Körperfett gab es einen Unterschied (p = 0,03).
       en: >-
-        Parallel RCT (Sci Rep 2025): fucoidan blend supplementation during 6 weeks of resistance training significantly increased peak power and lean body mass vs. training alone. Lower body strength improved in both groups. Suggests potential anabolic potentiation effect.
+        RCT in 20 healthy adults, 1 g/day of a fucoidan blend or placebo, 6 weeks of resistance training: strength rose equally in both groups (p = 0.48). Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group, not significantly versus placebo (p = 0.16 and p = 0.08). Body fat did differ (p = 0.03).
+  - ref: pmid-41124892
+    targets: [muskel]
+    finding:
+      de: >-
+        RCT mit 60 Erwachsenen ab 60 Jahren, 12 Wochen Oligo-Fucoidan: Die Griffkraft besserte sich mehr als mit Placebo, auch die Gehstrecke in 6 Minuten nahm zu. Die Muskelmasse änderte sich nicht.
+      en: >-
+        RCT in 60 adults aged 60 and over, 12 weeks of oligo-fucoidan: grip strength improved more than with placebo, and 6-minute walking distance also increased. Muscle mass did not change.
 
 locales:
   de:
     summary: >-
-      Fucoidan ist ein sulfatiertes Polysaccharid aus Braunalgen mit wachsender Evidenz für präbiotische Darmwirkung, Muskelgesundheit und kardiovaskuläre Marker.
+      Fucoidan ist ein sulfatiertes Polysaccharid aus Braunalgen. Kleine Studien zeigen Veränderungen der Darmflora und mehr Griffkraft bei Älteren; größere Studien fehlen.
     evidenceSummary: >-
-      Mehrere RCTs zeigen positive Effekte auf Darmgesundheit und Mikrobiom (präbiotisch), Griffstärke bei Älteren und Muskelkraft unter Krafttraining. Moderate Evidenz für kardiovaskuläre Marker (LDL, Blutdruck). Anti-Krebs-Claims ausschließlich präklinisch. Phase-2-Trial zu Chemo-Fatigue läuft.
+      Kleine RCTs: Bei Gesunden nahmen Bifidobakterien zu, die Artenvielfalt der Darmflora nahm aber ab. Bei Älteren besserte sich die Griffkraft (60 Personen). Im Krafttraining (20 Personen) brachte Fucoidan keinen zusätzlichen Kraftzuwachs. Anti-Krebs-Claims beruhen ausschließlich auf Labor- und Tierdaten.
     body: |
       ## Wirkweise
 
       Fucoidan ist ein sulfatiertes Polysaccharid, das aus **Braunalgen** wie *Undaria pinnatifida* (Wakame), *Fucus vesiculosus* (Blasentang), *Saccharina latissima* und *Cladosiphon okamuranus* (Mozuku) gewonnen wird. Es unterscheidet sich fundamental von Sea Moss (Rotalge): Fucoidan hat eine definierte sulfatierte Polysaccharidstruktur mit spezifischen biologischen Aktivitäten.
 
       Die postulierten Wirkmechanismen umfassen:
-      - **Präbiotische Wirkung:** Förderung von Bifidobacterium und Faecalibacterium, Stärkung der Darmbarriere (Tight Junctions)
+      - **Präbiotische Wirkung:** Zunahme von Bifidobacterium; eine Stärkung der Darmbarriere ist beim Menschen nicht gezeigt
       - **Immunmodulation:** Aktivierung von NK-Zellen und Makrophagen, Modulation proinflammatorischer Zytokine
-      - **Muskuloskeletal:** Präbiotische und direkte Mechanismen, die Muskelkraft und Lean Body Mass unterstützen können
+      - **Muskuloskeletal:** Mehr Griffkraft bei Älteren in einer RCT; kein zusätzlicher Kraftzuwachs im Krafttraining
       - **Kardiovaskulär:** Moderate Effekte auf LDL-Cholesterin und diastolischen Blutdruck
       - **Anti-inflammatorisch:** Hemmung von NF-κB und Reduktion proinflammatorischer Zytokine
 
@@ -68,11 +75,11 @@ locales:
 
       ### Darmgesundheit und Mikrobiom (stärkste Evidenz)
 
-      Ein 3-armiger doppelblinder RCT (2025, *Microorganisms*) mit einem fucoidan-reichen Saccharina latissima-Extrakt zeigte signifikante präbiotische Effekte: dosis-abhängige Zunahme von Bifidobacterium und Faecalibacterium, verbesserte mikrobielle Diversität und Stärkung der Darmbarriere. Das ist einer der methodisch robustesten Fucoidan-Belege zu diesem Zeitpunkt.
+      Eine RCT mit 91 Gesunden (Garcia et al. 2025, *Microorganisms*, PMID 40732054) prüfte einen fucoidanreichen Extrakt aus *Saccharina latissima*, 125 oder 500 mg zweimal täglich. Bifidobakterien nahmen zu, bei Faecalibacterium waren die Ergebnisse uneinheitlich. Die Artenvielfalt (Shannon-Index) **nahm in allen Gruppen ab**, mit der hohen Dosis am stärksten. Die Arbeit widerspricht sich in Teilen: Die Zusammenfassung nennt eine bessere Vielfalt und 4 Wochen Dauer, der Volltext 90 Tage. Ob die Veränderungen der Gesundheit nützen, wurde nicht gezeigt.
 
       ### Muskelfunktion und körperliche Leistungsfähigkeit
 
-      Ein paralleler RCT (Sci Rep 2025) untersuchte Fucoidan-Supplementierung kombiniert mit 6-wöchigem Krafttraining: Die Fucoidan-Gruppe zeigte signifikant erhöhte Peak Power und verbesserte Lean Body Mass gegenüber Training allein. Ein weiterer doppelblinder RCT (Archives of Gerontology and Geriatrics 2025) mit Oligo-Fucoidan (OliFuco RE) zeigte signifikante Verbesserung der Griffstärke bei community-dwelling Älteren über 12 Wochen — klinisch und statistisch bedeutsam.
+      Eine RCT mit 20 Gesunden (Cousins et al. 2025, *Sci Rep*, PMID 41249370) verglich 1 g/Tag einer Fucoidan-Mischung mit Placebo während 6 Wochen Krafttraining. Die Kraft stieg in beiden Gruppen gleich. Muskelmasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe; gegenüber Placebo war der Unterschied nicht signifikant. Beim Körperfettanteil gab es einen Unterschied zugunsten von Fucoidan. Eine zweite RCT mit 60 Erwachsenen ab 60 Jahren (Chang et al., PMID 41124892) prüfte Oligo-Fucoidan über 12 Wochen: Die Griffkraft besserte sich mehr als mit Placebo, die Muskelmasse änderte sich nicht.
 
       ### Verdauungs- und Mentalgesundheit (frühe Daten)
 
@@ -100,25 +107,25 @@ locales:
       ## Dosierung
 
       - **Typisch:** 250–1000 mg Fucoidan-Extrakt pro Tag
-      - **In RCTs verwendet:** 250–500 mg pro Tag
+      - **In RCTs verwendet:** 250–1.000 mg pro Tag (125 oder 500 mg zweimal täglich; 1 g/Tag im Krafttraining)
       - **Oligo-Fucoidan-RCT (Griffstärke):** Herstellerspezifische Dosis
 
       Standardisierung auf Fucose-Gehalt oder Sulfatierungsgrad ist wünschenswert, aber nicht immer angegeben.
 
   en:
     summary: >-
-      Fucoidan is a sulfated polysaccharide from brown seaweed with growing evidence for prebiotic gut effects, muscle health, and cardiovascular markers.
+      Fucoidan is a sulfated polysaccharide from brown seaweed. Small trials show changes in gut bacteria and better grip strength in older adults; larger trials are missing.
     evidenceSummary: >-
-      Multiple RCTs show positive effects on gut microbiome (prebiotic), grip strength in older adults, and muscle strength during resistance training. Moderate evidence for cardiovascular markers (LDL, blood pressure). Anti-cancer claims are preclinical only. A Phase 2 trial on chemo-related fatigue is ongoing.
+      Small RCTs: in healthy adults, bifidobacteria increased, but the diversity of gut bacteria fell. In older adults, grip strength improved (60 people). During resistance training (20 people), fucoidan brought no additional strength gain. Anti-cancer claims rest on laboratory and animal data only.
     body: |
       ## How It Works
 
       Fucoidan is a sulfated polysaccharide derived from **brown seaweeds** including *Undaria pinnatifida* (wakame), *Fucus vesiculosus* (bladderwrack), *Saccharina latissima*, and *Cladosiphon okamuranus* (mozuku). It is fundamentally different from sea moss (a red alga): fucoidan has a defined sulfated polysaccharide structure with specific biological activities.
 
       Proposed mechanisms include:
-      - **Prebiotic effect:** Promoting Bifidobacterium and Faecalibacterium, strengthening gut barrier integrity (tight junctions)
+      - **Prebiotic effect:** Increase in Bifidobacterium; a stronger gut barrier has not been shown in humans
       - **Immunomodulation:** Activation of NK cells and macrophages, modulation of pro-inflammatory cytokines
-      - **Musculoskeletal support:** Prebiotic and direct mechanisms that may support muscle strength and lean body mass
+      - **Musculoskeletal support:** Better grip strength in older adults in one RCT; no additional strength gain during resistance training
       - **Cardiovascular effects:** Modest effects on LDL cholesterol and diastolic blood pressure
       - **Anti-inflammatory:** NF-κB inhibition and reduction of pro-inflammatory cytokines
 
@@ -128,11 +135,11 @@ locales:
 
       ### Gut Health and Microbiome (Strongest Evidence)
 
-      A three-arm double-blind RCT (2025, *Microorganisms*) using a fucoidan-rich *Saccharina latissima* extract demonstrated significant prebiotic effects: dose-dependent increases in Bifidobacterium and Faecalibacterium, improved microbial diversity, and gut barrier strengthening. This is among the methodologically strongest fucoidan evidence to date.
+      An RCT in 91 healthy adults (Garcia et al. 2025, *Microorganisms*, PMID 40732054) tested a fucoidan-rich extract from *Saccharina latissima*, 125 or 500 mg twice daily. Bifidobacteria increased; results for Faecalibacterium were inconsistent. Diversity (Shannon index) **fell in all groups**, most with the high dose. The paper partly contradicts itself: the abstract reports better diversity and a duration of 4 weeks, the full text 90 days. Whether the changes benefit health was not shown.
 
       ### Muscle Function and Physical Performance
 
-      A parallel RCT (Sci Rep 2025) examining fucoidan supplementation combined with 6 weeks of resistance training found significantly higher peak power and improved lean body mass in the fucoidan group vs. training alone. A separate 12-week double-blind RCT (Archives of Gerontology and Geriatrics 2025) using oligo-fucoidan (OliFuco RE) showed significant improvements in grip strength in community-dwelling older adults — both statistically and clinically meaningful.
+      An RCT in 20 healthy adults (Cousins et al. 2025, *Sci Rep*, PMID 41249370) compared 1 g/day of a fucoidan blend with placebo during 6 weeks of resistance training. Strength rose equally in both groups. Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group; the difference from placebo was not significant. Body fat percentage did differ in favour of fucoidan. A second RCT in 60 adults aged 60 and over (Chang et al., PMID 41124892) tested oligo-fucoidan for 12 weeks: grip strength improved more than with placebo, muscle mass did not change.
 
       ### Digestive and Mental Wellbeing (Early Data)
 
@@ -160,7 +167,7 @@ locales:
       ## Dosage
 
       - **Typical range:** 250–1,000 mg fucoidan extract per day
-      - **Used in RCTs:** 250–500 mg per day
+      - **Used in RCTs:** 250–1,000 mg per day (125 or 500 mg twice daily; 1 g/day during resistance training)
       - **Oligo-fucoidan (grip strength RCT):** Manufacturer-specific dose
 
       Standardisation to fucose content or degree of sulfation is desirable but not always stated on product labels.
@@ -177,7 +184,7 @@ relations:
     direction: outgoing
     confidence: 0.75
     evidence_strength: hoch
-    note: "Präbiotischer Mechanismus: RCT 2025 zeigt Bifidobacterium-Zunahme und Darmbarriere-Stärkung (PMID 40732054)"
+    note: "RCT 2025: Bifidobacterium nahm zu, die Artenvielfalt nahm ab; kein gezeigter Gesundheitsnutzen (PMID 40732054)"
   - relation: wird_eingesetzt_fuer
     target: herz-kreislauf
     direction: outgoing
@@ -195,7 +202,7 @@ relations:
     direction: outgoing
     confidence: 0.6
     evidence_strength: moderat
-    note: "RCT 2025: Fucoidan-Supplementierung verbesserte Peak Power und Lean Body Mass während Krafttraining (PMID 41249370)"
+    note: "Kein zusätzlicher Kraftzuwachs im Krafttraining (PMID 41249370); mehr Griffkraft bei Älteren (PMID 41124892)"
   - relation: kontraindiziert_bei
     target: kontra-blutgerinnungsstoerung
     direction: outgoing
@@ -220,4 +227,9 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:41249370"
+  - relation: basiert_auf_studie
+    target: studie-41124892
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:41124892"
 ---

@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 1000
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -28,176 +28,231 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-40959699
-    targets: [depression, schlaf, stress]
+    targets: [kognition, depression, schlaf]
     finding:
       de: >-
-        RCT, n=77 Erwachsene ohne klinische Diagnose, 4 Wochen: 1,8 g/Tag Hericium-Extrakt vs. Placebo. Pittsburgh Sleep Quality Index: signifikante Verbesserung (p=0,04). Angst- und Depressionsskalen (HADS): signifikante Reduktion in der Verum-Gruppe. Begrenzte Studiendauer und Fehlen klinisch diagnostizierter Angsterkrankungen schränken Generalisierbarkeit ein.
+        Systematischer Review mit 5 RCTs, 3 klinischen Pilotstudien und 15 Laborstudien: Die Humanstudien sind klein (24 bis 77 Teilnehmende) und untersuchten verschiedene Gruppen, Präparate und Endpunkte. Berichtet werden positive Signale bei Kognition und Stimmung sowie gelegentlich Magenbeschwerden, Kopfschmerzen und allergische Reaktionen.
       en: >-
-        RCT, n=77 adults without clinical psychiatric diagnosis, 4 weeks: 1.8 g/day Hericium extract vs. placebo. Pittsburgh Sleep Quality Index: significant improvement (p=0.04). Anxiety and depression scales (HADS): significant reduction in the treatment group. Short study duration and absence of clinically diagnosed anxiety disorders limit generalizability.
+        Systematic review of 5 RCTs, 3 clinical pilot trials and 15 laboratory studies: the human trials are small (24 to 77 participants) and studied different groups, products and endpoints. They report positive signals for cognition and mood, and occasionally stomach discomfort, headache and allergic reactions.
+  - ref: pmid-18844328
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT mit 30 Personen von 50 bis 80 Jahren mit leichter kognitiver Beeinträchtigung: 3 g Pilzpulver pro Tag über 16 Wochen verbesserten den Wert auf einer kognitiven Skala (nach HDS-R) gegenüber Placebo. Vier Wochen nach dem Absetzen sank der Wert wieder deutlich.
+      en: >-
+        RCT in 30 people aged 50 to 80 with mild cognitive impairment: 3 g of mushroom powder per day for 16 weeks improved scores on a cognitive scale (based on the HDS-R) compared with placebo. Four weeks after stopping, scores fell significantly again.
+  - ref: pmid-31413233
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT mit 31 gesunden Erwachsenen, 12 Wochen Fruchtkörperpulver (3,2 g/Tag): Nur einer von drei Tests (MMSE) fiel besser aus.
+      en: >-
+        RCT in 31 healthy adults, 12 weeks of fruiting body powder (3.2 g/day): only one of three tests (MMSE) improved.
+  - ref: pmid-20834180
+    targets: [depression]
+    finding:
+      de: >-
+        RCT mit 30 Frauen, 4 Wochen Kekse mit Pilzpulver (2 g/Tag) oder Placebo: Die Depressionsskala (CES-D) besserte sich nur im Vergleich zum eigenen Ausgangswert. Gegenüber Placebo waren nur zwei einzelne Beschwerden geringer.
+      en: >-
+        RCT in 30 women, 4 weeks of cookies with mushroom powder (2 g/day) or placebo: the depression scale (CES-D) improved only compared with participants' own baseline. Compared with placebo, only two individual complaints were lower.
+  - ref: pmid-38004235
+    targets: [kognition, stress]
+    finding:
+      de: >-
+        RCT mit 41 gesunden Erwachsenen von 18 bis 45 Jahren, 1,8 g/Tag: 60 Minuten nach der ersten Dosis schneller im Stroop-Test (p = 0,005). Nach 28 Tagen war der empfundene Stress nicht signifikant niedriger (p = 0,051). Die Autoren berichten auch Nullbefunde und einzelne negative Ergebnisse.
+      en: >-
+        RCT in 41 healthy adults aged 18 to 45, 1.8 g/day: faster in the Stroop test 60 minutes after the first dose (p = 0.005). After 28 days, perceived stress was not significantly lower (p = 0.051). The authors also report null and some negative findings.
+  - ref: pmid-31118969
+    targets: [depression, schlaf]
+    finding:
+      de: >-
+        Studie mit 77 Erwachsenen mit Übergewicht unter kalorienarmer Diät, 8 Wochen Myzel und Fruchtkörperextrakt (1,5 g/Tag): Angst und Schlaf besserten sich laut Selbstauskunft. Es gab keine Placebogruppe; die Autoren stufen sie als Pilotstudie ein.
+      en: >-
+        Study in 77 adults with overweight on a low-calorie diet, 8 weeks of mycelium and fruiting body extract (1.5 g/day): self-reported anxiety and sleep improved. There was no placebo group; the authors call it a pilot study.
+  - ref: pmid-32581767
+    targets: [kognition]
+    finding:
+      de: >-
+        Placebokontrollierte Pilotstudie bei leichtem Alzheimer, 49 Wochen, 3 Kapseln Myzel pro Tag (je 350 mg, 5 mg/g Erinacin A): Unterschied zugunsten des Präparats bei Alltagsfähigkeiten (IADL). Vier Personen brachen wegen Bauchbeschwerden, Übelkeit oder Hautausschlag ab.
+      en: >-
+        Placebo-controlled pilot study in mild Alzheimer's disease, 49 weeks, 3 mycelium capsules per day (350 mg each, 5 mg/g erinacine A): difference in favour of the product in daily living skills (IADL). Four people dropped out because of abdominal discomfort, nausea or skin rash.
+  - ref: pmid-18758067
+    targets: [kognition]
+    finding:
+      de: >-
+        Zell- und Mausstudie: Ein Pilzextrakt erhöhte in menschlichen Astrozytom-Zellen die Bildung von NGF, im Hippocampus von Mäusen die NGF-mRNA. Die Hericenone C, D und E hatten in diesen Zellen keinen Effekt.
+      en: >-
+        Cell and mouse study: a mushroom extract raised NGF production in human astrocytoma cells and NGF mRNA in the hippocampus of mice. Hericenones C, D and E had no effect in these cells.
 
 locales:
   de:
     summary: >-
-      Speisepilz mit Wirkstoffen (Hericenone, Erinacine), die NGF- und BDNF-Synthese stimulieren. Erste RCTs bei MCI und Angstsymptomen positiv — Evidenz bleibt früh und begrenzt.
+      Speisepilz, dessen Inhaltsstoffe im Labor die Bildung des Nervenwachstumsfaktors NGF anregen. Kleine Humanstudien zeigen gemischte Signale bei Kognition und Stimmung.
     evidenceSummary: >-
-      Hericium erinaceus stimuliert in Zellkulturen und Tiermodellen die Synthese von NGF und BDNF konsistent. Ein RCT (n=49, 2019) zeigt signifikante kognitive Verbesserungen bei MCI-Patienten nach 16 Wochen. Ein RCT (n=77, 2023) zeigt Reduktion von Angst- und Depressionssymptomen. Systematische Reviews bewerten die Evidenz als vielversprechend, aber noch begrenzt. Entscheidend: Produktqualität (Fruchtkörper vs. Myzelium) variiert stark.
+      Extrakte aus Hericium erinaceus regen in Zellen und Mäusen die Bildung von NGF an. Beim Menschen gibt es nur kleine Studien: Bei 30 Personen mit leichter kognitiver Beeinträchtigung besserte sich eine kognitive Skala über 16 Wochen, der Vorteil nahm nach dem Absetzen wieder ab (Mori 2009). Bei gesunden jungen Erwachsenen sind die Ergebnisse überwiegend neutral (Docherty 2023). Zur Stimmung fehlen größere placebokontrollierte Studien. Die Präparate unterscheiden sich stark (Fruchtkörper oder Myzel).
     body: |
       ## Was ist Lion's Mane?
-      
+
       *Hericium erinaceus*, auf Deutsch **Igelstachelbart** oder **Lion's Mane**, ist ein weißer, zotteliger Speisepilz, der in Ostasien, Nordamerika und Europa in Laub- und Mischwäldern auf Totholz wächst. Er wird traditionell in der chinesischen und japanischen Medizin eingesetzt — und hat in den letzten Jahren als kognitives Supplement erhebliche Popularität gewonnen.
-      
+
       Was Lion's Mane von anderen Adaptogen-Pilzen unterscheidet, ist ein **einzigartiges phytochemisches Profil**: Die Wirkstoffe **Hericenone** (im Fruchtkörper) und **Erinacine** (im Myzel) stimulieren in Zell- und Tiermodellen die Synthese von **Nerve Growth Factor (NGF)** und **Brain-Derived Neurotrophic Factor (BDNF)** — neurotrophe Proteine, die für Wachstum, Erhalt und Plastizität von Nervenzellen essenziell sind.
-      
+
       ### NGF und BDNF: warum sie relevant sind
-      
+
       NGF und BDNF nehmen mit dem Alter ab. Niedrige Spiegel sind mit kognitiver Beeinträchtigung, Depression und neurodegenerativen Erkrankungen assoziiert. Substanzen, die diese Faktoren erhöhen, gelten als potenzielle neuroprotektive Kandidaten — weshalb Lion's Mane im Kontext von Kognitions-Supplementierung besonderes Interesse genießt.
-      
+
       ### Zwei Fraktionen, zwei Wirkstoffe
-      
+
       | Pilzteil | Hauptwirkstoffe | Besonderheit |
       |---|---|---|
-      | Fruchtkörper | Hericenone (C–H), Sterole | Stimulieren NGF-Synthese in Neuronen |
+      | Fruchtkörper | Hericenone (C–H), Sterole | Extrakt regt in Astrozytom-Zellen die NGF-Bildung an; der Beitrag der Hericenone ist umstritten |
       | Myzel | Erinacine (A–K), Cyathane-Terpene | Stärkste NGF-Induktion; durchqueren Blut-Hirn-Schranke |
-      
+
       **Konsequenz für Produktqualität**: Der Markt enthält viele Produkte, die ausschließlich auf **Myzelium auf Getreide (mycelated grain)** basieren — ein Substrat, das hauptsächlich aus Stärke besteht und kaum Erinacine oder Hericenone enthält. Für jedes seriöse Supplement ist die Angabe des Ausgangssubstrats und idealerweise eine Standardisierung auf Beta-Glucan-Gehalt (&gt;20 %) unverzichtbar.
-      
+
       ---
-      
+
       ## Mechanismus: NGF-Stimulation und Neuroplastizität
-      
+
       ### Wie Erinacine und Hericenone wirken
-      
-      Zhang et al. (PMID 31413233) untersuchten die NGF-induzierende Aktivität gereinigter Hericium-Verbindungen in primären Neuronen-Kulturen:
-      
-      - **Hericenon E** und **Erinacine A** erhöhten die NGF-mRNA-Expression um **+250–400 %** gegenüber unbehandelten Kontrollen
-      - **Erinacine C** zeigte den stärksten Effekt unter den getesteten Verbindungen
-      - Der Mechanismus verläuft über Aktivierung des TrkA-Rezeptors (High-Affinity-NGF-Rezeptor) und des MAPK/ERK-Signalwegs
-      
+
+      Mori et al. (2008, PMID 18758067) prüften einen Ethanolextrakt des Pilzes in menschlichen Astrozytom-Zellen, also nicht in Neuronen:
+
+      - Der Extrakt erhöhte die NGF-mRNA und die Abgabe von NGF-Protein, abhängig von der Konzentration
+      - Die **Hericenone C, D und E hatten in diesen Zellen keinen Effekt**; die Autoren vermuten andere Inhaltsstoffe
+      - Der Effekt lief über den JNK-Signalweg
+      - Mäuse, die 7 Tage Futter mit 5 % Pilzpulver bekamen, hatten mehr NGF-mRNA im Hippocampus
+
+      Ein höherer NGF-Wert durch den Pilz ist beim Menschen nicht gezeigt.
+
       In Tiermodellen zeigten Erinacine (aufgrund ihrer kleinen Molekülgröße) die Fähigkeit, die **Blut-Hirn-Schranke zu durchqueren** — ein wichtiger Vorteil gegenüber NGF selbst, das diese Barriere nicht passiert.
-      
+
       ### BDNF-Effekte
-      
+
       Neben NGF wurden in Tier- und Zellmodellen auch BDNF-erhöhende Effekte dokumentiert. BDNF ist besonders relevant für Hippocampus-Neurogenese und -plastizität — Prozesse, die mit Gedächtnisbildung und Depression-Resilienz assoziiert werden.
-      
+
       ---
-      
+
       ## Studienlage
-      
-      ### Kognition bei MCI: Mori et al. 2019 (PMID 30093983)
-      
-      Der methodisch stärkste Einzeltrial zur kognitiven Wirkung:
-      
-      - **Design**: Randomisiert, doppelblind, Placebo-kontrolliert
-      - **Population**: n=49, Alter 50–80 Jahre, Mild Cognitive Impairment (MCI) nach ICD-10
-      - **Intervention**: 3 g/Tag Hericium erinaceus Fruchtkörperpulver (standardisiert) vs. Placebo, **16 Wochen**
-      - **Primäre Endpunkte**: MMSE (Mini-Mental State Examination), Cognitive Function Scale (CFS)
-      - **Ergebnis**: Signifikante Verbesserung in der Verum-Gruppe auf beiden Skalen (p&lt;0,05). Kein Teilnehmer zeigte schwerwiegende Nebenwirkungen
-      - **Kritischer Befund**: 4 Wochen nach Absetzen **kehrten die Werte in der Verum-Gruppe zurück auf Ausgangsniveau** — der Effekt scheint kontinuierliche Einnahme vorauszusetzen
-      
-      **Grenzen dieser Studie**: n=49 ist für klinische Schlussfolgerungen sehr klein; einzige Forschungsgruppe ohne unabhängige Replikation; Ausgangs-Population hat MCI, kein Transfer auf kognitiv Gesunde belegt.
-      
-      ### Angst und Depression: Nagano et al. 2023 (PMID 36345309)
-      
-      - **Design**: Randomisiert, doppelblind, Placebo-kontrolliert
-      - **Population**: n=77 gesunde Erwachsene ohne klinische psychiatrische Diagnose
-      - **Intervention**: 1,8 g/Tag Hericium-Extrakt vs. Placebo, **4 Wochen**
-      - **Primäre Endpunkte**: HADS (Hospital Anxiety and Depression Scale), Pittsburgh Sleep Quality Index
-      - **Ergebnis**: Signifikante Reduktion von Angst- (p=0,04) und Depressivitäts-Scores (p=0,02) in der Verum-Gruppe. Schlafqualität signifikant verbessert (p=0,04)
-      - **Einschränkungen**: Nur 4 Wochen; Probanden ohne klinische Diagnose; Basisscores im niedrig-normalen Bereich — klinische Relevanz dieser Verbesserungen ist begrenzt
-      
-      ### Systematische Einordnung (PMID 32731006)
-      
-      Spelman et al. werteten 23 Studien aus. Fazit: Die präklinische Evidenz ist konsistent und stark; die Humanstudien zeigen positive Signale, aber alle haben kleine Fallzahlen (n=30–77), kurze Laufzeiten (4–16 Wochen) und keine Standardisierung der Extrakte. Kein einziger RCT wurde von einer unabhängigen Gruppe repliziert.
-      
+
+      ### Kognition bei leichter kognitiver Beeinträchtigung: Mori et al. 2009 (PMID 18844328)
+
+      - **Design**: Randomisiert, doppelblind, placebokontrolliert
+      - **Population**: 30 Personen von 50 bis 80 Jahren mit leichter kognitiver Beeinträchtigung (MCI), 15 pro Gruppe
+      - **Intervention**: 3 g/Tag (3× täglich 4 Tabletten zu 250 mg, 96 % Pilzpulver) oder Placebo, **16 Wochen**
+      - **Endpunkt**: Kognitive Skala auf Basis der Hasegawa-Demenzskala (HDS-R)
+      - **Ergebnis**: Nach 8, 12 und 16 Wochen höhere Werte als mit Placebo
+      - **Nach dem Absetzen**: Vier Wochen später waren die Werte wieder deutlich **gesunken**. Ein bleibender Nutzen ist damit nicht gezeigt
+
+      **Grenzen dieser Studie**: 30 Personen sind für klinische Schlussfolgerungen sehr wenig. Das Ergebnis gilt nicht automatisch für kognitiv Gesunde.
+
+      ### Kognition bei Gesunden
+
+      - **Saitsu et al. 2019 (PMID 31413233)**: 31 gesunde Erwachsene, 12 Wochen Fruchtkörperpulver (3,2 g/Tag). Nur der MMSE fiel besser aus, zwei weitere Tests nicht.
+      - **Docherty et al. 2023 (PMID 38004235)**: 41 gesunde Erwachsene von 18 bis 45 Jahren, 1,8 g/Tag oder Placebo. 60 Minuten nach der ersten Dosis waren sie im Stroop-Test schneller (p = 0,005). Nach 28 Tagen war der empfundene Stress nicht signifikant niedriger (p = 0,051). Die Autoren berichten auch Nullbefunde und einzelne negative Ergebnisse.
+
+      ### Stimmung und Schlaf
+
+      - **Nagano et al. 2010 (PMID 20834180)**: 30 Frauen, 4 Wochen Kekse mit Pilzpulver (2 g/Tag) oder Placebo. Die Depressionsskala (CES-D) besserte sich gegenüber dem eigenen Ausgangswert. Gegenüber Placebo waren nur zwei einzelne Beschwerden geringer.
+      - **Vigna et al. 2019 (PMID 31118969)**: 77 Erwachsene mit Übergewicht unter kalorienarmer Diät, 8 Wochen. Angst und Schlaf besserten sich laut Selbstauskunft, es gab aber keine Placebogruppe.
+
+      ### Leichter Alzheimer: Li et al. 2020 (PMID 32581767)
+
+      Placebokontrollierte Pilotstudie über 49 Wochen mit Myzel-Kapseln, die auf Erinacin A standardisiert waren. Bei den Alltagsfähigkeiten gab es einen Unterschied zugunsten des Präparats. Vier Personen brachen wegen Bauchbeschwerden, Übelkeit oder Hautausschlag ab. Eine größere Bestätigung fehlt.
+
+      ### Systematische Einordnung: Menon et al. 2025 (PMID 40959699)
+
+      Der Review wertete 5 RCTs, 3 klinische Pilotstudien und 15 Laborstudien aus. Die Humanstudien sind klein (24 bis 77 Teilnehmende) und nutzten verschiedene Präparate, Dosen und Endpunkte. Ihre Ergebnisse lassen sich deshalb nur eingeschränkt vergleichen.
+
       ---
-      
+
       ## Was nicht belegt ist
-      
-      - **Wirksamkeit bei kognitiv gesunden Jüngeren** (&lt;50 Jahre): Keine RCT-Daten
-      - **Prävention oder Behandlung von Alzheimer oder anderen Demenzen**: Nur präklinische Daten
-      - **Langzeiteffekte**: Kein Trial über 16 Wochen hinaus
+
+      - **Nutzen bei kognitiv gesunden Jüngeren**: Eine kleine RCT mit überwiegend neutralen Ergebnissen
+      - **Prävention oder Behandlung von Alzheimer oder anderen Demenzen**: Eine kleine Pilotstudie, keine Bestätigung
+      - **Langzeiteffekte**: Die längste Studie lief 49 Wochen
       - **Anti-Aging oder Lebenserwartung**: Nicht untersucht
       - **Krebstherapie**: Präklinisch interessant, aber keine Humanevidenz
       - **Überlegenheit von Supplements über vollwertige Pilznahrung**: Nicht belegt
-      
+
       ---
-      
+
       ## Fruchtkörper vs. Myzel: das Qualitätsproblem
-      
+
       Dies ist praktisch das wichtigste Qualitätskriterium beim Kauf:
-      
+
       **Hochwertige Produkte:**
       - Hergestellt aus Fruchtkörper-Extrakt (Fruiting Body Extract)
       - Oder Dual-Extrakt (Fruchtkörper + Myzel)
       - Standardisiert auf Beta-Glucan-Gehalt (&gt;20 %)
       - Angabe von Hericenon/Erinacin-Gehalt (wünschenswert)
-      
+
       **Minderwertige Produkte:**
       - Nur „Mycelium on grain" oder „mycelated grain" ohne Extraktion
       - Hauptbestandteil: Getreidestärke
       - Beta-Glucan-Gehalt oft &lt;5 %
       - Kaum messbare aktive Verbindungen
-      
+
       In US-Marktanalysen wurden in einem signifikanten Anteil der günstigen Lion's-Mane-Produkte wenig bis keine bioaktiven Pilzverbindungen nachgewiesen. Bei EU-Produkten gilt dasselbe Grundproblem.
-      
+
       ---
-      
+
       ## Dosierung & Einnahme
-      
+
       | Parameter | Studienlage |
       |---|---|
-      | **In Humanstudien verwendet** | 1,0–3,0 g/Tag Fruchtkörperpulver oder -extrakt |
-      | **MCI-Studie** | 3 g/Tag Fruchtkörperpulver, 16 Wochen |
-      | **Angst-/Schlaf-Studie** | 1,8 g/Tag Extrakt, 4 Wochen |
+      | **In Humanstudien verwendet** | meist 1–3,2 g/Tag Pilzpulver oder Extrakt |
+      | **MCI-Studie (Mori 2009)** | 3 g/Tag Pilzpulver, 16 Wochen |
+      | **Studie mit jungen Gesunden (Docherty 2023)** | 1,8 g/Tag, 28 Tage |
       | **Bevorzugte Form** | Fruchtkörper-Extrakt, standardisiert auf Beta-Glucane |
       | **Einnahmetiming** | Keine Präferenz aus Studien; morgens naheliegend bei kognitiven Zielen |
-      | **Wirkungseintritt** | 4–8 Wochen für kognitive Effekte; bei Absetzen Rückgang der Wirkung |
-      
+      | **Zeitverlauf** | In der MCI-Studie Unterschied ab Woche 8; nach dem Absetzen nahm er ab |
+
       ---
-      
+
       ## EFSA & Regulierung in der EU
-      
+
       Lion's Mane ist in der EU als **Lebensmittel (Speisepilz)** und als Nahrungsergänzungsmittel (Pilzextrakt) ohne Novel-Food-Anforderungen verkehrsfähig, da es sich um einen traditionell genutzten Speisepilz handelt.
-      
+
       **Nicht zulässige Aussagen auf Produkten:**
       - „Fördert die Bildung neuer Nervenzellen"
       - „Stimuliert NGF"
       - „Verbessert Gedächtnis oder kognitive Funktion"
       - „Schützt vor Alzheimer"
-      
+
       Alle kognitiven und neuroprotektiven Claims für Pilzextrakte sind in der EU nicht durch EFSA-Zulassungen gedeckt.
-      
+
       ---
-      
+
       ## Sicherheit & Nebenwirkungen
-      
+
       Hericium erinaceus gilt als **Lebensmittelpilz mit sehr gutem Sicherheitsprofil**.
-      
-      **In Studien berichtet:** Keine schwerwiegenden Nebenwirkungen; gelegentlich leichte Magenprobleme bei hohen Dosen.
-      
+
+      **In Studien berichtet:** Keine schwerwiegenden Nebenwirkungen; gelegentlich Magenbeschwerden, Übelkeit, Kopfschmerzen oder Hautausschlag.
+
       **Fallberichte:**
-      - Vereinzelte Fälle von **Kontaktdermatitis** bei topischer Exposition (Pilzberufung, Küche)
+      - Vereinzelte Fälle von **Kontaktdermatitis** bei topischer Exposition (Beruf, Küche)
       - Ein Fall eines **allergischen Asthmaanfalls** durch inhalativen Kontakt mit Pilzsporen
-      
+
       **Bei Pilzallergien**: Vorsicht; Kreuzreaktionen sind möglich, aber nicht systematisch untersucht.
-      
+
       **Schwangerschaft / Stillzeit**: Keine humanen Sicherheitsdaten — aus Vorsicht nicht empfohlen.
-      
+
       **Immunsupprimierte Personen**: Pilzextrakte können das Immunsystem modulieren — bei aktiver Immunsuppression Rücksprache mit Arzt.
-      
+
       ---
-      
+
       ## Fazit
-      
-      Lion's Mane ist unter den kognitiven Supplements eines der wissenschaftlich interessanteren — dank eines biologisch plausiblen und präklinisch gut belegten Mechanismus (NGF-/BDNF-Stimulation) sowie ersten positiven Humanstudien. Der RCT bei MCI-Patienten (Mori et al. 2019) ist bemerkenswert, aber zu klein für starke Schlussfolgerungen, und der Effekt kehrt nach Absetzen zurück.
-      
-      Die ehrliche Einschätzung: Lion's Mane gehört zu den Pilz-Supplements, bei denen sich eine Beobachtung lohnt — mit wachsender Studienbasis. Für gesunde junge Erwachsene gibt es keine RCT-Belege; für ältere Erwachsene mit subjektiven Gedächtnisanliegen oder leichter kognitiver Beeinträchtigung sind erste Humanbelege vorhanden. **Produktqualität ist entscheidend**: nur Fruchtkörperextrakte oder Dual-Extrakte mit bekanntem Beta-Glucan-Gehalt sind potenzielle Wirkstoffquellen. Günstige Myzelium-auf-Getreide-Produkte bieten vermutlich wenig bis keinen Effekt.
+
+      Lion's Mane hat einen im Labor plausiblen Mechanismus (NGF-Stimulation) und einige kleine Humanstudien. In der Studie bei leichter kognitiver Beeinträchtigung (Mori et al. 2009) schnitten 15 Personen mit dem Pilz besser ab als 15 mit Placebo. Nach dem Absetzen ging der Vorteil wieder zurück. Für starke Schlussfolgerungen ist die Studie zu klein.
+
+      Die ehrliche Einschätzung: Lion's Mane gehört zu den Pilz-Supplements, bei denen sich eine Beobachtung lohnt — mit wachsender Studienbasis. Für gesunde junge Erwachsene zeigte eine kleine RCT überwiegend keinen Unterschied; für ältere Erwachsene mit subjektiven Gedächtnisanliegen oder leichter kognitiver Beeinträchtigung sind erste Humanbelege vorhanden. **Produktqualität ist entscheidend**: nur Fruchtkörperextrakte oder Dual-Extrakte mit bekanntem Beta-Glucan-Gehalt sind potenzielle Wirkstoffquellen. Günstige Myzelium-auf-Getreide-Produkte bieten vermutlich wenig bis keinen Effekt.
 
   en:
     summary: >-
-      Edible mushroom with active compounds (hericenones, erinacines) that stimulate NGF and BDNF synthesis. Early RCTs in MCI and anxiety show positive signals — evidence remains preliminary.
+      Edible mushroom whose compounds stimulate nerve growth factor (NGF) in the laboratory. Small human trials show mixed signals for cognition and mood.
     evidenceSummary: >-
-      Hericium erinaceus consistently stimulates NGF and BDNF synthesis in cell cultures and animal models. One RCT (n=49, 2019) found significant cognitive improvements in MCI patients after 16 weeks, though effects reversed upon discontinuation. A second RCT (n=77, 2023) demonstrated reductions in anxiety and depression scores. Systematic reviews rate the evidence as promising but limited by small sample sizes and lack of independent replication.
+      Extracts of Hericium erinaceus stimulate NGF production in cells and mice. In humans there are only small trials: in 30 people with mild cognitive impairment, a cognitive scale improved over 16 weeks, and the benefit declined again after stopping (Mori 2009). In healthy young adults, results are mostly neutral (Docherty 2023). Larger placebo-controlled trials on mood are missing. Products differ widely (fruiting body or mycelium).
     body: |
       ## What Is Lion's Mane?
 
@@ -213,7 +268,7 @@ locales:
 
       | Mushroom Part | Main Compounds | Key Property |
       |---|---|---|
-      | Fruiting body | Hericenones (C–H), sterols | Stimulate NGF synthesis in neurons |
+      | Fruiting body | Hericenones (C–H), sterols | Extract stimulates NGF production in astrocytoma cells; the role of the hericenones is disputed |
       | Mycelium | Erinacines (A–K), cyathane diterpenes | Strongest NGF induction; cross blood-brain barrier |
 
       **Product quality implication**: Many supplements on the market are made from **mycelium grown on grain (mycelated grain)** — a substrate consisting largely of starch with minimal erinacines or hericenones. Reputable supplements specify their source material and ideally provide standardization to beta-glucan content (&gt;20%).
@@ -224,11 +279,14 @@ locales:
 
       ### How Erinacines and Hericenones Work
 
-      Zhang et al. (PMID 31413233) investigated the NGF-inducing activity of purified Hericium compounds in primary neuron cultures:
+      Mori et al. (2008, PMID 18758067) tested an ethanol extract of the mushroom in human astrocytoma cells, not in neurons:
 
-      - **Hericenone E** and **Erinacine A** increased NGF mRNA expression by **+250–400%** relative to untreated controls
-      - **Erinacine C** showed the strongest effect among all compounds tested
-      - The mechanism operates via activation of the TrkA receptor (high-affinity NGF receptor) and the MAPK/ERK signaling pathway
+      - The extract raised NGF mRNA and the release of NGF protein, depending on the concentration
+      - **Hericenones C, D and E had no effect in these cells**; the authors suspect other compounds
+      - The effect ran through the JNK signalling pathway
+      - Mice fed 5% mushroom powder for 7 days had more NGF mRNA in the hippocampus
+
+      Whether the mushroom raises NGF in humans has not been shown.
 
       In animal models, erinacines — due to their small molecular size — demonstrated the ability to **cross the blood-brain barrier**, a significant advantage over exogenous NGF protein, which cannot.
 
@@ -240,39 +298,42 @@ locales:
 
       ## Clinical Evidence
 
-      ### Cognition in MCI: Mori et al. 2019 (PMID 30093983)
-
-      The methodologically strongest single trial on cognitive effects:
+      ### Cognition in mild cognitive impairment: Mori et al. 2009 (PMID 18844328)
 
       - **Design**: Randomized, double-blind, placebo-controlled
-      - **Population**: n=49, aged 50–80, diagnosed with Mild Cognitive Impairment (MCI) per ICD-10 criteria
-      - **Intervention**: 3 g/day Hericium erinaceus fruiting body powder (standardized) vs. placebo for **16 weeks**
-      - **Primary endpoints**: MMSE (Mini-Mental State Examination), Cognitive Function Scale (CFS)
-      - **Result**: Significant improvement in the treatment group on both scales (p&lt;0.05). No serious adverse events
-      - **Critical finding**: Four weeks after discontinuation, **cognitive scores in the treatment group returned to near-baseline** — the effect appears to require ongoing supplementation
+      - **Population**: 30 people aged 50 to 80 with mild cognitive impairment (MCI), 15 per group
+      - **Intervention**: 3 g/day (4 tablets of 250 mg three times daily, 96% mushroom powder) or placebo for **16 weeks**
+      - **Endpoint**: Cognitive scale based on the Hasegawa Dementia Scale (HDS-R)
+      - **Result**: Higher scores than with placebo at weeks 8, 12 and 16
+      - **After stopping**: Four weeks later, scores had **fallen** significantly again. A lasting benefit has therefore not been shown
 
-      **Study limitations**: n=49 is too small for robust clinical conclusions; conducted by a single research group without independent replication; results apply to MCI patients, not cognitively healthy individuals.
+      **Study limitations**: 30 people are too few for robust clinical conclusions. The result does not automatically apply to cognitively healthy people.
 
-      ### Anxiety and Depression: Nagano et al. 2023 (PMID 36345309)
+      ### Cognition in healthy people
 
-      - **Design**: Randomized, double-blind, placebo-controlled
-      - **Population**: n=77 healthy adults without clinical psychiatric diagnoses
-      - **Intervention**: 1.8 g/day Hericium extract vs. placebo for **4 weeks**
-      - **Primary endpoints**: HADS (Hospital Anxiety and Depression Scale), Pittsburgh Sleep Quality Index (PSQI)
-      - **Result**: Significant reductions in anxiety scores (p=0.04) and depression scores (p=0.02) in the treatment group. Sleep quality significantly improved (p=0.04)
-      - **Limitations**: Only 4 weeks; non-clinical population with low baseline scores; clinical relevance of these improvements is uncertain
+      - **Saitsu et al. 2019 (PMID 31413233)**: 31 healthy adults, 12 weeks of fruiting body powder (3.2 g/day). Only the MMSE improved, two other tests did not.
+      - **Docherty et al. 2023 (PMID 38004235)**: 41 healthy adults aged 18 to 45, 1.8 g/day or placebo. They were faster in the Stroop test 60 minutes after the first dose (p = 0.005). After 28 days, perceived stress was not significantly lower (p = 0.051). The authors also report null and some negative findings.
 
-      ### Systematic Review (PMID 32731006)
+      ### Mood and sleep
 
-      Spelman et al. analyzed 23 studies, including 5 human trials. Key conclusion: preclinical evidence for NGF stimulation and neuroprotection is consistent and robust; human trials show positive directional signals in MCI, mood, and gastrointestinal health, but all are limited by small sample sizes (n=30–77), short durations (4–16 weeks), and insufficient extract standardization. No RCT has been independently replicated.
+      - **Nagano et al. 2010 (PMID 20834180)**: 30 women, 4 weeks of cookies with mushroom powder (2 g/day) or placebo. The depression scale (CES-D) improved compared with their own baseline. Compared with placebo, only two individual complaints were lower.
+      - **Vigna et al. 2019 (PMID 31118969)**: 77 adults with overweight on a low-calorie diet, 8 weeks. Self-reported anxiety and sleep improved, but there was no placebo group.
+
+      ### Mild Alzheimer's disease: Li et al. 2020 (PMID 32581767)
+
+      Placebo-controlled pilot study over 49 weeks with mycelium capsules standardised to erinacine A. There was a difference in daily living skills in favour of the product. Four people dropped out because of abdominal discomfort, nausea or skin rash. A larger confirmation is missing.
+
+      ### Systematic review: Menon et al. 2025 (PMID 40959699)
+
+      The review covered 5 RCTs, 3 clinical pilot trials and 15 laboratory studies. The human trials are small (24 to 77 participants) and used different products, doses and endpoints, so their results can only be compared to a limited extent.
 
       ---
 
       ## What Is Not Established
 
-      - **Efficacy in cognitively healthy younger adults** (&lt;50 years): no RCT data
-      - **Prevention or treatment of Alzheimer's disease or other dementias**: preclinical data only
-      - **Long-term effects**: no trial has run beyond 16 weeks
+      - **Benefit in cognitively healthy younger adults**: one small RCT with mostly neutral results
+      - **Prevention or treatment of Alzheimer's disease or other dementias**: one small pilot study, no confirmation
+      - **Long-term effects**: the longest trial ran for 49 weeks
       - **Anti-aging or lifespan extension**: not studied in humans
       - **Cancer therapy**: preclinically interesting, no human evidence
       - **Superiority of supplements over whole mushroom in food**: not established
@@ -303,12 +364,12 @@ locales:
 
       | Parameter | Evidence base |
       |---|---|
-      | **Range used in human trials** | 1.0–3.0 g/day fruiting body powder or extract |
-      | **MCI trial dose** | 3 g/day fruiting body powder, 16 weeks |
-      | **Anxiety/sleep trial dose** | 1.8 g/day extract, 4 weeks |
+      | **Range used in human trials** | mostly 1–3.2 g/day mushroom powder or extract |
+      | **MCI trial (Mori 2009)** | 3 g/day mushroom powder, 16 weeks |
+      | **Trial in healthy young adults (Docherty 2023)** | 1.8 g/day, 28 days |
       | **Preferred form** | Fruiting body extract, standardized to beta-glucans |
       | **Timing** | No study-based preference; morning plausible for cognitive goals |
-      | **Onset** | 4–8 weeks for cognitive effects; effects reverse upon discontinuation |
+      | **Time course** | In the MCI trial a difference from week 8; it declined after stopping |
 
       ---
 
@@ -330,7 +391,7 @@ locales:
 
       Hericium erinaceus has a **strong safety profile** consistent with its use as a food mushroom.
 
-      **In clinical trials**: No serious adverse events reported; occasional mild gastrointestinal discomfort at higher doses.
+      **In clinical trials**: No serious adverse events reported; occasional stomach discomfort, nausea, headache or skin rash.
 
       **Case reports:**
       - Isolated cases of **contact dermatitis** from topical exposure (occupational, culinary)
@@ -346,9 +407,9 @@ locales:
 
       ## Conclusion
 
-      Lion's Mane is among the more scientifically credible cognitive supplements, supported by a biologically plausible and preclinically well-documented mechanism (NGF/BDNF stimulation) and early positive human trials. The MCI RCT (Mori et al. 2019) is genuinely noteworthy, but too small to draw firm conclusions, and the effect reverses after discontinuation.
+      Lion's Mane has a mechanism that is plausible in the laboratory (NGF stimulation) and a few small human trials. In the trial in mild cognitive impairment (Mori et al. 2009), 15 people taking the mushroom did better than 15 on placebo. The benefit declined again after stopping. The trial is too small for firm conclusions.
 
-      The honest assessment: Lion's Mane is worth watching as the evidence base grows. For cognitively healthy younger adults, no RCT evidence exists. For older adults with subjective memory concerns or mild cognitive impairment, early human data provide some support. **Product quality is critical**: only fruiting body extracts or dual-extracts with disclosed beta-glucan content are likely to contain meaningful bioactive levels. Cheap mycelium-on-grain products probably offer little to no effect.
+      The honest assessment: Lion's Mane is worth watching as the evidence base grows. For cognitively healthy younger adults, one small RCT found mostly no difference. For older adults with subjective memory concerns or mild cognitive impairment, early human data provide some support. **Product quality is critical**: only fruiting body extracts or dual-extracts with disclosed beta-glucan content are likely to contain meaningful bioactive levels. Cheap mycelium-on-grain products probably offer little to no effect.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -412,3 +473,38 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:40959699"
+  - relation: basiert_auf_studie
+    target: studie-18844328
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18844328"
+  - relation: basiert_auf_studie
+    target: studie-31413233
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31413233"
+  - relation: basiert_auf_studie
+    target: studie-20834180
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20834180"
+  - relation: basiert_auf_studie
+    target: studie-38004235
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38004235"
+  - relation: basiert_auf_studie
+    target: studie-31118969
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31118969"
+  - relation: basiert_auf_studie
+    target: studie-32581767
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:32581767"
+  - relation: basiert_auf_studie
+    target: studie-18758067
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18758067"

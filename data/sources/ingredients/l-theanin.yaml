@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 200
   publishedAt: "2026-05-16"
-  updatedAt: "2026-12-19"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -47,12 +47,12 @@ key_studies:
       en: >-
         Crossover study (n=12): 200 mg L-theanine significantly reduced heart rate and salivary IgA increase as physiological stress markers during a mental arithmetic stress task vs. placebo.
   - ref: pmid-25761837
-    targets: [depression, oxidativer-stress]
+    targets: [kognition]
     finding:
       de: >-
-        Doppelblind-Crossover (n=24): Koffein 75 mg + Theanin 50 mg war mit konsistent besserer Konzentrationsleistung und Stimmung verbunden als Placebo oder Einzelsubstanzen.
+        RCT im Crossover mit 24 Erwachsenen: 75 mg Koffein allein verbesserten Aufmerksamkeit und Stimmung. Zusammen mit 50 mg Theanin waren diese Effekte nicht mehr nachweisbar.
       en: >-
-        Double-blind crossover (n=24): Caffeine 75 mg + theanine 50 mg was associated with consistently better concentration performance and mood vs. placebo or either substance alone.
+        Crossover RCT in 24 adults: 75 mg of caffeine alone improved attention and mood. Combined with 50 mg of theanine, these effects were no longer detectable.
   - ref: pmid-42410082
     targets: [kognition, stress]
     finding:
@@ -60,13 +60,27 @@ key_studies:
         Metaanalyse (31 RCTs, n=1.168): Eine Einzeldosis von 200 mg verbesserte die Wahl-Reaktionszeit (SMD 0,51; 95%-KI 0,25–0,77). Die akute Stressreduktion war gering (SMD 0,31) und stützte sich vor allem auf Studien mit hohem Verzerrungsrisiko. Keine schweren Nebenwirkungen.
       en: >-
         Meta-analysis (31 RCTs, n=1,168): a single 200 mg dose improved choice reaction time (SMD 0.51; 95% CI 0.25–0.77). The acute stress reduction was small (SMD 0.31) and driven mainly by studies at high risk of bias. No serious adverse events.
+  - ref: pmid-18006208
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT im Crossover mit höheren Dosen: 250 mg Theanin plus 150 mg Koffein verkürzten Reaktionszeiten und erhöhten die Genauigkeit in einem Aufmerksamkeitstest. 250 mg Theanin allein führten zu mehr Kopfschmerzangaben und schlechterem Kopfrechnen.
+      en: >-
+        Crossover RCT with higher doses: 250 mg of theanine plus 150 mg of caffeine shortened reaction times and raised accuracy in an attention test. 250 mg of theanine alone led to more reported headache and worse mental arithmetic.
+  - ref: pmid-24946991
+    targets: [kognition]
+    finding:
+      de: >-
+        Meta-Analyse (11 RCTs): Koffein plus Theanin verbesserte in den ersten zwei Stunden Wachheit und den Wechsel der Aufmerksamkeit in mittlerer Stärke. Der Effekt hing eher von der Koffein- als von der Theanin-Dosis ab.
+      en: >-
+        Meta-analysis (11 RCTs): caffeine plus theanine improved alertness and attention switching to a moderate degree in the first two hours. The effect tended to depend more on the caffeine dose than on the theanine dose.
 
 locales:
   de:
     summary: >-
       L-Theanin gehört zu den populäreren Nootropics: Es wird vor allem für Ruhe ohne starke Sedierung untersucht, besonders in Kombination mit Koffein.
     evidenceSummary: >-
-      L-Theanin hat brauchbare Human-Evidenz für Stressreduktion, subjektive Entspannung und in Kombination mit Koffein teilweise messbare Aufmerksamkeitseffekte. Die Effekte sind real, aber moderat; Replikationen sind weniger konsistent als bei Koffein allein. Langzeitdaten fehlen weitgehend.
+      L-Theanin hat brauchbare Human-Evidenz für Stressreduktion, subjektive Entspannung und in Kombination mit Koffein teilweise messbare Aufmerksamkeitseffekte. Diese hängen von der Dosis ab: Mit 50 mg Theanin plus 75 mg Koffein waren sie nicht nachweisbar. Langzeitdaten fehlen weitgehend.
     body: |
       ## Was ist L-Theanin?
 
@@ -84,7 +98,7 @@ locales:
 
       **GABAerge Modulation:** Es gibt Hinweise auf eine Modulation inhibitorischer GABAerger Signale, die zur entspannenden Wirkung ohne klassische Sedierung beitragen könnte.
 
-      **Koffein-Interaktion:** Theanin und Koffein interagieren am adenosinergen System auf komplementäre Weise. Theanin kann einige der unerwünschten Aspekte von Koffein (Angst, Herzrasen bei empfindlichen Personen) abschwächen, ohne die Wachheitseffekte zu unterdrücken.
+      **Koffein-Interaktion:** Theanin und Koffein interagieren am adenosinergen System auf komplementäre Weise. Theanin kann einige der unerwünschten Aspekte von Koffein (Angst, Herzrasen bei empfindlichen Personen) abschwächen. In einer Studie mit kleinen Dosen verschwanden dabei auch die positiven Effekte auf Aufmerksamkeit und Stimmung (Dodd 2015, PMID 25761837).
 
       ## Was sagen die Studien wirklich?
 
@@ -94,7 +108,7 @@ locales:
 
       **Stressreduktion:** In kleinen Crossover-Studien reduzierte L-Theanin (200 mg) physiologische Stressmarker wie Herzrate und speichelgebundene IgA-Spiegel bei mental stressigen Aufgaben.
 
-      **Theanin + Koffein — synergistischer Effekt:** Mehrere RCTs zeigen, dass die Kombination aus L-Theanin und Koffein (~50 mg Theanin + 75 mg Koffein) bei Aufmerksamkeitsaufgaben konsistent besser abschneidet als beide Substanzen einzeln. Dies ist der am besten belegte Anwendungskontext.
+      **Theanin + Koffein, gemischte Ergebnisse je nach Dosis:** Eine Meta-Analyse von 11 RCTs (Camfield 2014, PMID 24946991) fand mit der Kombination mehr Wachheit und bessere Aufmerksamkeitswechsel in den ersten zwei Stunden. In einer RCT verbesserten 250 mg Theanin plus 150 mg Koffein Reaktionszeit und Genauigkeit (Haskell 2008, PMID 18006208). Mit 50 mg Theanin plus 75 mg Koffein, also Mengen wie in ein bis zwei Tassen Tee, waren die Vorteile des Koffeins dagegen nicht mehr nachweisbar (Dodd 2015, PMID 25761837).
 
       **Schlafqualität:** Eine randomisierte Studie an Jungen mit ADHS zeigte verbesserte objektive Schlafqualität (Aktigraphie) bei 400 mg/Tag ohne sedierende Nebenwirkungen.
 
@@ -106,18 +120,18 @@ locales:
       - Effektgrößen sind moderat und klinisch wenig spektakulär: Reaktionszeitgewinne liegen häufig im Bereich von 10–30 ms — messbar, aber im Alltag kaum spürbar.
       - Reproduzierbarkeit zwischen unabhängigen Labors ist uneinheitlicher als bei Koffein oder Kreatin.
 
-      > **Bottom Line:** Die Kombination mit Koffein ist deutlich besser belegt als L-Theanin als Einzelsupplement. Wer keinen Koffein-Kontext hat, sollte bescheidene Erwartungen mitbringen.
+      > **Bottom Line:** Die Kombination mit Koffein ist häufiger untersucht als L-Theanin allein, bringt aber nicht in jeder Dosis einen Vorteil. Wer keinen Koffein-Kontext hat, sollte bescheidene Erwartungen mitbringen.
 
       ## Theanin aus Tee vs. Supplement
 
       Ein typisches Supplement mit 200 mg L-Theanin entspricht dem Theaningehalt von ca. **5–10 Tassen Grüntee** — das ist viel Tee, enthält aber dann auch erhebliche Mengen Koffein (~150–300 mg). Die isolierte Supplementierung ergibt Sinn, wenn man das Koffein-zu-Theanin-Verhältnis bewusst steuern will.
 
-      Das in Studien gut untersuchte Verhältnis Koffein:Theanin beträgt **1:2** (z. B. 100 mg Koffein + 200 mg Theanin). Matcha enthält von Natur aus ein ähnliches Verhältnis (~1:2 bis 1:3).
+      Die hier genannten Studien prüften 75 mg Koffein mit 50 mg Theanin und 150 mg Koffein mit 250 mg Theanin. Ein bestes Verhältnis ist nicht belegt.
 
       ## Dosierung
 
       - **Allgemeine Entspannung:** 100–200 mg L-Theanin
-      - **Koffein-Kombination (in Studien):** 1:2-Verhältnis, z. B. 100 mg Koffein + 200 mg Theanin
+      - **Koffein-Kombination (in Studien):** 75 mg Koffein + 50 mg Theanin oder 150 mg Koffein + 250 mg Theanin
       - **Schlaf (Studienlage bei Kindern):** 200 mg zweimal täglich (400 mg/Tag)
       - **Einnahme:** Auf nüchternen Magen oder mit Mahlzeit — kaum Unterschied in Studien belegt
 
@@ -135,7 +149,7 @@ locales:
 
       ## Fazit
 
-      L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung und synergistische Effekte mit Koffein. Als Kombination mit Koffein im 1:2-Verhältnis ist es gut untersucht und für viele Menschen eine praktische Option. Als Solo-Supplement ohne Koffein-Kontext ist die Evidenz schwächer. Hype-Ansprüche (tiefer Schlaf, kognitive Leistungssteigerung, Anti-Aging) sind durch die vorhandene Studienlage nicht gedeckt.
+      L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung. Zusammen mit Koffein sind die Ergebnisse gemischt und hängen von der Dosis ab. Als Solo-Supplement ohne Koffein-Kontext ist die Evidenz schwächer. Hype-Ansprüche (tiefer Schlaf, kognitive Leistungssteigerung, Anti-Aging) sind durch die vorhandene Studienlage nicht gedeckt.
 
       ## Aktuelle Evidenz: Aufmerksamkeit und Stress (Metaanalyse 2026)
 
@@ -145,9 +159,9 @@ locales:
 
   en:
     summary: >-
-      L-theanine promotes relaxed alertness via alpha-wave activation. Best evidence for caffeine synergy; moderate effects on stress markers. Alone, cognitive benefits are limited.
+      L-theanine promotes relaxed alertness via alpha-wave activation. Results with caffeine are mixed and depend on the dose; small effects on stress. Alone, cognitive benefits are limited.
     evidenceSummary: >-
-      Decent human evidence for stress reduction and relaxation via EEG alpha-wave modulation. Caffeine + L-theanine combination shows consistent attention benefits in RCTs. Effects are real but moderate; most studies are small (n<30) acute crossover designs. Long-term data largely absent.
+      Decent human evidence for stress reduction and relaxation via EEG alpha-wave modulation. Combined with caffeine, results on attention are mixed and depend on the dose: with 50 mg of theanine plus 75 mg of caffeine, no benefit was detectable. Effects are moderate; most studies are small (n<30) acute crossover designs. Long-term data largely absent.
     body: |
       ## What Is L-Theanine?
 
@@ -165,7 +179,7 @@ locales:
 
       **GABAergic modulation:** Evidence suggests modulation of inhibitory GABAergic signaling, which may contribute to the relaxing effect without classical sedation.
 
-      **Caffeine interaction:** Theanine and caffeine interact complementarily at the adenosinergic system. Theanine can attenuate some undesirable effects of caffeine (anxiety, elevated heart rate in sensitive individuals) without suppressing wakefulness.
+      **Caffeine interaction:** Theanine and caffeine interact complementarily at the adenosinergic system. Theanine can attenuate some undesirable effects of caffeine (anxiety, elevated heart rate in sensitive individuals). In a study with small doses, the positive effects on attention and mood also disappeared (Dodd 2015, PMID 25761837).
 
       ## What Does the Evidence Actually Show?
 
@@ -175,7 +189,7 @@ locales:
 
       **Stress reduction:** In small crossover studies, L-theanine (200 mg) reduced physiological stress markers such as heart rate and salivary IgA levels during mentally stressful tasks (Kimura et al. 2007, n=12).
 
-      **Theanine + caffeine — synergistic effect:** Multiple RCTs show that the combination of L-theanine and caffeine (~50 mg theanine + 75 mg caffeine) consistently outperforms either substance alone on attention tasks. This is the best-supported use case (Haskell et al. 2008, n=27; Dodd et al. 2015, n=24).
+      **Theanine + caffeine, mixed results depending on the dose:** A meta-analysis of 11 RCTs (Camfield 2014, PMID 24946991) found more alertness and better attention switching with the combination in the first two hours. In one RCT, 250 mg of theanine plus 150 mg of caffeine improved reaction time and accuracy (Haskell 2008, PMID 18006208). With 50 mg of theanine plus 75 mg of caffeine, amounts similar to one to two cups of tea, the benefits of caffeine were no longer detectable (Dodd 2015, PMID 25761837).
 
       **Sleep quality:** A randomized study in boys with ADHD showed improved objective sleep quality (actigraphy) at 400 mg/day without sedative side effects (Higashiyama et al. 2011, n=98).
 
@@ -187,18 +201,18 @@ locales:
       - Effect sizes are moderate and clinically unspectacular: reaction time gains are typically in the 10–30 ms range—measurable, but barely noticeable in daily life.
       - Reproducibility across independent labs is less consistent than for caffeine or creatine.
 
-      > **Bottom line:** The combination with caffeine is far better supported than L-theanine as a standalone supplement. Without a caffeine context, expectations should be modest.
+      > **Bottom line:** The combination with caffeine has been studied more often than L-theanine alone, but it is not beneficial at every dose. Without a caffeine context, expectations should be modest.
 
       ## Tea vs. Supplement
 
       A typical 200 mg L-theanine supplement provides the theanine equivalent of approximately **5–10 cups of green tea**—which would also deliver substantial caffeine (~150–300 mg). Isolated supplementation makes sense when you want to deliberately control the caffeine-to-theanine ratio.
 
-      The well-studied caffeine:theanine ratio is **1:2** (e.g., 100 mg caffeine + 200 mg theanine). Matcha naturally provides a similar ratio (~1:2 to 1:3).
+      The studies cited here tested 75 mg of caffeine with 50 mg of theanine and 150 mg of caffeine with 250 mg of theanine. No best ratio has been established.
 
       ## Dosage
 
       - **General relaxation:** 100–200 mg L-theanine
-      - **Caffeine combination (studied ratio):** 1:2, e.g., 100 mg caffeine + 200 mg theanine
+      - **Caffeine combination (in studies):** 75 mg caffeine + 50 mg theanine or 150 mg caffeine + 250 mg theanine
       - **Sleep (data in children):** 200 mg twice daily (400 mg/day)
       - **Timing:** On an empty stomach or with a meal—no significant difference documented
 
@@ -210,7 +224,7 @@ locales:
 
       ## Summary
 
-      L-theanine is one of the **more reasonable nootropics**: no miracle effects, but measurable—if moderate—evidence for relaxation and synergistic benefits with caffeine. As a 1:2 combination with caffeine, it is well-studied and a practical option for many people. As a solo supplement without caffeine, the evidence is weaker. Hype claims (deep sleep, cognitive enhancement, anti-aging) are not supported by the existing literature.
+      L-theanine is one of the **more reasonable nootropics**: no miracle effects, but measurable—if moderate—evidence for relaxation. Together with caffeine, results are mixed and depend on the dose. As a solo supplement without caffeine, the evidence is weaker. Hype claims (deep sleep, cognitive enhancement, anti-aging) are not supported by the existing literature.
 
       ## Current evidence: attention and stress (2026 meta-analysis)
 
@@ -304,3 +318,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:42410082"
+  - relation: basiert_auf_studie
+    target: studie-18006208
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:18006208"
+  - relation: basiert_auf_studie
+    target: studie-24946991
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:24946991"

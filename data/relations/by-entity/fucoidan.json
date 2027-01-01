@@ -15,7 +15,7 @@
       "direction": "outgoing",
       "confidence": 0.75,
       "evidence_strength": "hoch",
-      "note": "Präbiotischer Mechanismus: RCT 2025 zeigt Bifidobacterium-Zunahme und Darmbarriere-Stärkung (PMID 40732054)"
+      "note": "RCT 2025: Bifidobacterium nahm zu, die Artenvielfalt nahm ab; kein gezeigter Gesundheitsnutzen (PMID 40732054)"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -39,7 +39,7 @@
       "direction": "outgoing",
       "confidence": 0.6,
       "evidence_strength": "moderat",
-      "note": "RCT 2025: Fucoidan-Supplementierung verbesserte Peak Power und Lean Body Mass während Krafttraining (PMID 41249370)"
+      "note": "Kein zusätzlicher Kraftzuwachs im Krafttraining (PMID 41249370); mehr Griffkraft bei Älteren (PMID 41124892)"
     },
     {
       "relation": "kontraindiziert_bei",
@@ -75,6 +75,14 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:41249370",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-41124892",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:41124892",
       "evidence_level": "human_rct"
     }
   ]
