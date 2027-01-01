@@ -31,7 +31,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -59,6 +59,15 @@ ratings:
     explanation:
       de: "Mikrobiologische Tests durch deutsche Labore, COAs über QR-Code abrufbar."
       en: "Microbiological tests by German labs; COAs accessible via QR code."
+
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Je nach Variante enthält eine Kapsel 12 bis 20 mg Vitamin B6. Damit erreicht oder überschreitet schon eine Kapsel die Obergrenze von 12 mg pro Tag für Erwachsene, die Vitamin B6 aus der Nahrung einschließt."
+    en: "Depending on the version, one capsule contains 12 to 20 mg of vitamin B6. A single capsule therefore reaches or exceeds the upper level of 12 mg a day for adults, which includes vitamin B6 from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2027-01-01"
 
 locales:
   de:
