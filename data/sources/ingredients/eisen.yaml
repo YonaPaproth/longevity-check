@@ -22,7 +22,7 @@ meta:
 
 efsa_notes:
   de: >-
-    EFSA-zugelassene Health Claims nach VO (EG) 1924/2006: Eisen trägt zur normalen Kognition, zum normalen Energiestoffwechsel, zur normalen Bildung roter Blutkörperchen, zum normalen Sauerstofftransport, zur normalen Funktion des Immunsystems und zur Verringerung von Müdigkeit bei. Alle Claims beziehen sich auf ausreichende Zufuhr bei Mangel, nicht auf prophylaktische Hochdosierung.
+    EFSA-zugelassene Health Claims nach VO (EG) 1924/2006: Eisen trägt zur normalen Kognition, zum normalen Energiestoffwechsel, zur normalen Bildung roter Blutkörperchen und von Hämoglobin, zum normalen Sauerstofftransport, zur normalen Funktion des Immunsystems und zur Verringerung von Müdigkeit bei. Alle Claims beziehen sich auf ausreichende Zufuhr bei Mangel, nicht auf prophylaktische Hochdosierung.
   en: >-
     EFSA-approved health claims under Regulation (EC) 1924/2006: Iron contributes to normal cognitive function, normal energy metabolism, normal formation of red blood cells and haemoglobin, normal oxygen transport, normal immune system function, and the reduction of tiredness and fatigue. All claims refer to adequate intake correcting a deficiency — not to prophylactic high-dose supplementation.
 
@@ -87,7 +87,7 @@ key_studies:
 locales:
   de:
     summary: >-
-      Essenziell für Sauerstofftransport, Energiestoffwechsel und Immunfunktion. Bei bestätigtem Mangel klar wirksam — ohne Labordiagnose sollte Eisen nicht blind supplementiert werden.
+      Essenziell für Sauerstofftransport, Energiestoffwechsel und Immunfunktion. Bei bestätigtem Mangel klar wirksam; ohne Labordiagnose sollte Eisen nicht eingenommen werden.
     evidenceSummary: >-
       Eisen ist ein essenzieller Mineralstoff mit umfangreicher klinischer Evidenz. Vegetarisch lebende Erwachsene haben im Mittel niedrigere Ferritinwerte. In den USA hatten zuletzt 17,4 % der Frauen im gebärfähigen Alter einen Eisenmangel. Ferritin unter 30 µg/L spricht bei Menschen mit ärztlicher Abklärung deutlich für einen Mangel. Eisenbisglycinat war bei Schwangeren besser verträglich als andere Eisenpräparate; für andere Gruppen fehlen Studien. Ungezieltes Supplementieren ohne Labordiagnose ist kontraindiziert.
     body: |
@@ -109,10 +109,11 @@ locales:
       ### Risikogruppen für Eisenmangel
 
       - Menstruierende Frauen (Verlust ~15–20 mg/Zyklus)
-      - Schwangere (erhöhter Bedarf ~27 mg/Tag)
+      - Schwangere (empfohlene Zufuhr 27 mg/Tag)
       - Veganer und Vegetarier (nur Nicht-Hämeisen aus Pflanzen)
-      - Leistungssportler (Hämolyse, Schweißverlust)
+      - Ausdauersportler (Hämolyse, Schweißverlust)
       - Personen mit Zöliakie, Morbus Crohn oder anderen Malabsorptionserkrankungen
+      - Menschen, die häufig Blut spenden
 
       ---
 
@@ -135,11 +136,11 @@ locales:
       | Fleisch, Fisch | +2-fach (für Nicht-Häm) | „Meat factor" — Mechanismus unklar |
       | Kaffee, schwarzer Tee | −60–90 % | Polyphenole binden Eisen |
       | Calcium | −50 % bei gleichzeitiger Einnahme | Kompetitiver Mechanismus |
-      | Phytate (Getreide) | −30–80 % | Chelatierung; Einweichen/Fermentation reduziert |
+      | Phytate (Getreide, Hülsenfrüchte) | −30–80 % | Chelatierung; Einweichen/Fermentation reduziert |
 
       ### Eisenregulation im Körper
 
-      Der Körper hat keine aktive Ausscheidung für Eisen — er reguliert ausschließlich über die Absorption. Das Protein **Hepcidin** (in der Leber produziert) ist der zentrale Regulator: Bei vollen Eisenspeichern wird Hepcidin hochreguliert und blockiert die intestinale Absorption. Bei Entzündungen steigt Hepcidin ebenfalls — weshalb Laborwerte bei Infekten nicht zuverlässig sind.
+      Der Körper hat keine aktive Ausscheidung für Eisen — er reguliert ausschließlich über die Absorption. Das Protein **Hepcidin** (in der Leber produziert) ist der zentrale Regulator: Bei vollen Eisenspeichern wird Hepcidin hochreguliert und blockiert die intestinale Absorption. Bei Entzündungen steigt Hepcidin ebenfalls — weshalb Laborwerte bei akuten Infekten und chronischen Entzündungen täuschen können.
 
       ---
 
@@ -161,7 +162,7 @@ locales:
 
       Niedrigere Speicher sind nicht dasselbe wie ein Mangel. Wie viel häufiger ein Mangel ist, sagt die Zusammenfassung der Arbeit nicht.
 
-      Praktische Konsequenz: Vegetarier sollten Ferritin regelmäßig kontrollieren und bei Werten &lt;30 µg/L supplementieren oder die Ernährung gezielt anpassen.
+      Praktische Konsequenz: Vegetarier sollten Ferritin mindestens einmal im Jahr kontrollieren lassen und bei Werten &lt;30 µg/L supplementieren oder die Ernährung gezielt anpassen.
 
       ### Bioverfügbarkeit pflanzlicher Eisenquellen
 
@@ -188,13 +189,15 @@ locales:
 
       | Parameter | Studien / Praxis |
       |---|---|
-      | **DGE-Referenzwert** | 10–15 mg/Tag (Frauen: 15 mg; Männer: 10 mg; Schwangerschaft: 27 mg) |
+      | **DGE-Referenzwert** | Männer 11 mg/Tag; Frauen 16 mg, nach der Menopause 14 mg; Schwangerschaft 27 mg |
       | **Sichere Zufuhr (EFSA 2024)** | 40 mg/Tag aus allen Quellen für Erwachsene, auch in Schwangerschaft und Stillzeit (PMID 38868106) |
       | **Bei nachgewiesenem Mangel** | Höhere Dosen nur nach Labordiagnose und mit ärztlicher Begleitung |
       | **Erhaltungsdosis** | 14–20 mg/Tag (präventiv bei Risikogruppen) |
       | **Bevorzugte Formen** | Eisenbisglycinat (bei Schwangeren besser verträglich), Eisensulfat (günstig, am besten untersucht) |
       | **Einnahmetiming** | Nüchtern oder mit Vitamin-C-Quelle — nicht gleichzeitig mit Kaffee, Tee, Calcium oder Antazida |
       | **Kontrolle** | Ferritin vor und ~8–12 Wochen nach Supplementierungsbeginn kontrollieren |
+
+      **Täglich oder jeden zweiten Tag?** Eine tägliche Dosis kann Hepcidin erhöhen und so die Aufnahme am nächsten Tag senken. Ob die Einnahme jeden zweiten Tag deshalb besser ist, ist offen: In der PANDA-Studie mit 135 Schwangeren ohne Blutarmut (PMID 42024457) sanken die Eisenwerte bei jedem Schema, und die Autoren sehen die tägliche Einnahme vorn. Das Schema gehört ärztlich besprochen.
 
       **Ist Bisglycinat besser verträglich?** Bei Schwangeren ja: In einer Meta-Analyse (Fischer 2023, PMID 36728680) gab es damit weniger Magen-Darm-Beschwerden als mit anderen Eisenpräparaten. Für Männer und nicht schwangere Frauen reichen die Studien für eine Aussage nicht aus.
 
@@ -220,34 +223,34 @@ locales:
       Eisen ist **eines der wenigen Supplemente, bei denen Überdosierung klinisch gefährlich ist.**
 
       **Häufige Nebenwirkungen bei Supplementierung:**
-      - Verstopfung, dunkler Stuhl (erwartet; kein Alarmsignal)
+      - Verstopfung, dunkler Stuhl (meist harmlos; schwarzer, teeriger oder blutiger Stuhl gehört sofort ärztlich abgeklärt)
       - Übelkeit, Magenbeschwerden (besonders Eisensulfat)
       - Metallischer Nachgeschmack
 
       **Ernstere Risiken:**
       - **Oxidativer Stress**: Freies (nicht transferrin-gebundenes) Eisen katalysiert die Bildung reaktiver Sauerstoffspezies (Fenton-Reaktion) — oxidative Schäden an DNA, Lipiden und Proteinen
-      - **Hämochromatose (hereditär)**: ~1:200–400 in der DACH-Bevölkerung sind homozygote Träger der HFE-Mutation; Eisenüberlastung kann zu Leber-, Herz- und Pankreasbeschwerden führen
-      - **Akute Vergiftung bei Kindern**: Eisenpräparate sind eine häufige Ursache für akute Vergiftungen im Kindesalter — sicher aufbewahren
+      - **Hämochromatose (hereditär)**: Etwa 1 von 200 bis 400 Menschen nordeuropäischer Abstammung trägt die HFE-Mutation auf beiden Genkopien. Eine Einnahme ohne Kontrolle kann dann Leber, Herz und Bauchspeicheldrüse schädigen
+      - **Akute Vergiftung bei Kindern**: Eisenpräparate können kleine Kinder schwer vergiften; sicher aufbewahren
 
       **Wechselwirkungen:**
       - **Calcium**: Hemmt Eisenabsorption — zeitlich trennen (mind. 2 Stunden)
-      - **Antazida, PPIs**: Reduzieren Magensäure → schlechtere Eisenabsorption
-      - **Tetracycline, Chinolone**: Eisenchelate mit Antibiotika → beides weniger wirksam
+      - **Antazida, PPIs**: Verringern die Magensäure, die für die Eisenaufnahme gebraucht wird → schlechtere Aufnahme
+      - **Tetracycline, Chinolone**: Bilden mit Eisen unlösliche Verbindungen → beides weniger wirksam; mindestens 2 Stunden Abstand
       - **Levothyroxin**: Mind. 2–4 Stunden Abstand einhalten
 
       ---
 
       ## Fazit
 
-      Eisen ist essenziell — und bei Mangel macht ein gezielte Supplementierung einen echten, messbaren Unterschied: Ferritinwerte steigen, Müdigkeit nimmt ab, kognitive Funktion verbessert sich. Die Evidenz dafür ist solide.
+      Eisen ist essenziell — und bei einem nachgewiesenen Mangel ist eine gezielte Einnahme sinnvoll: Sie füllt die Speicher auf, und Müdigkeit durch den Mangel kann nachlassen.
 
-      Aber Eisen ist **kein Wellness-Supplement für alle**. Ohne Labordiagnostik (Ferritin, ggf. Transferrinsättigung und CRP) zu supplementieren ist nicht nur unsinnig, sondern kann bei empfindlichen Personen oder Hämochromatose-Trägern aktiv schaden. Das Mantra gilt hier besonders: **Erst testen, dann supplementieren.**
+      Aber Eisen ist **kein Wellness-Supplement für alle**. Ohne Labordiagnostik (Ferritin, ggf. Transferrinsättigung und CRP) zu supplementieren ist nicht nur unsinnig, sondern kann Menschen mit Hämochromatose aktiv schaden. Das Mantra gilt hier besonders: **Erst testen, dann supplementieren.**
 
-      Risikogruppen — menstruierende Frauen, Veganer, Schwangere, Leistungssportler — sollten Ferritin mindestens einmal jährlich kontrollieren lassen.
+      Risikogruppen — menstruierende Frauen, Veganer, Schwangere, Ausdauersportler — sollten Ferritin mindestens einmal jährlich kontrollieren lassen.
 
   en:
     summary: >-
-      Essential for oxygen transport, energy metabolism, and immune function. Clearly effective when deficiency is confirmed — do not supplement without a lab diagnosis.
+      Essential for oxygen transport, energy metabolism, and immune function. Clearly effective when deficiency is confirmed; iron should not be taken without a lab diagnosis.
     evidenceSummary: >-
       Iron is an essential mineral with robust clinical evidence for correcting deficiency. Vegetarian adults have lower ferritin levels on average. In the US, 17.4% of women of reproductive age recently had iron deficiency. Ferritin below 30 µg/L strongly suggests deficiency in people presenting for medical care. In pregnant women, iron bisglycinate was better tolerated than other iron supplements; trials in other groups are lacking. Supplementing without a lab diagnosis is contraindicated.
     body: |
@@ -269,7 +272,7 @@ locales:
       ### Who Is at Risk of Iron Deficiency?
 
       - **Menstruating women** — losses of ~15–20 mg per cycle
-      - **Pregnant women** — demand rises to ~27 mg/day
+      - **Pregnant women** — recommended intake 27 mg/day
       - **Vegans and vegetarians** — rely exclusively on non-haem iron with lower bioavailability
       - **Endurance athletes** — haemolysis (foot-strike, intravascular) and sweat losses
       - **People with coeliac disease, Crohn's disease, or other malabsorption conditions**
@@ -363,7 +366,7 @@ locales:
 
       | Parameter | Evidence / Practice |
       |---|---|
-      | **RDA (EU/US)** | 8–18 mg/day (women 18 mg; men 8 mg; pregnancy 27 mg) |
+      | **Recommended intake** | DACH countries: men 11 mg/day, women 16 mg (14 mg after menopause), pregnancy 27 mg. US: men 8 mg, women 18 mg, pregnancy 27 mg |
       | **Safe intake (EFSA 2024)** | 40 mg/day from all sources for adults, including during pregnancy and breastfeeding (PMID 38868106) |
       | **Treating a deficiency** | Higher doses only after a lab diagnosis and under medical supervision |
       | **Maintenance dose** | 14–20 mg/day (preventive in at-risk groups) |
@@ -371,7 +374,7 @@ locales:
       | **Timing** | Fasting or with vitamin C — not with coffee, tea, calcium, or antacids |
       | **Monitoring** | Check ferritin before starting and ~8–12 weeks after |
 
-      **Alternate-day dosing:** Emerging evidence suggests that taking iron every other day (rather than daily) may increase absorption per dose, because daily supplementation raises hepcidin and blunts next-day absorption. Discuss with a physician for therapeutic courses.
+      **Alternate-day dosing:** A daily dose can raise hepcidin and so lower absorption the next day. Whether taking iron every other day is therefore better is open: in the PANDA trial in 135 pregnant women without anaemia (PMID 42024457), iron markers fell with every schedule, and the authors favour daily intake. Discuss the schedule with a doctor.
 
       ---
 
@@ -386,7 +389,7 @@ locales:
       - "Iron contributes to the normal function of the immune system" ✓
       - "Iron contributes to the reduction of tiredness and fatigue" ✓
 
-      These claims are scientifically valid — but refer specifically to correction of deficiency, not to supplementation in iron-replete individuals.
+      These claims are scientifically valid — but refer specifically to correction of deficiency, and do not justify blanket supplementation without a diagnostic reason.
 
       ---
 
@@ -395,14 +398,14 @@ locales:
       Iron is **one of the few supplements where overdose is clinically dangerous.**
 
       **Common side effects during supplementation:**
-      - Constipation, dark stool (expected; not a warning sign)
+      - Constipation, dark stool (usually harmless; black, tarry or bloody stool needs immediate medical attention)
       - Nausea, gastric discomfort (more frequent with sulfate)
       - Metallic aftertaste
 
       **Serious risks:**
       - **Oxidative stress:** Free (non-transferrin-bound) iron catalyses reactive oxygen species via the Fenton reaction — oxidative damage to DNA, lipids, and proteins
-      - **Hereditary haemochromatosis:** ~1 in 200–400 people in Northern Europe are homozygous HFE mutation carriers; unsupervised iron supplementation can cause liver, cardiac, and pancreatic damage
-      - **Acute poisoning in children:** Iron supplements are a leading cause of accidental poisoning in young children — store securely
+      - **Hereditary haemochromatosis:** About 1 in 200 to 400 people of Northern European descent carry the HFE mutation on both gene copies. Uncontrolled intake can then damage the liver, heart and pancreas
+      - **Acute poisoning in children:** Iron supplements can severely poison young children; store them securely
 
       **Drug interactions:**
       - **Calcium:** Inhibits iron absorption — separate by at least 2 hours
@@ -414,15 +417,15 @@ locales:
 
       ## Pregnancy
 
-      Iron demand increases substantially during pregnancy — from ~18 mg/day to ~27 mg/day — to support foetal red blood cell production and expanded maternal blood volume. Iron deficiency anaemia in pregnancy is associated with preterm birth, low birth weight, and impaired neonatal development. Routine screening and supplementation (typically 30–60 mg/day) is recommended by WHO in populations with high deficiency prevalence. In Europe, supplementation is individualised based on ferritin testing.
+      Iron demand increases during pregnancy (the US recommended intake rises from 18 to 27 mg/day) to support foetal red blood cell production and expanded maternal blood volume. Iron deficiency anaemia in pregnancy is associated with preterm birth, low birth weight, and impaired neonatal development. Routine screening and supplementation (typically 30–60 mg/day) is recommended by WHO in populations with high deficiency prevalence. In Europe, practice differs between countries; the decision belongs in medical hands and depends on the lab values.
 
       ---
 
       ## Conclusion
 
-      Iron is essential — and targeted supplementation makes a real, measurable difference when deficiency is confirmed: ferritin rises, fatigue resolves, cognitive function improves. The evidence is solid.
+      Iron is essential — and targeted intake makes sense when deficiency is confirmed: it refills the stores, and fatigue caused by the deficiency can ease.
 
-      But iron is **not a wellness supplement for everyone**. Supplementing without lab diagnostics (ferritin, ideally with CRP and transferrin saturation) is not merely pointless — it can actively harm individuals with haemochromatosis or those with chronic inflammatory conditions. The principle applies here with unusual force: **test first, then supplement.**
+      But iron is **not a wellness supplement for everyone**. Supplementing without lab diagnostics (ferritin, ideally with CRP and transferrin saturation) is not merely pointless — it can actively harm people with haemochromatosis. The principle applies here with unusual force: **test first, then supplement.**
 
       High-risk groups — menstruating women, vegans, pregnant women, endurance athletes — should check ferritin at least once a year.
 
