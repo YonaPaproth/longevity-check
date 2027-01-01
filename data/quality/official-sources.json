@@ -1,9 +1,16 @@
 {
  "version": 1,
- "note": "Official opinions with a PubMed record, supplied to reviewers as an extra source for safety, dose and product texts (scripts/qa/discover). Read in PubMed on 2026-12-31. A dossier that is not listed has no such source here, which says nothing about its safety.",
+ "note": "Official opinions with a PubMed record, supplied to reviewers as an extra source for safety, dose and product texts (scripts/qa/discover). Read in PubMed on 2026-12-31 and 2027-01-01. A dossier that is not listed has no such source here, which says nothing about its safety.",
  "dossiers": {
   "eisen": ["pmid:38868106"],
   "vitamin-b6": ["pmid:37207271"],
-  "curcumin": ["pmid:42087949", "pmid:32625480"]
+  "curcumin": ["pmid:42087949", "pmid:32625480"],
+  "vitamin-d3": ["pmid:37560437"],
+  "vitamin-d3-k2": ["pmid:37560437"],
+  "vitamin-e": ["pmid:39099617"],
+  "vitamin-a": ["pmid:38846679"],
+  "folsaeure": ["pmid:37965303"],
+  "kreatin": ["pmid:39564533"],
+  "magnesium": ["pmid:32625777"]
  }
 }
