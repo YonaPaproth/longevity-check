@@ -33,6 +33,7 @@
     "qa:benchmark": "node scripts/qa/benchmark/cli.mjs",
     "qa:claims": "node scripts/qa/claims.mjs",
     "qa:round": "node scripts/qa/round/cli.mjs",
+    "qa:discover": "node scripts/qa/discover/cli.mjs",
     "quality": "tsx scripts/quality/cli.mjs",
     "quality:audit": "node scripts/quality/audit.mjs"
   },

@@ -58,6 +58,10 @@ export function plan(config, cases, track = 'fixed', splits = ['development', 'h
 /** Everything a live run needs, checked before the first model call. */
 async function preflight(config, provider, models) {
   assertAuthorized(config);
+  return ready(provider, models);
+}
+/** The technical half of it. A caller with its own form of approval (scripts/qa/discover) checks that first. */
+export async function ready(provider, models) {
   for (const m of models) if (!m.catalog_sha256) throw new Refused('not-pinned', `${m.id} has no catalog fingerprint; run "pin" and have the result reviewed`);
   const resolved = resolveModels(models, await provider.catalog());
   for (const [i, m] of models.entries()) if (resolved[i].catalog_sha256 !== m.catalog_sha256) throw new Refused('catalog-changed', `${m.id} changed in the catalog since it was pinned`);
@@ -76,10 +80,10 @@ function violations(done, model) {
   ].filter(Boolean);
 }
 
-const NOT_RUN = ['rate-limited', 'rejected', 'no-key'];
+export const NOT_RUN = ['rate-limited', 'rejected', 'no-key'];
 
 /** One metered call. `stop` ends the run; a refused call is released because nothing ran. */
-async function call({ config, provider, budget, model, attempt, messages, schema, now }) {
+export async function call({ config, provider, budget, model, attempt, messages, schema, now }) {
   const reserve = worstCase(config, model, messages, schema);
   budget.reserve(attempt, model.id, reserve);
   const started = now();
