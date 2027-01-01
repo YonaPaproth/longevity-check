@@ -22,10 +22,12 @@ meta:
   category: metabolic
   evidenceLevel: "1"
   safety_rating: safe
+  safety_scope:
+    de: "bis 250 mg pro Tag aus Präparaten, angereicherten Lebensmitteln und Getränken"
+    en: "up to 250 mg per day from supplements, fortified foods and drinks"
   efsa_health_claims_allowed: true
-  typical_dose_mg: 300
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-31"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -45,9 +47,9 @@ key_studies:
     targets: [blutzucker]
     finding:
       de: >-
-        RCT mit Personen mit Insulinresistenz und niedrigen Magnesiumwerten: 2,5 g Magnesiumchlorid pro Tag über 3 Monate senkten den HOMA-IR von 4,6 auf 2,6. Mit Placebo änderte er sich nicht.
+        RCT mit Personen mit Insulinresistenz und niedrigen Magnesiumwerten: 2,5 g Magnesiumchlorid pro Tag über 3 Monate senkten den HOMA-IR von 4,6 auf 2,6. Mit Placebo änderte er sich nicht signifikant.
       en: >-
-        RCT in people with insulin resistance and low magnesium levels: 2.5 g magnesium chloride a day for 3 months lowered HOMA-IR from 4.6 to 2.6. It did not change with placebo.
+        RCT in people with insulin resistance and low magnesium levels: 2.5 g magnesium chloride a day for 3 months lowered HOMA-IR from 4.6 to 2.6. It did not change significantly with placebo.
   - ref: pmid-20152124
     targets: [kognition]
     finding:
@@ -59,206 +61,206 @@ key_studies:
     targets: [blutdruck, herz-kreislauf]
     finding:
       de: >-
-        Meta-Analyse (34 RCTs, n=2.028): Im Mittel 368 mg Magnesium pro Tag über 3 Monate senkten den Blutdruck systolisch um 2,0 mmHg (95%-KI 0,4–3,6) und diastolisch um 1,8 mmHg (0,7–2,8).
+        Meta-Analyse (34 RCTs, n=2.028): Im Median 368 mg Magnesium pro Tag über 3 Monate senkten den Blutdruck systolisch um 2,0 mmHg (95%-KI 0,4–3,6) und diastolisch um 1,8 mmHg (0,7–2,8).
       en: >-
         Meta-analysis (34 RCTs, n=2,028): a median of 368 mg magnesium a day for 3 months lowered blood pressure by 2.0 mmHg systolic (95% CI 0.4–3.6) and 1.8 mmHg diastolic (0.7–2.8).
   - ref: pmid-23853635
     targets: [schlaf, stress]
     finding:
       de: >-
-        RCT (46 ältere Menschen mit Schlafproblemen): 500 mg Magnesium pro Tag über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Bei der gesamten Schlafdauer gab es keinen signifikanten Unterschied.
+        RCT (46 ältere Menschen mit Schlafproblemen und niedriger Magnesiumzufuhr): 500 mg Magnesium pro Tag über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Bei der gesamten Schlafdauer gab es keinen signifikanten Unterschied.
       en: >-
-        RCT (46 older people with insomnia): 500 mg magnesium a day for 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly.
+        RCT (46 older people with insomnia and a low magnesium intake): 500 mg magnesium a day for 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly.
   - ref: pmid-41641401
     targets: [blutzucker, herz-kreislauf]
     finding:
       de: >-
-        Meta-Analyse (5 RCTs, 384 Personen mit Prädiabetes): Der wichtigste Endpunkt, der Nüchternzucker, sank nicht signifikant. Besser wurden der Zuckerwert 2 Stunden nach Belastung, HOMA-IR, Triglyzeride und HDL. Blutdruck, LDL und hs-CRP änderten sich nicht.
+        Meta-Analyse (5 RCTs, 384 Personen mit Prädiabetes): Der wichtigste Endpunkt, der Nüchternzucker, sank nicht signifikant. Besser wurden der Zuckerwert 2 Stunden nach Belastung, HOMA-IR, Triglyzeride und HDL. Blutdruck, LDL und hs-CRP änderten sich nicht signifikant.
       en: >-
-        Meta-analysis (5 RCTs, 384 people with prediabetes): the primary outcome, fasting glucose, did not fall significantly. Two-hour glucose, HOMA-IR, triglycerides and HDL improved. Blood pressure, LDL and hs-CRP did not change.
+        Meta-analysis (5 RCTs, 384 people with prediabetes): the primary outcome, fasting glucose, did not fall significantly. Two-hour glucose, HOMA-IR, triglycerides and HDL improved. Blood pressure, LDL and hs-CRP did not change significantly.
 
 locales:
   de:
     summary: >-
-      Magnesium ist an über 300 enzymatischen Reaktionen beteiligt. Niedrige Zufuhr ist in Deutschland häufig. Die Form beeinflusst Bioverfügbarkeit und Verträglichkeit deutlich.
+      Magnesium ist an über 300 enzymatischen Reaktionen beteiligt. Viele Menschen nehmen weniger auf als empfohlen. Die Form beeinflusst Bioverfügbarkeit und Verträglichkeit deutlich.
     evidenceSummary: >-
-      Für grundlegende Körperfunktionen (Energie, Muskeln, Nerven) exzellent belegt; EFSA hat zahlreiche Claims zugelassen. Eine Meta-Analyse zeigt eine Blutdrucksenkung um etwa 2 mmHg systolisch, ein RCT eine bessere Insulinsensitivität bei Mangel. Kognitive Wirkung von Mg-L-Threonat beim Menschen noch begrenzt belegt.
+      Für grundlegende Körperfunktionen (Energie, Muskeln, Nerven) exzellent belegt; EFSA hat zahlreiche Claims zugelassen. Eine Meta-Analyse zeigt eine Blutdrucksenkung um etwa 2 mmHg systolisch, ein RCT eine bessere Insulinsensitivität bei Personen mit Insulinresistenz und niedrigen Magnesiumwerten. Die Gedächtniseffekte von Mg-L-Threonat stammen aus einer Rattenstudie.
     body: |
       ## Die wichtigste Frage: Welche Form?
-      
-      Nicht alle Magnesiumformen sind gleich – das ist der häufigste Fehler beim Kauf. Viele günstige Produkte enthalten Magnesiumoxid, das bei einer Bioverfügbarkeit von ca. **4–5%** kaum sinnvoll ist.
-      
+
+      Nicht alle Magnesiumformen sind gleich – das ist der häufigste Fehler beim Kauf. Viele günstige Produkte enthalten Magnesiumoxid, das der Körper schlechter aufnimmt.
+
       | Form | Bioverfügbarkeit | Besonders geeignet für |
       |---|---|---|
-      | **Magnesiumglycinat** | Sehr hoch (~80%) | Schlaf, Nerven, allgemein – gute Verträglichkeit |
-      | **Magnesiumcitrat** | Hoch (~65%) | Allgemein; leicht abführend bei hohen Dosen |
-      | **Magnesium-L-Threonat** | Hoch (Gehirn-spezifisch) | Kognition; teurer |
-      | **Magnesiummalat** | Hoch (~60%) | Energie, Muskelkater |
-      | **Magnesiumoxid** | Sehr gering (~4–5%) | Kaum sinnvoll als Supplement |
-      
-      ## Warum ist Magnesiummangel so häufig?
-      
-      Laut Nationaler Verzehrsstudie II nehmen ca. **26–29% der deutschen Erwachsenen** weniger Magnesium auf als von der DGE empfohlen. Besonders betroffen:
-      
+      | **Magnesiumglycinat** | Gut | Allgemein; gilt als gut verträglich |
+      | **Magnesiumcitrat** | Gut | Allgemein; leicht abführend bei hohen Dosen |
+      | **Magnesium-L-Threonat** | Beim Menschen wenig untersucht | Gedächtniseffekte nur bei Ratten gezeigt; teurer |
+      | **Magnesiummalat** | Gut | Allgemein; ein besonderer Nutzen für Energie oder Muskeln ist nicht gezeigt |
+      | **Magnesiumoxid** | Gering | Andere Formen werden besser aufgenommen |
+
+      ## Wer nimmt zu wenig Magnesium auf?
+
+      Laut Nationaler Verzehrsstudie II nehmen ca. **26–29% der deutschen Erwachsenen** weniger Magnesium auf als von der DGE empfohlen. Eine niedrige Zufuhr ist noch kein nachgewiesener Mangel. Besonders betroffen:
+
       - Regelmäßiger Alkoholkonsum (erhöht renale Ausscheidung)
       - Starkes Schwitzen durch Sport (Verlust über Schweiß)
       - Einnahme von Protonenpumpenhemmern (z. B. Omeprazol) oder Diuretika
       - Diabetes mellitus Typ 2 (erhöhter renaler Verlust)
       - Ältere Menschen (geringere Absorption, weniger Aufnahme über Ernährung)
-      
+
       ## Was ist gut untersucht?
-      
+
       ### Blutdruck
-      
-      Eine Meta-Analyse von 34 RCTs (Zhang et al. 2016, PMID 27402922, n=2.028) zeigte: Im Mittel 368 mg Magnesium pro Tag senkten den systolischen Blutdruck um **2,0 mmHg** und den diastolischen um **1,8 mmHg**. Das ist ein kleiner Effekt und kein Ersatz für Medikamente.
-      
+
+      Eine Meta-Analyse von 34 RCTs (Zhang et al. 2016, PMID 27402922, n=2.028) zeigte: Im Median 368 mg Magnesium pro Tag senkten den systolischen Blutdruck um **2,0 mmHg** und den diastolischen um **1,8 mmHg**. Das ist ein kleiner Effekt und kein Ersatz für Medikamente.
+
       ### Schlafqualität
-      
-      Ein RCT (Abbasi 2012, PMID 23853635, n=46 ältere Menschen mit Schlafproblemen) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Die gesamte Schlafdauer unterschied sich nicht signifikant. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg).
-      
+
+      Ein RCT (Abbasi 2012, PMID 23853635, n=46 ältere Menschen mit Schlafproblemen und niedriger Magnesiumzufuhr) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Die gesamte Schlafdauer unterschied sich nicht signifikant. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg).
+
       ### Insulinsensitivität bei Mangel
-      
-      Guerrero-Romero et al. (2004) zeigten in einem RCT: 2,5 g MgCl₂/Tag (entspricht ca. 300 mg elementarem Magnesium) über 3 Monate reduzierte Insulinresistenz bei Personen mit Magnesiummangel signifikant. Effekt auf Insulinsensitivität bei normalen Magnesiumspiegeln schwächer belegt.
-      
-      **Prädiabetes — Meta-Analyse 2026:** Eine Meta-Analyse von 5 RCTs mit 384 Personen (PMID 41641401) fand beim wichtigsten Endpunkt, dem Nüchternzucker, keinen signifikanten Effekt. Besser wurden der Zuckerwert 2 Stunden nach Belastung, HOMA-IR, Triglyzeride und HDL. Blutdruck, LDL und hs-CRP änderten sich nicht. Die Autoren fordern größere, standardisierte Studien.
-      
+
+      Guerrero-Romero et al. (2004) zeigten in einem RCT: 2,5 g MgCl₂/Tag (rund 450 mg Magnesium, so dieselbe Arbeitsgruppe für die gleiche Lösung, [PMID 19020533](https://pubmed.ncbi.nlm.nih.gov/19020533/)) verringerten über 3 Monate die Insulinresistenz bei Personen mit Insulinresistenz und niedrigen Magnesiumwerten. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg). Effekt auf Insulinsensitivität bei normalen Magnesiumspiegeln schwächer belegt.
+
+      **Prädiabetes — Meta-Analyse 2026:** Eine Meta-Analyse von 5 RCTs mit 384 Personen (PMID 41641401) fand beim wichtigsten Endpunkt, dem Nüchternzucker, keinen signifikanten Effekt. Besser wurden der Zuckerwert 2 Stunden nach Belastung, HOMA-IR, Triglyzeride und HDL. Blutdruck, LDL und hs-CRP änderten sich nicht signifikant. Die Autoren fordern größere, standardisierte Studien.
+
       ### Energie und enzymatische Funktionen
-      
+
       Magnesium ist Cofaktor für über **300 enzymatische Prozesse**, darunter ATP-Synthese, DNA-Reparatur und Proteinsynthese. EFSA hat entsprechende Claims für normalen Energiestoffwechsel und Reduzierung von Müdigkeit auf Basis dieser fundamentalen biochemischen Rolle zugelassen.
-      
+
       ### Migräneprophylaxe
-      
-      Die Deutsche Gesellschaft für Neurologie empfiehlt Magnesium (400–600 mg/Tag) als Prophylaxe bei Migräne mit dokumentiertem Mangel – eine der wenigen nicht-medikamentösen Optionen mit konsistenter Evidenz aus mehreren RCTs.
-      
+
+      Bei Migräne werden in Leitlinien 400–600 mg Magnesium am Tag genannt. **Das liegt über der EFSA-Obergrenze von 250 mg für Präparate.** Solche Mengen gehören deshalb in ärztliche Begleitung.
+
       ## Was ist weniger klar?
-      
-      **Magnesium-L-Threonat als Kognitions-Booster:** Die Tierstudie von Slutsky et al. (2010) zeigte beeindruckende Effekte auf Gedächtnis beim Nagetier, aber Humanstudien sind noch klein und kurzfristig. Direkte kognitive Verbesserung beim gesunden Menschen ohne Mangel: nicht belegt.
-      
+
+      **Magnesium-L-Threonat als Kognitions-Booster:** Die Tierstudie von Slutsky et al. (2010) fand ein besseres Gedächtnis bei Ratten. Humanstudien sind noch klein und kurzfristig. Direkte kognitive Verbesserung beim gesunden Menschen ohne Mangel: nicht belegt.
+
       **Direkte Longevity-Wirkung:** Keine RCT-Evidenz, dass Magnesiumsupplementierung bei ausreichend Versorgten die Lebensdauer verlängert.
-      
+
       **Depressionsbehandlung:** Einige Studien zeigen Zusammenhänge mit Stimmung, aber die Evidenzqualität für therapeutische Effekte ist begrenzt.
-      
+
       ## Dosierung
-      
+
       Empfohlene Tageszufuhr laut DGE: **300–350 mg/Tag** für Erwachsene (375 mg Referenzwert auf deutschen Supplement-Etiketten).
-      
-      Bei Supplementierung: höchstens **250 mg elementares Magnesium/Tag** aus Präparaten und angereicherten Lebensmitteln. Das ist die europäische Obergrenze ab 4 Jahren; Magnesium aus normaler Nahrung zählt nicht dazu ([EFSA-Übersicht](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Auch das BfR empfiehlt höchstens 250 mg pro Tagesdosis, verteilt auf mindestens zwei Portionen ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-magnesium-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf)). Höhere Mengen aus Studien sind Studiendosen. Sie können abführend wirken (osmotischer Effekt im Darm – daher nutzen manche Magnesiumcitrat gezielt bei Verstopfung). Gut verträgliche Formen wie Magnesiumglycinat haben seltener gastrointestinale Nebenwirkungen.
-      
-      **Wann einnehmen?** Abends (vor dem Schlafengehen) wird häufig empfohlen – insbesondere bei Schlafproblemen und Magnesiumglycinat. Mahlzeiten verlangsamen die Aufnahme leicht, aber verbessern in der Regel die Verträglichkeit.
-      
+
+      Bei Supplementierung: höchstens **250 mg elementares Magnesium/Tag** aus Präparaten, angereicherten Lebensmitteln und Getränken. Das ist die europäische Obergrenze ab 4 Jahren; Magnesium aus normaler Nahrung zählt nicht dazu ([EFSA-Übersicht](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Auch das BfR empfiehlt höchstens 250 mg pro Tagesdosis, verteilt auf mindestens zwei Portionen ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-magnesium-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf)). Höhere Mengen aus Studien sind Studiendosen. Sie können abführend wirken (osmotischer Effekt im Darm – daher nutzen manche Magnesiumcitrat gezielt bei Verstopfung). Gut verträgliche Formen wie Magnesiumglycinat haben seltener gastrointestinale Nebenwirkungen.
+
+      **Wann einnehmen?** Abends (vor dem Schlafengehen) wird häufig empfohlen; ein Vorteil gegenüber anderen Zeiten ist nicht gezeigt. Mahlzeiten verlangsamen die Aufnahme leicht, aber verbessern in der Regel die Verträglichkeit.
+
       ## Limitierungen der Forschung
-      
+
       - Viele Studien haben kurze Laufzeiten (unter 3 Monate) und kleine Stichprobengrößen
       - Heterogene Studiendesigns machen Metaanalysen schwierig (verschiedene Formen, Dosen, Populations)
       - Mangel ist schwer zu definieren: Serum-Magnesium reflektiert nur ~0,3% des Körpermagnesiums und ist ein unsensibler Marker
-      - Positive Effekte auf Blutdruck und Insulinsensitivität gelten primär für Mangelpopulationen
-      
+      - Der Effekt auf die Insulinresistenz wurde bei Personen mit niedrigen Magnesiumwerten gezeigt
+
       ## EFSA-Status
-      
+
       Magnesium ist einer der am breitesten durch EFSA anerkannten Wirkstoffe. Im [EFSA-Register für Health Claims](https://www.efsa.europa.eu/en/topics/topic/nutrition) sind zugelassene Aussagen für Magnesium dokumentiert, darunter:
-      
+
       - Normaler Energiestoffwechsel
       - Normales Nervensystem und normale psychische Funktion
       - Normale Muskelkontraktion und -funktion
       - Verringerung von Müdigkeit und Ermüdung
       - Normale Proteinsynthese
       - Normale Knochen und Zähne
-      
+
       ## Fazit
-      
-      Magnesium ist ein echter Basis-Nährstoff mit breiter EFSA-Anerkennung und konsistenter Evidenz für mehrere klinische Endpunkte. Bei Mangel – der in Deutschland weit verbreitet ist – ist Supplementierung sinnvoll. Entscheidend ist die Wahl einer bioverfügbaren Form; Magnesiumoxid ist meist Geldverschwendung.
+
+      Magnesium ist ein essenzieller Mineralstoff mit mehreren zugelassenen EU-Angaben. Bei nachgewiesenem Mangel ist ein Präparat sinnvoll, höchstens 250 mg am Tag ohne ärztlichen Rat. Magnesiumoxid wird schlechter aufgenommen als andere Formen.
 
   en:
     summary: >-
       Magnesium is involved in over 300 enzymatic reactions. Low intake is common. The form significantly affects bioavailability and tolerability.
     evidenceSummary: >-
-      For core body functions (energy, muscles, nerves) the evidence is excellent; EFSA has approved numerous claims. A meta-analysis shows a blood pressure reduction of about 2 mmHg systolic, and an RCT shows improved insulin sensitivity in deficiency. Cognitive effects of Mg-L-threonate are less established in humans.
+      For core body functions (energy, muscles, nerves) the evidence is excellent; EFSA has approved numerous claims. A meta-analysis shows a blood pressure reduction of about 2 mmHg systolic, and an RCT shows improved insulin sensitivity in people with insulin resistance and low magnesium levels. The memory effects of Mg-L-threonate come from a study in rats.
     body: |
       ## The Key Question: Which Form?
-      
-      Not all magnesium forms are equal — this is the most common mistake when buying. Many cheap products contain magnesium oxide, with a bioavailability of around **4–5%**, which makes it largely pointless.
-      
+
+      Not all magnesium forms are equal — this is the most common mistake when buying. Many cheap products contain magnesium oxide, which the body absorbs less well.
+
       | Form | Bioavailability | Best suited for |
       |---|---|---|
-      | **Magnesium glycinate** | Very high (~80%) | Sleep, nerves, general — good tolerability |
-      | **Magnesium citrate** | High (~65%) | General; mildly laxative at high doses |
-      | **Magnesium L-threonate** | High (brain-specific) | Cognition; more expensive |
-      | **Magnesium malate** | High (~60%) | Energy, muscle soreness |
-      | **Magnesium oxide** | Very low (~4–5%) | Rarely worth buying as a supplement |
-      
-      ## Why Is Magnesium Deficiency So Common?
-      
-      National dietary surveys in Germany (NVS II) indicate that approximately **26–29% of German adults** consume less magnesium than recommended by the DGE. Those particularly affected include:
-      
+      | **Magnesium glycinate** | Good | General; considered well tolerated |
+      | **Magnesium citrate** | Good | General; mildly laxative at high doses |
+      | **Magnesium L-threonate** | Little studied in humans | Memory effects shown only in rats; more expensive |
+      | **Magnesium malate** | Good | General; no special benefit for energy or muscles has been shown |
+      | **Magnesium oxide** | Low | Other forms are absorbed better |
+
+      ## Who Gets Too Little Magnesium?
+
+      National dietary surveys in Germany (NVS II) indicate that approximately **26–29% of German adults** consume less magnesium than recommended by the DGE. A low intake is not yet a proven deficiency. Those particularly affected include:
+
       - Regular alcohol consumption (increases renal excretion)
       - Intense sweating through sport (loss in sweat)
       - Use of proton pump inhibitors (e.g., omeprazole) or diuretics
       - Type 2 diabetes (increased renal loss)
       - Older adults (reduced absorption, lower dietary intake)
-      
+
       Surveys in other European countries report similar patterns.
-      
+
       ## What Is Well Established?
-      
+
       ### Blood pressure
-      
+
       A meta-analysis of 34 RCTs (Zhang et al. 2016, PMID 27402922, n=2,028) showed: a median of 368 mg magnesium a day lowered systolic blood pressure by **2.0 mmHg** and diastolic by **1.8 mmHg**. This is a small effect and not a replacement for medication.
-      
+
       ### Sleep quality
-      
-      An RCT (Abbasi 2012, PMID 23853635, n=46 older people with insomnia) showed: **500 mg magnesium/day** over 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly. The study dose is above the upper level for supplements (250 mg).
-      
+
+      An RCT (Abbasi 2012, PMID 23853635, n=46 older people with insomnia and a low magnesium intake) showed: **500 mg magnesium/day** over 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly. The study dose is above the upper level for supplements (250 mg).
+
       ### Insulin sensitivity in deficiency
-      
-      Guerrero-Romero et al. (2004) demonstrated in an RCT: 2.5 g MgCl₂/day (equivalent to ~300 mg elemental magnesium) over 3 months significantly reduced insulin resistance in individuals with magnesium deficiency. Effect on insulin sensitivity in people with normal magnesium levels is less well established.
-      
-      **Prediabetes — 2026 meta-analysis:** A meta-analysis of 5 RCTs with 384 people (PMID 41641401) found no significant effect on the primary outcome, fasting glucose. Two-hour glucose, HOMA-IR, triglycerides and HDL improved. Blood pressure, LDL and hs-CRP did not change. The authors call for larger, standardized trials.
-      
+
+      Guerrero-Romero et al. (2004) demonstrated in an RCT: 2.5 g MgCl₂/day (about 450 mg magnesium, according to the same group for the same solution, [PMID 19020533](https://pubmed.ncbi.nlm.nih.gov/19020533/)) over 3 months reduced insulin resistance in people with insulin resistance and low magnesium levels. The study dose is above the upper level for supplements (250 mg). Effect on insulin sensitivity in people with normal magnesium levels is less well established.
+
+      **Prediabetes — 2026 meta-analysis:** A meta-analysis of 5 RCTs with 384 people (PMID 41641401) found no significant effect on the primary outcome, fasting glucose. Two-hour glucose, HOMA-IR, triglycerides and HDL improved. Blood pressure, LDL and hs-CRP did not change significantly. The authors call for larger, standardized trials.
+
       ### Energy and enzymatic functions
-      
+
       Magnesium is a cofactor for over **300 enzymatic processes**, including ATP synthesis, DNA repair, and protein synthesis. EFSA has approved corresponding claims for normal energy metabolism and reduction of fatigue based on this fundamental biochemical role.
-      
+
       ### Migraine prophylaxis
-      
-      German neurological guidelines recommend magnesium (400–600 mg/day) as prophylaxis for migraine in those with documented deficiency — one of the few non-pharmacological options with consistent evidence from multiple RCTs.
-      
+
+      For migraine, guidelines mention 400–600 mg magnesium a day. **This is above the EFSA upper level of 250 mg for supplements.** Such amounts should therefore only be taken under medical supervision.
+
       ## What Is Less Certain?
-      
-      **Magnesium L-threonate as a cognition booster:** The animal study by Slutsky et al. (2010) showed impressive memory effects in rodents, but human studies are still small and short-term. Direct cognitive improvement in healthy people without deficiency: not established.
-      
+
+      **Magnesium L-threonate as a cognition booster:** The animal study by Slutsky et al. (2010) found better memory in rats. Human studies are still small and short-term. Direct cognitive improvement in healthy people without deficiency: not established.
+
       **Direct longevity effects:** No RCT evidence that magnesium supplementation extends lifespan in adequately nourished individuals.
-      
+
       **Depression treatment:** Some studies show associations with mood, but evidence quality for therapeutic effects is limited.
-      
+
       ## Dosage
-      
+
       EU Reference Intake: **375 mg/day** (on supplement labels). National guidelines vary slightly.
-      
-      With supplementation: no more than **250 mg elemental magnesium/day** from supplements and fortified foods. This is the European upper level from the age of 4; magnesium naturally present in food does not count towards it ([EFSA overview](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Germany's BfR also recommends no more than 250 mg per daily dose, split into at least two portions ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-magnesium-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf), in German). Higher amounts used in trials are study doses. They can have a laxative effect (osmotic effect in the gut — some people use magnesium citrate deliberately for constipation). Highly bioavailable forms such as magnesium glycinate have fewer gastrointestinal side effects.
-      
-      **When to take:** Evening (before bed) is frequently recommended — particularly for sleep issues and magnesium glycinate. Food slows absorption slightly but generally improves tolerability.
-      
+
+      With supplementation: no more than **250 mg elemental magnesium/day** from supplements, fortified foods and drinks. This is the European upper level from the age of 4; magnesium naturally present in food does not count towards it ([EFSA overview](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Germany's BfR also recommends no more than 250 mg per daily dose, split into at least two portions ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-magnesium-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf), in German). Higher amounts used in trials are study doses. They can have a laxative effect (osmotic effect in the gut — some people use magnesium citrate deliberately for constipation). Highly bioavailable forms such as magnesium glycinate have fewer gastrointestinal side effects.
+
+      **When to take:** Evening (before bed) is frequently recommended; an advantage over other times has not been shown. Food slows absorption slightly but generally improves tolerability.
+
       ## Research Limitations
-      
+
       - Many studies have short durations (under 3 months) and small sample sizes
       - Heterogeneous study designs make meta-analyses difficult (different forms, doses, populations)
       - Deficiency is difficult to define: serum magnesium reflects only ~0.3% of total body magnesium and is an insensitive marker
-      - Positive effects on blood pressure and insulin sensitivity apply primarily to deficient populations
-      
+      - The effect on insulin resistance was shown in people with low magnesium levels
+
       ## EFSA Status
-      
+
       Magnesium is one of the most broadly recognised ingredients in the EFSA health claims register. Approved claims include:
-      
+
       - Normal energy metabolism
       - Normal nervous system and psychological function
       - Normal muscle contraction and function
       - Reduction of tiredness and fatigue
       - Normal protein synthesis
       - Normal bone and teeth
-      
+
       ## Summary
-      
-      Magnesium is a genuine foundational nutrient with broad EFSA recognition and consistent evidence for several clinical endpoints. In deficiency — which is widespread — supplementation is reasonable. Choosing a bioavailable form is essential; magnesium oxide is typically a waste of money.
+
+      Magnesium is an essential mineral with several authorised EU claims. In proven deficiency a supplement is reasonable, no more than 250 mg a day without medical advice. Magnesium oxide is absorbed less well than other forms.
 
 relations:
   - relation: hat_interaktion_mit

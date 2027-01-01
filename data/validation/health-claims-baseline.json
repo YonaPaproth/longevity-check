@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1214,
-    "high": 523,
-    "medium": 691
+    "total": 1200,
+    "high": 519,
+    "medium": 681
   },
   "entries": [
     {
@@ -71,14 +71,6 @@
       "file": "src/content/ingredients/ashwagandha.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Ashwagandha ist ein ayurvedisches Adaptogen. Kleine Studien zeigen weniger Cortisol, beim empfundenen Stress sind sie uneinig. Das BfR rät von den Präparaten ab.\""
-    },
-    {
-      "fingerprint": "018ce094a0f297a4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/products/nutricost-creatine-monohydrate.mdx",
-      "match": "nachweislich",
-      "excerpt": "Nutricost Creatine Monohydrate liefert **5 g reines Kreatin-Monohydrat pro Portion** in Pulverform. Kreatin-Monohydrat ist der meistuntersuchte und am besten belegte Wirkstoff im …"
     },
     {
       "fingerprint": "0199b18acd3057f3",
@@ -367,14 +359,6 @@
       "file": "src/pages/wirkstoffe/[slug].astro",
       "match": "Sicher",
       "excerpt": "'safe': 'Sicher',"
-    },
-    {
-      "fingerprint": "07a4dc3f58c400e8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/magnesium.mdx",
-      "match": "Schlaf",
-      "excerpt": "| **Magnesiumglycinat** | Sehr hoch (~80%) | Schlaf, Nerven, allgemein – gute Verträglichkeit |"
     },
     {
       "fingerprint": "07d36f41737b688c",
@@ -1191,14 +1175,6 @@
       "file": "src/content/products/now-foods-glycine-1000.mdx",
       "match": "Perfekt",
       "excerpt": "Das feine Pulver löst sich in warmem Wasser komplett auf und schmeckt leicht süßlich. Perfekt zur Kombination mit Magnesium oder Kollagen."
-    },
-    {
-      "fingerprint": "189ab073334efadd",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "finding: \"RCT (n=420): CoQ10 300 mg/Tag über 2 Jahre reduzierte schwere kardiovaskuläre Ereignisse (14% vs. 25% im Placebo, p=0,003) und Gesamtmortalität bei chronischer Herzinsuf…"
     },
     {
       "fingerprint": "18b159c03db2aacf",
@@ -2593,14 +2569,6 @@
       "excerpt": "Die Human-Evidenz ist gemischt. Einzelne Studien und Reviews finden kleine Vorteile bei Schlafqualität oder Einschlafproblemen, vor allem bei älteren Menschen, bei niedriger Magne…"
     },
     {
-      "fingerprint": "3e1931860c799614",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "summary: \"CoQ10 ist ein zelluläres Antioxidans, das vor allem bei Herzinsuffizienz und Statin-Nebenwirkungen untersucht wird. Bei Gesunden ohne Risikofaktoren ist der Zusatznutzen…"
-    },
-    {
       "fingerprint": "3e2dc21f7d91fffa",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2679,14 +2647,6 @@
       "file": "src/pages/en/ingredients/by-effect/index.astro",
       "match": "Stress",
       "excerpt": "'stress': '🧘 Stress',"
-    },
-    {
-      "fingerprint": "40a7f11959d7dec8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/thorne-berberine-phytosome.mdx",
-      "match": "Stress",
-      "excerpt": "- Phytosome liefert bessere Aufnahme mit weniger GI-Stress"
     },
     {
       "fingerprint": "40b8e17d3fc9ed88",
@@ -2791,14 +2751,6 @@
       "file": "src/content/ingredients/l-theanin.mdx",
       "match": "Stress",
       "excerpt": "**Einordnung:** Am besten belegt ist der kurzfristige Aufmerksamkeitsnutzen. Die Stress-Aussage sollte vorsichtig bleiben."
-    },
-    {
-      "fingerprint": "4331d7c3573b88bf",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "**Q-SYMBIO (Mortensen 2014, n=420)** ist die stärkste Studie für CoQ10: Bei Patienten mit chronischer Herzinsuffizienz reduzierte CoQ10 300 mg/Tag über 2 Jahre schwere kardiovasku…"
     },
     {
       "fingerprint": "436fcb1bc3190001",
@@ -3577,14 +3529,6 @@
       "excerpt": "- **Immunfunktion**: Akkumuliert in weißen Blutkörperchen (bis 50× höhere Konzentration als im Plasma)"
     },
     {
-      "fingerprint": "5783cdde4dbb60d4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/products/jarrow-coq10-100.mdx",
-      "match": "Anti-aging",
-      "excerpt": "explanation: \"CoQ10 has good evidence for cardiovascular support and statin-induced myopathy. Anti-aging effects in healthy individuals are less established.\""
-    },
-    {
       "fingerprint": "5785b497e00ff6f9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3913,14 +3857,6 @@
       "excerpt": "In der RCT von Chandrasekhar et al. (2012, PMID 23439798; n=64, 60 Tage) lagen Cortisol und Stress-Scores am Ende niedriger als mit Placebo. Wichtig: Die Teilnehmenden hatten chro…"
     },
     {
-      "fingerprint": "614cddd9ad94112a",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "CoQ10 hat die stärkste Evidenz bei chronischer Herzinsuffizienz (Q-SYMBIO, Mortalitätsreduktion) und bei Statin-assoziierten Myopathien. Bei älteren Menschen könnte es (in Kombina…"
-    },
-    {
       "fingerprint": "61508b612ddccb19",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4105,14 +4041,6 @@
       "excerpt": "## Ist NAC sicher?"
     },
     {
-      "fingerprint": "65b373717011f1b6",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/nutricost-creatine-monohydrate.mdx",
-      "match": "sicher",
-      "excerpt": "5 g täglich, aufgelöst in Wasser oder einem Getränk. Eine Ladephase ist optional. Langzeiteinnahme ist sicher und effektiv."
-    },
-    {
       "fingerprint": "65f92dd16f97e4ae",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4247,14 +4175,6 @@
       "file": "src/content/ingredients/ashwagandha.mdx",
       "match": "Stress",
       "excerpt": "### Am besten untersucht: Stress"
-    },
-    {
-      "fingerprint": "695db4025036dbd4",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "| Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur unter ärztlicher Überwachung (Q-SYMBIO: 2 Jahre) |"
     },
     {
       "fingerprint": "697a57a8b82dc716",
@@ -4457,20 +4377,20 @@
       "excerpt": "- **Effects of Curcumin Supplementation on Exercise Recovery, Oxidative Stress, Inflammation, Muscle Damage, and Performance in Exercise and Sport Contexts: A Systematic Review**"
     },
     {
-      "fingerprint": "6f91e74edd13201a",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "evidenceSummary: \"Q-SYMBIO (n=420) und KiSel-10 zeigen positive Ergebnisse für CoQ10 bei Herzinsuffizienz und älteren Erwachsenen. Statin-assoziierte Myopathie: mehrere kleine RCT…"
-    },
-    {
       "fingerprint": "6f9573464d0d655f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/ingredients/gaba.mdx",
       "match": "stress",
       "excerpt": "evidenceSummary: \"GABA is the brain's primary inhibitory neurotransmitter, making oral supplementation theoretically appealing for stress and sleep. However, evidence remains weak…"
+    },
+    {
+      "fingerprint": "6f9c43341440219e",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "summary: \"CoQ10 wird vor allem bei Herzinsuffizienz (zusätzlich zur Standardtherapie) und bei Muskelbeschwerden unter Statinen untersucht. Bei Gesunden ist der Zusatznutzen unklar…"
     },
     {
       "fingerprint": "6fd510a277c2052d",
@@ -4655,14 +4575,6 @@
       "file": "src/content/en/products/double-wood-bacopa-320.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Multiple 12-week studies show meaningful improvements in memory and stress with 300 mg bacopa daily.\""
-    },
-    {
-      "fingerprint": "748f1ee6d4f8da73",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-magnesium-citrate-400.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "explanation: \"Magnesium unterstützt mehr als 300 Enzyme, mit Evidenz für Muskelkrämpfe und Schlafqualität.\""
     },
     {
       "fingerprint": "75115afe1bb43212",
@@ -6009,6 +5921,14 @@
       "excerpt": "Wenn sich die Effekte in der Volltextprüfung sauber bestätigen, ist das ein Kandidat für eine deutlich stärkere Positionierung von Safran im Dossier: nicht als Wellness-Zutat, son…"
     },
     {
+      "fingerprint": "9cbb1bed60741eb0",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "finding: \"RCT (n=420, mittelschwere bis schwere Herzinsuffizienz, zusätzlich zur Standardtherapie): Mit 300 mg CoQ10 pro Tag über 2 Jahre traten schwere kardiovaskuläre Ereignisse…"
+    },
+    {
       "fingerprint": "9d3ab6d74db66227",
       "severity": "high",
       "rule": "disease-treatment",
@@ -6039,6 +5959,14 @@
       "file": "src/content/products/thorne-glycine-1000.mdx",
       "match": "Schlafqualität",
       "excerpt": "explanation: \"Glycin unterstützt Schlafqualität, Glukosekontrolle und Kollagenbildung laut mehreren Humanstudien.\""
+    },
+    {
+      "fingerprint": "9e3b2b75da26c18d",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "| Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur ärztlich begleitet und zusätzlich zur Standardtherapie (Q-SYMBIO: 2 Jahre) |"
     },
     {
       "fingerprint": "9e82e719e80dd805",
@@ -6609,14 +6537,6 @@
       "excerpt": "- **Muskuläre Effekte:** Koffein verbessert die Kalzium-Freisetzung aus dem sarkoplasmatischen Retikulum der Muskelzellen, was die Kontraktionsstärke steigern kann."
     },
     {
-      "fingerprint": "adbdb84f91f35ec6",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/kreatin.mdx",
-      "match": "Sicher",
-      "excerpt": "finding: \"Konsensusdokument: Kreatin ist das am besten belegte legale ergogene Supplement. Sicher bei Langzeitanwendung (bis 5 Jahre untersucht), keine Nierentoxizität bei Gesunde…"
-    },
-    {
       "fingerprint": "ae10000456f060b7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6831,6 +6751,14 @@
       "file": "src/pages/en/ingredients/index.astro",
       "match": "Stress",
       "excerpt": "'stress': 'Stress',"
+    },
+    {
+      "fingerprint": "b4348bd0d68cf4b3",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/biogena-magnesium-7-salze.mdx",
+      "match": "Schlaf",
+      "excerpt": "explanation: \"Magnesium trägt zu einer normalen Muskel- und Nervenfunktion bei (zugelassene EU-Angaben). Zum Schlaf gibt es hier nur eine kleine Studie mit 46 älteren Menschen und…"
     },
     {
       "fingerprint": "b46849c98484b8e6",
@@ -7345,14 +7273,6 @@
       "excerpt": "## Ist EGCG sicher?"
     },
     {
-      "fingerprint": "bfa1a3a21cba2a3e",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/biogena-magnesium-7-salze.mdx",
-      "match": "Schlaf",
-      "excerpt": "explanation: \"Magnesium gehört zu den bestuntersuchten Mineralstoffen mit starker Evidenz für Muskel, Nerven und Schlaf.\""
-    },
-    {
       "fingerprint": "c01fc46e6163a8da",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -7439,6 +7359,14 @@
       "file": "src/content/research-review/2026-06-20.mdx",
       "match": "Diabetes",
       "excerpt": "- **Phosphatidylserin:** Erster RCT mit mechanistischer Erklärung für vaskuläre Verbesserungen bei Typ-2-Diabetes"
+    },
+    {
+      "fingerprint": "c12f74faa56884b7",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "Am besten untersucht ist CoQ10 bei mittelschwerer bis schwerer Herzinsuffizienz (Q-SYMBIO, zusätzlich zur Standardtherapie) und bei Muskelbeschwerden unter Statinen. Bei älteren M…"
     },
     {
       "fingerprint": "c13995b989abe7f2",
@@ -8305,14 +8233,6 @@
       "excerpt": "description=\"Finde Supplements nach Gesundheitsziel: Kognition, Schlaf, Herz, Immunsystem, Longevity und mehr — evidenzbasiert sortiert.\""
     },
     {
-      "fingerprint": "d90cabf355fa9c43",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/bloom-naturals-magtein-magnesium-l-threonat.mdx",
-      "match": "Fokus",
-      "excerpt": "- **Plausibel für Nutzer mit Brain-/Sleep-Interesse** statt klassischem Muskel-Fokus"
-    },
-    {
       "fingerprint": "d94381e9102b082f",
       "severity": "high",
       "rule": "disease-treatment",
@@ -8559,14 +8479,6 @@
       "file": "src/content/ingredients/berberine.mdx",
       "match": "wirkt",
       "excerpt": "Berberin wirkt über mehrere, teilweise noch nicht vollständig verstandene Wege:"
-    },
-    {
-      "fingerprint": "e01c20d23a969e70",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/biogena-coq10-100.mdx",
-      "match": "Ideal",
-      "excerpt": "verdictNote: \"Hochwertige CoQ10-Formulierung mit liposomaler Absorption. Ideal für Herz- und Energiestoffwechsel.\""
     },
     {
       "fingerprint": "e073f19b59d1f505",
@@ -8857,12 +8769,12 @@
       "excerpt": "- **ClinicalTrials.gov-Registrierungen ohne Ergebnisse** (NR bei Nierenerkrankung, Taurin bei Post-COVID, Magnesium für Schlaf bei Frauen)"
     },
     {
-      "fingerprint": "e76f70fdc39b8d9c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/thorne-magnesium-bisglycinate.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "explanation: \"Magnesium fördert Muskelentspannung und Schlafqualität, Glycinat ist besonders bioverfügbar.\""
+      "fingerprint": "e7d8f8de5188e261",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "evidenceSummary: \"Q-SYMBIO (n=420): weniger schwere Ereignisse bei mittelschwerer bis schwerer Herzinsuffizienz, zusätzlich zur Standardtherapie. KiSel-10 (n=443, ältere Menschen)…"
     },
     {
       "fingerprint": "e840e36425b1557f",
@@ -9009,14 +8921,6 @@
       "excerpt": "evidenceSummary: \"SAMe is a central methyl donor. Results in depression are inconsistent: a 2016 Cochrane review found no strong evidence of a difference from placebo, while a lar…"
     },
     {
-      "fingerprint": "ec8fbcde366aceea",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/biogena-coq10-100.mdx",
-      "match": "Ideal",
-      "excerpt": "verdictNote: \"High-quality CoQ10 formulation with liposomal absorption. Ideal for cardiovascular and energy metabolism.\""
-    },
-    {
       "fingerprint": "ecce021b323f3747",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9031,6 +8935,14 @@
       "file": "src/pages/ernaehrungs-check.astro",
       "match": "Stress",
       "excerpt": "hoch:    'Deine Ernährung liefert wenig der wichtigsten Magnesiumquellen, und Sport oder Stress erhöhen den Bedarf zusätzlich. Magnesiummangel äußert sich oft in Muskelkrämpfen, s…"
+    },
+    {
+      "fingerprint": "ed8afb137ecc612e",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "**Q-SYMBIO (Mortensen 2014, n=420)** ist die wichtigste Studie dazu: Bei mittelschwerer bis schwerer Herzinsuffizienz traten mit 300 mg CoQ10 pro Tag, zusätzlich zur Standardthera…"
     },
     {
       "fingerprint": "edb7b1b476651edf",
@@ -9119,14 +9031,6 @@
       "file": "src/content/ingredients/glynac.mdx",
       "match": "sicher",
       "excerpt": "Beide Einzelsubstanzen gut charakterisiert und seit Jahrzehnten in Gebrauch. NAC: bei sehr hohen Dosen (>3 g/Tag) mögliche GI-Nebenwirkungen. Glycin: sehr sicher. Bei Asthma NAC m…"
-    },
-    {
-      "fingerprint": "ef39f0d32953ffca",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/kreatin.mdx",
-      "match": "gut belegt",
-      "excerpt": "Die Meta-Analyse von Chilibeck et al. (2017, 22 RCTs) zeigte, dass ältere Erwachsene mit Kreatin+Krafttraining durchschnittlich +1,37 kg mehr fettfreie Masse gewannen als mit Trai…"
     },
     {
       "fingerprint": "ef898983ee24a04c",
@@ -9409,14 +9313,6 @@
       "excerpt": "Baicalin is mechanistically fascinating and traditional Chinese medicine has a long history of use. However, the gap between preclinical promise and clinical reality is wide. Unti…"
     },
     {
-      "fingerprint": "f7868b04efdb52f0",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Therapie",
-      "excerpt": "| Systolischer Blutdruck | 100–200 mg/Tag | 12 Wochen | Keine First-Line-Therapie; adjuvant zu etablierten Verfahren |"
-    },
-    {
       "fingerprint": "f7b744b6aa5f7af0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9615,14 +9511,6 @@
       "file": "src/content/en/ingredients/mangan.mdx",
       "match": "longevity",
       "excerpt": "- **Supplementation benefit in healthy individuals**: No strong clinical trial evidence shows that giving healthy, adequately nourished adults manganese supplements improves bone …"
-    },
-    {
-      "fingerprint": "fb3ae584c3753489",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/thorne-berberine-phytosome.mdx",
-      "match": "stress",
-      "excerpt": "- Phytosome delivers better absorption with less GI stress"
     },
     {
       "fingerprint": "fbaf82de4fcad465",

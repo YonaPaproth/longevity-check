@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 8
     explanation:
-      de: "CoQ10/Ubiquinol hat solide Evidenz für Herzgesundheit, besonders ab 40+ und bei Statin-Einnahme."
-      en: "CoQ10/ubiquinol has solid evidence for heart health, especially from age 40+ and with statin use."
+      de: "CoQ10 wurde vor allem an Patientinnen und Patienten untersucht, zusätzlich zu ihren Medikamenten. Bei Gesunden ist kein Nutzen belegt. Zu Muskelbeschwerden unter Statinen widersprechen sich die Studien. Ein Vorteil von Ubiquinol gegenüber Ubiquinon ab 40 Jahren ist nicht gezeigt."
+      en: "CoQ10 has mainly been studied in patients, in addition to their medication. No benefit is established in healthy people. Studies on muscle symptoms under statins conflict. An advantage of ubiquinol over ubiquinone from age 40 has not been shown."
   valueForMoney:
     score: 5
     explanation:
@@ -54,9 +54,9 @@ ratings:
 locales:
   de:
     summary: "Aktive Ubiquinol-Form von CoQ10, direkt nutzbar ohne körpereigene Umwandlung, Kaneka-Qualität."
-    verdictNote: "Premium-Ubiquinol mit Kaneka-Qualität, aber 50 mg ist für viele Anwender zu niedrig dosiert."
+    verdictNote: "Premium-Ubiquinol mit Kaneka-Qualität, aber 50 mg liegt unter den Dosen der meisten Studien."
     body:
-      description: "Ubiquinol ist die reduzierte, bioaktive Form von Coenzym Q10. Der Körper muss konventionelles Ubiquinon erst umwandeln — dieser Schritt wird mit zunehmendem Alter ineffizienter. BIOGENA verwendet Kaneka Ubiquinol, den weltweit führenden Markenrohstoff."
+      description: "Ubiquinol ist die reduzierte, bioaktive Form von Coenzym Q10. Der Körper muss konventionelles Ubiquinon erst umwandeln — ob das im Alter einen gesundheitlichen Unterschied macht, ist nicht gezeigt. BIOGENA verwendet Kaneka Ubiquinol, den weltweit führenden Markenrohstoff."
       pros:
         - "Aktive Ubiquinol-Form — direkt bioverfügbar"
         - "Kaneka-Rohstoff (japanischer Marktführer)"
@@ -65,13 +65,13 @@ locales:
       cons:
         - "Nur 50 mg pro Softgel — klinische Studien arbeiten meist mit 100–200 mg"
         - "Hoher Preis pro mg im Marktvergleich"
-        - "Für therapeutische Dosierung 2–4 Kapseln nötig, was die Kosten verdoppelt"
+        - "Für 100–200 mg pro Tag sind 2–4 Softgels nötig, das verdoppelt bis vervierfacht die Kosten"
       usage: "1 Softgel täglich zu einer fetthaltigen Mahlzeit. Bei Statin-Einnahme ggf. 2 Softgels nach ärztlicher Rücksprache."
   en:
     summary: "Active ubiquinol form of CoQ10, directly usable without bodily conversion, Kaneka quality."
-    verdictNote: "Premium ubiquinol with Kaneka quality, but 50 mg is underdosed for many users."
+    verdictNote: "Premium ubiquinol with Kaneka quality, but 50 mg is below the doses used in most trials."
     body:
-      description: "Ubiquinol is the reduced, bioactive form of Coenzyme Q10. The body must first convert conventional ubiquinone — this step becomes less efficient with age. BIOGENA uses Kaneka ubiquinol, the world's leading branded raw material."
+      description: "Ubiquinol is the reduced, bioactive form of Coenzyme Q10. The body must first convert conventional ubiquinone — whether this makes a health difference in older age has not been shown. BIOGENA uses Kaneka ubiquinol, the world's leading branded raw material."
       pros:
         - "Active ubiquinol form — directly bioavailable"
         - "Kaneka raw material (Japanese market leader)"
@@ -80,6 +80,6 @@ locales:
       cons:
         - "Only 50 mg per softgel — clinical studies typically use 100–200 mg"
         - "High price per mg compared to market"
-        - "Requires 2–4 capsules for therapeutic dosing, which doubles costs"
+        - "100–200 mg a day takes 2–4 softgels, which doubles to quadruples the cost"
       usage: "1 softgel daily with a fat-containing meal. With statin use, possibly 2 softgels after consulting your doctor."
 ---

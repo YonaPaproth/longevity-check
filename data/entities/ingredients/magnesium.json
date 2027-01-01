@@ -2,7 +2,7 @@
   "id": "magnesium",
   "type": "ingredient",
   "name": "Magnesium",
-  "summary": "Magnesium ist an über 300 enzymatischen Reaktionen beteiligt. Niedrige Zufuhr ist in Deutschland häufig. Die Form beeinflusst Bioverfügbarkeit und Verträglichkeit deutlich.",
+  "summary": "Magnesium ist an über 300 enzymatischen Reaktionen beteiligt. Viele Menschen nehmen weniger auf als empfohlen. Die Form beeinflusst Bioverfügbarkeit und Verträglichkeit deutlich.",
   "aliases": [
     "Magnesiumglycinat",
     "Magnesiumcitrat",
@@ -13,9 +13,12 @@
   "category": "metabolic",
   "evidenceLevel": 1,
   "safety": "safe",
+  "safety_scope": {
+    "de": "bis 250 mg pro Tag aus Präparaten, angereicherten Lebensmitteln und Getränken",
+    "en": "up to 250 mg per day from supplements, fortified foods and drinks"
+  },
   "efsa_approved": true,
-  "updatedAt": "2026-12-31",
-  "typical_dose_mg": 300,
+  "updatedAt": "2027-01-01",
   "external_ids": {
     "wikidata": {
       "qid": "Q660",

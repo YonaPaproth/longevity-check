@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 8
     explanation:
-      de: "Gleiche solide Studienlage für CoQ10-Supplementierung."
-      en: "Solid and consistent evidence base for CoQ10 supplementation."
+      de: "CoQ10 wurde vor allem an Patientinnen und Patienten untersucht, zusätzlich zu ihren Medikamenten. Bei Gesunden ist kein Nutzen belegt. Zu Muskelbeschwerden unter Statinen widersprechen sich die Studien."
+      en: "CoQ10 has mainly been studied in patients, in addition to their medication. No benefit is established in healthy people. Studies on muscle symptoms under statins conflict."
   valueForMoney:
     score: 6
     explanation:
@@ -53,10 +53,10 @@ ratings:
 
 locales:
   de:
-    summary: "Kaneka-Q10 in MCT-Softgels ohne Piperin – gut geeignet für empfindliche Mägen und tägliche Nutzung im Herz-Kontext."
+    summary: "Kaneka-Q10 in MCT-Softgels ohne Piperin – 200 mg pro Softgel."
     verdictNote: "Sauberes Label, allergenfrei und weiterhin bezahlbar trotz Kaneka-Rohstoff."
     body:
-      description: "NOWs Softgels liefern 200 mg CoQ10 gelöst in MCT-Öl mit natürlichem Vitamin E als Antioxidans. Ohne Piperin ist das Produkt magenfreundlicher."
+      description: "NOWs Softgels liefern 200 mg CoQ10 gelöst in MCT-Öl mit natürlichem Vitamin E als Antioxidans. Piperin ist nicht enthalten."
       pros:
         - "Kaneka-Rohstoff mit natürlicher Fermentation"
         - "Weiche Gelkapseln lassen sich gut schlucken"
@@ -64,12 +64,12 @@ locales:
       cons:
         - "Etwas teurer als Konkurrenzprodukte"
         - "Nur ubiquinonisch, kein Ubiquinol"
-      usage: "1 Softgel zusammen mit der größten Mahlzeit, optional zweite Portion bei hoher körperlicher Belastung."
+      usage: "1 Softgel zusammen mit der größten Mahlzeit."
   en:
-    summary: "Kaneka CoQ10 in MCT softgels without piperine — gentle on the stomach, suitable for daily cardiovascular use."
+    summary: "Kaneka CoQ10 in MCT softgels without piperine — 200 mg per softgel."
     verdictNote: "Clean label, allergen-free, and still affordable given the Kaneka ingredient source."
     body:
-      description: "NOW's softgels deliver 200 mg CoQ10 dissolved in MCT oil with natural vitamin E as an antioxidant. The piperine-free formula is easier on the stomach."
+      description: "NOW's softgels deliver 200 mg CoQ10 dissolved in MCT oil with natural vitamin E as an antioxidant. It contains no piperine."
       pros:
         - "Kaneka ingredient, naturally fermented"
         - "Soft softgels easy to swallow"
@@ -77,5 +77,5 @@ locales:
       cons:
         - "Slightly more expensive than comparable products"
         - "Ubiquinone form only — no ubiquinol"
-      usage: "1 softgel with the largest meal of the day. An optional second serving can be added during periods of high physical demand."
+      usage: "1 softgel with the largest meal of the day."
 ---
