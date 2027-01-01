@@ -50,12 +50,12 @@ key_studies:
       en: >-
         Meta-analysis (8 RCTs included): compared with placebo, pain scores (PVAS, 3 RCTs) fell by 2.04 points and the WOMAC score (4 studies) by 15.36 points. According to the authors, the number, size and quality of the trials do not allow definitive conclusions.
   - ref: pmid-22407780
-    targets: [schmerz, gelenke]
+    targets: [gelenke, entzuendung, schmerz]
     finding:
       de: >-
-        Pilot-RCT, n=45: Curcumin-Gruppe (500 mg/Tag) zeigte bessere Schmerzreduktion als Diclofenac-Natriumgruppe. Begrenzt durch kleine Fallzahl und kurze Laufzeit (8 Wochen).
+        Pilot-RCT mit 45 Personen mit aktiver rheumatoider Arthritis in drei Gruppen: Curcumin (500 mg), Diclofenac (50 mg) oder beides. Alle Gruppen besserten sich, die Curcumin-Gruppe schnitt besser ab als die Diclofenac-Gruppe. Keine Placebogruppe.
       en: >-
-        Pilot RCT, n=45: Curcumin group (500 mg/day) showed superior pain reduction vs. diclofenac sodium. Limited by small sample size and short duration (8 weeks).
+        Pilot RCT in 45 people with active rheumatoid arthritis in three groups: curcumin (500 mg), diclofenac (50 mg) or both. All groups improved, and the curcumin group did better than the diclofenac group. No placebo group.
   - ref: pmid-36649934
     targets: [herz-kreislauf]
     finding:
@@ -77,6 +77,20 @@ key_studies:
         RCT mit 367 Personen mit Kniearthrose, 4 Wochen: 1.500 mg Kurkuma-Extrakt pro Tag waren bei Schmerz und Funktion (WOMAC) 1.200 mg Ibuprofen nicht unterlegen, bei der Steifigkeit war das nicht gesichert. Bauchschmerzen waren mit Ibuprofen häufiger.
       en: >-
         RCT in 367 people with knee osteoarthritis, 4 weeks: 1,500 mg of turmeric extract per day was non-inferior to 1,200 mg of ibuprofen for pain and function (WOMAC); for stiffness this was not established. Abdominal pain was more frequent with ibuprofen.
+  - ref: pmid-29246725
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT mit 40 Erwachsenen ohne Demenz, 18 Monate, 90 mg Curcumin (Theracurmin) 2× täglich: Gedächtnis und Aufmerksamkeit besserten sich mit Curcumin; im direkten Gruppenvergleich war der Unterschied knapp (p = 0,05 und p = 0,04).
+      en: >-
+        RCT in 40 adults without dementia, 18 months, 90 mg of curcumin (Theracurmin) twice daily: memory and attention improved with curcumin; in the direct group comparison, the difference was borderline (p = 0.05 and p = 0.04).
+  - ref: pmid-25277322
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT mit 60 Gesunden von 60 bis 85 Jahren, 400 mg Longvida über 4 Wochen: Arbeitsgedächtnis und einzelne Stimmungswerte waren besser als mit Placebo.
+      en: >-
+        RCT in 60 healthy adults aged 60 to 85, 400 mg of Longvida for 4 weeks: working memory and some mood measures were better than with placebo.
 
 locales:
   de:
@@ -127,7 +141,7 @@ locales:
 
       ### Kognition und Neuroinflammation
 
-      Bei Menschen: Wenige RCTs, keine überzeugenden Humanstudien für Kognition. Tiermodelle zeigen Effekte auf Neuroinflammation und β-Amyloid, aber humanstudien fehlen.
+      Beim Menschen gibt es wenige kleine RCTs. Bei 40 Erwachsenen ohne Demenz besserten sich Gedächtnis und Aufmerksamkeit über 18 Monate, der Unterschied zu Placebo war aber knapp (Small 2018, PMID 29246725). Bei 60 gesunden Älteren war das Arbeitsgedächtnis nach 4 Wochen besser als mit Placebo (Cox 2015, PMID 25277322). Ob Curcumin vor einer Demenz bewahrt, ist nicht gezeigt. Tiermodelle zeigen Effekte auf Neuroinflammation und β-Amyloid.
 
       ## Limitationen und kritische Punkte
 
@@ -198,7 +212,7 @@ locales:
 
       ### Cognition and Neuroinflammation
 
-      **In humans:** Virtually no RCT data. Animal models show effects on neuroinflammation and β-amyloid, but human studies are entirely absent.
+      **In humans**, there are a few small RCTs. In 40 adults without dementia, memory and attention improved over 18 months, but the difference from placebo was borderline (Small 2018, PMID 29246725). In 60 healthy older adults, working memory was better than with placebo after 4 weeks (Cox 2015, PMID 25277322). Protection against dementia has not been shown. Animal models show effects on neuroinflammation and β-amyloid.
 
       ## Key Limitations and Critical Points
 
@@ -393,3 +407,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:24672232"
+  - relation: basiert_auf_studie
+    target: studie-29246725
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:29246725"
+  - relation: basiert_auf_studie
+    target: studie-25277322
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:25277322"

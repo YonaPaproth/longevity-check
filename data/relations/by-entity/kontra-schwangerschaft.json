@@ -3,12 +3,6 @@
   "relations": [
     {
       "relation": "kontraindiziert_bei",
-      "target": "vitamin-b6",
-      "direction": "incoming",
-      "confidence": 0.7
-    },
-    {
-      "relation": "kontraindiziert_bei",
       "target": "ashwagandha",
       "direction": "incoming",
       "confidence": 0.7

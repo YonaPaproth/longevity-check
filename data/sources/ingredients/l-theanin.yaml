@@ -26,12 +26,12 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-22214254
-    targets: [oxidativer-stress, schlaf]
+    targets: [schlaf]
     finding:
       de: >-
-        Randomisierter Doppelblind-Crossover (n=98 Jungen): 400 mg L-Theanin/Tag (2×200 mg) verbesserte objektive Schlafqualität (gemessen per Aktigraphie) ohne sedierende Nebenwirkungen.
+        RCT mit 98 Jungen mit ADHS (8 bis 12 Jahre), 6 Wochen, zwei Parallelgruppen: 400 mg L-Theanin pro Tag (je 200 mg morgens und nachmittags). Schlafanteil und Schlafeffizienz waren besser als mit Placebo, die Einschlafzeit blieb gleich. Keine nennenswerten unerwünschten Ereignisse.
       en: >-
-        Randomized double-blind crossover (n=98 boys): 400 mg L-theanine/day (2×200 mg) improved objective sleep quality (measured by actigraphy) without sedative side effects.
+        RCT in 98 boys with ADHD (aged 8 to 12), 6 weeks, two parallel groups: 400 mg of L-theanine per day (200 mg in the morning and 200 mg in the afternoon). Sleep percentage and sleep efficiency were better than with placebo; time to fall asleep was unchanged. No significant adverse events.
   - ref: pmid-18296328
     targets: [muskel, oxidativer-stress]
     finding:
@@ -80,7 +80,7 @@ locales:
     summary: >-
       L-Theanin gehört zu den populäreren Nootropics: Es wird vor allem für Ruhe ohne starke Sedierung untersucht, besonders in Kombination mit Koffein.
     evidenceSummary: >-
-      L-Theanin hat brauchbare Human-Evidenz für Stressreduktion, subjektive Entspannung und in Kombination mit Koffein teilweise messbare Aufmerksamkeitseffekte. Diese hängen von der Dosis ab: Mit 50 mg Theanin plus 75 mg Koffein waren sie nicht nachweisbar. Langzeitdaten fehlen weitgehend.
+      Eine Meta-Analyse (31 RCTs) fand nach 200 mg L-Theanin schnellere Reaktionen in Aufmerksamkeitstests. Der Effekt auf akuten Stress war klein und stammt vor allem aus Studien mit hohem Verzerrungsrisiko. Mit Koffein sind Aufmerksamkeitseffekte teilweise messbar. Diese hängen von der Dosis ab: Mit 50 mg Theanin plus 75 mg Koffein waren sie nicht nachweisbar. Langzeitdaten fehlen weitgehend.
     body: |
       ## Was ist L-Theanin?
 
@@ -106,11 +106,11 @@ locales:
 
       **Alpha-Wellen im EEG:** Mehrere Studien belegen eine messbare Erhöhung der Alpha-Wellenkraft bei 50–200 mg L-Theanin. Dies ist der robusteste biologische Marker für die Wirkung von L-Theanin.
 
-      **Stressreduktion:** In kleinen Crossover-Studien reduzierte L-Theanin (200 mg) physiologische Stressmarker wie Herzrate und speichelgebundene IgA-Spiegel bei mental stressigen Aufgaben.
+      **Stress:** In einer Crossover-Studie mit 12 Personen dämpften 200 mg L-Theanin Herzrate und Speichel-IgA bei einer Rechenaufgabe (Kimura 2007). Eine Meta-Analyse von 31 RCTs fand nur einen kleinen Effekt, der vor allem aus Studien mit hohem Verzerrungsrisiko stammt (PMID 42410082).
 
       **Theanin + Koffein, gemischte Ergebnisse je nach Dosis:** Eine Meta-Analyse von 11 RCTs (Camfield 2014, PMID 24946991) fand mit der Kombination mehr Wachheit und bessere Aufmerksamkeitswechsel in den ersten zwei Stunden. In einer RCT verbesserten 250 mg Theanin plus 150 mg Koffein Reaktionszeit und Genauigkeit (Haskell 2008, PMID 18006208). Mit 50 mg Theanin plus 75 mg Koffein, also Mengen wie in ein bis zwei Tassen Tee, waren die Vorteile des Koffeins dagegen nicht mehr nachweisbar (Dodd 2015, PMID 25761837).
 
-      **Schlafqualität:** Eine randomisierte Studie an Jungen mit ADHS zeigte verbesserte objektive Schlafqualität (Aktigraphie) bei 400 mg/Tag ohne sedierende Nebenwirkungen.
+      **Schlaf:** In einer RCT mit 98 Jungen mit ADHS (8 bis 12 Jahre) besserten 400 mg/Tag Schlafanteil und Schlafeffizienz in der Aktigraphie, nicht aber die Einschlafzeit (Lyon 2011, PMID 22214254). Auf Erwachsene lässt sich das nicht übertragen.
 
       ### Wichtige Einschränkungen
 
@@ -132,7 +132,7 @@ locales:
 
       - **Allgemeine Entspannung:** 100–200 mg L-Theanin
       - **Koffein-Kombination (in Studien):** 75 mg Koffein + 50 mg Theanin oder 150 mg Koffein + 250 mg Theanin
-      - **Schlaf (Studienlage bei Kindern):** 200 mg zweimal täglich (400 mg/Tag)
+      - **Schlaf:** Nur bei Jungen mit ADHS geprüft (200 mg morgens und nachmittags); keine Dosis für Erwachsene ableitbar
       - **Einnahme:** Auf nüchternen Magen oder mit Mahlzeit — kaum Unterschied in Studien belegt
 
       ## Sicherheit
@@ -161,7 +161,7 @@ locales:
     summary: >-
       L-theanine promotes relaxed alertness via alpha-wave activation. Results with caffeine are mixed and depend on the dose; small effects on stress. Alone, cognitive benefits are limited.
     evidenceSummary: >-
-      Decent human evidence for stress reduction and relaxation via EEG alpha-wave modulation. Combined with caffeine, results on attention are mixed and depend on the dose: with 50 mg of theanine plus 75 mg of caffeine, no benefit was detectable. Effects are moderate; most studies are small (n<30) acute crossover designs. Long-term data largely absent.
+      A meta-analysis (31 RCTs) found faster reactions in attention tests after 200 mg of L-theanine. The effect on acute stress was small and driven mainly by studies at high risk of bias. Combined with caffeine, results on attention are mixed and depend on the dose: with 50 mg of theanine plus 75 mg of caffeine, no benefit was detectable. Effects are moderate; most studies are small (n<30) acute crossover designs. Long-term data largely absent.
     body: |
       ## What Is L-Theanine?
 
@@ -187,11 +187,11 @@ locales:
 
       **Alpha waves on EEG:** Multiple studies confirm measurable increases in alpha-wave power at 50–200 mg L-theanine. This is the most robust biomarker for L-theanine's effect.
 
-      **Stress reduction:** In small crossover studies, L-theanine (200 mg) reduced physiological stress markers such as heart rate and salivary IgA levels during mentally stressful tasks (Kimura et al. 2007, n=12).
+      **Stress:** In a crossover study in 12 people, 200 mg of L-theanine dampened heart rate and salivary IgA during a mental arithmetic task (Kimura et al. 2007). A meta-analysis of 31 RCTs found only a small effect, driven mainly by studies at high risk of bias (PMID 42410082).
 
       **Theanine + caffeine, mixed results depending on the dose:** A meta-analysis of 11 RCTs (Camfield 2014, PMID 24946991) found more alertness and better attention switching with the combination in the first two hours. In one RCT, 250 mg of theanine plus 150 mg of caffeine improved reaction time and accuracy (Haskell 2008, PMID 18006208). With 50 mg of theanine plus 75 mg of caffeine, amounts similar to one to two cups of tea, the benefits of caffeine were no longer detectable (Dodd 2015, PMID 25761837).
 
-      **Sleep quality:** A randomized study in boys with ADHD showed improved objective sleep quality (actigraphy) at 400 mg/day without sedative side effects (Higashiyama et al. 2011, n=98).
+      **Sleep:** In an RCT in 98 boys with ADHD (aged 8 to 12), 400 mg/day improved sleep percentage and sleep efficiency on actigraphy, but not the time to fall asleep (Lyon 2011, PMID 22214254). This cannot be transferred to adults.
 
       ### Important Limitations
 
@@ -213,7 +213,7 @@ locales:
 
       - **General relaxation:** 100–200 mg L-theanine
       - **Caffeine combination (in studies):** 75 mg caffeine + 50 mg theanine or 150 mg caffeine + 250 mg theanine
-      - **Sleep (data in children):** 200 mg twice daily (400 mg/day)
+      - **Sleep:** Tested only in boys with ADHD (200 mg in the morning and afternoon); no dose for adults can be derived
       - **Timing:** On an empty stomach or with a meal—no significant difference documented
 
       ## Safety

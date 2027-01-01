@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1289,
+    "total": 1268,
     "high": 550,
-    "medium": 739
+    "medium": 718
   },
   "entries": [
     {
@@ -777,6 +777,14 @@
       "excerpt": "The vitamin is also involved in the synthesis of acetylcholine, a neurotransmitter critical for nerve function and cognitive performance, and it plays a role in the regulation of …"
     },
     {
+      "fingerprint": "0e9b943b989aa952",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/melatonin.mdx",
+      "match": "Schlaf",
+      "excerpt": "- Besserer Schlaf bei Schichtarbeit (PMID 16473858)"
+    },
+    {
       "fingerprint": "0e9c068712fc6810",
       "severity": "high",
       "rule": "disease-treatment",
@@ -913,14 +921,6 @@
       "excerpt": "finding: \"Early meta-analysis: saffron outperformed placebo and in small studies appeared comparable to antidepressants in mild to moderate depression.\""
     },
     {
-      "fingerprint": "120b591b9b3855bd",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "evidenceSummary: \"Vergleichsweise gute Datenlage (mehrere Metaanalysen) für Verbesserung der Schlafqualität, Einschlafzeit und Jetlag. Antioxidative und potenziell zytoprotektive …"
-    },
-    {
       "fingerprint": "121f4ef17b9c6b81",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -943,14 +943,6 @@
       "file": "src/content/ingredients/vitamin-d3.mdx",
       "match": "Longevity",
       "excerpt": "Vitamin D3 ist kein Zaubermittel, aber bei nachgewiesenem Mangel – der in Deutschland im Winter weit verbreitet ist – relevant und gut untersucht. Für Knochen, Muskelkraft und Inf…"
-    },
-    {
-      "fingerprint": "1276497919e0d618",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/quercetin.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Doppelblind-RCT Phase II: Quercetin als Prophylaxe gegen akute Höhenkrankheit (AMS) vor einem Höhenaufstieg. Neue Indikation jenseits der üblichen entzündlichen oder kar…"
     },
     {
       "fingerprint": "12963e50b7dd6e43",
@@ -1769,14 +1761,6 @@
       "excerpt": "## Ist Ergothionein sicher?"
     },
     {
-      "fingerprint": "25b31e61205744a1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
-      "match": "stress",
-      "excerpt": "1 capsule during acute stress or 30 minutes before mentally demanding tasks. Can be repeated in the evening if needed."
-    },
-    {
       "fingerprint": "25bfc447b3e99fd8",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -2009,6 +1993,14 @@
       "excerpt": "finding: \"Review of preclinical neurobiological effects: R-ALA is associated with neuroprotective mechanisms against oxidative stress; evidence is primarily preclinical.\""
     },
     {
+      "fingerprint": "29abff5c50309913",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
+      "match": "stress",
+      "excerpt": "explanation: \"A meta-analysis of 31 RCTs found faster reactions in attention tests after 200 mg. The effect on stress was small and driven mainly by studies at high risk of bias (…"
+    },
+    {
       "fingerprint": "29ce30c2c7cb8ff7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2159,14 +2151,6 @@
       "file": "src/content/ingredients/hyaluronsaeure.mdx",
       "match": "Wundermittel",
       "excerpt": "Hyaluronsäure ist **kein Hype-Supplement ohne Substanz**, aber auch kein Wundermittel. Die Datenlage für orale Einnahme und Hautparameter ist inzwischen eine der solideren im Bere…"
-    },
-    {
-      "fingerprint": "2db1d484375f37fa",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sunday-natural-vitamin-b-komplex.mdx",
-      "match": "Stress",
-      "excerpt": "1 Kapsel zu einer Mahlzeit mit etwas Fett. Bei hohem Stress morgens und nachmittags je 1 Kapsel, ausreichend Wasser trinken und abends nicht zu spät einnehmen."
     },
     {
       "fingerprint": "2df963e44c28c129",
@@ -2593,14 +2577,6 @@
       "excerpt": "**Einordnung:** Die Effekte sind statistisch signifikant, aber klinisch klein. Sie sind kein Grund, CoQ10 zur Blutfettsenkung einzusetzen. Hauptanwendungen bleiben Herzinsuffizien…"
     },
     {
-      "fingerprint": "3bcda6e5eeb72394",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/nutricost-l-theanine-200-mg.mdx",
-      "match": "Stressreduktion",
-      "excerpt": "explanation: \"L-Theanin hat gute Evidenz für Alpha-Wellen-Förderung, Stressreduktion und Synergieeffekte mit Koffein.\""
-    },
-    {
       "fingerprint": "3bde63638ead46f5",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2895,6 +2871,14 @@
       "file": "src/content/research-review/2026-06-27.mdx",
       "match": "Stress",
       "excerpt": "- **Effects of Curcumin Supplementation on Exercise Recovery, Oxidative Stress, Inflammation, Muscle Damage, and Performance in Exercise and Sport Contexts: A Systematic Review**"
+    },
+    {
+      "fingerprint": "42ca890ff7786a58",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/jarrow-suntheanine-l-theanine.mdx",
+      "match": "stress",
+      "excerpt": "explanation: \"A meta-analysis of 31 RCTs found faster reactions in attention tests after 200 mg. The effect on stress was small and driven mainly by studies at high risk of bias (…"
     },
     {
       "fingerprint": "430885dd1cd9509d",
@@ -3257,14 +3241,6 @@
       "excerpt": "Calcium aus der Nahrung gilt als sehr sicher. Bei Supplement-Einnahme gelten folgende Hinweise:"
     },
     {
-      "fingerprint": "4b5778f37bf21118",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"L-theanine reduces stress and improves attention according to multiple human studies.\""
-    },
-    {
       "fingerprint": "4bb7ec966f23af2f",
       "severity": "high",
       "rule": "disease-treatment",
@@ -3433,14 +3409,6 @@
       "excerpt": "### Positive Befunde (unter akutem Stress)"
     },
     {
-      "fingerprint": "506ef43fa8f03c70",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/nutricost-l-theanine-200-mg.mdx",
-      "match": "Ideal",
-      "excerpt": "- Ideal als Koffein-Kombipartner"
-    },
-    {
       "fingerprint": "509494f49c367688",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -3487,6 +3455,14 @@
       "file": "src/content/ingredients/l-tryptophan.mdx",
       "match": "Schlaf",
       "excerpt": "summary: \"L-Tryptophan ist die Vorstufe von Serotonin und Melatonin. Für Schlaf- und Stimmungsfragen biologisch plausibel, aber die direkte Wirkung als Supplement bleibt begrenzt.\""
+    },
+    {
+      "fingerprint": "50d9d6753fa7f354",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/melatonin.mdx",
+      "match": "Schlaf",
+      "excerpt": "summary: \"Melatonin steuert den Schlaf-Wach-Rhythmus. Es verkürzt die Einschlafzeit im Mittel um wenige Minuten. Bei Jetlag nach langen Flügen kann es helfen, die Übersichtsarbeit…"
     },
     {
       "fingerprint": "510e4da5f1d101f3",
@@ -3567,14 +3543,6 @@
       "file": "src/content/ingredients/sulforaphan.mdx",
       "match": "sicher",
       "excerpt": "## Ist Sulforaphan sicher?"
-    },
-    {
-      "fingerprint": "53ef8959e777c1c8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-l-theanine-200.mdx",
-      "match": "Stress",
-      "excerpt": "1 Kapsel 30 Minuten vor Stress-Spitzen oder als Kaffee-Begleiter gegen Nervosität."
     },
     {
       "fingerprint": "53f020f98e1426f9",
@@ -3777,14 +3745,6 @@
       "excerpt": "- label: \"Marx et al. 2019 – Meta-Analyse zu Safran bei leichter bis moderater Depression\""
     },
     {
-      "fingerprint": "58a56d697cb56613",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Stressreduktion",
-      "excerpt": "**Stressreduktion:** In kleinen Crossover-Studien reduzierte L-Theanin (200 mg) physiologische Stressmarker wie Herzrate und speichelgebundene IgA-Spiegel bei mental stressigen Au…"
-    },
-    {
       "fingerprint": "59117c48801abad0",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -3879,6 +3839,14 @@
       "file": "src/content/en/ingredients/gaba.mdx",
       "match": "cortisol",
       "excerpt": "**Yamatsu et al. (2016)** published a study showing that 100 mg GABA administered 1 hour before a stressful task reduced cortisol levels and stress perception compared to placebo.…"
+    },
+    {
+      "fingerprint": "5adddd0083e31360",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/pure-encapsulations-l-theanine-200.mdx",
+      "match": "Stress",
+      "excerpt": "1 Kapsel täglich, zum Beispiel 30 bis 60 Minuten vor einer geistig fordernden Aufgabe; so wurde es in Studien geprüft. Der Effekt auf Stress ist klein."
     },
     {
       "fingerprint": "5ae094cc49290209",
@@ -4215,6 +4183,14 @@
       "file": "src/content/en/ingredients/alpha-liponsaeure.mdx",
       "match": "stress",
       "excerpt": "finding: \"Review: ALA improved insulin sensitivity via AMPK activation and reduces oxidative stress in mitochondria.\""
+    },
+    {
+      "fingerprint": "64abd5b3450a203e",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "stress",
+      "excerpt": "evidenceSummary: \"A meta-analysis (31 RCTs) found faster reactions in attention tests after 200 mg of L-theanine. The effect on acute stress was small and driven mainly by studies…"
     },
     {
       "fingerprint": "64c756f617dbab01",
@@ -4609,6 +4585,14 @@
       "excerpt": "Hier liegt der Schwerpunkt der Humanforschung. Mehrere kleine randomisierte Studien und Meta-Analysen zeigen, dass Safran bei **leichter bis moderater depressiver Symptomatik** be…"
     },
     {
+      "fingerprint": "6f0fdb9ed756b73c",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "Schlaf",
+      "excerpt": "- **Schlaf:** Nur bei Jungen mit ADHS geprüft (200 mg morgens und nachmittags); keine Dosis für Erwachsene ableitbar"
+    },
+    {
       "fingerprint": "6f23a305f9566f20",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -4649,14 +4633,6 @@
       "excerpt": "### Best studied: stress"
     },
     {
-      "fingerprint": "701a24ea2ded5808",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/jarrow-suntheanine-l-theanine.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"L-theanine reduces subjective stress in multiple RCTs.\""
-    },
-    {
       "fingerprint": "703414f705286796",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4687,14 +4663,6 @@
       "file": "src/content/en/research-review/2026-06-20.mdx",
       "match": "longevity",
       "excerpt": "Urolithin A is one of the most exciting supplements in the longevity space — but clinical evidence for metabolic endpoints is still thin. This trial will close an important gap. R…"
-    },
-    {
-      "fingerprint": "7116e1206e162009",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-suntheanine-l-theanine.mdx",
-      "match": "Stress",
-      "excerpt": "explanation: \"L-Theanin reduziert subjektiven Stress in mehreren RCTs.\""
     },
     {
       "fingerprint": "71d8d103c4a92f0f",
@@ -4839,14 +4807,6 @@
       "file": "src/content/en/products/double-wood-bacopa-320.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Multiple 12-week studies show meaningful improvements in memory and stress with 300 mg bacopa daily.\""
-    },
-    {
-      "fingerprint": "747f3f890e9b52d1",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Schlaf",
-      "excerpt": "- **Schlaf (Studienlage bei Kindern):** 200 mg zweimal täglich (400 mg/Tag)"
     },
     {
       "fingerprint": "748f1ee6d4f8da73",
@@ -5169,14 +5129,6 @@
       "excerpt": "summary: \"Rapamycin is the best-supported longevity drug in animal studies, but it is prescription-only and not approved for anti-aging use in humans.\""
     },
     {
-      "fingerprint": "7e33a093c377b675",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlaf",
-      "excerpt": "- Verkürzte Einschlafzeit (0,5 mg, 30 min vor Schlaf)"
-    },
-    {
       "fingerprint": "7e41e1cfc118b692",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5415,6 +5367,14 @@
       "file": "src/pages/en/tools/api.astro",
       "match": "stress",
       "excerpt": "# 2. Find ashwagandha → wird_eingesetzt_fuer → stress"
+    },
+    {
+      "fingerprint": "85f2a57b71e9a2db",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/jarrow-suntheanine-l-theanine.mdx",
+      "match": "Stress",
+      "excerpt": "explanation: \"Eine Meta-Analyse von 31 RCTs fand nach 200 mg schnellere Reaktionen in Aufmerksamkeitstests. Der Effekt auf Stress war klein und stammt vor allem aus Studien mit ho…"
     },
     {
       "fingerprint": "860565048415a652",
@@ -5753,14 +5713,6 @@
       "excerpt": "- In Tierversuchen: Effekte auf mTOR und AMPK (Autophagie, Zellerneuerung) — bisher kein direkter Humanbeleg für Longevity-Wirkung"
     },
     {
-      "fingerprint": "8d6dbc9477ad8278",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"Randomisierter Doppelblind-Crossover (n=98 Jungen): 400 mg L-Theanin/Tag (2×200 mg) verbesserte objektive Schlafqualität (gemessen per Aktigraphie) ohne sedierende Neben…"
-    },
-    {
       "fingerprint": "8d8ba80aaa0689c8",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5929,36 +5881,12 @@
       "excerpt": "explanation: \"L-Tryptophan kann Schlafqualität und Stimmung moderat unterstützen, Datenlage ist ordentlich aber nicht überwältigend.\""
     },
     {
-      "fingerprint": "91f3f098805adf0b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "Stress",
-      "excerpt": "**Stress reduction:** In small crossover studies, L-theanine (200 mg) reduced physiological stress markers such as heart rate and salivary IgA levels during mentally stressful tas…"
-    },
-    {
-      "fingerprint": "91f3f098805adf0b",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "stress",
-      "excerpt": "**Stress reduction:** In small crossover studies, L-theanine (200 mg) reduced physiological stress markers such as heart rate and salivary IgA levels during mentally stressful tas…"
-    },
-    {
       "fingerprint": "92d142f7888cb1f9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/en/claims/saffron-worth-the-price-for-health.mdx",
       "match": "stress",
       "excerpt": "The strongest human data relate to **depressive symptoms** and, to a lesser extent, **stress, anxiety, or PMS**. Several small randomized trials and meta-analyses report benefits …"
-    },
-    {
-      "fingerprint": "9333cd211afa5888",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/nutricost-l-theanine-200-mg.mdx",
-      "match": "Ideal",
-      "excerpt": "- Ideal partner for caffeine stacking"
     },
     {
       "fingerprint": "933d9a63b50a374f",
@@ -6223,14 +6151,6 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "stress",
       "excerpt": "- label: \"Systematic review: L-theanine and stress-related outcomes\""
-    },
-    {
-      "fingerprint": "9b08b384fce5ba4f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-lion-s-mane-500.mdx",
-      "match": "Fokus",
-      "excerpt": "verdictNote: \"Solider Lion's-Mane-Baustein für Fokus und Neuro-Marker.\""
     },
     {
       "fingerprint": "9b16322d81ea5f73",
@@ -6921,14 +6841,6 @@
       "excerpt": "Inulin is a solidly evidence-based prebiotic with genuine if modest effects on bowel function and microbiota composition. It is safe, accessible, and practical. But it is best vie…"
     },
     {
-      "fingerprint": "abba727345639db8",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/pure-encapsulations-l-theanine-200.mdx",
-      "match": "Stress",
-      "excerpt": "explanation: \"L-Theanin reduziert Stress und verbesserte Aufmerksamkeit laut mehreren Humanstudien.\""
-    },
-    {
       "fingerprint": "ac8231b190446e4c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7039,6 +6951,14 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "cortisol",
       "excerpt": "## 6) Ashwagandha: cortisol, thyroid and blood glucose"
+    },
+    {
+      "fingerprint": "afc80a0d4cfacf7c",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/double-wood-lions-mane.mdx",
+      "match": "Stimmung",
+      "excerpt": "explanation: \"Kleine Studien am Menschen zeigen gemischte Ergebnisse zu Gedächtnis und Stimmung. Eine Anregung des Nervenwachstumsfaktors NGF ist nur im Labor gezeigt, eine Regene…"
     },
     {
       "fingerprint": "affd4fc130e3ac5c",
@@ -7191,22 +7111,6 @@
       "file": "src/pages/en/ingredients/index.astro",
       "match": "Stress",
       "excerpt": "'stress': 'Stress',"
-    },
-    {
-      "fingerprint": "b3d7ed18b0e9ff37",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "**Schlafqualität:** Eine randomisierte Studie an Jungen mit ADHS zeigte verbesserte objektive Schlafqualität (Aktigraphie) bei 400 mg/Tag ohne sedierende Nebenwirkungen."
-    },
-    {
-      "fingerprint": "b3d7ed18b0e9ff37",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "**Schlafqualität:** Eine randomisierte Studie an Jungen mit ADHS zeigte verbesserte objektive Schlafqualität (Aktigraphie) bei 400 mg/Tag ohne sedierende Nebenwirkungen."
     },
     {
       "fingerprint": "b46849c98484b8e6",
@@ -7473,28 +7377,12 @@
       "excerpt": "- **Superiority over resveratrol in clinical outcomes**: There are no head-to-head human trials comparing pterostilbene directly to resveratrol in terms of cardiovascular or longe…"
     },
     {
-      "fingerprint": "b8f2cfe5b6668a15",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/quercetin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Double-blind Phase II RCT: Quercetin for prophylaxis of acute mountain sickness (AMS) before high-altitude ascent. A novel indication beyond the usual inflammatory or ca…"
-    },
-    {
       "fingerprint": "b92de10761c5031d",
       "severity": "high",
       "rule": "unapproved-effect",
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "Longevity",
       "excerpt": "Relevant vor allem für die medizinische Einordnung: Resveratrol ist hier nicht „Longevity-Wundermolekül\", sondern ein Wirkstoff mit möglicher Relevanz in einer spezifischen reprod…"
-    },
-    {
-      "fingerprint": "b9445d0d66eeebb4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-suntheanine-l-theanine.mdx",
-      "match": "Fokus",
-      "excerpt": "verdictNote: \"Beständige Wirkung auf Fokus- und Ruhe-Kontexte – gut geeignet mit Kaffee.\""
     },
     {
       "fingerprint": "b958732f65f3ca18",
@@ -7519,22 +7407,6 @@
       "file": "src/content/ingredients/koffein.mdx",
       "match": "Schlafstörungen",
       "excerpt": "- Schlafstörungen"
-    },
-    {
-      "fingerprint": "b9bc0c7e05cbeb57",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/sunday-natural-vitamin-b-komplex.mdx",
-      "match": "stress",
-      "excerpt": "Take 1 capsule with a meal containing some fat. During high-stress periods, take 1 capsule morning and afternoon with plenty of water; avoid taking late in the evening."
-    },
-    {
-      "fingerprint": "b9c5cbe2680beb56",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlaf",
-      "excerpt": "- Verbesserter Schlaf bei Schichtarbeitern"
     },
     {
       "fingerprint": "b9df6ca7aa9c949d",
@@ -7713,14 +7585,6 @@
       "excerpt": "- **Solide Evidenz** für Stimmung und emotionales Essen"
     },
     {
-      "fingerprint": "bdab295f95dc2250",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Stressreduktion",
-      "excerpt": "evidenceSummary: \"L-Theanin hat brauchbare Human-Evidenz für Stressreduktion, subjektive Entspannung und in Kombination mit Koffein teilweise messbare Aufmerksamkeitseffekte. Dies…"
-    },
-    {
       "fingerprint": "bdd436df0b32dc60",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -7801,14 +7665,6 @@
       "excerpt": "Longevity forums and social media are filled with anecdotal reports of improved mood and clarity. Placebo effects are well-established and powerful. Without a control group, regre…"
     },
     {
-      "fingerprint": "bf88716034769fd1",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/now-foods-melatonin-1mg.mdx",
-      "match": "ideal",
-      "excerpt": "- 1 mg is ideal for rebound-conscious use"
-    },
-    {
       "fingerprint": "bfa1a3a21cba2a3e",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7841,6 +7697,14 @@
       "excerpt": "### Stress, Angst, Schlaf, PMS"
     },
     {
+      "fingerprint": "c039b03d88d192e8",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/pure-encapsulations-l-theanine-200.mdx",
+      "match": "stress",
+      "excerpt": "1 capsule daily, for example 30 to 60 minutes before a mentally demanding task, as tested in trials. The effect on stress is small."
+    },
+    {
       "fingerprint": "c047d532e508f525",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7855,6 +7719,14 @@
       "file": "src/content/ingredients/astaxanthin.mdx",
       "match": "Stress",
       "excerpt": "evidenceSummary: \"Kleine RCTs untersuchen vor allem Haut, Augen und Marker für oxidativen Stress. Bei Hautfeuchtigkeit und Elastizität zeigen sie Vorteile, bei Blutdruck und LDL-C…"
+    },
+    {
+      "fingerprint": "c08ce05c2a2fb1ee",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/pure-encapsulations-l-theanine-200.mdx",
+      "match": "Stress",
+      "excerpt": "explanation: \"Eine Meta-Analyse von 31 RCTs fand nach 200 mg schnellere Reaktionen in Aufmerksamkeitstests. Der Effekt auf Stress war klein und stammt vor allem aus Studien mit ho…"
     },
     {
       "fingerprint": "c0a47ade4eae52bb",
@@ -7951,6 +7823,14 @@
       "file": "src/content/en/ingredients/same.mdx",
       "match": "depression",
       "excerpt": "If you are considering SAMe for depression, consult a psychiatrist or physician. It is not appropriate for bipolar disorder. For other indications, the risk-benefit calculation is…"
+    },
+    {
+      "fingerprint": "c3bfd50583f256b4",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "Stress",
+      "excerpt": "**Stress:** In a crossover study in 12 people, 200 mg of L-theanine dampened heart rate and salivary IgA during a mental arithmetic task (Kimura et al. 2007). A meta-analysis of 3…"
     },
     {
       "fingerprint": "c421c61147085e6f",
@@ -8095,14 +7975,6 @@
       "file": "src/content/en/research-review/2026-12-19.mdx",
       "match": "cortisol",
       "excerpt": "- Dose-response meta-analysis with GRADE (13 randomised trials): lower morning serum cortisol with a linear dose relationship (−0.42 µg/dl per 100 mg/day). For salivary cortisol a…"
-    },
-    {
-      "fingerprint": "c72ba250188c36bc",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/now-foods-melatonin-1mg.mdx",
-      "match": "ideal",
-      "excerpt": "- 1 mg ist ideal für Rebound-schonende Nutzung"
     },
     {
       "fingerprint": "c73cabf04d1b2f37",
@@ -8521,14 +8393,6 @@
       "excerpt": "- **Stammzellfunktion** verbessert sich"
     },
     {
-      "fingerprint": "d117e2b68648b4d2",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/nutricost-l-theanine-200-mg.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"L-theanine has good evidence for alpha wave promotion, stress reduction, and synergy with caffeine.\""
-    },
-    {
       "fingerprint": "d15257d967a34adc",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8663,14 +8527,6 @@
       "file": "src/content/ingredients/rhodiola.mdx",
       "match": "Stress",
       "excerpt": "evidenceSummary: \"Kleine RCTs zu Erschöpfung unter Stress zeigen gemischte Ergebnisse. Die positiven Studien sind klein oder nutzen nicht validierte Tests an Gesunden. Die EU-Mono…"
-    },
-    {
-      "fingerprint": "d7510393d5e14b6a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/pure-encapsulations-l-theanine-200.mdx",
-      "match": "Stress",
-      "excerpt": "1 Kapsel bei akutem Stress oder 30 Minuten vor mental fordernden Aufgaben. Kann bei Bedarf abends wiederholt werden."
     },
     {
       "fingerprint": "d76f99eeb36de9b8",
@@ -8825,12 +8681,12 @@
       "excerpt": "Für das rote Meereskarotinoid gibt es diese Woche einen **8-wöchigen RCT** aus dem Iran (Sci Rep), der Astaxanthin bei Patienten mit **manifester Herzinsuffizienz** (Stadium C/D, …"
     },
     {
-      "fingerprint": "d9f7d55dd04c299c",
+      "fingerprint": "d9b90cc22b3094a9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-lions-mane-1000.mdx",
-      "match": "Fokus",
-      "excerpt": "verdictNote: \"Solider Lion's-Mane-Stack mit 1 g Extrakt pro Tag für Fokus und Nervenregeneration.\""
+      "file": "src/content/en/products/nutricost-l-theanine-200-mg.mdx",
+      "match": "stress",
+      "excerpt": "explanation: \"A meta-analysis of 31 RCTs found faster reactions in attention tests after 200 mg. The effect on stress was small and driven mainly by studies at high risk of bias (…"
     },
     {
       "fingerprint": "da0d11b66d91b0fe",
@@ -8991,14 +8847,6 @@
       "file": "src/content/ingredients/berberine.mdx",
       "match": "Diabetes",
       "excerpt": "**Kritische Einordnung:** Die Studien wurden fast ausschließlich an Personen mit Typ-2-Diabetes oder metabolischem Syndrom durchgeführt. Kurze Laufzeiten (meist 8–16 Wochen), hete…"
-    },
-    {
-      "fingerprint": "de50374a4eec867d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/double-wood-lions-mane.mdx",
-      "match": "Stimmung",
-      "excerpt": "explanation: \"Kleine Humanstudien zeigen Verbesserungen bei Fokus und Stimmung.\""
     },
     {
       "fingerprint": "de90ab379d896502",
@@ -9393,6 +9241,14 @@
       "excerpt": "explanation: \"Magnesium fördert Muskelentspannung und Schlafqualität, Glycinat ist besonders bioverfügbar.\""
     },
     {
+      "fingerprint": "e840e36425b1557f",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/now-foods-l-theanine-200.mdx",
+      "match": "Stress",
+      "excerpt": "1 Kapsel täglich, zum Beispiel 30 bis 60 Minuten vor einer geistig fordernden Aufgabe. Der Effekt auf Stress ist klein. Mit Koffein sind die Ergebnisse gemischt und hängen von der…"
+    },
+    {
       "fingerprint": "e84d3e95e5cef759",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9745,14 +9601,6 @@
       "excerpt": "- **Effect of saffron on depression, anxiety and mood disorder: a GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials.**"
     },
     {
-      "fingerprint": "f2db27fa812184c3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "stress",
-      "excerpt": "evidenceSummary: \"Decent human evidence for stress reduction and relaxation via EEG alpha-wave modulation. Combined with caffeine, results on attention are mixed and depend on the…"
-    },
-    {
       "fingerprint": "f2dca146112b4601",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -9799,14 +9647,6 @@
       "file": "src/content/claims/ashwagandha-cortisol-senken.mdx",
       "match": "Stress",
       "excerpt": "**Übertrieben.** Es gibt interessante Humanbefunde zu einzelnen Stressmarkern, aber keine Grundlage für den Claim, Ashwagandha eliminiere Stress dauerhaft. Sauber bleibt nur die E…"
-    },
-    {
-      "fingerprint": "f37dbcb1528734f4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlaf",
-      "excerpt": "summary: \"Melatonin reguliert den Schlaf-Wach-Rhythmus und hat antioxidative Eigenschaften. Vergleichsweise gut untersucht ist es vor allem bei Jetlag und bestimmten Schlafkontext…"
     },
     {
       "fingerprint": "f39d348066572f2b",
@@ -10015,14 +9855,6 @@
       "file": "src/content/en/claims/ashwagandha-eliminates-stress.mdx",
       "match": "Stress",
       "excerpt": "- **Statistically significant improvements** in Perceived Stress Scale (PSS) and anxiety scores"
-    },
-    {
-      "fingerprint": "f8beb898612517ab",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/double-wood-lions-mane.mdx",
-      "match": "Fokus",
-      "excerpt": "explanation: \"Kleine Humanstudien zeigen Verbesserungen bei Fokus und Stimmung.\""
     },
     {
       "fingerprint": "f8cc32af1fe05747",

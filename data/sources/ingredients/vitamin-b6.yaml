@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 10
   publishedAt: "2026-05-16"
-  updatedAt: "2026-12-31"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -55,37 +55,37 @@ locales:
       Vitamin B6 ist ein essenzieller Nährstoff mit vergleichsweise gut untersuchter Rolle in Aminosäurestoffwechsel, Nervensystem und Homocystein-Stoffwechsel. Supplementierung ist vor allem bei Mangel oder speziellen Indikationen sinnvoll. Für gesunde Erwachsene ohne Defizit fehlt belastbare Evidenz für großen Zusatznutzen.
     body: |
       ## Was ist Vitamin B6?
-      
+
       Vitamin B6 ist ein Sammelbegriff für mehrere verwandte Verbindungen. Die biologisch aktive Form ist meist **Pyridoxal-5-Phosphat (PLP)**.
-      
+
       B6 ist wichtig für:
-      
+
       - Aminosäurestoffwechsel
       - Neurotransmitterbildung
       - Hämoglobinsynthese
       - Homocystein-Stoffwechsel
-      
+
       ## Was ist vergleichsweise gut untersucht?
-      
+
       - Essenzieller Nährstoff
       - Korrektur von Mangelsituationen
       - Rolle in Nervenfunktion und Blutbildung
       - Teilweise klinische Relevanz bei spezifischen Situationen wie Schwangerschaftsübelkeit
-      
+
       ## Was ist nicht vergleichsweise gut untersucht?
-      
+
       - Mehr Fokus, Stimmung oder Energie bei ausreichend versorgten Erwachsenen
       - gesundes-Alten-Effekte durch Extra-Supplementierung
-      
+
       ## Sicherheitsprofil
-      
+
       B6 ist **nicht harmlos in beliebig hoher Dosis**. Gerade das wird oft unterschätzt.
-      
+
       Möglich bei chronisch zu hoher Einnahme:
       - Kribbeln
       - Taubheitsgefühl
       - sensorische Neuropathie
-      
+
       Zwei Werte sind dabei zu unterscheiden:
 
       | Wert | Menge pro Tag | Gilt für |
@@ -94,9 +94,9 @@ locales:
       | Empfohlene Höchstmenge für Nahrungsergänzungsmittel ([BfR 2024](https://doi.org/10.17590/20240222-141910-0)) | 0,9 mg pro Tagesdosis eines Produkts | Personen ab 15 Jahren |
 
       Die EFSA stützt ihren Wert auf Nervenschäden (periphere Neuropathie) und geht dabei von 50 mg pro Tag als Bezugspunkt aus. Beide Werte sind keine Einnahmeempfehlung. Höhere Dosen gehören in ärztliche Hand.
-      
+
       ## Fazit
-      
+
       Vitamin B6 ist wichtig, aber kein Spielzeug. Bei Mangel oder klarer Indikation sinnvoll – **hochdosiert auf Verdacht eher keine gute Idee**.
 
   en:
@@ -130,7 +130,7 @@ locales:
 
       **Pregnancy-related nausea**: Vitamin B6 is used against nausea in early pregnancy. The amounts used for this (typically 25–50 mg/day) are treatment doses above the EFSA upper level of 12 mg/day, which also applies in pregnancy. They should only be taken under medical supervision.
 
-      **Nervous system function**: B6 is critical for myelin formation, neurotransmitter synthesis, and immune regulation in the nervous system. Deficiency causes clear neurological damage.
+      **Nervous system function**: B6 is critical for myelin formation, neurotransmitter synthesis, and immune regulation in the nervous system. Deficiency can cause neurological symptoms; for peripheral neuropathy caused by too little B6 in the diet, the evidence in humans is insufficient (PMID 33912895).
 
       **Homocysteine metabolism**: B6, along with folate and B12, helps metabolize homocysteine, which is relevant to cardiovascular risk assessment.
 
@@ -156,7 +156,7 @@ locales:
 
       Chronic supplementation with high doses carries documented risks:
 
-      **Sensory peripheral neuropathy**: The most well-characterized adverse effect. Doses of 500 mg/day to several grams/day, taken chronically for months to years, can cause progressive numbness, tingling, and pain in the hands and feet. This is reproducible and has been documented in hundreds of cases in the medical literature. The 2021 Vrolijk review noted that the mechanism involves direct toxicity to sensory neurons. Peripheral neuropathy is not merely an uncomfortable side effect—it can be debilitating and may not fully resolve after stopping supplementation.
+      **Sensory peripheral neuropathy**: The most well-characterized adverse effect. Doses of 500 mg/day to several grams/day, taken chronically for months to years, can cause progressive numbness, tingling, and pain in the hands and feet. This is reproducible and has been documented in hundreds of cases in the medical literature. According to a 2021 review (Hadtstein and Vrolijk, PMID 33912895), sensory neurons are mainly affected, but the exact mechanism is not yet known. Peripheral neuropathy is not merely an uncomfortable side effect—it can be debilitating and may not fully resolve after stopping supplementation.
 
       **Dose and duration dependency**: The higher the dose, the sooner symptoms can appear. The European Food Safety Authority (EFSA) based its assessment on nerve damage and used 50 mg/day as its reference point, supported by a case-control study, case reports and vigilance data ([EFSA 2023](https://doi.org/10.2903/j.efsa.2023.8006)).
 
@@ -216,10 +216,6 @@ relations:
     target: leberwerte
     direction: outgoing
     confidence: 0.6
-  - relation: kontraindiziert_bei
-    target: kontra-schwangerschaft
-    direction: outgoing
-    confidence: 0.7
   - relation: hat_nebenwirkung
     target: nw-magen-darm-beschwerden
     direction: outgoing

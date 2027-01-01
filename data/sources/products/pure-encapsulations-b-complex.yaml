@@ -10,14 +10,15 @@ meta:
     - slug: vitamin-b1
     - slug: folsaeure
     - slug: vitamin-b12
-    - slug: cholin
-    - slug: myo-inositol
     - slug: vitamin-b2
+    - slug: vitamin-b3
+    - slug: vitamin-b5
+    - slug: vitamin-b7
   vendor: "Pure Encapsulations"
   vendorUrl: "https://www.pureencapsulations.com"
   affiliateUrl: ""
   priceEur: 44
-  doseMg: 50
+  doseMg: 20
   servingsPerPack: 60
   pricePerDayEur: 0.73
   form: capsule
@@ -39,8 +40,8 @@ ratings:
   valueForMoney:
     score: 7
     explanation:
-      de: "0,73 € pro Portion für aktive Formen ist vertretbar."
-      en: "€0.73 per serving for active forms is reasonable."
+      de: "0,73 € pro Portion ist vertretbar."
+      en: "€0.73 per serving is reasonable."
   productQuality:
     score: 9
     explanation:
@@ -49,8 +50,8 @@ ratings:
   labelHonesty:
     score: 9
     explanation:
-      de: "Alle aktiven Formen samt Mengen gelistet."
-      en: "All active forms listed with their amounts."
+      de: "Alle Formen samt Mengen gelistet."
+      en: "All forms listed with their amounts."
   thirdPartyTesting:
     score: 8
     explanation:
@@ -59,29 +60,31 @@ ratings:
 
 locales:
   de:
-    summary: "Aktive B-Vitaminformen inklusive P5P, Methylfolat und Methylcobalamin in hypoallergenen Kapseln."
-    verdictNote: "Für alle, die B-Vitamine mit aktiven Cofaktoren brauchen."
+    summary: "B-Komplex mit 20 mg Vitamin B6 pro Kapsel, teils in aktiver Form, dazu Methylfolat und Methylcobalamin."
+    verdictNote: "B-Komplex mit Methylfolat und Methylcobalamin. Das Vitamin B6 liegt über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene; nur nach ärztlicher Rücksprache."
     body:
-      description: "Enthält hoch bioverfügbare Formen wie P5P, Benfotiamin, Methylfolat, Methylcobalamin sowie Cholin und Inositol."
+      description: "Laut US-Etikett enthält eine Kapsel 20 mg Vitamin B6 (je 10 mg als Pyridoxin-HCl und P5P), je 100 mg Vitamin B1, Niacinamid und Pantothensäure, 15 mg Vitamin B2 sowie je 400 µg Folat, Vitamin B12 und Biotin."
       pros:
-        - "Komplett aktivierte B-Vitamine"
+        - "Folat und Vitamin B12 in Methylform"
         - "Hypoallergen"
-        - "Kein Vitamin B6 als Pyridoxin HCl"
+        - "Vitamin B2 und B6 zum Teil in aktiver Form"
       cons:
         - "Preisintensiv"
+        - "20 mg Vitamin B6 pro Kapsel: Das liegt über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene"
         - "Geruch schwefelig durch Riboflavin"
-      usage: "1 Kapsel morgens zu einer Mahlzeit mit Fett. Bei Methylierungssensitivität mit halber Dosis starten."
+      usage: "Der Hersteller nennt 1 bis 2 Kapseln täglich, also 20 bis 40 mg Vitamin B6. Schon eine Kapsel liegt über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene: nur nach ärztlicher Rücksprache einnehmen. Bei Kribbeln oder Taubheitsgefühl absetzen und ärztlich abklären lassen."
   en:
-    summary: "Active B-vitamin forms including P5P, methylfolate, and methylcobalamin in hypoallergenic capsules."
-    verdictNote: "The go-to choice for those who need B vitamins in their active coenzyme forms."
+    summary: "B complex with 20 mg of vitamin B6 per capsule, partly in the active form, plus methylfolate and methylcobalamin."
+    verdictNote: "B complex with methylfolate and methylcobalamin. Its vitamin B6 is above the EFSA upper level of 12 mg per day for adults; only on medical advice."
     body:
-      description: "Contains highly bioavailable forms including P5P, benfotiamine, methylfolate, methylcobalamin, plus choline and inositol."
+      description: "According to the US label, one capsule contains 20 mg of vitamin B6 (10 mg each as pyridoxine HCl and P5P), 100 mg each of vitamin B1, niacinamide and pantothenic acid, 15 mg of vitamin B2, and 400 µg each of folate, vitamin B12 and biotin."
       pros:
-        - "Fully activated B-vitamin forms"
+        - "Folate and vitamin B12 in methyl form"
         - "Hypoallergenic"
-        - "No vitamin B6 as pyridoxine HCl"
+        - "Vitamins B2 and B6 partly in active form"
       cons:
         - "Relatively expensive"
+        - "20 mg of vitamin B6 per capsule: this is above the EFSA upper level of 12 mg per day for adults"
         - "Sulfurous odor from riboflavin"
-      usage: "1 capsule in the morning with a meal containing fat. Start with half a capsule if you are sensitive to methylation."
+      usage: "The manufacturer states 1 to 2 capsules daily, which is 20 to 40 mg of vitamin B6. Even one capsule is above the EFSA upper level of 12 mg per day for adults: take only on medical advice. If you notice tingling or numbness, stop and see a doctor."
 ---
