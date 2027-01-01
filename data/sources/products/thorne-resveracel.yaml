@@ -15,8 +15,8 @@ meta:
   affiliateUrl: ""
   priceEur: 118
   doseMg: 415
-  servingsPerPack: 60
-  pricePerDayEur: 1.97
+  servingsPerPack: 30
+  pricePerDayEur: 3.93
   form: capsule
   availableInDE: true
   publishedAt: "2026-05-17"
@@ -25,7 +25,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: ["nsf"]
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -36,8 +36,8 @@ ratings:
   valueForMoney:
     score: 5
     explanation:
-      de: "1,97 € pro Portion ist hoch, dafür erhält man einen kompletten kombinierten NAD+-Stack."
-      en: "€1.97 per serving is high, but you get a complete combined NAD+ stack."
+      de: "3,93 € pro Tag (2 Kapseln, Preis vom Mai 2026) sind hoch. Die Wertung wurde mit der alten Angabe von 60 Portionen vergeben."
+      en: "€3.93 per day (2 capsules, price of May 2026) is high. The score was given with the old figure of 60 servings."
   productQuality:
     score: 9
     explanation:
@@ -54,31 +54,40 @@ ratings:
       de: "NSF Certified for Sport sowie interne HPLC-Analysen liegen vor."
       en: "NSF Certified for Sport plus internal HPLC analyses on file."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "In der EU ist nur Nicotinamid-Ribosid-Chlorid zugelassen, für Erwachsene bis 300 mg am Tag (Durchführungsverordnung (EU) 2020/16). Dieses Produkt enthält laut Etikett 415 mg Nicotinamid-Ribosid-Hydrogenmalat am Tag. Eine Zulassung für diese Form haben wir nicht gefunden. Das ist kein Nachweis, dass das Produkt unsicher oder illegal ist. Liegt eine Zulassung vor, bewerten wir neu."
+    en: "In the EU only nicotinamide riboside chloride is authorised, up to 300 mg a day for adults (Implementing Regulation (EU) 2020/16). According to its label, this product provides 415 mg of nicotinamide riboside hydrogen malate a day. We found no authorisation for this form. This is no proof that the product is unsafe or illegal. If an authorisation is granted, we will review the verdict."
+  sourceLabel: "Regulation (EU) 2020/16"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2020/16/oj"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
-    summary: "NAD+-Stack aus NR, Quercetin, Betain und Trans-Resveratrol in NSF-zertifizierter Qualität für ambitionierte Biohacker."
-    verdictNote: "Luxuriöse All-in-One-Lösung für NAD+-Fans, die maximale Qualität suchen."
+    summary: "NR, Quercetin, Betain und Trans-Resveratrol. Für diese NR-Form haben wir keine EU-Zulassung gefunden."
+    verdictNote: "Nicht empfehlenswert: Für die enthaltene NR-Form haben wir keine EU-Zulassung gefunden."
     body:
-      description: "ResveraCel kombiniert Nicotinamid-Ribosid, trans-Resveratrol, Quercetin-Phytosome und Betain als Methyl-Donor. Die Kapseln lösen sich schnell und liefern 415 mg Gesamtwirkstoffe pro Tagesportion."
+      description: "ResveraCel kombiniert Nicotinamid-Ribosid, trans-Resveratrol, Quercetin-Phytosome und Betain als Methyl-Donor. Zwei Kapseln am Tag liefern 415 mg Nicotinamid-Ribosid-Hydrogenmalat, 150 mg trans-Resveratrol, 250 mg Quercetin-Phytosome und 85 mg Betain."
       pros:
-        - "Synergetische Mischung aus NAD+-Vorstufen und Sirtuin-Triggern"
+        - "Alle Mengen einzeln angegeben"
         - "NSF-Prüfungen minimieren Verunreinigungsrisiko"
         - "Gut verträgliche Cellulosekapseln ohne Magnesiumstearat"
       cons:
         - "Preislich nur für Hardcore-Anwender sinnvoll"
         - "Keine niedrig dosierte Version für Einsteiger"
-      usage: "1 Kapsel morgens zu einer Mahlzeit mit etwas Fett. Mit zusätzlichem Magnesium und Omega-3 kombinieren, um den Methylbedarf zu balancieren."
+      usage: "Der Hersteller nennt 2 Kapseln am Tag. Wir empfehlen das Produkt nicht."
   en:
-    summary: "NAD+ stack with NR, quercetin, betaine, and trans-resveratrol in NSF-certified quality for committed biohackers."
-    verdictNote: "Premium all-in-one solution for NAD+ enthusiasts who want maximum quality."
+    summary: "NR, quercetin, betaine and trans-resveratrol. We found no EU authorisation for this form of NR."
+    verdictNote: "Not recommended: we found no EU authorisation for the form of NR it contains."
     body:
-      description: "ResveraCel combines nicotinamide riboside, trans-resveratrol, quercetin phytosome, and betaine as a methyl donor. Capsules dissolve quickly, delivering 415 mg total actives per daily serving."
+      description: "ResveraCel combines nicotinamide riboside, trans-resveratrol, quercetin phytosome, and betaine as a methyl donor. Two capsules a day provide 415 mg nicotinamide riboside hydrogen malate, 150 mg trans-resveratrol, 250 mg quercetin phytosome and 85 mg betaine."
       pros:
-        - "Synergistic blend of NAD+ precursors and sirtuin activators"
+        - "All amounts listed individually"
         - "NSF testing minimizes contamination risk"
         - "Well-tolerated cellulose capsules without magnesium stearate"
       cons:
         - "Price only makes sense for committed users"
         - "No lower-dose version for beginners"
-      usage: "1 capsule in the morning with a small fat-containing meal. Combine with additional magnesium and omega-3 to balance methyl demand."
+      usage: "The manufacturer states 2 capsules a day. We do not recommend the product."
 ---

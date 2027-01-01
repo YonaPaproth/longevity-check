@@ -4,6 +4,8 @@
   "installCommand": "pnpm install",
   "redirects": [
     { "source": "/vegan-supplement-check{/}?", "destination": "/", "statusCode": 301 },
+    { "source": "/produkte/pure-encapsulations-lions-mane{/}?", "destination": "/wirkstoffe/lion-s-mane/", "statusCode": 302 },
+    { "source": "/en/products/pure-encapsulations-lions-mane{/}?", "destination": "/en/ingredients/lion-s-mane/", "statusCode": 302 },
     { "source": "/sitemap-0.xml", "destination": "/sitemap-index.xml", "statusCode": 301 },
     {
       "source": "/:path((?!_vercel/|\\.well-known/)(?:[^/]+/)*[^/.]+)",

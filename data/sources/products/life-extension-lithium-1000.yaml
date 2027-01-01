@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Regelmäßige Schwermetall- und Reinheitsprüfungen."
       en: "Regular heavy metal and purity testing."
 
+safetyCap:
+  rule: eu-rule
+  reason:
+    de: "Lithium steht nicht auf der EU-Liste der Mineralstoffe, die in Nahrungsergänzungsmitteln erlaubt sind (Richtlinie 2002/46/EG). Laut Verbraucherzentrale dürfen solche Mittel in keinem EU-Land verkauft werden. Das BVL warnte im September 2026 vor Vergiftungen durch lithiumhaltige Produkte. Unser Urteil ist eine Sicherheitsempfehlung."
+    en: "Lithium is not on the EU list of minerals allowed in food supplements (Directive 2002/46/EC). According to the German consumer organisation Verbraucherzentrale, such products may not be sold in any EU country. In September 2026 the German authority BVL warned of poisoning from products containing lithium. Our verdict is a safety recommendation."
+  sourceLabel: "Verbraucherzentrale, 31 August 2026"
+  sourceUrl: "https://www.verbraucherzentrale.de/faq/lebensmittel/lithiumorotat-40582"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "Tablette mit 1 mg Lithium als Lithiumorotat. In der EU darf Lithium nicht in Nahrungsergänzungsmitteln enthalten sein."
-    verdictNote: "Lithium ist in der EU in Nahrungsergänzungsmitteln verboten, und das BVL warnt davor. Es gehört nur unter ärztliche Aufsicht."
+    verdictNote: "Nicht empfehlenswert: Lithium ist in der EU in Nahrungsergänzungsmitteln verboten, und das BVL warnt davor. Es gehört nur unter ärztliche Aufsicht."
     body:
       description: "Jede Mini-Tablette liefert 1000 mcg elementares Lithium als Lithiumorotat. Größe eignet sich gut zum Splitten."
       pros:
@@ -68,7 +77,7 @@ locales:
       usage: "Wir geben keine Einnahmeempfehlung. Lithium gehört nur unter ärztliche Aufsicht."
   en:
     summary: "Tablet with 1 mg lithium as lithium orotate. Lithium is not allowed in food supplements in the EU."
-    verdictNote: "Lithium is banned in food supplements in the EU, and the German authority BVL warns about it. It should only be taken under medical supervision."
+    verdictNote: "Not recommended: Lithium is banned in food supplements in the EU, and the German authority BVL warns about it. It should only be taken under medical supervision."
     body:
       description: "Each small tablet delivers 1000 mcg elemental lithium as lithium orotate. The compact size is well-suited for splitting."
       pros:

@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "COA deckt Identität, Schwermetalle und Mikroben ab."
       en: "COA covers identity, heavy metals, and microbial contamination."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "Die EFSA prüfte 2021 einen Wasserextrakt aus Cistanche tubulosa als neuartiges Lebensmittel. Ergebnis: Die Sicherheit ist nicht belegt. Die EU-Kommission beendete das Zulassungsverfahren im Juni 2021. Eine Zulassung für diese Pflanze haben wir nicht gefunden. Geprüft wurde der Extrakt eines Antragstellers, nicht dieses Produkt. Das ist kein Nachweis, dass das Produkt unsicher oder illegal ist. Liegt eine Zulassung vor, bewerten wir neu."
+    en: "In 2021 EFSA assessed a water extract of Cistanche tubulosa as a novel food. Result: its safety has not been established. The European Commission ended the authorisation procedure in June 2021. We found no authorisation for this plant. EFSA assessed an applicant's extract, not this product. This is no proof that the product is unsafe or illegal. If an authorisation is granted, we will review the verdict."
+  sourceLabel: "EFSA Journal 2021;19(1):6346"
+  sourceUrl: "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2021.6346"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "Echinacosid-standardisierter Extrakt mit öffentlicher COA. Die EFSA sah 2021 die Sicherheit eines Extrakts dieser Pflanze als nicht belegt an."
-    verdictNote: "Transparente Angaben, aber die Sicherheit ist offen und der Nutzen kaum belegt."
+    verdictNote: "Nicht empfehlenswert: Die Sicherheit ist laut EFSA nicht belegt und der Nutzen kaum gezeigt."
     body:
       description: "Wild geerntete Cistanche tubulosa aus der inneren Mongolei wird mit Wasser und Alkohol extrahiert, um Echinacosid zu konzentrieren."
       pros:
@@ -67,7 +76,7 @@ locales:
       usage: "1 Kapsel morgens."
   en:
     summary: "Echinacoside-standardised extract with a public COA. In 2021 EFSA concluded that the safety of an extract of this plant had not been established."
-    verdictNote: "Transparent labelling, but safety is open and the benefit hardly shown."
+    verdictNote: "Not recommended: according to EFSA, safety has not been established, and the benefit is hardly shown."
     body:
       description: "Wild-harvested Cistanche tubulosa from Inner Mongolia is extracted with water and alcohol to concentrate echinacoside."
       pros:
