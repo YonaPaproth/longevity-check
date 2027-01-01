@@ -66,7 +66,7 @@ locales:
       - **Präbiotische Wirkung:** Zunahme von Bifidobacterium; eine Stärkung der Darmbarriere ist beim Menschen nicht gezeigt
       - **Immunmodulation:** Aktivierung von NK-Zellen und Makrophagen, Modulation proinflammatorischer Zytokine
       - **Muskuloskeletal:** Mehr Griffkraft bei Älteren in einer RCT; kein zusätzlicher Kraftzuwachs im Krafttraining
-      - **Kardiovaskulär:** Moderate Effekte auf LDL-Cholesterin und diastolischen Blutdruck
+      - **Kardiovaskulär:** Für LDL-Cholesterin und Blutdruck liegt hier keine ausreichende Studie vor
       - **Anti-inflammatorisch:** Hemmung von NF-κB und Reduktion proinflammatorischer Zytokine
 
       ## Evidenzlage
@@ -81,13 +81,11 @@ locales:
 
       Eine RCT mit 20 Gesunden (Cousins et al. 2025, *Sci Rep*, PMID 41249370) verglich 1 g/Tag einer Fucoidan-Mischung mit Placebo während 6 Wochen Krafttraining. Die Kraft stieg in beiden Gruppen gleich. Muskelmasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe; gegenüber Placebo war der Unterschied nicht signifikant. Beim Körperfettanteil gab es einen Unterschied zugunsten von Fucoidan. Eine zweite RCT mit 60 Erwachsenen ab 60 Jahren (Chang et al., PMID 41124892) prüfte Oligo-Fucoidan über 12 Wochen: Die Griffkraft besserte sich mehr als mit Placebo, die Muskelmasse änderte sich nicht.
 
-      ### Verdauungs- und Mentalgesundheit (frühe Daten)
 
-      Ein 28-Tage-RCT mit Thalivra (gereinigter Fucoidan-Extrakt, INNOSea-Studie, Aberystwyth University 2026) zeigte vielversprechende Effekte auf Verdauungsgesundheit und subjektives Wohlbefinden bei jungen Erwachsenen. Formale Publikation ausstehend.
 
       ### Kardiovaskuläre Marker
 
-      Reviews und kleinere RCTs zeigen moderate, konsistente Effekte auf diastolischen Blutdruck und LDL-Cholesterin. Evidenzstärke: moderat.
+      Zu LDL-Cholesterin und Blutdruck können wir keine Studie nennen, die einen Nutzen beim Menschen ausreichend zeigt.
 
       ### Anti-Krebs-Ansprüche
 
@@ -99,7 +97,7 @@ locales:
 
       ## Sicherheit
 
-      Fucoidan gilt als gut verträglich. In klinischen Studien wurden keine schwerwiegenden Nebenwirkungen berichtet. Zu beachten:
+      In einer RCT mit 91 Gesunden traten nur leichte, unspezifische Beschwerden auf (PMID 40732054). Die Studien hier dauerten höchstens etwa drei Monate; zur längeren Einnahme fehlen Daten. Zu beachten:
       - **Antikoagulative Eigenschaften:** Strukturelle Ähnlichkeit mit Heparin — Vorsicht bei Blutverdünnern (Warfarin, Apixaban, Heparin)
       - **Jodgehalt:** Je nach Algenquelle variabel — relevant bei Schilddrüsenerkrankungen
       - **Schwangerschaft:** Keine ausreichenden Sicherheitsdaten
@@ -126,7 +124,7 @@ locales:
       - **Prebiotic effect:** Increase in Bifidobacterium; a stronger gut barrier has not been shown in humans
       - **Immunomodulation:** Activation of NK cells and macrophages, modulation of pro-inflammatory cytokines
       - **Musculoskeletal support:** Better grip strength in older adults in one RCT; no additional strength gain during resistance training
-      - **Cardiovascular effects:** Modest effects on LDL cholesterol and diastolic blood pressure
+      - **Cardiovascular effects:** No sufficient trial on LDL cholesterol or blood pressure is cited here
       - **Anti-inflammatory:** NF-κB inhibition and reduction of pro-inflammatory cytokines
 
       ## Evidence Base
@@ -141,13 +139,11 @@ locales:
 
       An RCT in 20 healthy adults (Cousins et al. 2025, *Sci Rep*, PMID 41249370) compared 1 g/day of a fucoidan blend with placebo during 6 weeks of resistance training. Strength rose equally in both groups. Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group; the difference from placebo was not significant. Body fat percentage did differ in favour of fucoidan. A second RCT in 60 adults aged 60 and over (Chang et al., PMID 41124892) tested oligo-fucoidan for 12 weeks: grip strength improved more than with placebo, muscle mass did not change.
 
-      ### Digestive and Mental Wellbeing (Early Data)
 
-      A 28-day RCT with Thalivra (purified fucoidan extract, INNOSea study, Aberystwyth University 2026) showed promising effects on digestive health and subjective wellbeing in young adults. Formal publication pending.
 
       ### Cardiovascular Markers
 
-      Reviews and smaller RCTs show moderate, consistent effects on diastolic blood pressure and LDL cholesterol. Evidence strength: moderate.
+      For LDL cholesterol and blood pressure, we cannot cite a trial that sufficiently shows a benefit in humans.
 
       ### Anti-Cancer Claims
 
@@ -159,7 +155,7 @@ locales:
 
       ## Safety
 
-      Fucoidan is generally well tolerated. No serious adverse effects have been reported in clinical trials. Key considerations:
+      In one RCT in 91 healthy adults, only mild, non-specific complaints occurred (PMID 40732054). The trials cited here lasted about three months at most; data on longer use are missing. Key considerations:
       - **Anticoagulant properties:** Structural similarity to heparin — caution with blood thinners (warfarin, apixaban, heparin)
       - **Iodine content:** Varies by seaweed source — relevant with thyroid conditions
       - **Pregnancy:** Insufficient safety data
@@ -190,7 +186,7 @@ relations:
     direction: outgoing
     confidence: 0.55
     evidence_strength: moderat
-    note: "Moderate Evidenz für LDL-Senkung und diastolischen Blutdruckeffekt aus kleineren Studien"
+    note: "Keine ausreichende Studie beim Menschen zu LDL-Cholesterin und Blutdruck hinterlegt"
   - relation: wird_eingesetzt_fuer
     target: entzuendung
     direction: outgoing

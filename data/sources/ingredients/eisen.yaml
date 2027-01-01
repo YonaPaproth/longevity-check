@@ -76,13 +76,20 @@ key_studies:
         EFSA-Gutachten: Eine Höchstmenge (UL) ließ sich nicht ableiten. Als sichere Zufuhr aus allen Quellen nennt die EFSA 40 mg/Tag für Erwachsene, auch in Schwangerschaft und Stillzeit.
       en: >-
         EFSA opinion: no upper level (UL) could be derived. As a safe intake from all sources, EFSA sets 40 mg/day for adults, including during pregnancy and breastfeeding.
+  - ref: pmid-36728680
+    targets: [verdauung]
+    finding:
+      de: >-
+        Meta-Analyse (17 RCTs): Bei Schwangeren gab es mit Eisenbisglycinat weniger Magen-Darm-Beschwerden als mit anderen Eisenpräparaten (Ratenverhältnis 0,36) und etwas höhere Hämoglobinwerte. Bei Kindern zeigte sich kein Unterschied; für andere Erwachsene fehlen ausreichend Studien.
+      en: >-
+        Meta-analysis (17 RCTs): in pregnant women, iron bisglycinate caused fewer gastrointestinal complaints than other iron supplements (rate ratio 0.36) and led to somewhat higher haemoglobin. In children there was no difference; for other adults, there are too few trials.
 
 locales:
   de:
     summary: >-
       Essenziell für Sauerstofftransport, Energiestoffwechsel und Immunfunktion. Bei bestätigtem Mangel klar wirksam — ohne Labordiagnose sollte Eisen nicht blind supplementiert werden.
     evidenceSummary: >-
-      Eisen ist ein essenzieller Mineralstoff mit umfangreicher klinischer Evidenz. Vegetarisch lebende Erwachsene haben im Mittel niedrigere Ferritinwerte. In den USA hatten zuletzt 17,4 % der Frauen im gebärfähigen Alter einen Eisenmangel. Ferritin unter 30 µg/L spricht bei Menschen mit ärztlicher Abklärung deutlich für einen Mangel. Eisenbisglycinat zeigt bessere Verträglichkeit bei vergleichbarer Wirksamkeit vs. Sulfat. Ungezieltes Supplementieren ohne Labordiagnose ist kontraindiziert.
+      Eisen ist ein essenzieller Mineralstoff mit umfangreicher klinischer Evidenz. Vegetarisch lebende Erwachsene haben im Mittel niedrigere Ferritinwerte. In den USA hatten zuletzt 17,4 % der Frauen im gebärfähigen Alter einen Eisenmangel. Ferritin unter 30 µg/L spricht bei Menschen mit ärztlicher Abklärung deutlich für einen Mangel. Eisenbisglycinat war bei Schwangeren besser verträglich als andere Eisenpräparate; für andere Gruppen fehlen Studien. Ungezieltes Supplementieren ohne Labordiagnose ist kontraindiziert.
     body: |
       ## Was ist Eisen?
 
@@ -185,11 +192,11 @@ locales:
       | **Sichere Zufuhr (EFSA 2024)** | 40 mg/Tag aus allen Quellen für Erwachsene, auch in Schwangerschaft und Stillzeit (PMID 38868106) |
       | **Bei nachgewiesenem Mangel** | Höhere Dosen nur nach Labordiagnose und mit ärztlicher Begleitung |
       | **Erhaltungsdosis** | 14–20 mg/Tag (präventiv bei Risikogruppen) |
-      | **Bevorzugte Formen** | Eisenbisglycinat (beste Verträglichkeit, gute Absorption), Eisensulfat (günstig, GI-Beschwerden häufiger) |
+      | **Bevorzugte Formen** | Eisenbisglycinat (bei Schwangeren besser verträglich), Eisensulfat (günstig, am besten untersucht) |
       | **Einnahmetiming** | Nüchtern oder mit Vitamin-C-Quelle — nicht gleichzeitig mit Kaffee, Tee, Calcium oder Antazida |
       | **Kontrolle** | Ferritin vor und ~8–12 Wochen nach Supplementierungsbeginn kontrollieren |
 
-      **Warum Bisglycinat bevorzugen?** Eisenbisglycinat (cheliertes Eisen) zeigt in Studien weniger Magen-Darm-Beschwerden als Eisensulfat bei ähnlicher Absorptionsrate — relevant für die Compliance bei Langzeitsupplementierung.
+      **Ist Bisglycinat besser verträglich?** Bei Schwangeren ja: In einer Meta-Analyse (Fischer 2023, PMID 36728680) gab es damit weniger Magen-Darm-Beschwerden als mit anderen Eisenpräparaten. Für Männer und nicht schwangere Frauen reichen die Studien für eine Aussage nicht aus.
 
       ---
 
@@ -242,7 +249,7 @@ locales:
     summary: >-
       Essential for oxygen transport, energy metabolism, and immune function. Clearly effective when deficiency is confirmed — do not supplement without a lab diagnosis.
     evidenceSummary: >-
-      Iron is an essential mineral with robust clinical evidence for correcting deficiency. Vegetarian adults have lower ferritin levels on average. In the US, 17.4% of women of reproductive age recently had iron deficiency. Ferritin below 30 µg/L strongly suggests deficiency in people presenting for medical care. Iron bisglycinate shows better tolerability than sulfate at comparable efficacy. Supplementing without a lab diagnosis is contraindicated.
+      Iron is an essential mineral with robust clinical evidence for correcting deficiency. Vegetarian adults have lower ferritin levels on average. In the US, 17.4% of women of reproductive age recently had iron deficiency. Ferritin below 30 µg/L strongly suggests deficiency in people presenting for medical care. In pregnant women, iron bisglycinate was better tolerated than other iron supplements; trials in other groups are lacking. Supplementing without a lab diagnosis is contraindicated.
     body: |
       ## What Is Iron?
 
@@ -331,15 +338,15 @@ locales:
 
       ## Supplement Forms: Bisglycinate vs. Sulfate
 
-      Iron supplements differ meaningfully in tolerability and bioavailability:
+      Iron supplements differ in form, price and how well they are tested:
 
-      **Iron bisglycinate (chelated):** Iron bound to two glycine molecules. Absorbed via a different transporter (peptide transporter PepT1), less affected by dietary inhibitors. Multiple trials show comparable or superior absorption to sulfate with significantly fewer gastrointestinal side effects. Better compliance for long-term supplementation.
+      **Iron bisglycinate (chelated):** Iron bound to two glycine molecules. In a meta-analysis (Fischer 2023, PMID 36728680), pregnant women had fewer gastrointestinal complaints with it than with other iron supplements. In children there was no difference in iron markers. For men and non-pregnant women, there are too few trials.
 
-      **Iron sulfate:** The most studied and cost-effective form. Effective but associated with higher rates of constipation, nausea, and dark stool — particularly at therapeutic doses ≥100 mg/day.
+      **Iron sulfate:** Widely studied and inexpensive. Constipation, nausea and dark stool are common complaints.
 
-      **Iron fumarate, gluconate:** Intermediate tolerability; less data than sulfate.
+      **Iron fumarate, gluconate:** Other common iron salts.
 
-      For maintenance supplementation (14–20 mg/day) and anyone with a sensitive gut, bisglycinate is the preferred choice.
+      People who do not tolerate one iron salt can try another form. Whether and how much iron makes sense depends on the lab values.
 
       ---
 
@@ -360,7 +367,7 @@ locales:
       | **Safe intake (EFSA 2024)** | 40 mg/day from all sources for adults, including during pregnancy and breastfeeding (PMID 38868106) |
       | **Treating a deficiency** | Higher doses only after a lab diagnosis and under medical supervision |
       | **Maintenance dose** | 14–20 mg/day (preventive in at-risk groups) |
-      | **Preferred forms** | Iron bisglycinate (best tolerability), iron sulfate (cost-effective) |
+      | **Preferred forms** | Iron bisglycinate (better tolerated in pregnant women), iron sulfate (cost-effective, best studied) |
       | **Timing** | Fasting or with vitamin C — not with coffee, tea, calcium, or antacids |
       | **Monitoring** | Check ferritin before starting and ~8–12 weeks after |
 
@@ -555,3 +562,8 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:38868106"
+  - relation: basiert_auf_studie
+    target: studie-36728680
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:36728680"
