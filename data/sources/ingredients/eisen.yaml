@@ -31,9 +31,9 @@ key_studies:
     targets: [fertilitat]
     finding:
       de: >-
-        US-Gesundheitserhebung NHANES: Der Anteil der Frauen im gebärfähigen Alter mit Eisenmangel (Ferritin höchstens 15 ng/mL) stieg zwischen 1999 und 2023 von 11,6 % auf 17,4 %.
+        US-Gesundheitserhebung NHANES: Der Anteil nicht schwangerer Frauen von 12 bis 49 Jahren mit Eisenmangel (Ferritin höchstens 15 ng/mL) stieg zwischen 2003 und 2023 von 11,6 % auf 17,4 %.
       en: >-
-        US health survey NHANES: the share of women of reproductive age with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4% between 1999 and 2023.
+        US health survey NHANES: the share of non-pregnant women aged 12 to 49 with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4% between 2003 and 2023.
   - ref: pmid-2681512
     targets: [energie]
     finding:
@@ -52,14 +52,14 @@ key_studies:
     targets: [fertilitat]
     finding:
       de: >-
-        PANDA-Studie mit 135 Schwangeren ohne Blutarmut: 200 mg Eisensulfat täglich, jeden zweiten Tag oder dreimal pro Woche. Die Eisenwerte sanken in allen Gruppen. Der Bedarfsmarker sTfR stieg nur bei täglicher Einnahme nicht an; die Autoren sehen die tägliche Einnahme deshalb vorn, halten aber größere Studien für nötig.
+        PANDA-Studie (Teilauswertung, 135 von 300 Schwangeren ohne Blutarmut): 200 mg Eisensulfat täglich, jeden zweiten Tag oder dreimal pro Woche. Ferritin, Transferrinsättigung und Hepcidin sanken in allen Gruppen. Der Bedarfsmarker sTfR stieg nur bei täglicher Einnahme nicht signifikant (p = 0,084). Die Autoren sehen die tägliche Einnahme vorn; zwischen den Gruppen gab es aber keinen signifikanten Unterschied.
       en: >-
-        PANDA trial in 135 pregnant women without anaemia: 200 mg ferrous sulfate daily, every other day or three times per week. Iron markers fell in all groups. Only with daily intake did the demand marker sTfR not rise; the authors therefore favour daily intake but call for larger trials.
+        PANDA trial (subset, 135 of 300 pregnant women without anaemia): 200 mg ferrous sulfate daily, every other day or three times per week. Ferritin, transferrin saturation and hepcidin fell in all groups. Only with daily intake did the demand marker sTfR not rise significantly (p = 0.084). The authors favour daily intake, but there was no significant difference between the groups.
   - ref: pmid-20200263
     targets: [energie]
     finding:
       de: >-
-        Review: Ohne gefüllte Eisenspeicher werden aus gemischter Kost etwa 14–18 % des Eisens aufgenommen, aus vegetarischer Kost 5–12 %. Einzelne Nahrungsbestandteile wirken in abwechslungsreicher Kost schwächer als in Versuchen mit einer einzigen Mahlzeit.
+        Review: Bei leeren Eisenspeichern werden aus gemischter Kost etwa 14–18 % des Eisens aufgenommen, aus vegetarischer Kost 5–12 %. Einzelne Nahrungsbestandteile wirken in abwechslungsreicher Kost schwächer als in Versuchen mit einer einzigen Mahlzeit.
       en: >-
         Review: in people without iron stores, about 14–18% of iron is absorbed from mixed diets and 5–12% from vegetarian diets. Single food components matter less in a varied diet than in single-meal experiments.
   - ref: pmid-27880062
@@ -125,13 +125,13 @@ locales:
 
       **Hämeisen (tierische Quellen):** Kommt als Häm-Komplex in Fleisch, Fisch und Geflügel vor. Absorptionsrate: **~25 %** — wenig beeinflusst von anderen Nahrungsbestandteilen.
 
-      **Nicht-Hämeisen (pflanzliche Quellen):** Liegt als Fe³⁺ vor, das zunächst im Darm zu Fe²⁺ reduziert werden muss. Absorptionsrate: **~2–20 %** — stark beeinflusst durch Enhancer und Inhibitoren.
+      **Nicht-Hämeisen (pflanzliche Quellen):** Liegt als Fe³⁺ vor, das zunächst im Darm zu Fe²⁺ reduziert werden muss. Wie viel aufgenommen wird, hängt stark von der übrigen Mahlzeit und vom Eisenstatus ab. Für die gesamte Kost schätzt ein Review die Bioverfügbarkeit bei leeren Speichern auf 5–12 % (vegetarisch) und 14–18 % (Mischkost) (PMID 20200263).
 
       ### Enhancer und Inhibitoren
 
       | Faktor | Effekt | Mechanismus |
       |---|---|---|
-      | Vitamin C (50–100 mg) | +300–600 % Absorption | Reduziert Fe³⁺ zu Fe²⁺; chelatiert lösliche Komplexe |
+      | Vitamin C | +30 % mit 80 mg Vitamin C zu 100 mg Eisen als Präparat (PMID 37357807); in Mahlzeiten bei Frauen mit Eisenmangel mit 25 mg von 6,6 auf 22,9 % (PMID 12936926) | Reduziert Fe³⁺ zu Fe²⁺; chelatiert lösliche Komplexe |
       | Fermentiertes Getreide | +2–3-fach | Abbau von Phytaten durch Phytasen |
       | Fleisch, Fisch | +2-fach (für Nicht-Häm) | „Meat factor" — Mechanismus unklar |
       | Kaffee, schwarzer Tee | −60–90 % | Polyphenole binden Eisen |
@@ -148,7 +148,7 @@ locales:
 
       ### Eisenmangel-Prävalenz und Diagnose
 
-      **US-Erhebung NHANES (Pfeiffer et al. 2026, PMID 42163863):** Zwischen 1999 und 2023 stieg der Anteil der Frauen im gebärfähigen Alter mit Eisenmangel (Ferritin höchstens 15 ng/mL) von 11,6 % auf 17,4 %.
+      **US-Erhebung NHANES (Pfeiffer et al. 2026, PMID 42163863):** Zwischen 2003 und 2023 stieg der Anteil nicht schwangerer Frauen von 12 bis 49 Jahren mit Eisenmangel (Ferritin höchstens 15 ng/mL) von 11,6 % auf 17,4 %.
 
       **Cochrane-Review (Garcia-Casal, Pasricha et al. 2021, PMID 34028001):** Bei Erwachsenen, die ärztlichen Rat suchen, erkennt ein Ferritin **unter 30 µg/L** einen Eisenmangel mit 79 % Sensitivität und 98 % Spezifität; die Sicherheit dieser Evidenz ist niedrig. Ob der Wert auch für Menschen ohne Beschwerden taugt, ist offen. Der Review prüfte die Messgenauigkeit, nicht den Nutzen einer Einnahme ab diesem Wert. Einschränkung: Bei einer Entzündung (erhöhtes CRP) kann Ferritin trotz Mangel normal aussehen. Dann hilft zusätzlich die Transferrinsättigung.
 
@@ -166,7 +166,7 @@ locales:
 
       ### Bioverfügbarkeit pflanzlicher Eisenquellen
 
-      **Hurrell und Egli 2010 (PMID 20200263):** Übersichtsarbeit zur Eisenaufnahme aus der Nahrung. Kernaussagen für Menschen ohne gefüllte Eisenspeicher:
+      **Hurrell und Egli 2010 (PMID 20200263):** Übersichtsarbeit zur Eisenaufnahme aus der Nahrung. Kernaussagen für Menschen mit leeren Eisenspeichern:
 
       - Gemischte Kost: etwa **14–18 %** des Eisens werden aufgenommen
       - Vegetarische Kost: etwa **5–12 %**
@@ -190,14 +190,14 @@ locales:
       | Parameter | Studien / Praxis |
       |---|---|
       | **DGE-Referenzwert** | Männer 11 mg/Tag; Frauen 16 mg, nach der Menopause 14 mg; Schwangerschaft 27 mg |
-      | **Sichere Zufuhr (EFSA 2024)** | 40 mg/Tag aus allen Quellen für Erwachsene, auch in Schwangerschaft und Stillzeit (PMID 38868106) |
+      | **Sichere Zufuhr (EFSA 2024)** | 40 mg/Tag aus allen Quellen für Erwachsene, auch in Schwangerschaft und Stillzeit; gilt nicht bei Hämochromatose (PMID 38868106) |
       | **Bei nachgewiesenem Mangel** | Höhere Dosen nur nach Labordiagnose und mit ärztlicher Begleitung |
       | **Erhaltungsdosis** | 14–20 mg/Tag (präventiv bei Risikogruppen) |
       | **Bevorzugte Formen** | Eisenbisglycinat (bei Schwangeren besser verträglich), Eisensulfat (günstig, am besten untersucht) |
       | **Einnahmetiming** | Nüchtern oder mit Vitamin-C-Quelle — nicht gleichzeitig mit Kaffee, Tee, Calcium oder Antazida |
       | **Kontrolle** | Ferritin vor und ~8–12 Wochen nach Supplementierungsbeginn kontrollieren |
 
-      **Täglich oder jeden zweiten Tag?** Eine tägliche Dosis kann Hepcidin erhöhen und so die Aufnahme am nächsten Tag senken. Ob die Einnahme jeden zweiten Tag deshalb besser ist, ist offen: In der PANDA-Studie mit 135 Schwangeren ohne Blutarmut (PMID 42024457) sanken die Eisenwerte bei jedem Schema, und die Autoren sehen die tägliche Einnahme vorn. Das Schema gehört ärztlich besprochen.
+      **Täglich oder jeden zweiten Tag?** Eine tägliche Dosis kann Hepcidin erhöhen und so die Aufnahme am nächsten Tag senken. Ob die Einnahme jeden zweiten Tag deshalb besser ist, ist offen: In der PANDA-Studie (135 ausgewertete Schwangere ohne Blutarmut, PMID 42024457) sank Ferritin bei jedem Schema. Die Autoren sehen die tägliche Einnahme vorn, ein signifikanter Unterschied zwischen den Schemata fand sich aber nicht. Das Schema gehört ärztlich besprochen.
 
       **Ist Bisglycinat besser verträglich?** Bei Schwangeren ja: In einer Meta-Analyse (Fischer 2023, PMID 36728680) gab es damit weniger Magen-Darm-Beschwerden als mit anderen Eisenpräparaten. Für Männer und nicht schwangere Frauen reichen die Studien für eine Aussage nicht aus.
 
@@ -288,13 +288,13 @@ locales:
 
       **Haem iron (animal sources):** Found as a haem complex in meat, fish, and poultry. Absorption rate: **~25%** — largely independent of other dietary components.
 
-      **Non-haem iron (plant sources):** Present as Fe³⁺, which must first be reduced to Fe²⁺ in the gut before absorption. Absorption rate: **~2–20%** — strongly modulated by dietary enhancers and inhibitors.
+      **Non-haem iron (plant sources):** Present as Fe³⁺, which must first be reduced to Fe²⁺ in the gut before absorption. How much is absorbed depends strongly on the rest of the meal and on iron status. For the whole diet, a review estimates bioavailability at 5–12% (vegetarian) and 14–18% (mixed) in people without iron stores (PMID 20200263).
 
       ### Key Absorption Modulators
 
       | Factor | Effect | Mechanism |
       |---|---|---|
-      | Vitamin C (50–100 mg) | +300–600% absorption | Reduces Fe³⁺ to Fe²⁺; chelates soluble complexes |
+      | Vitamin C | +30% with 80 mg of vitamin C and a 100 mg iron supplement (PMID 37357807); in meals for iron-deficient women, 25 mg raised absorption from 6.6 to 22.9% (PMID 12936926) | Reduces Fe³⁺ to Fe²⁺; chelates soluble complexes |
       | Fermented grains | +2–3-fold | Phytate breakdown by phytases |
       | Meat, fish | +2-fold (for non-haem) | "Meat factor" — mechanism not fully elucidated |
       | Coffee, black tea | −60–90% | Polyphenols bind iron |
@@ -311,7 +311,7 @@ locales:
 
       ### Deficiency Prevalence and Diagnosis
 
-      **US survey NHANES (Pfeiffer et al. 2026, PMID 42163863):** Between 1999 and 2023, the share of women of reproductive age with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4%.
+      **US survey NHANES (Pfeiffer et al. 2026, PMID 42163863):** Between 2003 and 2023, the share of non-pregnant women aged 12 to 49 with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4%.
 
       **Cochrane review (Garcia-Casal, Pasricha et al. 2021, PMID 34028001):** In adults presenting for medical care, ferritin **below 30 µg/L** detects iron deficiency with 79% sensitivity and 98% specificity; the certainty of this evidence is low. Whether the value also works for people without symptoms is open. The review tested accuracy, not the benefit of taking iron from this value. Limitation: during inflammation (raised CRP), ferritin can look normal despite deficiency. Transferrin saturation then helps.
 
@@ -367,14 +367,14 @@ locales:
       | Parameter | Evidence / Practice |
       |---|---|
       | **Recommended intake** | DACH countries: men 11 mg/day, women 16 mg (14 mg after menopause), pregnancy 27 mg. US: men 8 mg, women 18 mg, pregnancy 27 mg |
-      | **Safe intake (EFSA 2024)** | 40 mg/day from all sources for adults, including during pregnancy and breastfeeding (PMID 38868106) |
+      | **Safe intake (EFSA 2024)** | 40 mg/day from all sources for adults, including during pregnancy and breastfeeding; does not apply to haemochromatosis (PMID 38868106) |
       | **Treating a deficiency** | Higher doses only after a lab diagnosis and under medical supervision |
       | **Maintenance dose** | 14–20 mg/day (preventive in at-risk groups) |
       | **Preferred forms** | Iron bisglycinate (better tolerated in pregnant women), iron sulfate (cost-effective, best studied) |
       | **Timing** | Fasting or with vitamin C — not with coffee, tea, calcium, or antacids |
       | **Monitoring** | Check ferritin before starting and ~8–12 weeks after |
 
-      **Alternate-day dosing:** A daily dose can raise hepcidin and so lower absorption the next day. Whether taking iron every other day is therefore better is open: in the PANDA trial in 135 pregnant women without anaemia (PMID 42024457), iron markers fell with every schedule, and the authors favour daily intake. Discuss the schedule with a doctor.
+      **Alternate-day dosing:** A daily dose can raise hepcidin and so lower absorption the next day. Whether taking iron every other day is therefore better is open: in the PANDA trial (135 pregnant women without anaemia analysed, PMID 42024457), ferritin fell with every schedule. The authors favour daily intake, but there was no significant difference between the schedules. Discuss the schedule with a doctor.
 
       ---
 

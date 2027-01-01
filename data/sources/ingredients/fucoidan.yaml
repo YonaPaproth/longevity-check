@@ -16,7 +16,7 @@ meta:
     - "OliFuco"
   category: general-health
   evidenceLevel: "3"
-  safety_rating: likely-safe
+  safety_rating: insufficient-data
   efsa_health_claims_allowed: false
   typical_dose_mg: 1000
   publishedAt: "2026-06-27"
@@ -40,9 +40,9 @@ key_studies:
     targets: [muskel]
     finding:
       de: >-
-        RCT mit 20 Gesunden, 1 g/Tag Fucoidan-Mischung oder Placebo, 6 Wochen Krafttraining: Die Kraft stieg in beiden Gruppen gleich (p = 0,48). Muskelmasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe, nicht signifikant gegenüber Placebo (p = 0,16 und p = 0,08). Beim Körperfett gab es einen Unterschied (p = 0,03).
+        RCT mit 20 Gesunden, 1 g/Tag Fucoidan-Mischung oder Placebo, 6 Wochen Krafttraining: Die Kraft stieg in beiden Gruppen, ohne signifikanten Unterschied (p = 0,48). Magermasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe, nicht signifikant gegenüber Placebo (p = 0,16 und p = 0,08). Beim Körperfett gab es einen Unterschied (p = 0,03).
       en: >-
-        RCT in 20 healthy adults, 1 g/day of a fucoidan blend or placebo, 6 weeks of resistance training: strength rose equally in both groups (p = 0.48). Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group, not significantly versus placebo (p = 0.16 and p = 0.08). Body fat did differ (p = 0.03).
+        RCT in 20 healthy adults, 1 g/day of a fucoidan blend or placebo, 6 weeks of resistance training: strength rose in both groups without a significant difference (p = 0.48). Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group, not significantly versus placebo (p = 0.16 and p = 0.08). Body fat did differ (p = 0.03).
   - ref: pmid-41124892
     targets: [muskel]
     finding:
@@ -56,7 +56,7 @@ locales:
     summary: >-
       Fucoidan ist ein sulfatiertes Polysaccharid aus Braunalgen. Kleine Studien zeigen Veränderungen der Darmflora und mehr Griffkraft bei Älteren; größere Studien fehlen.
     evidenceSummary: >-
-      Kleine RCTs: Bei Gesunden nahmen Bifidobakterien zu, die Artenvielfalt der Darmflora nahm aber ab. Bei Älteren besserte sich die Griffkraft (60 Personen). Im Krafttraining (20 Personen) brachte Fucoidan keinen zusätzlichen Kraftzuwachs. Anti-Krebs-Claims beruhen ausschließlich auf Labor- und Tierdaten.
+      Kleine RCTs: Bei Gesunden nahmen Bifidobakterien zu. Die Artenvielfalt der Darmflora (Shannon-Index) sank in allen Gruppen, auch mit Placebo. Bei Älteren besserte sich die Griffkraft (60 Personen). Im Krafttraining (20 Personen) brachte Fucoidan keinen signifikanten zusätzlichen Kraftzuwachs. Anti-Krebs-Claims beruhen ausschließlich auf Labor- und Tierdaten.
     body: |
       ## Wirkweise
 
@@ -79,7 +79,7 @@ locales:
 
       ### Muskelfunktion und körperliche Leistungsfähigkeit
 
-      Eine RCT mit 20 Gesunden (Cousins et al. 2025, *Sci Rep*, PMID 41249370) verglich 1 g/Tag einer Fucoidan-Mischung mit Placebo während 6 Wochen Krafttraining. Die Kraft stieg in beiden Gruppen gleich. Muskelmasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe; gegenüber Placebo war der Unterschied nicht signifikant. Beim Körperfettanteil gab es einen Unterschied zugunsten von Fucoidan. Eine zweite RCT mit 60 Erwachsenen ab 60 Jahren (Chang et al., PMID 41124892) prüfte Oligo-Fucoidan über 12 Wochen: Die Griffkraft besserte sich mehr als mit Placebo, die Muskelmasse änderte sich nicht.
+      Eine RCT mit 20 Gesunden (Cousins et al. 2025, *Sci Rep*, PMID 41249370) verglich 1 g/Tag einer Fucoidan-Mischung mit Placebo während 6 Wochen Krafttraining. Die Kraft stieg in beiden Gruppen, ohne signifikanten Unterschied. Magermasse und Spitzenleistung stiegen nur im Vorher-Nachher-Vergleich der Fucoidan-Gruppe; gegenüber Placebo war der Unterschied nicht signifikant. Beim Körperfettanteil gab es einen Unterschied zugunsten von Fucoidan. Eine zweite RCT mit 60 Erwachsenen ab 60 Jahren (Chang et al., PMID 41124892) prüfte Oligo-Fucoidan über 12 Wochen: Die Griffkraft besserte sich mehr als mit Placebo, die Muskelmasse änderte sich nicht.
 
 
 
@@ -105,8 +105,8 @@ locales:
       ## Dosierung
 
       - **Typisch:** 250–1000 mg Fucoidan-Extrakt pro Tag
-      - **In RCTs verwendet:** 250–1.000 mg pro Tag (125 oder 500 mg zweimal täglich; 1 g/Tag im Krafttraining)
-      - **Oligo-Fucoidan-RCT (Griffstärke):** Herstellerspezifische Dosis
+      - **In RCTs verwendet:** 250–1.000 mg Extrakt oder Mischung pro Tag, der reine Fucoidan-Anteil ist kleiner (125 oder 500 mg zweimal täglich; 1 g/Tag im Krafttraining)
+      - **Oligo-Fucoidan-RCT (Griffstärke, PMID 41124892):** Die Zusammenfassung der Studie nennt keine Dosis
 
       Standardisierung auf Fucose-Gehalt oder Sulfatierungsgrad ist wünschenswert, aber nicht immer angegeben.
 
@@ -114,7 +114,7 @@ locales:
     summary: >-
       Fucoidan is a sulfated polysaccharide from brown seaweed. Small trials show changes in gut bacteria and better grip strength in older adults; larger trials are missing.
     evidenceSummary: >-
-      Small RCTs: in healthy adults, bifidobacteria increased, but the diversity of gut bacteria fell. In older adults, grip strength improved (60 people). During resistance training (20 people), fucoidan brought no additional strength gain. Anti-cancer claims rest on laboratory and animal data only.
+      Small RCTs: in healthy adults, bifidobacteria increased. The diversity of gut bacteria (Shannon index) fell in all groups, also with placebo. In older adults, grip strength improved (60 people). During resistance training (20 people), fucoidan brought no significant additional strength gain. Anti-cancer claims rest on laboratory and animal data only.
     body: |
       ## How It Works
 
@@ -137,7 +137,7 @@ locales:
 
       ### Muscle Function and Physical Performance
 
-      An RCT in 20 healthy adults (Cousins et al. 2025, *Sci Rep*, PMID 41249370) compared 1 g/day of a fucoidan blend with placebo during 6 weeks of resistance training. Strength rose equally in both groups. Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group; the difference from placebo was not significant. Body fat percentage did differ in favour of fucoidan. A second RCT in 60 adults aged 60 and over (Chang et al., PMID 41124892) tested oligo-fucoidan for 12 weeks: grip strength improved more than with placebo, muscle mass did not change.
+      An RCT in 20 healthy adults (Cousins et al. 2025, *Sci Rep*, PMID 41249370) compared 1 g/day of a fucoidan blend with placebo during 6 weeks of resistance training. Strength rose in both groups without a significant difference. Lean mass and peak power rose only in the before-and-after comparison of the fucoidan group; the difference from placebo was not significant. Body fat percentage did differ in favour of fucoidan. A second RCT in 60 adults aged 60 and over (Chang et al., PMID 41124892) tested oligo-fucoidan for 12 weeks: grip strength improved more than with placebo, muscle mass did not change.
 
 
 
@@ -163,8 +163,8 @@ locales:
       ## Dosage
 
       - **Typical range:** 250–1,000 mg fucoidan extract per day
-      - **Used in RCTs:** 250–1,000 mg per day (125 or 500 mg twice daily; 1 g/day during resistance training)
-      - **Oligo-fucoidan (grip strength RCT):** Manufacturer-specific dose
+      - **Used in RCTs:** 250–1,000 mg of extract or blend per day, the amount of pure fucoidan is smaller (125 or 500 mg twice daily; 1 g/day during resistance training)
+      - **Oligo-fucoidan (grip strength RCT, PMID 41124892):** The study abstract does not state the dose
 
       Standardisation to fucose content or degree of sulfation is desirable but not always stated on product labels.
 

@@ -65,7 +65,13 @@
     },
     {
       "type": "kontraindiziert_bei",
-      "description": "Ingredient is contraindicated for a condition",
+      "description": "Ingredient is formally contraindicated for a condition. Use abgeraten_bei when an authority only advises against it",
+      "usedIn": ["ingredient"],
+      "targetTypes": ["symptom"]
+    },
+    {
+      "type": "abgeraten_bei",
+      "description": "An official body (e.g. BfR, NCCIH) advises people with this condition against the ingredient, without a formal contraindication. Name the body in note",
       "usedIn": ["ingredient"],
       "targetTypes": ["symptom"]
     },

@@ -253,7 +253,8 @@ Valid `relation` values (from `data/schema/relation-types.json`):
 - `wird_eingesetzt_fuer` — ingredient → symptom/use-case
 - `wirkt_ueber` — ingredient → mechanism
 - `hat_interaktion_mit` — ingredient ↔ ingredient/drug
-- `kontraindiziert_bei` — ingredient → contraindication
+- `kontraindiziert_bei` — ingredient → formal contraindication
+- `abgeraten_bei` — ingredient → condition for which an official body advises against it (name the body in `note`)
 - `hat_nebenwirkung` — ingredient → side-effect
 - `benoetigt_biomarker_check` — ingredient → biomarker
 - `hat_regulatorischen_status` — ingredient → regulatory entity

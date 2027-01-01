@@ -58,7 +58,7 @@ PRIOR_REVIEWS = {
     '5-htp': [40], 'rhodiola': [40], 'trehalose': [41], 'fisetin': [42, 51], 'spermidine': [47], 'urolithin-a': [48],
     'l-tyrosin': [49], 'omega-3': [50], 'vitamin-b12': [54], 'kupfer': [55], 'cholin': [56], 'l-reuteri-6475': [57], 'silicium': [58],
 }
-CLAIM_RELATIONS = ('wird_eingesetzt_fuer', 'kontraindiziert_bei')
+CLAIM_RELATIONS = ('wird_eingesetzt_fuer', 'kontraindiziert_bei', 'abgeraten_bei')
 CONFLICT, STRUCTURAL, HEURISTIC, CANDIDATE, UNAVAILABLE = 'confirmed-conflict', 'structural', 'heuristic', 'review-candidate', 'unavailable'
 CHECKS = {  # code -> (triage severity, kind)
     'A10-source-title-conflicts-with-pmid': ('critical', CONFLICT),
@@ -774,7 +774,7 @@ def run(repo):
         if rating in ('safe', 'likely-safe') and not scope:
             text = d['locales']['de']['body'] + ' ' + d['locales']['de']['evidenceSummary']
             hits = sorted(k for k, rx in WARNING_TEXT.items() if re.search(rx, text, re.I))
-            contra = sorted(str(r['target']) for r in d['relations'] if r['relation'] == 'kontraindiziert_bei')
+            contra = sorted(str(r['target']) for r in d['relations'] if r['relation'] in ('kontraindiziert_bei', 'abgeraten_bei'))
             if contra:
                 add('F1-favourable-rating-with-warning-no-scope', slug, rating=rating, contraindications=contra, text_warnings=hits)
             else:

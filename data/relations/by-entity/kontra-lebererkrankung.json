@@ -2,10 +2,11 @@
   "entity": "kontra-lebererkrankung",
   "relations": [
     {
-      "relation": "kontraindiziert_bei",
+      "relation": "abgeraten_bei",
       "target": "ashwagandha",
       "direction": "incoming",
-      "confidence": 0.7
+      "confidence": 0.9,
+      "note": "BfR (2024) rät bei bestehender oder früherer Lebererkrankung ab"
     },
     {
       "relation": "kontraindiziert_bei",

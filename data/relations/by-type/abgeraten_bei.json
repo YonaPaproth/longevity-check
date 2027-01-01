@@ -1,0 +1,24 @@
+{
+  "type": "abgeraten_bei",
+  "count": 3,
+  "relations": [
+    {
+      "subject": "ashwagandha",
+      "target": "kontra-schwangerschaft",
+      "confidence": 0.9,
+      "note": "BfR (2024) und NCCIH raten von der Einnahme ab"
+    },
+    {
+      "subject": "ashwagandha",
+      "target": "kontra-lebererkrankung",
+      "confidence": 0.9,
+      "note": "BfR (2024) rät bei bestehender oder früherer Lebererkrankung ab"
+    },
+    {
+      "subject": "ashwagandha",
+      "target": "kontra-schilddruesenerkrankung",
+      "confidence": 0.9,
+      "note": "NCCIH rät bei Schilddrüsenerkrankungen ab"
+    }
+  ]
+}

@@ -120,6 +120,7 @@ data/
 - `wirkt_ueber` — ingredient → mechanism (126)
 - `hat_interaktion_mit` — ingredient ↔ ingredient (58)
 - `kontraindiziert_bei` — ingredient → contraindication (61)
+- `abgeraten_bei` — ingredient → condition for which an official body advises against it
 - `hat_nebenwirkung` — ingredient → side effect (39)
 - `benoetigt_biomarker_check` — ingredient → biomarker (139)
 - `hat_regulatorischen_status` — ingredient → regulatory status (110)

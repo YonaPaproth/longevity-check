@@ -22,9 +22,9 @@ meta:
 
 efsa_notes:
   de: >-
-    Die EFSA hat keine Health Claims für Ashwagandha zugelassen. In Deutschland ist Ashwagandha als pflanzliches Nahrungsergänzungsmittel legal, jedoch ohne zugelassene Wirkaussagen. Das BfR rät von Ashwagandha-Präparaten ab (2024) und nennt keine sichere Einnahmemenge.
+    In der EU ist kein Health Claim für Ashwagandha zugelassen. Das BfR rät von Ashwagandha-Präparaten ab (2024) und nennt keine sichere Einnahmemenge.
   en: >-
-    No health claims for ashwagandha have been approved by EFSA. In Germany it is legal as a botanical food supplement but may not carry health claims. The BfR advises against ashwagandha supplements (2024) and names no safe intake level.
+    No health claim for ashwagandha is authorised in the EU. The BfR advises against ashwagandha supplements (2024) and names no safe intake level.
 
 key_studies:
   - ref: pmid-31728244
@@ -136,7 +136,7 @@ locales:
 
       ## EFSA- und BfR-Status
 
-      Die EFSA hat für Ashwagandha keine Health Claims zugelassen — genereller Status: [www.efsa.europa.eu/en/topics/topic/nutrition-claims](https://www.efsa.europa.eu/en/topics/topic/nutrition-claims)
+      In der EU ist kein Health Claim für Ashwagandha zugelassen. Über Zulassungen entscheidet die EU-Kommission, die EFSA prüft die Belege.
 
       Das **BfR (Bundesinstitut für Risikobewertung)** rät in seiner [Mitteilung vom 10. September 2024](https://www.bfr.bund.de/cm/343/ashwagandha-schlafbeeren-praeparate-mit-moeglichen-gesundheitsrisiken.pdf) von Nahrungsergänzungsmitteln mit Ashwagandha ab. Vor allem Kinder, Schwangere, Stillende und Menschen mit bestehender oder früherer Lebererkrankung sollten sie nicht einnehmen. Grund sind Fallberichte zu Leberschäden bis hin zu akutem Leberversagen und fehlende Daten. Eine gesundheitlich unbedenkliche Menge konnte das BfR nicht ableiten. Es nennt auch keine Dosis, unter der das Risiko gering wäre.
 
@@ -151,11 +151,11 @@ locales:
       Eine sichere Einnahmemenge ist nicht bekannt. Es gibt Fallberichte zu Leberschäden bis hin zu akutem Leberversagen (BfR 2024). Ein systematischer Review von 23 Studien mit 2.317 gesunden Erwachsenen (125–600 mg/Tag, höchstens 180 Tage) fand dagegen keine auffälligen Leberwerte; nur 9 der 23 Studien berichteten sie (Coope et al. 2026). Seltene Leberschäden lassen sich damit nicht ausschließen. Bei Beschwerden das Präparat absetzen und ärztlichen Rat suchen.
 
       **Kontraindikationen und Warnungen:**
-      - **Schwangerschaft:** Kontraindiziert — Ashwagandha hat uterusstimulierenden Effekt (historische Verwendung als Abortivum)
+      - **Schwangerschaft:** Nicht einnehmen. Das BfR rät davon ab, weil Daten zur Sicherheit fehlen.
       - **Lebererkrankungen, auch frühere:** Nicht einnehmen (BfR)
       - **Kinder und Stillende:** Nicht einnehmen (BfR)
       - **Schilddrüsenerkrankungen:** Ashwagandha kann Schilddrüsenhormone beeinflussen (BfR) — nicht ohne ärztliche Rücksprache einnehmen
-      - **Immunsuppressiva:** Mögliche additive immunstimulierende Effekte
+      - **Immunsuppressiva:** Ashwagandha könnte ihrer Wirkung entgegenarbeiten. Ein Fallbericht beschreibt eine Abstoßung nach Nierentransplantation (PMID 33305135).
 
       ## Ehrliche Einschränkungen
 
@@ -215,7 +215,7 @@ locales:
 
       ## EFSA and BfR Status
 
-      EFSA has not approved any health claims for ashwagandha.
+      No health claim for ashwagandha is authorised in the EU. The European Commission decides on authorisation; EFSA assesses the evidence.
 
       Germany's **BfR (Federal Institute for Risk Assessment)** advises against food supplements containing ashwagandha in its [communication of 10 September 2024](https://www.bfr.bund.de/cm/349/ashwagandha-food-supplements-with-potential-health-risks.pdf). Children, pregnant and breastfeeding women and people with existing or past liver disease in particular should not take them. The reasons are case reports of liver damage, including acute liver failure, and missing data. The BfR could not derive a safe intake level. It also names no dose below which the risk would be low.
 
@@ -230,11 +230,11 @@ locales:
       No safe intake level is known. There are case reports of liver damage, including acute liver failure (BfR 2024). A systematic review of 23 trials with 2,317 healthy adults (125–600 mg/day, up to 180 days), on the other hand, found no abnormal liver values; only 9 of the 23 trials reported them (Coope et al. 2026). This cannot rule out rare liver damage. If you feel unwell, stop taking the product and seek medical advice.
 
       **Contraindications and warnings:**
-      - **Pregnancy:** Contraindicated — ashwagandha has uterine-stimulating effects (historically used as an abortifacient)
+      - **Pregnancy:** Do not take. The BfR advises against it because safety data are missing.
       - **Liver disease, including past disease:** Do not take (BfR)
       - **Children and breastfeeding women:** Do not take (BfR)
       - **Thyroid disease:** Ashwagandha may affect thyroid hormones (BfR) — do not take without consulting a doctor
-      - **Immunosuppressants:** Possible additive immunostimulating effects
+      - **Immunosuppressants:** Ashwagandha might work against them. One case report describes rejection of a transplanted kidney (PMID 33305135).
 
       ## Honest Limitations
 
@@ -317,22 +317,27 @@ relations:
     target: nr
     direction: outgoing
     confidence: 0.7
-  - relation: kontraindiziert_bei
+  - relation: abgeraten_bei
     target: kontra-schwangerschaft
     direction: outgoing
-    confidence: 0.7
-  - relation: kontraindiziert_bei
+    confidence: 0.9
+    note: "BfR (2024) und NCCIH raten von der Einnahme ab"
+  - relation: abgeraten_bei
     target: kontra-lebererkrankung
     direction: outgoing
-    confidence: 0.7
-  - relation: kontraindiziert_bei
+    confidence: 0.9
+    note: "BfR (2024) rät bei bestehender oder früherer Lebererkrankung ab"
+  - relation: abgeraten_bei
     target: kontra-schilddruesenerkrankung
     direction: outgoing
-    confidence: 0.7
-  - relation: kontraindiziert_bei
+    confidence: 0.9
+    note: "NCCIH rät bei Schilddrüsenerkrankungen ab"
+  - relation: hat_interaktion_mit
     target: kontra-organtransplantation
     direction: outgoing
     confidence: 0.7
+    source: "pmid:33305135"
+    note: "Vorsicht: ein Fallbericht über eine Abstoßung nach Nierentransplantation"
   - relation: hat_nebenwirkung
     target: nw-lebertoxizitaet
     direction: outgoing

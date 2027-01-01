@@ -2,16 +2,17 @@
   "entity": "kontra-schilddruesenerkrankung",
   "relations": [
     {
+      "relation": "abgeraten_bei",
+      "target": "ashwagandha",
+      "direction": "incoming",
+      "confidence": 0.9,
+      "note": "NCCIH rät bei Schilddrüsenerkrankungen ab"
+    },
+    {
       "relation": "kontraindiziert_bei",
       "target": "fucoidan",
       "direction": "incoming",
       "confidence": 0.5
-    },
-    {
-      "relation": "kontraindiziert_bei",
-      "target": "ashwagandha",
-      "direction": "incoming",
-      "confidence": 0.7
     },
     {
       "relation": "kontraindiziert_bei",
