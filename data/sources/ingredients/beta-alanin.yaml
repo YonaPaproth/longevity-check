@@ -19,7 +19,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 3200
   publishedAt: "2026-05-16"
-  updatedAt: "2026-12-30"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -35,80 +35,79 @@ key_studies:
         Meta-Analyse (15 Arbeiten, 360 Personen): Beta-Alanin verbesserte Belastungstests im Median um 2,85 %. Der Nutzen zeigte sich bei Belastungen über 60 Sekunden, am deutlichsten bei 60 bis 240 Sekunden, und bei Tests bis zur Erschöpfung. Reine Leistungstests verbesserten sich nicht signifikant (p = 0,204).
       en: >-
         Meta-analysis (15 papers, 360 people): beta-alanine improved exercise tests by a median of 2.85%. The benefit appeared in exercise longer than 60 seconds, most clearly at 60 to 240 seconds, and in tests to exhaustion. Performance tests did not improve significantly (p = 0.204).
-  - ref: pmid-41701327
+  - ref: pmid-26175657
     targets: [muskel, energie]
     finding:
       de: >-
-        Das ISSN sieht einen belegten Nutzen für Sportler, die wiederholt hochintensiv belasten; keine Empfehlung für Alltagsnutzer.
+        Positionspapier der ISSN: 4 bis 6 g am Tag über mindestens 2 bis 4 Wochen verbessern die Leistung, am deutlichsten bei Belastungen von 1 bis 4 Minuten. Die einzige berichtete Nebenwirkung ist Kribbeln. Zu Kraft und langer Ausdauer (über 25 Minuten) fehlen Daten.
       en: >-
-        ISSN endorses beta-alanine for athletes performing repeated high-intensity efforts; not recommended for general daily use or non-athletic populations."
+        ISSN position stand: 4 to 6 g a day for at least 2 to 4 weeks improve performance, most clearly in efforts of 1 to 4 minutes. The only reported side effect is tingling. Data on strength and long endurance (over 25 minutes) are lacking.
   - ref: pmid-32922303
     targets: [muskel]
     finding:
       de: >-
-        Review mit aktualisierten Daten zur Carnosinsynthese, Dosis-Zeit-Kinetik und Sicherheitsprofil einschließlich Parästhesien.
+        Systematischer Review mit Meta-Analyse: Fast alle Personen (99,3 %) bauen mit Beta-Alanin mehr Muskelcarnosin auf. Mit üblichen Mengen ist der Speicher möglicherweise noch lange nicht voll. Ausgangswert und Geschlecht spielten keine erkennbare Rolle.
       en: >-
-        Updated review: Carnosine synthesis kinetics, dose-response relationships, and safety profile including paresthesia phenomenon."
+        Systematic review with meta-analysis: almost everyone (99.3%) builds up more muscle carnosine with beta-alanine. Usual amounts may be far from filling the store. Baseline level and sex made no apparent difference.
 
 locales:
   de:
     summary: >-
       Beta-Alanin erhöht durch höhere Muskelcarnosin-Spiegel die Pufferkapazität bei hochintensiven Belastungen und ist daher eher ein Sportthema als ein Longevity-Tool.
     evidenceSummary: >-
-      Meta-Analysen (Hobson 2012, Saunders 2017) und das ISSN-Positionspapier zeigen kleine bis moderate Leistungsgewinne bei Belastungen von ca. 1–4 Minuten, wenn die Muskelcarnosin-Spiegel durch Beta-Alanin erhöht werden. Außerhalb sportlicher Hochintensität – etwa für allgemeines Wohlbefinden oder klassisches Healthy Aging – ist die Evidenz dünn.
+      Meta-Analysen (Hobson 2012, PMID 22270875; Saunders 2017, PMID 27797728) und das ISSN-Positionspapier (PMID 26175657) zeigen kleine bis moderate Leistungsgewinne bei Belastungen von ca. 1–4 Minuten, wenn die Muskelcarnosin-Spiegel durch Beta-Alanin erhöht werden. Außerhalb sportlicher Hochintensität – etwa für allgemeines Wohlbefinden oder klassisches Healthy Aging – ist die Evidenz dünn.
     body: |
       ## Was ist Beta-Alanin?
-      
+
       Beta-Alanin ist eine nicht-proteinogene Aminosäure, die im Körper gemeinsam mit Histidin zu **Carnosin** in der Muskulatur verknüpft wird. Carnosin fungiert als intrazellulärer Puffer und verlangsamt den pH-Abfall, der bei hochintensiven Belastungen entsteht. Mehr Carnosin bedeutet: Die Muskulatur kann kurzfristig länger gegen die Übersäuerung anarbeiten. Beta-Alanin ist der limitierende Baustein für die Carnosinsynthese – daher erhöht eine ausreichende Verfügbarkeit die Carnosin-Speicher.
-      
+
       Das bekannteste Markenrohmaterial heißt **CarnoSyn®** (von Natural Alternatives International) und dominiert weite Teile des Beta-Alanin-Markts. Unabhängig vom Branding bleibt der Mechanismus identisch: durch Supplementierung steigt der Beta-Alanin-Pool im Blut, die Muskulatur nimmt die Aminosäure auf und bildet mehr Carnosin.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Die positive Seite
-      - Mehrere RCTs und Meta-Analysen zeigen eine **signifikante Steigerung der Muskelcarnosin-Spiegel** (30–80 % nach 4–12 Wochen).
-      - Performance-Tests mit Dauerbelastungen zwischen **60 und 240 Sekunden** (z. B. 2.000-m-Rudern, 400–800-m-Läufe, Wingate-Sprints) profitierten am ehesten. Laut Hobson 2012 verbesserten sich Belastungstests im Median um 2,85 %. Tests bis zur Erschöpfung verbesserten sich, reine Leistungstests verbesserten sich nicht signifikant (p = 0,204). Spätere Analysen sprechen von **1–3 % Zeitgewinn** in diesem Fenster.
+      - Beta-Alanin **erhöhte das Muskelcarnosin** bei fast allen untersuchten Personen (PMID 32922303).
+      - Performance-Tests mit Dauerbelastungen zwischen **60 und 240 Sekunden** (z. B. 2.000-m-Rudern, 400–800-m-Läufe, Wingate-Sprints) profitierten am ehesten. Laut Hobson 2012 verbesserten sich Belastungstests im Median um 2,85 %. Tests bis zur Erschöpfung verbesserten sich, reine Leistungstests verbesserten sich nicht signifikant (p = 0,204). Eine spätere Meta-Analyse mit 40 Studien und 1.461 Personen fand insgesamt einen kleinen Effekt (0,18), der bei Tests bis zur Erschöpfung größer war (PMID 27797728).
       - Das **ISSN-Positionspapier** bewertet Beta-Alanin als sinnvoll für Athleten, die wiederholt hochintensive Intervalle absolvieren oder Sportarten mit Sprint-/Pause-Rhythmus ausüben.
-      
+
       ### Die Limitierungen
-      - Außerhalb dieser engen Belastungsfenster (z. B. Dauerläufe &gt;10 Minuten, klassische Krafttrainingssätze &lt;30 Sekunden) sind die Effekte **inkonsistent oder nicht nachweisbar**.
+      - Außerhalb dieser engen Belastungsfenster (z. B. Dauerläufe &gt;10 Minuten, kurze Sätze im Krafttraining) sind die Effekte **inkonsistent oder nicht nachweisbar**.
       - Studien dauern meist 4–12 Wochen; Aussagen zu Langzeitnutzen für „Healthy Aging" oder Alltagsenergie fehlen.
-      - Ein spürbarer Nutzen setzt voraus, dass die **Carnosin-Spiegel tatsächlich steigen** – was je nach Trainingszustand und Ernährung (Fleischesser vs. Veganer) unterschiedlich schnell passiert.
+      - Ein spürbarer Nutzen setzt voraus, dass die **Carnosin-Spiegel tatsächlich steigen** – was Wochen dauert.
       - Viele Studien sind von Beta-Alanin-Herstellern (häufig CarnoSyn®) kofinanziert; unabhängig replizierte Langzeitdaten sind rar.
-      
+
       > **Bottom Line:** Die Datenlage ist solide für Sportarten mit intensiven, kurzen Belastungen – aber schwach für allgemeine Gesundheit oder kognitive Benefits.
-      
+
       ## Wie groß ist der Effekt?
-      
-      - **Muskelcarnosin**: +30–50 % nach 4 Wochen, +60–80 % nach 10–12 Wochen (bei insgesamt ~3,2 g/Tag, in Studien fast immer auf mehrere Gaben verteilt, um Parästhesien zu minimieren).
-      - **Leistungsmetriken**: Meta-Analysen berichten **Zeitgewinne von ~2–3 %** oder **+13–16 Sekunden** bei Belastungen rund um 120–240 Sekunden; statistische Effektstärken bewegen sich meist zwischen 0,2 und 0,4 (klein bis moderat).
-      - **Kraft- oder Hypertrophie-Parameter**: keine konsistenten Verbesserungen über Placebo hinaus.
-      - **Alltagsmarker (VO2max, Ruheblutdruck, kognitive Tests)**: überwiegend keine Effekte.
-      
+
+      - **Muskelcarnosin**: steigt über Wochen; das ISSN nennt 4 bis 6 g am Tag für mindestens 4 Wochen, auf mehrere Gaben verteilt.
+      - **Leistung**: im Median 2,85 % besser (PMID 22270875); statistisch ein kleiner Effekt von 0,18 über alle Tests (PMID 27797728).
+      - **Kraft und Muskelaufbau**: laut ISSN noch zu wenig untersucht.
+
       ## Für wen relevant?
-      
+
       - **Leistungssportler und ambitionierte Amateure**, die wiederholt hochintensive Intervalle fahren (Rudern, Bahnrad, Sprintlauf, CrossFit, Teamsportarten mit Sprints). Hier ist Beta-Alanin ein etabliertes Werkzeug.
       - **Athleten in Gewichtsklassen** nutzen es teils, weil es – anders als Kreatin – kaum Gewichtsschwankungen verursacht.
       - **Ältere Erwachsene**: Es existieren erste Studien, die ein Absinken der Muskelcarnosin-Spiegel mit dem Alter zeigen, aber die Übertragung auf funktionelle Verbesserungen ist noch offen. Für klassische Longevity-Ziele bleibt Beta-Alanin sekundär.
       - **Sedentäre Personen** oder Menschen ohne hochintenses Training haben kaum Nutzen – die Carnosin-Puffer sind dann selten der begrenzende Faktor.
-      
+
       ## Ist Beta-Alanin sicher?
-      
-      Beta-Alanin gilt in üblichen Studienmengen als **wahrscheinlich sicher**. Die bekannteste Begleiterscheinung sind **Parästhesien** – ein kribbelndes, manchmal warmes Gefühl auf Hautpartien, besonders nach höheren Einzeldosen. Dieses Kribbeln ist unangenehm, aber laut Literatur harmlos und klingt innerhalb von 60–90 Minuten ab. 
-      
+
+      Beta-Alanin gilt in üblichen Studienmengen als **wahrscheinlich sicher**. Die bekannteste Begleiterscheinung sind **Parästhesien** – ein kribbelndes, manchmal warmes Gefühl auf Hautpartien, besonders nach höheren Einzeldosen. Dieses Kribbeln ist unangenehm, geht aber wieder vorbei.
+
       - Parästhesien sind **dosis- und Rate-abhängig**; deshalb verwenden Studien meist mehrere kleinere Gaben pro Tag.
       - **Sustained-Release-Formulierungen** (einschließlich patentierter CarnoSyn® SR) setzen Beta-Alanin langsamer frei und reduzieren dadurch das Kribbeln.
-      - Bisher gibt es keine Hinweise auf Organtoxizität oder hormonelle Effekte; Daten zu sehr langfristiger Einnahme (&gt;1 Jahr) sind allerdings begrenzt.
-      
+      - Eine Auswertung von 101 Studien am Menschen fand **Kribbeln als einzige Nebenwirkung**. Der Leberwert ALT stieg leicht, blieb aber im Normalbereich (PMID 30980076). Daten zu sehr langer Einnahme (&gt;1 Jahr) sind begrenzt.
+
       ## Regulatorischer Status in Deutschland
-      
+
       - Beta-Alanin ist in der EU **kein Novel Food** – es darf als Nahrungsergänzung verkauft werden, solange allgemeine Lebensmittel- und Kennzeichnungsvorschriften eingehalten werden.
       - **Health Claims**: Die EU-Verordnung (EG) Nr. 1924/2006 erlaubt aktuell **keine spezifischen Leistungs- oder Müdigkeitsclaims** für Beta-Alanin. Aussagen müssen daher neutral bleiben (z. B. "wird von Sportlern eingesetzt").
       - Marken wie **CarnoSyn®** sind patentiert; Hersteller müssen entsprechende Lizenzvereinbarungen beachten, wenn sie diese Marken auf dem Label führen.
-      
+
       ## Fazit
-      
-      Beta-Alanin ist ein funktionaler Baustein für Athlet:innen, die unter Wettbewerbslasten von 1–4 Minuten das Letzte aus ihren Speichern pressen wollen. Für Alltag, Wellness oder klassisches Longevity liefert die Forschung bisher kaum Argumente. Wer Beta-Alanin einsetzt, tut dies meist aus sportlicher Motivation – und akzeptiert das temporäre Kribbeln als Zeichen dafür, dass die Carnosin-Speicher wieder gefüllt werden.
+
+      Beta-Alanin ist ein funktionaler Baustein für Athlet:innen, die unter Wettbewerbslasten von 1–4 Minuten das Letzte aus ihren Speichern pressen wollen. Für Alltag, Wellness oder klassisches Longevity liefert die Forschung bisher kaum Argumente. Wer Beta-Alanin einsetzt, tut dies meist aus sportlicher Motivation und nimmt das vorübergehende Kribbeln in Kauf. Es zeigt nicht an, ob sich die Carnosin-Speicher füllen.
 
   en:
     summary: >-
@@ -131,14 +130,14 @@ locales:
       ## What do the studies actually show?
 
       ### The positive case
-      - **Muscle carnosine boost:** Multiple RCTs confirm that 3.2 g/day of beta-alanine over 4–12 weeks increases muscle carnosine by 30–80%, depending on baseline levels and muscle fiber type. This is a robust, reproducible finding.
-      - **Performance in the sweet spot:** Hobson et al. (2012) meta-analysis of 15 papers found a median improvement of 2.85% in exercise tests, most clearly in efforts lasting 60–240 seconds. Exercise capacity (tests to exhaustion) improved; performance tests did not improve significantly (p = 0.204). Exercise shorter than 60 seconds did not benefit.
+      - **Muscle carnosine:** almost everyone studied built up more muscle carnosine with beta-alanine (PMID 32922303).
+      - **Performance in the sweet spot:** Hobson et al. (2012) meta-analysis of 15 papers found a median improvement of 2.85% in exercise tests, most clearly in efforts lasting 60–240 seconds (PMID 22270875). A later meta-analysis of 40 trials with 1,461 people found a small overall effect of 0.18 (PMID 27797728). Exercise capacity (tests to exhaustion) improved; performance tests did not improve significantly (p = 0.204). Exercise shorter than 60 seconds did not benefit.
       - **ISSN endorsement:** The International Society of Sports Nutrition position stand (Trexler et al., 2015) concluded that beta-alanine supplementation is effective and ergogenic for athletes performing repeated bouts of high-intensity exercise.
-      - **Excellent safety profile:** No organ toxicity or adverse effects beyond transient paresthesia (tingling).
+      - **Side effects:** tingling was the only side effect in a review of 101 human studies (PMID 30980076).
 
       ### The critical limitations
       - **Narrow performance window:** Beta-alanine benefits essentially only efforts lasting 60–240 seconds. For longer steady-state work (10+ minute runs), repeated sprint performance, strength training (30-second sets), or endurance events, benefits are **inconsistent or absent**.
-      - **Carnosine levels matter:** The carnosine response varies by baseline muscle fiber type and diet. Vegetarians typically start with lower muscle carnosine and may see larger relative gains. Meat-eaters have higher baseline carnosine and smaller proportional increases.
+      - **Carnosine levels matter:** The benefit depends on carnosine actually rising, which takes weeks. In the largest analysis, neither the baseline level nor sex clearly influenced the response (PMID 32922303).
       - **Limited efficacy in low-intensity or untrained populations:** Sedentary individuals or those not pushing high-intensity work rarely benefit because carnosine buffering is seldom the limiting factor in their training.
       - **Publication bias:** Smaller, negative studies may be underrepresented in the literature.
       - **Long-term human data are sparse.** Most studies last 4–12 weeks; evidence beyond 6 months is thin. Claims about longevity, general health, or daily cognition are unsupported.
@@ -147,24 +146,23 @@ locales:
 
       ## Effect size: The numbers
 
-      - **Muscle carnosine:** +30–50% after 4 weeks, +60–80% after 10–12 weeks (at ~3.2 g/day, split into doses).
-      - **Performance metrics:** Meta-analyses report time improvements of ~2–3% or approximately **+13–16 seconds** in a 120–240 second effort. Statistical effect sizes range from 0.2–0.4 (small to moderate).
-      - **Strength/hypertrophy:** No consistent improvements over placebo.
-      - **VO₂max, resting blood pressure, cognition, general wellness:** No effects.
+      - **Muscle carnosine:** rises over weeks; ISSN names 4 to 6 g a day for at least 4 weeks, split into doses.
+      - **Performance:** a median improvement of 2.85% (PMID 22270875); statistically a small effect of 0.18 across all tests (PMID 27797728).
+      - **Strength and muscle gain:** not studied enough so far, according to ISSN.
 
       ## Who benefits?
 
       - **High-intensity sport athletes:** Cyclists, rowers, sprinters, team sport players with repetitive sprint demands, CrossFit competitors. Beta-alanine is an established ergogenic aid in these populations.
       - **Weight-class athletes:** Unlike creatine, beta-alanine doesn't markedly increase body water retention, making it attractive for competitors managing weight.
-      - **Older adults:** Early research suggests muscle carnosine declines with age, potentially affecting function. A few studies hint at modest benefits for older adults' anaerobic capacity, but evidence is preliminary.
+      - **Older adults:** Early research suggests muscle carnosine declines with age, potentially affecting function. ISSN sees signs of less muscle fatigue in older people, but the evidence is preliminary.
       - **Sedentary or endurance-focused individuals:** Minimal to no benefit; not recommended.
 
       ## Dosing and administration
 
-      - **Standard protocol:** 3.2 g/day, split into 4 doses of 800 mg (e.g., 800 mg x4 with meals).
+      - **Amounts in studies:** ISSN names 4 to 6 g a day, split into doses of up to 1.6 g; 3.2 g a day has also been used.
       - **Why split?** Dividing the dose reduces the likelihood and intensity of paresthesia (see below). Single large doses cause more tingling.
       - **Sustained-release formulations:** Products like CarnoSyn® SR release beta-alanine slowly, further reducing paresthesia.
-      - **Duration:** 4–12 weeks to see carnosine elevation; effects plateau after 10–12 weeks.
+      - **Duration:** at least 2 to 4 weeks.
       - **Timing:** Not time-critical; consistency matters more than peri-workout timing.
 
       ## The paresthesia phenomenon
@@ -172,13 +170,13 @@ locales:
       The most noticeable side effect is **paresthesia**—a tingling, pins-and-needles sensation typically on the face, neck, hands, and feet. It is:
 
       - **Dose- and rate-dependent:** Higher single doses and faster absorption increase likelihood.
-      - **Harmless:** Entirely benign; no neurological damage.
-      - **Transient:** Resolves within 60–90 minutes of onset.
+      - **Not known to be harmful:** no lasting effects have been reported.
+      - **Transient:** it goes away again.
       - **Avoidable:** Splitting the daily dose into smaller increments (600–800 mg) or using sustained-release formulations nearly eliminates it.
 
       ## Safety profile
 
-      Beta-alanine is **generally recognized as safe (GRAS)** by the U.S. FDA at supplemental doses. No organ toxicity, endocrine effects, or serious adverse events reported in published trials, even at doses exceeding 5 g/day. Long-term safety (&gt;1 year) has not been rigorously studied, but the lack of adverse events in shorter studies is reassuring.
+      A review of 101 human studies found **tingling as the only side effect**. The liver value ALT rose slightly but stayed within the normal range (PMID 30980076). Long-term safety (&gt;1 year) has not been studied enough.
 
       ## Regulatory status in the EU
 
@@ -199,7 +197,7 @@ locales:
 
       ## Bottom line
 
-      Beta-alanine is a **specialized, evidence-backed tool for athletes engaging in high-intensity, repeated-effort sports lasting 60–240 seconds per bout**—rowing, sprinting, team sports, track events, CrossFit, and similar domains. It works by elevating muscle carnosine, a legitimate and proven mechanism. Outside competitive or high-intensity training contexts, it offers no benefit for health, aging, or everyday wellness. If you are a high-intensity athlete, beta-alanine (3.2 g/day, divided into small doses, 4–12 weeks minimum) is worth trying. If you're seeking a "longevity supplement," look elsewhere.
+      Beta-alanine is a **specialized, evidence-backed tool for athletes engaging in high-intensity, repeated-effort sports lasting 60–240 seconds per bout**—rowing, sprinting, team sports, track events, CrossFit, and similar domains. It works by elevating muscle carnosine, a legitimate and proven mechanism. Outside competitive or high-intensity training contexts, it offers no benefit for health, aging, or everyday wellness. If you are a high-intensity athlete, beta-alanine (divided into small doses, for at least 2 to 4 weeks) is worth trying. If you're seeking a "longevity supplement," look elsewhere.
 
 
 
@@ -246,12 +244,12 @@ relations:
     confidence: 0.9
     source: "pmid:22270875"
   - relation: basiert_auf_studie
-    target: studie-41701327
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:26553563"
-  - relation: basiert_auf_studie
     target: studie-32922303
     direction: outgoing
     confidence: 0.9
     source: "pmid:32922303"
+  - relation: basiert_auf_studie
+    target: studie-26175657
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:26175657"

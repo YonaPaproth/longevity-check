@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 5
     explanation:
-      de: "Niedrig dosiertes Lithium korreliert mit besserer Stimmung und neurobiologische Forschung in Beobachtungen."
-      en: "Low-dose lithium correlates with improved mood in observational data; neurobiological research is ongoing."
+      de: "Regionen mit mehr Lithium im Trinkwasser haben weniger Suizide. Ein Nutzen von Lithium-Orotat beim Menschen ist nicht belegt."
+      en: "Regions with more lithium in drinking water have fewer suicides. A benefit of lithium orotate in people is not established."
   valueForMoney:
     score: 9
     explanation:
@@ -53,8 +53,8 @@ ratings:
 
 locales:
   de:
-    summary: "Mikrodosiertes Lithiumorotat mit 1000 mcg Lithium pro Tablette zur Neuro-Kontext."
-    verdictNote: "Sanfte niedrige Dosierung für Neuro- und Langlebigkeitsfans."
+    summary: "Tablette mit 1 mg Lithium als Lithiumorotat. In der EU darf Lithium nicht in Nahrungsergänzungsmitteln enthalten sein."
+    verdictNote: "Lithium ist in der EU in Nahrungsergänzungsmitteln verboten, und das BVL warnt davor. Es gehört nur unter ärztliche Aufsicht."
     body:
       description: "Jede Mini-Tablette liefert 1000 mcg elementares Lithium als Lithiumorotat. Größe eignet sich gut zum Splitten."
       pros:
@@ -62,12 +62,13 @@ locales:
         - "Gut teilbar"
         - "cGMP-Qualität"
       cons:
-        - "Orotat kann Magen reizen"
+        - "In der EU als Nahrungsergänzungsmittel nicht erlaubt"
+        - "Das BVL warnt vor Vergiftungen durch lithiumhaltige Produkte"
         - "Keine offiziellen Lithium-Serumdaten"
-      usage: "1 Tablette täglich zu einer Mahlzeit, bei Erstanwendung 2-3 Mal pro Woche beginnen und Werte monitoren."
+      usage: "Wir geben keine Einnahmeempfehlung. Lithium gehört nur unter ärztliche Aufsicht."
   en:
-    summary: "Microdose lithium orotate with 1000 mcg lithium per tablet for neurological support contexts."
-    verdictNote: "Gentle low-dose option for neuro and longevity enthusiasts."
+    summary: "Tablet with 1 mg lithium as lithium orotate. Lithium is not allowed in food supplements in the EU."
+    verdictNote: "Lithium is banned in food supplements in the EU, and the German authority BVL warns about it. It should only be taken under medical supervision."
     body:
       description: "Each small tablet delivers 1000 mcg elemental lithium as lithium orotate. The compact size is well-suited for splitting."
       pros:
@@ -75,7 +76,8 @@ locales:
         - "Easy to split"
         - "cGMP quality"
       cons:
-        - "Orotate may irritate the stomach"
+        - "Not permitted as a food supplement in the EU"
+        - "The German authority BVL warns of poisoning from products containing lithium"
         - "No official lithium serum monitoring data provided"
-      usage: "1 tablet daily with a meal. When starting out, begin 2–3 times per week and monitor levels before increasing frequency."
+      usage: "We give no advice on use. Lithium should only be taken under medical supervision."
 ---

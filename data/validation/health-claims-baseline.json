@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1244,
-    "high": 543,
-    "medium": 701
+    "total": 1215,
+    "high": 524,
+    "medium": 691
   },
   "entries": [
     {
@@ -97,14 +97,6 @@
       "excerpt": "- **Marke wirkt eher solide als maximal transparent**"
     },
     {
-      "fingerprint": "021091d5ddfb05ca",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "longevity",
-      "excerpt": "Lithium oroate is a supplement formulation combining lithium with orotic acid, often marketed as a \"gentle\" version of psychiatric lithium medication. It typically provides 5 mg o…"
-    },
-    {
       "fingerprint": "024f0365e27e23a6",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -119,14 +111,6 @@
       "file": "src/content/research-review/2026-06-06.mdx",
       "match": "diabetes",
       "excerpt": "- **Effects of magnesium and potassium on insulin resistance and blood sugar level among insomniac patients with diabetes mellitus — A randomized controlled trial**"
-    },
-    {
-      "fingerprint": "0299cee7188a6ea2",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "The evidence for Cistanche falls into a familiar pattern: rich preclinical data, limited clinical research. The available human studies are small, often poorly controlled, and fre…"
     },
     {
       "fingerprint": "02d93d138bd333bd",
@@ -183,14 +167,6 @@
       "file": "src/pages/en/ingredients/category/index.astro",
       "match": "longevity",
       "excerpt": "description=\"Find supplements by health goal: cognition, sleep, heart, immune system, longevity and more — sorted by evidence.\""
-    },
-    {
-      "fingerprint": "03932c43689dd6de",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/l-citrullin.mdx",
-      "match": "sicher",
-      "excerpt": "L-Citrullin gilt in üblichen Dosierungen als **wahrscheinlich sicher**. In Studien werden Mengen bis 15 g/Tag ohne schwerwiegende Nebenwirkungen berichtet. Magen-Darm-Beschwerden …"
     },
     {
       "fingerprint": "03bc0700f2cf3fa4",
@@ -497,14 +473,6 @@
       "excerpt": "Die Packung enthält 60 pflanzliche Kapseln mit je 600 mg Pulver, das 50% aktives Alpha-GPC liefert (entspricht 300 mg Cholinvorstufe). Ideal kombinierbar mit ALCAR oder Bacopa."
     },
     {
-      "fingerprint": "09bb78a7637ac82e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "anti-aging",
-      "excerpt": "Cistanche is a legitimate botanical with traditional use and intriguing preclinical data, but it remains far from proven for human longevity or anti-aging benefits. The gap betwee…"
-    },
-    {
       "fingerprint": "09c1cc3fc963b031",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -809,14 +777,6 @@
       "excerpt": "summary: \"L-Tyrosin ist eine Vorstufe von Dopamin, Noradrenalin und Adrenalin. Kleine Studien fanden nach hohen Dosen einzelne kognitive Vorteile unter akutem Stress wie Kälte, Lä…"
     },
     {
-      "fingerprint": "0f0c9efc58ddbb28",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/lutein-zeaxanthin.mdx",
-      "match": "stress",
-      "excerpt": "In modern work environments, cumulative blue light exposure from digital displays is unavoidable. Blue wavelengths (380–500 nm) penetrate deep into the retina and generate oxidati…"
-    },
-    {
       "fingerprint": "0f499d8b15629653",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -865,14 +825,6 @@
       "excerpt": "- **Resveratrol:** Umbrella review + meta-analysis on blood sugar and lipid profile in type 2 diabetes"
     },
     {
-      "fingerprint": "0fd1e938c6a4660d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/products/life-extension-lithium-1000.mdx",
-      "match": "longevity",
-      "excerpt": "verdictNote: \"Gentle low-dose option for neuro and longevity enthusiasts.\""
-    },
-    {
       "fingerprint": "101c5fdd6a998d81",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -903,6 +855,14 @@
       "file": "src/content/ingredients/kreatin.mdx",
       "match": "erhöht",
       "excerpt": "Kreatin gilt bei gesunden Erwachsenen als **sehr gut untersucht und in üblichen Dosierungen gut verträglich**. Langzeitstudien (bis 5 Jahre) zeigen keine Nierentoxizität bei Perso…"
+    },
+    {
+      "fingerprint": "114bce0fd068cfc7",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/l-citrullin.mdx",
+      "match": "longevity",
+      "excerpt": "L-citrulline reliably raises blood arginine. The benefit for training and blood pressure is small and rests on small, short trials. For general health or longevity goals, the evid…"
     },
     {
       "fingerprint": "1161fa408b751fee",
@@ -1033,6 +993,14 @@
       "excerpt": "explanation: \"The product communicates source, dosage, and standard benefits clearly. No excessive anti-aging hype, but standard micronutrient marketing is still present.\""
     },
     {
+      "fingerprint": "144eab47e16307ae",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/l-citrullin.mdx",
+      "match": "Longevity",
+      "excerpt": "L-Citrullin hebt den Argininspiegel verlässlich an. Der Nutzen für Training und Blutdruck ist klein und beruht auf kleinen, kurzen Studien. Für allgemeine Gesundheits- oder Longev…"
+    },
+    {
       "fingerprint": "149cc6ebfd5b2248",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -1055,14 +1023,6 @@
       "file": "src/content/ingredients/sulforaphan.mdx",
       "match": "Stress",
       "excerpt": "Der Mechanismus macht Sulforaphan besonders interessant: Es aktiviert **Nrf2** (Nuclear factor erythroid 2-related factor 2) – einen Transkriptionsfaktor, der hunderte Gene für ze…"
-    },
-    {
-      "fingerprint": "14fa95175392a16c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "stress",
-      "excerpt": "- **Neuroprotection:** Animal models show promise for protecting neurons against oxidative stress and supporting cognitive function, but human data are absent."
     },
     {
       "fingerprint": "158b1297a14b0728",
@@ -1183,14 +1143,6 @@
       "file": "src/content/en/ingredients/kalium.mdx",
       "match": "diabetes",
       "excerpt": "- **People with diabetes**: Especially those on certain medications."
-    },
-    {
-      "fingerprint": "179b0839a10acfaf",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "anti-aging",
-      "excerpt": "Cistanche (often referring to *Cistanche deserticola* or *Cistanche tubulosa*) is a parasitic plant native to desert regions of Central Asia and China. Known in Traditional Chines…"
     },
     {
       "fingerprint": "17a90f8e9dcea999",
@@ -1505,14 +1457,6 @@
       "excerpt": "Serotonin is the primary neurotransmitter implicated in mood regulation, reward, motivation, and emotional resilience. Low serotonergic tone is associated with depression, anxiety…"
     },
     {
-      "fingerprint": "1ece92f16c00af4d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "Cistanche is a legitimate botanical with traditional use and intriguing preclinical data, but it remains far from proven for human longevity or anti-aging benefits. The gap betwee…"
-    },
-    {
       "fingerprint": "1ef83ca3c9df624f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1599,6 +1543,14 @@
       "file": "src/content/ingredients/kreatin.mdx",
       "match": "Stress",
       "excerpt": "- Gesundes Altern und Longevity: Mechanistische Plausibilität (Mitochondrien-Energetik, oxidativer Stress), keine humanen Langzeitdaten"
+    },
+    {
+      "fingerprint": "2032eb43f5da3d64",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/l-citrullin.mdx",
+      "match": "sicher",
+      "excerpt": "L-Citrullin gilt in üblichen Dosierungen als **wahrscheinlich sicher**. Einzeldosen bis 15 g vertrugen 8 gesunde Männer ohne Nebenwirkungen (PMID 17953788). Daten zu langer Einnah…"
     },
     {
       "fingerprint": "20b6368512164fe5",
@@ -2281,28 +2233,12 @@
       "excerpt": "- **For longevity-focused supplementation**: Phosphorus supplementation should be **deprioritized** in favor of more evidence-based interventions. If calcium intake is suboptimal,…"
     },
     {
-      "fingerprint": "31b127b48de022e6",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/products/nutricost-l-citrulline-1500.mdx",
-      "match": "gut belegt",
-      "excerpt": "explanation: \"L-Citrullin hat eine gute Evidenzbasis für Verbesserungen der Ausdauerleistung und des Blutdrucks über die Steigerung der Stickstoffmonoxid-Synthese. Effektive Dosie…"
-    },
-    {
       "fingerprint": "31d4508a04049a7a",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
       "file": "src/content/en/products/life-extension-senolytic-activator.mdx",
       "match": "ideal",
       "excerpt": "- Only 30 servings — ideal for monthly pulse windows"
-    },
-    {
-      "fingerprint": "32268104a1814ae9",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/alpha-gpc.mdx",
-      "match": "Fokus",
-      "excerpt": "summary: \"Alpha-GPC ist eine cholinerge Verbindung mit guter Gehirn-Plausibilität. Die Daten für Fokus und Kognition sind interessant, aber nicht überragend robust.\""
     },
     {
       "fingerprint": "32f856341e195a55",
@@ -2359,14 +2295,6 @@
       "file": "src/content/en/research-review/2026-06-27.mdx",
       "match": "stress",
       "excerpt": "*Nutrients* publishes a **systematic review** summarizing the effects of curcumin supplementation on exercise recovery, oxidative stress, inflammation, muscle damage, and athletic…"
-    },
-    {
-      "fingerprint": "34bbab682553cbb7",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/l-citrullin.mdx",
-      "match": "longevity",
-      "excerpt": "L-citrulline is an interesting supplement with a plausible mechanism and solid short-term study data. For athletes performing high-intensity efforts who want to optimize endurance…"
     },
     {
       "fingerprint": "34f12251b9dbc6b9",
@@ -2737,14 +2665,6 @@
       "excerpt": "Oral eingenommene HA wird im Darm durch Hyaluronidasen in kleinere Oligosaccharide und Disaccharide gespalten. Diese Fragmente werden nachweislich absorbiert und gelangen in den B…"
     },
     {
-      "fingerprint": "3fb0b8ceff2edb10",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/life-extension-lithium-1000.mdx",
-      "match": "Stimmung",
-      "excerpt": "explanation: \"Niedrig dosiertes Lithium korreliert mit besserer Stimmung und neurobiologische Forschung in Beobachtungen.\""
-    },
-    {
       "fingerprint": "3fc4d700bedde735",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2815,6 +2735,14 @@
       "file": "src/content/ingredients/rhodiola.mdx",
       "match": "Cortisol",
       "excerpt": "| Stärke | Akute mentale Erschöpfung | Chronischer Stress, Cortisol |"
+    },
+    {
+      "fingerprint": "41a16165fb0a6ece",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/cistanche.mdx",
+      "match": "longevity",
+      "excerpt": "All trials are small and short. We found no trial that shows a benefit for libido or longevity."
     },
     {
       "fingerprint": "41a9cce16532a7b5",
@@ -3865,14 +3793,6 @@
       "excerpt": "- **200 µg ist nicht niedrig dosiert** und für Daily-Use ohne Anlass nicht automatisch ideal"
     },
     {
-      "fingerprint": "5d20268e10083e76",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "longevity",
-      "excerpt": "For evidence-based neuroprotection and longevity, the literature strongly supports modifiable factors with vastly more robust data: aerobic exercise, sleep quality, cognitive enga…"
-    },
-    {
       "fingerprint": "5d8b83414f2eedf9",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4185,14 +4105,6 @@
       "excerpt": "'neuroprotektiv': 'Neuroprotective',"
     },
     {
-      "fingerprint": "655576f9fbd00631",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "longevity",
-      "excerpt": "Lithium oroate is currently a speculative supplement with high regulatory and safety uncertainty. It is not a validated longevity intervention and sits in an uncomfortable positio…"
-    },
-    {
       "fingerprint": "655790ca19b3965c",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4231,6 +4143,14 @@
       "file": "src/content/en/products/jarrow-ideal-bowel-support.mdx",
       "match": "ideal",
       "excerpt": "{/* Generated from data/sources/products/jarrow-ideal-bowel-support.yaml — do not edit directly */}"
+    },
+    {
+      "fingerprint": "666077190db93c50",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/alpha-gpc.mdx",
+      "match": "Fokus",
+      "excerpt": "Alpha-GPC (Cholinalfoscerat) ist eine **Cholinform**. Der Körper kann daraus den Botenstoff Acetylcholin bilden. In einigen Ländern ist es ein Arzneimittel, als Nahrungsergänzung …"
     },
     {
       "fingerprint": "667b3f81143210ad",
@@ -4295,14 +4215,6 @@
       "file": "src/content/en/ingredients/l-tyrosin.mdx",
       "match": "stress",
       "excerpt": "evidenceSummary: \"Small controlled studies (8 to 21 people) found some cognitive benefits under acute stress, mostly after single doses of 100–150 mg/kg. Without a stressor, two s…"
-    },
-    {
-      "fingerprint": "67cf21ab92e682b1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "longevity",
-      "excerpt": "**The problem:** All of this evidence applies to lithium at therapeutic serum levels. The pharmacology of micro-dosing—5 mg elemental lithium—is essentially unknown in randomized …"
     },
     {
       "fingerprint": "683701e4ca15e261",
@@ -4463,14 +4375,6 @@
       "file": "src/content/ingredients/l-theanin.mdx",
       "match": "Stress",
       "excerpt": "Eine Metaanalyse von 31 randomisierten Studien (n=1.168) relativiert die kleinen Crossover-Studien weiter oben: Eine Einzeldosis von 200 mg, 30 bis 60 Minuten vor dem Test, verbes…"
-    },
-    {
-      "fingerprint": "6c79658afb5db0b7",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/lutein-zeaxanthin.mdx",
-      "match": "stress",
-      "excerpt": "Both mechanisms are particularly important in the macula, where oxidative stress is exceptionally high due to constant light exposure and high metabolic demand."
     },
     {
       "fingerprint": "6ca5396321a62a4a",
@@ -4873,22 +4777,6 @@
       "excerpt": "- **Antioxidant activity:** Scavenges free radicals and reduces oxidative stress markers"
     },
     {
-      "fingerprint": "781f59294e80468a",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/beta-alanin.mdx",
-      "match": "erhöht",
-      "excerpt": "evidenceSummary: \"Meta-Analysen (Hobson 2012, Saunders 2017) und das ISSN-Positionspapier zeigen kleine bis moderate Leistungsgewinne bei Belastungen von ca. 1–4 Minuten, wenn die…"
-    },
-    {
-      "fingerprint": "78512942eefe9934",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/lithium-orotat.mdx",
-      "match": "Behandlung",
-      "excerpt": "evidenceSummary: \"Die Nature-Studie von Aron et al. (2025) hat das Bild verändert: Lithium-Mangel im Gehirn wurde als frühes Ereignis bei Alzheimer identifiziert, und Lithium-Orot…"
-    },
-    {
       "fingerprint": "786b32809e866d44",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -5023,14 +4911,6 @@
       "file": "src/content/en/ingredients/piperin.mdx",
       "match": "longevity",
       "excerpt": "However, piperine is not a benign absorption helper—it's a systemic modifier of drug metabolism. Anyone on chronic medications should discuss piperine supplementation with their d…"
-    },
-    {
-      "fingerprint": "7c6c1808098dcae6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "stress",
-      "excerpt": "For evidence-based neuroprotection and longevity, the literature strongly supports modifiable factors with vastly more robust data: aerobic exercise, sleep quality, cognitive enga…"
     },
     {
       "fingerprint": "7c8d6150b6456778",
@@ -5169,14 +5049,6 @@
       "excerpt": "<label class=\"option-label\"><input type=\"radio\" name=\"q9\" value=\"hoch\" class=\"option-input\" /><span>High activity (&gt;4 hrs/week) and/or sustained high stress</span></label>"
     },
     {
-      "fingerprint": "814cc58e70ad0706",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/alpha-gpc.mdx",
-      "match": "stress",
-      "excerpt": "Alpha-GPC is a legitimate nootropic with reasonable mechanistic support and modest clinical evidence in aging populations. It is not a cognitive enhancement shortcut for healthy, …"
-    },
-    {
       "fingerprint": "81827c018832956c",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5199,6 +5071,14 @@
       "file": "src/content/ingredients/probiotika.mdx",
       "match": "Stimmung",
       "excerpt": "**Darm-Hirn-Achse und Stimmung:** Kleinere RCTs zeigen Reduktion von Angst- und Depressions-Scores mit spezifischen „Psychobiotika\"-Stämmen. Ergebnisse vielversprechend, aber Stud…"
+    },
+    {
+      "fingerprint": "826eec522886729c",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/beta-alanin.mdx",
+      "match": "erhöht",
+      "excerpt": "evidenceSummary: \"Meta-Analysen (Hobson 2012, PMID 22270875; Saunders 2017, PMID 27797728) und das ISSN-Positionspapier (PMID 26175657) zeigen kleine bis moderate Leistungsgewinne…"
     },
     {
       "fingerprint": "8293aca48452ad04",
@@ -5255,14 +5135,6 @@
       "file": "src/content/ingredients/gaba.mdx",
       "match": "Schlaf",
       "excerpt": "GABA ist der wichtigste hemmende Neurotransmitter des zentralen Nervensystems. Deshalb klingt ein GABA-Supplement intuitiv nach mehr Ruhe, weniger Angst und besserem Schlaf."
-    },
-    {
-      "fingerprint": "8437eb46b2f9597f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "stress",
-      "excerpt": "Cistanche contains several bioactive phytochemicals, including phenylethanoid glycosides (particularly echinacoside and acteoside), iridoid glycosides, and various polysaccharides…"
     },
     {
       "fingerprint": "843d2355812388bf",
@@ -5529,28 +5401,12 @@
       "excerpt": "explanation: \"5-HTP zeigt Effekte auf Stimmung und Schlaf, benötigt aber Vorsicht bei Medikation.\""
     },
     {
-      "fingerprint": "8af8f42999aa6969",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "Longevity",
-      "excerpt": "Longevity biohacking communities often operate on the principle: \"If a high dose works, a low dose *should* be safe, and we might get a benefit.\" This is intuitive but not always …"
-    },
-    {
       "fingerprint": "8aff7aa7d0f2d4bf",
       "severity": "medium",
       "rule": "sleep-stress-mood",
       "file": "src/content/products/now-foods-gaba-750.mdx",
       "match": "Schlaf",
       "excerpt": "explanation: \"GABA als orales Supplement bleibt hinsichtlich seiner Fähigkeit, die Blut-Hirn-Schranke zu passieren, umstritten. Einige Studien zeigen Effekte auf Entspannung und S…"
-    },
-    {
-      "fingerprint": "8b4d40c379f0ef59",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "summary: \"Cistanche is a TCM botanical gaining longevity popularity, but human evidence remains limited and mainly rests on preclinical data.\""
     },
     {
       "fingerprint": "8b54bee723f4479d",
@@ -5759,14 +5615,6 @@
       "file": "src/content/en/products/thorne-creatine-powder.mdx",
       "match": "Ideal",
       "excerpt": "summary: \"NSF Certified for Sport creatine powder, 450 g. Ideal for tested athletes and purists wanting plain monohydrate.\""
-    },
-    {
-      "fingerprint": "90846823a9ec8712",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/alpha-gpc.mdx",
-      "match": "Fokus",
-      "excerpt": "Die Daten sind **interessant, aber nicht bombensicher**. Das ist eher ein Stoff mit Substanz als reiner Quatsch – aber auch kein garantierter Fokus-Button."
     },
     {
       "fingerprint": "90bb87bcd09fa041",
@@ -6217,14 +6065,6 @@
       "excerpt": "explanation: \"Glycin unterstützt Schlafqualität, Glukosekontrolle und Kollagenbildung laut mehreren Humanstudien.\""
     },
     {
-      "fingerprint": "9df1867371339a13",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-citrullin.mdx",
-      "match": "Longevity",
-      "excerpt": "L-Citrullin ist ein interessanter Wirkstoff mit plausiblem Mechanismus und soliden Kurzzeitstudiendaten. Für Sportler, die hochintensive Belastungen absolvieren und ihre Ausdauer …"
-    },
-    {
       "fingerprint": "9e82e719e80dd805",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6479,14 +6319,6 @@
       "file": "src/content/ingredients/ashwagandha.mdx",
       "match": "Stress",
       "excerpt": "- Stress-Scores und subjektive Schlafqualität sind anfällig für Placebo-Effekte; doppelverblindete Studien sind schwierig, da Ashwagandha einen charakteristischen Geruch hat"
-    },
-    {
-      "fingerprint": "a4213b73afff5f09",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "anti-aging",
-      "excerpt": "- Cistanche works best as part of a broader lifestyle foundation (sleep, exercise, diet), not as a stand-alone anti-aging intervention"
     },
     {
       "fingerprint": "a43f8d0cf37075c0",
@@ -7369,14 +7201,6 @@
       "excerpt": "- Sticks passen perfekt in Reise- oder Gymbag"
     },
     {
-      "fingerprint": "bb51380b303a5392",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "Cistanche contains several bioactive phytochemicals, including phenylethanoid glycosides (particularly echinacoside and acteoside), iridoid glycosides, and various polysaccharides…"
-    },
-    {
       "fingerprint": "bb66a6d46dfa540e",
       "severity": "high",
       "rule": "drug-comparison",
@@ -7423,14 +7247,6 @@
       "file": "src/content/en/ingredients/l-tyrosin.mdx",
       "match": "stress",
       "excerpt": "In animal experiments, acute stress can lower noradrenaline and dopamine in the brain. The hypothesis is that extra tyrosine then supports synthesis. The human studies cited here …"
-    },
-    {
-      "fingerprint": "bc269464b095ca9f",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/lutein-zeaxanthin.mdx",
-      "match": "Sicher",
-      "excerpt": "**Sicher** bei 10–20 mg Lutein/Tag. Kein bekanntes Toxizitätsrisiko. Mögliche harmlose gelbliche Hautverfärbung (Carotinodermie) bei sehr hohen Dosen. Nicht mit Beta-Carotin bei R…"
     },
     {
       "fingerprint": "bc3ce8dc7e649635",
@@ -7551,14 +7367,6 @@
       "file": "src/content/ingredients/egcg.mdx",
       "match": "sicher",
       "excerpt": "## Ist EGCG sicher?"
-    },
-    {
-      "fingerprint": "bf824ca4d7ee7ec1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "Longevity",
-      "excerpt": "Longevity forums and social media are filled with anecdotal reports of improved mood and clarity. Placebo effects are well-established and powerful. Without a control group, regre…"
     },
     {
       "fingerprint": "bfa1a3a21cba2a3e",
@@ -8169,12 +7977,12 @@
       "excerpt": "<p class=\"text-slate-600\">Find supplements by what you want to achieve — from cognition to longevity.</p>"
     },
     {
-      "fingerprint": "ce994c6844de11f4",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/lithium-orotat.mdx",
-      "match": "neurodegenerative",
-      "excerpt": "A few small observational or biochemical studies have examined low-dose lithium in neurodegenerative disease (Parkinson's, ALS), but:"
+      "fingerprint": "ce9df8703d0a47e3",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/alpha-gpc.mdx",
+      "match": "Fokus",
+      "excerpt": "Für Patienten mit Demenz gibt es ernstzunehmende Studien. Als Mittel für mehr Fokus bei Gesunden ist Alpha-GPC **nicht belegt**, und der Hinweis auf Schlaganfälle spricht gegen ei…"
     },
     {
       "fingerprint": "cf88925f96022b35",
@@ -8553,14 +8361,6 @@
       "excerpt": "## Ist Gynostemma sicher?"
     },
     {
-      "fingerprint": "da99f9f612cf7ace",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/lutein-zeaxanthin.mdx",
-      "match": "stress",
-      "excerpt": "2. **Antioxidant defense**: They directly quench reactive oxygen species (ROS) and singlet oxygen generated during phototransduction and metabolic stress"
-    },
-    {
       "fingerprint": "daccb9c689fb3e3d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8815,14 +8615,6 @@
       "file": "src/content/en/claims/ashwagandha-eliminates-stress.mdx",
       "match": "Cortisol",
       "excerpt": "- **Cortisol reductions of 14–27%** compared to placebo"
-    },
-    {
-      "fingerprint": "e173c13f423bdd06",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "- Most longevity claims are extrapolations from preclinical work and lack controlled human validation"
     },
     {
       "fingerprint": "e17c1754d4377a7c",
@@ -9769,22 +9561,6 @@
       "excerpt": "Spermidine is a **natural polyamine** — an organic compound with multiple amine groups found in virtually every living organism. It plays a fundamental role in gene expression, ce…"
     },
     {
-      "fingerprint": "f9fd6acab9b27f6d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "Cistanche (often referring to *Cistanche deserticola* or *Cistanche tubulosa*) is a parasitic plant native to desert regions of Central Asia and China. Known in Traditional Chines…"
-    },
-    {
-      "fingerprint": "f9fd6acab9b27f6d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/cistanche.mdx",
-      "match": "longevity",
-      "excerpt": "Cistanche (often referring to *Cistanche deserticola* or *Cistanche tubulosa*) is a parasitic plant native to desert regions of Central Asia and China. Known in Traditional Chines…"
-    },
-    {
       "fingerprint": "fa379e817d9626c8",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9807,14 +9583,6 @@
       "file": "src/content/en/ingredients/rhodiola.mdx",
       "match": "stress",
       "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically,…"
-    },
-    {
-      "fingerprint": "fa7cc8afac10e36f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/lithium-orotat.mdx",
-      "match": "Stimmung",
-      "excerpt": "summary: \"Lithium-Orotat wird für Stimmung und neurobiologische Forschung gehypt. Die Datenlage ist dünn, während die Sicherheits- und Regulierungslage heikel bleibt.\""
     },
     {
       "fingerprint": "fa83c1fb70a560ed",

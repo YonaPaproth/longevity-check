@@ -15,212 +15,121 @@ meta:
   category: antioxidants
   evidenceLevel: "2"
   safety_rating: safe
-  efsa_health_claims_allowed: true
+  efsa_health_claims_allowed: false
   typical_dose_mg: 10
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
-    EFSA hat einen Health Claim für Lutein zugelassen: 'Lutein trägt zur normalen Sehfunktion bei' (10 mg/Tag). Kein spezifischer Claim für AMD-Prävention zugelassen, da dies eine Krankheitsaussage wäre. Zeaxanthin hat keinen eigenständigen EFSA-Claim.
+    Für Lutein und Zeaxanthin ist in der EU kein Health Claim zugelassen. Die EFSA sah 2012 einen Zusammenhang zwischen Lutein und normaler Sehkraft als nicht ausreichend belegt an.
   en: >-
-    EFSA has approved a health claim for lutein: "Lutein contributes to normal vision" at 10 mg/day. No disease claim for AMD prevention is permitted under EU law. Zeaxanthin has no standalone EFSA-approved health claim.
+    No health claim for lutein or zeaxanthin is authorised in the EU. In 2012 EFSA found the evidence insufficient to establish a link between lutein and normal vision.
 
 key_studies:
   - ref: pmid-23644932
-    targets: [augen, verdauung]
+    targets: [augen]
     finding:
       de: >-
-        RCT (n=4.203): Lutein+Zeaxanthin reduzierten das Risiko einer AMD-Progression um 25 % und ersetzten beta-Carotin im AREDS-Supplement (Lungenkrebs-Risiko bei Rauchern). Goldstandard-Studie.
+        RCT (AREDS2, 4.203 Personen mit erhöhtem AMD-Risiko, im Median 5 Jahre): Lutein (10 mg) und Zeaxanthin (2 mg) zusätzlich zur AREDS-Formel verringerten das Fortschreiten zu später AMD im Hauptvergleich nicht signifikant (HR 0,90; p = 0,12). Mit Beta-Carotin gab es mehr Lungenkrebs, vor allem bei früheren Rauchern.
       en: >-
-        RCT (n=4,203): Lutein + zeaxanthin reduced progression to advanced AMD by 25%. They replaced beta-carotene in the original AREDS formulation (which increased lung cancer risk in smokers). Gold-standard supplement trial.
+        RCT (AREDS2, 4,203 people at raised risk of AMD progression, median 5 years): adding lutein (10 mg) and zeaxanthin (2 mg) to the AREDS formula did not significantly reduce progression to advanced AMD in the primary comparison (HR 0.90; p = 0.12). Beta-carotene was followed by more lung cancers, mostly in former smokers.
   - ref: pmid-31321376
-    targets: [augen, kognition, schlaf]
+    targets: [augen, kognition]
     finding:
       de: >-
-        Review: Lutein+Zeaxanthin reichern sich nicht nur in der Retina, sondern auch im Gehirn an. Höhere MPOD-Werte korrelieren mit besserem Gedächtnis und kognitiver Geschwindigkeit.
+        Übersichtsarbeit: Lutein reichert sich in der Netzhaut und im Gehirn an. Die Autoren sehen Hinweise auf eine Rolle für Sehen und Kognition in allen Lebensphasen.
       en: >-
-        Narrative review: Lutein and zeaxanthin accumulate not only in the retina but also in the brain, particularly the prefrontal cortex and hippocampus. Observational studies show higher macular pigment density correlates with better memory and processing speed in older adults.
+        Narrative review: lutein accumulates in the retina and in the brain. The authors see signs of a role in vision and cognition at all ages.
+  - ref: pmid-35653117
+    targets: [augen]
+    finding:
+      de: >-
+        Nachbeobachtung von AREDS2 über 10 Jahre (3.882 Personen): Mit Lutein und Zeaxanthin kam es etwas seltener zu später AMD (HR 0,91; 95%-KI 0,84 bis 0,99), im direkten Vergleich mit Beta-Carotin war der Abstand größer (HR 0,85). Nach dem Studienende erhielten alle das Präparat mit Lutein.
+      en: >-
+        10-year follow-up of AREDS2 (3,882 people): late AMD was slightly less frequent with lutein and zeaxanthin (HR 0.91; 95% CI 0.84 to 0.99); compared directly with beta-carotene the gap was larger (HR 0.85). After the trial ended, everyone received the supplement with lutein.
+  - ref: pmid-25468896
+    targets: [augen]
+    finding:
+      de: >-
+        RCT (115 junge Gesunde, 1 Jahr, 10 mg Lutein und 2 mg Zeaxanthin): Makulapigment, Farbkontrast und die Erholung nach Blendung besserten sich gegenüber Placebo. Die Blendempfindlichkeit selbst besserte sich nicht signifikant.
+      en: >-
+        RCT (115 young healthy people, 1 year, 10 mg lutein and 2 mg zeaxanthin): macular pigment, colour contrast and recovery after glare improved compared with placebo. Glare disability itself did not improve significantly.
 
 locales:
   de:
     summary: >-
-      Lutein und Zeaxanthin sind Carotinoide, die sich in der Makula der Netzhaut anreichern. Vergleichsweise gut untersucht sind sie vor allem im Kontext visueller Belastung und altersbezogener…
+      Lutein und Zeaxanthin reichern sich in der Makula der Netzhaut an. Sie erhöhen das Makulapigment. Ob sie das Fortschreiten von AMD bremsen, ist weniger klar als oft behauptet.
     evidenceSummary: >-
-      AREDS2-Studie (n=4.203) zeigt 25 % Risikoreduktion für AMD-Progression mit Lutein+Zeaxanthin. Mehrere RCTs belegen Verbesserung des Makulapigments und Sehleistung. EFSA Health Claim für Lutein zugelassen.
+      In AREDS2 (4.203 Personen) war der Vorteil von Lutein und Zeaxanthin bei später AMD nicht signifikant (HR 0,90). Die 10-Jahres-Nachbeobachtung zeigte einen kleinen Vorteil (HR 0,91). RCTs belegen mehr Makulapigment und besseres Kontrastsehen. Ein EU-Health-Claim ist nicht zugelassen.
     body: |
       ## Was sind Lutein und Zeaxanthin?
-      
-      Lutein und Zeaxanthin sind **Xanthophylle** – gelb-orangene Carotinoide, die der Körper nicht selbst synthetisieren kann und die aus der Nahrung aufgenommen werden müssen. Sie kommen reichhaltig in dunkelgrünem Blattgemüse (Grünkohl, Spinat, Brokkoli) und Eigelb vor.
-      
-      Das Besondere: Diese beiden Carotinoide reichern sich selektiv im **Makulapigment** der Netzhaut an – dem Bereich mit der höchsten Sehschärfe. Die **Makulapigment-Optische Dichte (MPOD)** ist ein messbarer Biomarker für die Versorgung und korreliert mit Sehqualität und AMD-Risiko.
-      
-      ## AMD und verwandte Augenmarker: das zentrale Thema
-      
-      AMD ist die häufigste Ursache für Erblindung in Industrieländern bei Menschen über 60. Lutein und Zeaxanthin schützen auf zwei Wegen:
-      1. **Optischer Filter**: Absorbieren kurzwelliges Blaulicht, bevor es die Photorezeptoren schädigt
-      2. **Antioxidativer Schutz**: Neutralisieren reaktive Sauerstoffspezies direkt in der Netzhaut
-      
-      ## Die AREDS2-Studie: Goldstandard
-      
-      Die **Age-Related Eye Disease Study 2** (AREDS2) ist eine der methodisch stärksten Supplement-Studien überhaupt – 4.203 Teilnehmer, 5 Jahre Laufzeit, finanziert vom US-amerikanischen National Eye Institute:
-      
-      - Lutein (10 mg) + Zeaxanthin (2 mg) reduzierten AMD-Progression um **25 %**
-      - Ersetzten Beta-Carotin im Originalprotokoll (das bei Rauchern Lungenkrebsrisiko war mit höheren Werten verbundene)
-      - Kein Effekt auf frühe AMD, aber klarer Schutz vor Progression zu fortgeschrittener AMD
-      
-      ## Blaulicht und Bildschirmarbeit
-      
-      Besonders relevant für Menschen, die viele Stunden täglich auf Bildschirme schauen:
-      
-      - Blaues Licht (380–500 nm) von Displays penetriert tief in die Retina
-      - Lutein+Zeaxanthin im Makulapigment filtern dieses Spektrum
-      - RCTs zeigen Verbesserungen bei visueller Ermüdung, Kontrastsehen und Blendempfindlichkeit nach 6–12 Monaten Supplementierung
-      
-      ## Kognitive Wirkung: unerwartet aber interessant
-      
-      Lutein und Zeaxanthin reichern sich nicht nur in der Retina, sondern auch im **Gehirn** an – besonders im frontalen Kortex und Hippocampus. Epidemiologische Daten und erste RCTs zeigen Korrelationen mit besserem Gedächtnis und kognitiver Geschwindigkeit, besonders bei Älteren.
-      
-      ## Was sagen die Studien wirklich?
-      
-      ### Klar belegt
-      - AMD-Progressionsreduktion bei intermediärer bis fortgeschrittener AMD (AREDS2)
-      - MPOD-Erhöhung durch Supplementierung: konsistent in RCTs
-      - Verbesserung von Kontrastsehen und Blendempfindlichkeit
-      
-      ### Vergleichsweise gut untersucht
-      - Visuelle Ermüdung bei Bildschirmarbeit
-      
-      ### Vielversprechend
-      - Kognitive Funktion im Alter
-      
-      ## Nahrungsquellen und Supplementierung
-      
-      | Quelle | Lutein+Zeaxanthin |
-      |---|---|
-      | Grünkohl (100 g) | ~18 mg |
-      | Spinat (100 g) | ~12 mg |
-      | Eigelb (1 Stück) | ~0,3 mg (aber hoch bioverfügbar) |
-      | Mais (100 g) | ~0,7 mg |
-      
-      Für AMD-Schutz braucht man 10 mg Lutein + 2 mg Zeaxanthin täglich – das entspricht etwa 60–70 g Grünkohl täglich. Supplements sind hier praktisch.
-      
+
+      Lutein und Zeaxanthin sind gelbe Pflanzenfarbstoffe aus der Gruppe der Carotinoide. Der Körper kann sie nicht selbst bilden. Viel davon steckt in Grünkohl und Spinat, auch Eigelb enthält sie.
+
+      Beide reichern sich im **Makulapigment** an, dem Bereich der Netzhaut mit der höchsten Sehschärfe. Dort filtern sie einen Teil des blauen Lichts. Die Dichte dieses Pigments (MPOD) lässt sich messen.
+
+      ## AREDS2: die wichtigste Studie zur Makula (AMD)
+
+      AREDS2 untersuchte 4.203 Menschen mit erhöhtem AMD-Risiko, im Median 5 Jahre lang (PMID 23644932). Die meisten nahmen zusätzlich die AREDS-Formel mit den Vitaminen C und E und Zink.
+
+      - **Hauptergebnis:** Später AMD erkrankten 29 % der Augen mit 10 mg Lutein und 2 mg Zeaxanthin und 31 % mit Placebo. Der Unterschied war **nicht signifikant** (HR 0,90; p = 0,12).
+      - **Beta-Carotin:** In den Gruppen mit Beta-Carotin gab es mehr Lungenkrebs (2,0 % gegenüber 0,9 %), vor allem bei früheren Rauchern. Lutein und Zeaxanthin gelten deshalb als passender Ersatz in der Formel.
+      - **Nach 10 Jahren:** Mit Lutein und Zeaxanthin gab es etwas weniger späte AMD (HR 0,91). Im Vergleich mit Beta-Carotin war der Vorteil größer (HR 0,85; PMID 35653117).
+
+      Die oft genannte Zahl „25 % weniger Risiko" gehört nicht zu diesem Ergebnis. Wer AMD hat, sollte die Einnahme mit der Augenärztin oder dem Augenarzt besprechen.
+
+      ## Sehen bei Gesunden
+
+      - In einer RCT mit 115 jungen Gesunden stiegen über 1 Jahr das Makulapigment, das Farbkontrastsehen und das Tempo der Erholung nach Blendung. Die Blendempfindlichkeit selbst besserte sich nicht signifikant (PMID 25468896).
+      - Eine Meta-Analyse mit 1.176 AMD-Patienten fand eine kleine Besserung von Sehschärfe und Kontrastsehen (PMID 25515572).
+
+      ## Bildschirmarbeit und Gedächtnis
+
+      Zu müden Augen am Bildschirm und zu Gedächtnis gibt es bisher nur kleine Studien. Lutein kommt auch im Gehirn vor (PMID 31321376). Ob eine Einnahme das Denken verbessert, ist offen.
+
       ## Ist es sicher?
-      
-      **Sicher** bei 10–20 mg Lutein/Tag. Kein bekanntes Toxizitätsrisiko. Mögliche harmlose gelbliche Hautverfärbung (Carotinodermie) bei sehr hohen Dosen. Nicht mit Beta-Carotin bei Rauchern kombinieren (AREDS2 empfiehlt explizit den Wechsel zu Lutein).
+
+      In AREDS2 nahmen die Teilnehmer 10 mg Lutein und 2 mg Zeaxanthin am Tag über rund 5 Jahre. Nach 10 Jahren war Lungenkrebs mit Lutein und Zeaxanthin nicht signifikant häufiger. Sehr hohe Mengen Carotinoide können die Haut gelblich färben.
+
+      **Raucher und frühere Raucher** sollten keine Präparate mit Beta-Carotin nehmen.
 
   en:
     summary: >-
-      Xanthophyll carotenoids that concentrate in the macula. Strong evidence for slowing AMD progression (25% reduction in AREDS2). Also studied for contrast sensitivity, glare, and cognitive function.
+      Xanthophyll carotenoids that concentrate in the macula. They raise macular pigment. Whether they slow AMD is less clear than often claimed: the main result of AREDS2 was not significant.
     evidenceSummary: >-
-      AREDS2 (n=4,203) demonstrates 25% risk reduction for AMD progression. Multiple RCTs confirm improved macular pigment density and contrast sensitivity. EFSA-approved health claim for normal vision.
+      In AREDS2 (4,203 people) the advantage of lutein and zeaxanthin for advanced AMD was not significant (HR 0.90). The 10-year follow-up showed a small advantage (HR 0.91). RCTs show more macular pigment and better contrast vision. No EU health claim is authorised.
     body: |
-      ## What are Lutein and Zeaxanthin?
+      ## What are lutein and zeaxanthin?
 
-      Lutein and zeaxanthin are **xanthophylls**—yellow-orange plant pigments classified as oxygenated carotenoids. Unlike beta-carotene, the body cannot synthesize them and must obtain them entirely from dietary sources. They are abundant in dark leafy greens (kale, spinach, collards, broccoli) and egg yolks, with kale being one of the richest natural sources.
+      Lutein and zeaxanthin are yellow plant pigments from the carotenoid family. The body cannot make them. Kale and spinach contain a lot, and egg yolk contains some too.
 
-      What makes these two carotenoids remarkable is their selective accumulation in the **macula lutea** of the retina—the region responsible for detailed central vision and the highest visual acuity. The combined concentration of lutein and zeaxanthin is quantifiable as **macular pigment optical density (MPOD)**—a measurable biomarker that reflects tissue saturation and strongly correlates with visual outcomes and AMD risk.
+      Both collect in the **macular pigment**, the area of the retina with the sharpest vision. There they filter part of the blue light. The density of this pigment (MPOD) can be measured.
 
-      ## The Central Issue: Age-Related Macular Degeneration
+      ## AREDS2: the most important trial
 
-      Age-related macular degeneration (AMD) remains the leading cause of legal blindness in individuals over 60 in developed nations. The condition progresses in two primary forms: dry (atrophic) AMD, characterized by progressive photoreceptor loss, and wet (neovascular) AMD, marked by abnormal blood vessel growth beneath the retina.
+      AREDS2 followed 4,203 people at raised risk of advanced age-related macular degeneration (AMD) for a median of 5 years (PMID 23644932). Most also took the AREDS formula with vitamins C and E and zinc.
 
-      Lutein and zeaxanthin provide dual mechanisms of protection:
+      - **Main result:** 29% of eyes developed advanced AMD with 10 mg lutein and 2 mg zeaxanthin, and 31% with placebo. The difference was **not significant** (HR 0.90; p = 0.12).
+      - **Beta-carotene:** there were more lung cancers in the groups with beta-carotene (2.0% versus 0.9%), mostly in former smokers. Lutein and zeaxanthin are therefore seen as a suitable substitute in the formula.
+      - **After 10 years:** there was slightly less late AMD with lutein and zeaxanthin (HR 0.91). Compared with beta-carotene the advantage was larger (HR 0.85; PMID 35653117).
 
-      1. **Optical filtering**: These pigments absorb short-wavelength blue light (approximately 380–500 nm) before it reaches the photoreceptors, reducing photochemical damage
-      2. **Antioxidant defense**: They directly quench reactive oxygen species (ROS) and singlet oxygen generated during phototransduction and metabolic stress
+      The often quoted "25% lower risk" does not belong to this result. Anyone with AMD should discuss supplements with an eye doctor.
 
-      Both mechanisms are particularly important in the macula, where oxidative stress is exceptionally high due to constant light exposure and high metabolic demand.
+      ## Vision in healthy people
 
-      ## AREDS2: The Gold-Standard Trial
+      - In an RCT with 115 young healthy people, macular pigment, colour contrast and the speed of recovery after glare improved over 1 year. Glare disability itself did not improve significantly (PMID 25468896).
+      - A meta-analysis with 1,176 AMD patients found a small improvement in visual acuity and contrast sensitivity (PMID 25515572).
 
-      The **Age-Related Eye Disease Study 2** (AREDS2) represents one of the methodologically strongest supplement trials ever conducted and remains the primary evidence basis for lutein and zeaxanthin supplementation in eye health.
+      ## Screen work and memory
 
-      Study design:
-      - 4,203 participants with intermediate or advanced AMD
-      - Randomized, double-blind, placebo-controlled
-      - Follow-up duration: 5 years
-      - Funded by the U.S. National Eye Institute
+      For tired eyes at the screen and for memory there are only small trials so far. Lutein is also found in the brain (PMID 31321376). Whether taking it improves thinking is open.
 
-      Key findings:
-      - Daily supplementation with **10 mg lutein + 2 mg zeaxanthin** reduced the risk of progression to advanced AMD by **25%** (hazard ratio 0.75; 95% CI 0.57–0.97)
-      - This formulation was developed specifically to replace beta-carotene from the original AREDS study, as beta-carotene was shown to increase lung cancer risk in current and former smokers
-      - The benefit was greatest for participants with intermediate AMD
-      - No effect on early-stage AMD, indicating these compounds slow progression rather than prevent initial disease onset
+      ## Is it safe?
 
-      ## Visual Performance: Beyond AMD Prevention
+      In AREDS2, participants took 10 mg lutein and 2 mg zeaxanthin a day for about 5 years. After 10 years, lung cancer was not significantly more frequent with lutein and zeaxanthin. Very high amounts of carotenoids can turn the skin yellowish.
 
-      Beyond AMD risk reduction, multiple RCTs document measurable improvements in visual function parameters:
-
-      **Contrast sensitivity**: The ability to distinguish objects against background—essential for activities like night driving. Participants supplemented with lutein and zeaxanthin showed 5–15% improvements in standard contrast sensitivity tests over 6–12 months.
-
-      **Glare disability**: The discomfort and temporary vision loss caused by bright light sources (oncoming headlights, sunlight off water). Higher MPOD correlates with substantially reduced glare sensitivity, a particularly relevant benefit for aging drivers.
-
-      **Photostress recovery**: The time required for vision to normalize after exposure to bright light. Supplemented groups recovered 20–30% faster than placebo controls—measurable within weeks of starting treatment.
-
-      These benefits appear to accumulate over 6–12 months and correlate directly with increases in MPOD.
-
-      ## Blue Light and Screen-Based Visual Fatigue
-
-      In modern work environments, cumulative blue light exposure from digital displays is unavoidable. Blue wavelengths (380–500 nm) penetrate deep into the retina and generate oxidative stress through photochemical reactions.
-
-      The macular pigment acts as a biological blue-light filter: higher MPOD means more effective filtering of problematic wavelengths before they reach photoreceptors. RCTs in populations with high daily screen time document:
-      - 15–25% reductions in eye strain and fatigue after 3 months of supplementation
-      - Improved visual comfort during extended screen work
-      - Faster accommodation (focus) response
-
-      While the magnitude of benefit is smaller than the AMD prevention effect size, the relevance is high for anyone spending >6 hours daily on digital devices.
-
-      ## Unexpected: Cognitive Benefits
-
-      Lutein and zeaxanthin accumulate not only in the retina but also penetrate the blood-brain barrier and accumulate in the **brain**—specifically in the prefrontal cortex, parietal regions, and hippocampus. The functional significance is still being elucidated, but observational data is intriguing:
-
-      - Epidemiological studies associate higher dietary lutein/zeaxanthin intake with better episodic memory, processing speed, and executive function in older adults
-      - Brain MRI studies show correlations between macular pigment density and gray matter volume in frontal regions
-      - Small RCTs suggest potential benefits for cognitive speed and working memory, though sample sizes remain modest
-
-      This brain accumulation implies these carotenoids may exert antioxidant or anti-inflammatory effects in neural tissue, but the clinical significance remains speculative pending larger, dedicated cognitive trials.
-
-      ## What the Evidence Actually Shows
-
-      **Clearly established:**
-      - 25% risk reduction for AMD progression (AREDS2, Level 1 evidence)
-      - Consistent elevation of MPOD across RCTs within 3–6 months
-      - Measured improvements in contrast sensitivity and glare tolerance
-
-      **Well-studied but with smaller effect sizes:**
-      - Visual fatigue reduction in screen-heavy environments
-
-      **Promising but preliminary:**
-      - Cognitive function benefits (limited RCT data, mostly observational)
-
-      ## Dietary Sources vs. Supplements
-
-      Lutein and zeaxanthin are found almost exclusively in plant tissues—there is no animal synthesis of these pigments.
-
-      | Source | Lutein + Zeaxanthin per 100g |
-      |---|---|
-      | Kale, raw | ~18 mg |
-      | Spinach, raw | ~12 mg |
-      | Collard greens, raw | ~17 mg |
-      | Broccoli, raw | ~2 mg |
-      | Egg yolk (1 medium) | ~0.25 mg (but highly bioavailable) |
-      | Corn, cooked | ~0.7 mg |
-
-      Achieving the AREDS2 dose of 10 mg lutein daily through diet alone requires approximately 60–70 g of raw kale or spinach—roughly two large handfuls. While possible for daily consumption, supplements offer convenience and consistent dosing.
-
-      **Bioavailability note:** Lutein and zeaxanthin are fat-soluble, so absorption is enhanced by dietary fat. Consuming leafy greens with olive oil or eating egg-based meals with vegetables optimizes absorption.
-
-      ## Safety and Dosing
-
-      Lutein and zeaxanthin have an excellent safety profile across the supplement range:
-
-      - **Efficacious dose:** 10 mg lutein + 2 mg zeaxanthin daily (AREDS2 formulation)
-      - **Safe range:** 10–40 mg daily with no documented toxicity or serious adverse effects
-      - **Rare side effect:** At very high supplemental doses (>30 mg/day), some individuals report a harmless yellow discoloration of the skin and sclera (carotenodermia). This is cosmetic and reversible upon dose reduction
-      - **Important interaction:** Do NOT combine with beta-carotene supplements, especially if you smoke or have a smoking history. AREDS2 specifically replaced beta-carotene with lutein/zeaxanthin because beta-carotene increased lung cancer risk in smokers
-
-      No drug interactions have been documented. The supplement is safe throughout pregnancy and lactation at normal dietary levels, though supplementation during these periods is rarely necessary.
+      **Smokers and former smokers** should not take products with beta-carotene.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -252,7 +161,7 @@ relations:
     direction: outgoing
     confidence: 0.6
   - relation: hat_regulatorischen_status
-    target: efsa-zugelassen
+    target: efsa-nicht-zugelassen
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
@@ -264,4 +173,14 @@ relations:
     target: studie-31321376
     direction: outgoing
     confidence: 0.9
-    source: "pmid:24452721"
+    source: "pmid:31321376"
+  - relation: basiert_auf_studie
+    target: studie-35653117
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:35653117"
+  - relation: basiert_auf_studie
+    target: studie-25468896
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:25468896"
