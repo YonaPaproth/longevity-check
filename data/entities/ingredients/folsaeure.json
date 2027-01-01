@@ -2,7 +2,7 @@
   "id": "folsaeure",
   "type": "ingredient",
   "name": "Folsäure (Vitamin B9)",
-  "summary": "Folsäure ist essenziell für DNA-Synthese, Zellteilung und Homocystein-Stoffwechsel. In der Schwangerschaft ist sie besonders relevant. L-Methylfolat wird teils für spezielle Konstellationen…",
+  "summary": "Folsäure ist essenziell für DNA-Synthese, Zellteilung und Homocystein-Stoffwechsel. Besonders gut untersucht ist sie rund um die Empfängnis: Neuralrohrdefekte traten seltener auf.",
   "aliases": [
     "Vitamin B9",
     "Folat",
@@ -13,6 +13,10 @@
   "category": "metabolic",
   "evidenceLevel": 1,
   "safety": "likely-safe",
+  "safety_scope": {
+    "de": "Erwachsene bis 1.000 µg Folsäure pro Tag; für Kinder gelten niedrigere Grenzen",
+    "en": "adults up to 1,000 µg folic acid per day; lower limits apply to children"
+  },
   "efsa_approved": true,
   "updatedAt": "2027-01-01",
   "typical_dose_mg": 0

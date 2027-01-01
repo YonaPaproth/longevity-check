@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 7
     explanation:
-      de: "Berberin hat gute Evidenz für Blutzucker und Lipide. Dihydroberberin ist der aktive Metabolit mit besserer Absorption, aber weniger eigene Studien."
-      en: "Berberine has good evidence for blood sugar and lipid management. Dihydroberberine is the active metabolite with better absorption, but fewer independent studies."
+      de: "Für Berberin zeigen Meta-Analysen niedrigere Blutzucker- und Blutfettwerte. Für Dihydroberberin selbst gibt es nur kleine Studien: In einem Pilotversuch mit 5 Personen waren die Berberinwerte im Blut höher, Glukose und Insulin änderten sich nicht (PMID 35010998)."
+      en: "For berberine, meta-analyses show lower blood sugar and lipids. For dihydroberberine itself there are only small studies: in a pilot trial with 5 people, berberine levels in the blood were higher, but glucose and insulin did not change (PMID 35010998)."
   valueForMoney:
     score: 6
     explanation:
@@ -53,35 +53,35 @@ ratings:
 
 locales:
   de:
-    summary: "Dihydroberberin (GlucoVantage) — die aktive Metabolitform von Berberin mit 5× höherer Bioverfügbarkeit."
-    verdictNote: "Nächste Generation Berberin — höhere Bioverfügbarkeit bei niedrigerer Dosis. Weniger GI-Nebenwirkungen als Standard-Berberin."
+    summary: "Dihydroberberin (GlucoVantage) — eine Umwandlungsform von Berberin. In einem Pilotversuch gelangte mehr Berberin ins Blut."
+    verdictNote: "Interessante Form mit höheren Blutwerten in einem Versuch mit 5 Personen. Ein Nutzen für den Blutzucker ist damit noch nicht gezeigt."
     body:
-      description: "Dihydroberberin (DHB) ist der aktive Metabolit, in den Berberin im Darm umgewandelt wird. GlucoVantage umgeht diesen Schritt und liefert DHB direkt — mit bis zu 5× höherer Bioverfügbarkeit bei niedrigerer Dosis. 200 mg DHB sollen äquivalent zu 1000–1500 mg Standard-Berberin sein."
+      description: "Dihydroberberin (DHB) ist eine Form, in die Berberin im Darm umgewandelt wird. GlucoVantage liefert DHB direkt. In einem Pilotversuch mit 5 gesunden Männern waren die Berberinwerte im Blut nach 100 mg DHB höher als nach 500 mg Berberin; Glukose und Insulin unterschieden sich nicht. Welche Menge Berberin 200 mg DHB entspricht, ist nicht belegt."
       pros:
-        - "5× höhere Bioverfügbarkeit als Standard-Berberin"
-        - "Niedrigere Dosis nötig (200 mg statt 1000+ mg)"
-        - "Deutlich weniger gastrointestinale Nebenwirkungen"
-        - "GlucoVantage ist ein patentierter, klinisch validierter Rohstoff"
+        - "Höhere Berberinwerte im Blut als mit Standard-Berberin (Pilotversuch, 5 Personen)"
+        - "Kleinere Kapselmenge als bei Standard-Berberin"
+        - "Ob die Verträglichkeit besser ist, wird noch untersucht"
+        - "GlucoVantage ist ein patentierter Markenrohstoff"
       cons:
         - "Weniger direkte Studienevidenz als Standard-Berberin (die meisten RCTs verwenden Berberin HCl)"
         - "Teurer pro Tag als Standard-Berberin"
         - "Mehrere Marken verwenden GlucoVantage — Qualität variiert"
         - "Langzeit-Sicherheitsdaten für DHB spezifisch noch begrenzt"
-      usage: "1 Kapsel (200 mg) 1–2× täglich zu einer Mahlzeit. Nicht zusammen mit Metformin ohne ärztliche Rücksprache (beide senken Blutzucker)."
+      usage: "1 Kapsel (200 mg) täglich zu einer Mahlzeit; eine Dosis mit gezeigtem Nutzen ist nicht gesichert. Nicht in Schwangerschaft und Stillzeit. Nicht zusammen mit Metformin ohne ärztliche Rücksprache (beide senken Blutzucker)."
   en:
-    summary: "Dihydroberberine (GlucoVantage) — the active metabolite form of berberine with 5× higher bioavailability."
-    verdictNote: "Next-generation berberine — higher bioavailability at a lower dose, with fewer GI side effects than standard berberine."
+    summary: "Dihydroberberine (GlucoVantage) — a converted form of berberine. In a pilot trial, more berberine reached the blood."
+    verdictNote: "An interesting form with higher blood levels in a trial with 5 people. A benefit for blood sugar has not been shown yet."
     body:
-      description: "Dihydroberberine (DHB) is the active metabolite that berberine is converted into in the gut. GlucoVantage bypasses this step by delivering DHB directly — with up to 5× higher bioavailability at a lower dose. 200 mg DHB is considered equivalent to 1000–1500 mg standard berberine."
+      description: "Dihydroberberine (DHB) is a form that berberine is converted into in the gut. GlucoVantage delivers DHB directly. In a pilot trial with 5 healthy men, berberine levels in the blood were higher after 100 mg DHB than after 500 mg berberine; glucose and insulin did not differ. Which amount of berberine 200 mg DHB corresponds to is not established."
       pros:
-        - "5× higher bioavailability than standard berberine"
-        - "Lower dose needed (200 mg instead of 1000+ mg)"
-        - "Significantly fewer gastrointestinal side effects"
-        - "GlucoVantage is a patented, clinically validated ingredient"
+        - "Higher berberine levels in the blood than with standard berberine (pilot trial, 5 people)"
+        - "Smaller amount per capsule than standard berberine"
+        - "Whether it is better tolerated is still being studied"
+        - "GlucoVantage is a patented branded ingredient"
       cons:
         - "Less direct study evidence than standard berberine (most RCTs use berberine HCl)"
         - "Higher daily cost than standard berberine"
         - "Multiple brands use GlucoVantage — end-product quality varies"
         - "Long-term safety data specific to DHB is still limited"
-      usage: "1 capsule (200 mg) 1–2× daily with a meal. Do not combine with metformin without medical advice (both lower blood sugar)."
+      usage: "1 capsule (200 mg) daily with a meal; no dose with a proven benefit is known. Not during pregnancy or breastfeeding. Do not combine with metformin without medical advice (both lower blood sugar)."
 ---

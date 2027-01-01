@@ -15,9 +15,8 @@ meta:
   evidenceLevel: "2"
   safety_rating: caution
   efsa_health_claims_allowed: false
-  typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-31"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -30,7 +29,7 @@ efsa_notes:
     EFSA has approved no health claims for berberine. Across the EU,
     berberine as a supplement is regulated inconsistently: several member
     states have restricted specific dosages or formulations (e.g. Slovenia
-    classifies certain concentrations as prescription pharmaceuticals).
+    classifies certain concentrations as medicines).
     Currently available in Germany, but the regulatory status is not stable.
 
 key_studies:
@@ -61,9 +60,9 @@ key_studies:
     targets: [blutzucker]
     finding:
       de: >-
-        Meta-Analyse (14 RCTs, n=1.068): Zusätzlich zu Lebensstilmaßnahmen senkte Berberin den Nüchternblutzucker um 0,87 mmol/L (95%-KI 0,54–1,20) und den HbA1c um 0,72 Prozentpunkte (0,47–0,97). Gegenüber blutzuckersenkenden Tabletten war es nicht signifikant besser. Die Studienqualität war überwiegend niedrig.
+        Meta-Analyse (14 RCTs, n=1.068): In 4 Studien mit 271 Personen lag mit Berberin zusätzlich zu Lebensstilmaßnahmen der Nüchternblutzucker um 0,87 mmol/L niedriger (95%-KI 0,54–1,20) und der HbA1c um 0,72 Prozentpunkte (0,47–0,97). Gegenüber blutzuckersenkenden Tabletten war es nicht signifikant besser. Die Studienqualität war überwiegend niedrig.
       en: >-
-        Meta-analysis (14 RCTs, n=1,068): added to lifestyle changes, berberine lowered fasting blood glucose by 0.87 mmol/L (95% CI 0.54–1.20) and HbA1c by 0.72 percentage points (0.47–0.97). Compared with oral glucose-lowering drugs it was not significantly better. Study quality was generally low.
+        Meta-analysis (14 RCTs, n=1,068): in 4 trials with 271 people, adding berberine to lifestyle changes gave a fasting blood glucose 0.87 mmol/L lower (95% CI 0.54–1.20) and an HbA1c 0.72 percentage points lower (0.47–0.97). Compared with oral glucose-lowering drugs it was not significantly better. Study quality was generally low.
   - ref: pmid-36941490
     targets: [herz-kreislauf]
     finding:
@@ -86,9 +85,9 @@ locales:
       Berberin zeigt in RCTs relevante Blutzucker- und LDL-Effekte bei Typ-2-Diabetikern.
       Erhebliche Wechselwirkungen mit Medikamenten und ungeklärter EU-Status erfordern Vorsicht.
     evidenceSummary: >-
-      Mehrere RCTs und eine Meta-Analyse (14 Studien, n=1.068) belegen klinisch relevante
-      Senkungen von HbA1c, Nüchternblutzucker und LDL-Cholesterin bei Typ-2-Diabetikern —
-      in einem RCT vergleichbar mit Metformin. Für gesunde Erwachsene ohne metabolische
+      Mehrere RCTs und eine Meta-Analyse (14 Studien, n=1.068) zeigen
+      niedrigere Werte für HbA1c, Nüchternblutzucker und LDL-Cholesterin bei Typ-2-Diabetikern. Die Studienqualität
+      ist überwiegend niedrig. In einem RCT mit 36 Personen war der Blutzuckereffekt ähnlich wie mit Metformin. Für gesunde Erwachsene ohne metabolische
       Vorerkrankung fehlen Daten weitgehend. Verschiedene Wechselwirkungen über CYP450-Hemmung
       sind klinisch dokumentiert. EFSA hat keine Health Claims zugelassen.
     body: |
@@ -96,15 +95,15 @@ locales:
 
       Berberin ist ein **Isochinolin-Alkaloid**, das in der Rinde und den Wurzeln mehrerer Pflanzen vorkommt: Berberitze (*Berberis vulgaris*), Goldensiegelwurzel (*Hydrastis canadensis*) und Gelbwurz (*Coptis chinensis*), unter anderen. In der traditionellen chinesischen und ayurvedischen Medizin seit Jahrhunderten verwendet, erlebt Berberin seit einigen Jahren einen kommerziellen Hype als vermeintlich natürliche Alternative zu Metformin — und neuerdings sogar als „Natur-Ozempic".
 
-      Der Vergleich mit Metformin ist biologisch nicht zufällig: Beide aktivieren AMPK (AMP-aktivierte Proteinkinase), hemmen die Glukoseneubildung in der Leber und verbessern die Insulinsensitivität. Der Vergleich mit GLP-1-Agonisten wie Semaglutid ist hingegen erheblich weiter hergeholt, als das Marketing suggeriert.
+      Der Vergleich mit Metformin ist biologisch nicht zufällig: Beide aktivieren AMPK (AMP-aktivierte Proteinkinase) und hemmen die Glukoseneubildung in der Leber. Beim Menschen ist eine bessere Insulinsensitivität mit Berberin nicht gesichert: In einer Studie mit 116 Personen war der Unterschied zu Placebo nicht signifikant (PMID 18397984). Der Vergleich mit GLP-1-Agonisten wie Semaglutid ist hingegen erheblich weiter hergeholt, als das Marketing suggeriert.
 
       ## Wirkmechanismen
 
       Berberin wirkt über mehrere, teilweise noch nicht vollständig verstandene Wege:
 
-      **AMPK-Aktivierung:** Berberin hemmt Komplex I der mitochondrialen Atmungskette, was das ATP/AMP-Verhältnis absenkt und AMPK aktiviert. Das ist mechanistisch ähnlich zu Metformin, jedoch am anderen Eintrittspunkt der Atmungskette.
+      **AMPK-Aktivierung:** Berberin hemmt Komplex I der mitochondrialen Atmungskette, was das ATP/AMP-Verhältnis absenkt und AMPK aktiviert. Das ähnelt Metformin (Versuche mit Muskelzellen, PMID 18285556).
 
-      **LDLR-Hochregulation:** In Leberkrebszellen stabilisierte Berberin die mRNA des LDL-Rezeptors (LDLR), was zu mehr LDL-Rezeptorproteinen auf Leberzellen und damit rascherem LDL-Abbau führt — ein Statin-unabhängiger Mechanismus (Kong et al. 2004, PMID 15531889). Dieser Weg unterscheidet Berberin mechanistisch von Statinen und ist theoretisch relevant für Personen mit Statin-Unverträglichkeit.
+      **LDLR-Hochregulation:** In Leberkrebszellen stabilisierte Berberin die mRNA des LDL-Rezeptors (LDLR), sodass mehr LDL-Rezeptoren gebildet wurden — ein anderer Weg als bei Statinen (Kong et al. 2004, PMID 15531889). Ob LDL dadurch schneller abgebaut wird, hat der Zellversuch nicht gemessen. Dieser Weg unterscheidet Berberin mechanistisch von Statinen und ist theoretisch relevant für Personen mit Statin-Unverträglichkeit.
 
       **Darmmikrobiom:** Berberin wird systemisch schlecht resorbiert (Bioverfügbarkeit &lt;5 %), wirkt aber konzentriert im Darm auf die mikrobielle Zusammensetzung. Tierstudien zeigen Verschiebungen hin zu butyratproduzierenden Bakterien; ob diese Effekte die metabolischen Outcomes beim Menschen erklären, ist noch nicht belegt.
 
@@ -116,7 +115,7 @@ locales:
 
       Zwei Studien von 2008 sind hier wichtig. Zhang et al. (PMID 18397984) verglichen bei 116 Personen 1 g Berberin pro Tag mit Placebo: Der HbA1c sank von 7,5 % auf 6,6 %, der Nüchternblutzucker von 7,0 auf 5,6 mmol/L. Yin et al. (PMID 18442638) verglichen bei 36 Personen Berberin mit Metformin, ohne Placebogruppe: Der HbA1c sank mit Berberin von **9,5 % auf 7,5 %**, ähnlich wie mit Metformin.
 
-      Die Meta-Analyse von Dong et al. 2012 (PMID 23118793) umfasst 14 RCTs mit 1.068 Personen. Zusätzlich zu Lebensstilmaßnahmen senkte Berberin den Nüchternblutzucker um 0,87 mmol/L (95%-KI 0,54–1,20), den HbA1c um 0,72 Prozentpunkte (0,47–0,97) und den Blutzucker nach dem Essen um 1,72 mmol/L. Gegenüber blutzuckersenkenden Tabletten war Berberin nicht signifikant besser. Die Autoren bewerten die Studienqualität überwiegend als niedrig.
+      Die Meta-Analyse von Dong et al. 2012 (PMID 23118793) umfasst 14 RCTs mit 1.068 Personen. In 4 davon (271 Personen) kam Berberin zu Lebensstilmaßnahmen hinzu: Der Nüchternblutzucker lag um 0,87 mmol/L niedriger (95%-KI 0,54–1,20), der HbA1c um 0,72 Prozentpunkte (0,47–0,97) und der Blutzucker nach dem Essen um 1,72 mmol/L. Gegenüber blutzuckersenkenden Tabletten war Berberin nicht signifikant besser. Die Autoren bewerten die Studienqualität überwiegend als niedrig.
 
       **Kritische Einordnung:** Die Studien wurden fast ausschließlich an Personen mit Typ-2-Diabetes oder metabolischem Syndrom durchgeführt. Kurze Laufzeiten (meist 8–16 Wochen), heterogene Qualität, viele Studien aus China mit möglichen Publikations-Bias. Transferierbarkeit auf gesunde Erwachsene ohne Glukosestoffwechselstörung: **nicht belegt**.
 
@@ -126,19 +125,19 @@ locales:
 
       ### Das „Natur-Ozempic"-Narrativ: Weitgehend Marketing
 
-      GLP-1-Agonisten wie Semaglutid erzeugen Gewichtsverluste von 10–15 % in großen RCTs über robuste neurohormonale Mechanismen. Berberin wurde nie in einem kontrollierten Gewichtsverlust-RCT mit aktivem Komparator untersucht. Die wenigen Studien mit Gewicht als Endpunkt zeigen Reduktionen von **1–3 kg** — klinisch vernachlässigbar im Vergleich. Der Vergleich entbehrt jeder empirischen Grundlage und ist rein marketinggetrieben.
+      GLP-1-Agonisten wie Semaglutid erzeugen Gewichtsverluste von 10–15 % in großen RCTs über robuste neurohormonale Mechanismen. Berberin wurde nie in einem kontrollierten Gewichtsverlust-RCT mit aktivem Komparator untersucht. Für einen nennenswerten Gewichtsverlust mit Berberin haben wir keine verlässliche Studie gefunden. Der Vergleich entbehrt jeder empirischen Grundlage und ist rein marketinggetrieben.
 
       ## Was nicht belegt ist
 
       - **Gewichtsverlust bei Gesunden:** Kein klinisch relevanter Effekt dokumentiert
       - **Kardiovaskuläre Endpunkte:** Keine RCTs zu Herzinfarkt, Schlaganfall oder kardiovaskulärer Mortalität
-      - **Langzeiteffekte:** Studien enden nach 3–6 Monaten; keine Daten über mehr als 1 Jahr
+      - **Langzeiteffekte:** Die 18 Studien der Meta-Analyse zu Blutfetten dauerten 4 bis 24 Wochen; verlässliche Langzeitdaten fehlen
       - **Wirksamkeit ohne metabolische Vorerkrankung:** Kaum systematisch untersucht
       - **Antiaging / Longevity beim Menschen:** Mechanistisch interessante Tierstudien, aber keine Humanstudien
 
       ## Dosierung
 
-      In Studien wurden **500 mg, 2–3× täglich** (1.000–1.500 mg/Tag gesamt) mit den Mahlzeiten eingesetzt. Die niedrige systemische Bioverfügbarkeit (&lt;5 %) macht höhere Gesamtdosen erforderlich. Es gibt keinen Konsens zur optimalen Dosis.
+      In den Studien der Meta-Analyse zu Blutfetten nahmen die Teilnehmenden **900–1.500 mg pro Tag** (PMID 36941490), meist auf mehrere Portionen verteilt. Das sind Studiendosen, keine Empfehlung. Die niedrige systemische Bioverfügbarkeit (&lt;5 %) macht höhere Gesamtdosen erforderlich. Es gibt keinen Konsens zur optimalen Dosis.
 
       **Einnahme mit Mahlzeiten** ist aus zwei Gründen wichtig: erstens, weil fetthaltige Mahlzeiten die Resorption moderat verbessern, zweitens, weil Berberin auf nüchternen Magen häufig gastrointestinale Beschwerden verursacht. Einschleichen mit 500 mg/Tag und schrittweise Steigerung wird empfohlen.
 
@@ -164,11 +163,11 @@ locales:
 
       ## Sicherheit & Nebenwirkungen
 
-      Bei typischen Studiendosen (1.000–1.500 mg/Tag) gilt Berberin als **mäßig gut verträglich**.
+      In Studien mit 900–1.500 mg/Tag über höchstens 24 Wochen schien die kurzfristige Einnahme sicher. Zur **langfristigen Sicherheit** fehlen gute Daten.
 
       **Häufige Nebenwirkungen:**
-      - Gastrointestinale Beschwerden (Übelkeit, Durchfall, Bauchkrämpfe): bei 10–20 % der Studienteilnehmer, meist in den ersten Wochen
-      - Einschleichen mit niedriger Dosis reduziert GI-Beschwerden
+      - Gastrointestinale Beschwerden (Übelkeit, Durchfall, Bauchkrämpfe): in einer Meta-Analyse bei 2–23 % mit Berberin gegenüber 2–15 % mit Placebo (PMID 36941490), in einer kleineren Studie bei 34,5 % (PMID 18442638)
+      - Oft wird empfohlen, mit einer niedrigen Dosis zu beginnen; Studien dazu haben wir nicht gefunden
 
       **Absolute Kontraindikationen:**
       - **Schwangerschaft und Stillzeit:** Berberin ist **kontraindiziert** — Tierstudien zeigen embryotoxische Effekte, und Berberin kann die Plazenta passieren
@@ -178,7 +177,7 @@ locales:
 
       ## Fazit
 
-      Berberin ist für ein pflanzliches Supplement vergleichsweise viel untersucht — allerdings meist in Studien niedriger Qualität und fast ausschließlich bei Personen mit Typ-2-Diabetes oder metabolischem Syndrom. Die blutzucker- und LDL-senkenden Effekte sind in mehreren RCTs und einer Meta-Analyse reproduziert worden und erreichen klinisch relevante Effektgrößen, die in einer Studie mit 36 Personen ähnlich groß waren wie mit Metformin.
+      Berberin ist für ein pflanzliches Supplement vergleichsweise viel untersucht — allerdings meist in Studien niedriger Qualität und fast ausschließlich bei Personen mit Typ-2-Diabetes oder metabolischem Syndrom. Die blutzucker- und LDL-senkenden Effekte sind in mehreren RCTs und Meta-Analysen gefunden worden; beim Blutzucker war der Effekt in einer Studie mit 36 Personen ähnlich groß wie mit Metformin. Für LDL gibt es einen solchen Vergleich hier nicht.
 
       Die populären Vergleiche mit Metformin in der Laienpresse gehen über die tatsächliche Studienlage hinaus — und der „Natur-Ozempic"-Vergleich entbehrt jeder validen Grundlage. Das Sicherheitsprofil gibt Anlass zur Vorsicht: Wechselwirkungen über CYP450 sind klinisch dokumentiert und können gefährlich sein, besonders bei Antikoagulantien und Immunsuppressiva. Der ungeklärte EU-Status ist ein zusätzlicher Unsicherheitsfaktor.
 
@@ -186,7 +185,7 @@ locales:
 
       ## Studienqualität: Berberin bei PCOS
 
-      Ein systematischer Review mit Integritätsprüfung (2026) bewertete alle vier randomisierten Studien zu Berberin bei PCOS (n=452) als hoch integritätsgefährdet, unter anderem wegen fehlender Registrierung, unplausibler Rekrutierungszeiten und möglicher Datenduplikate. Deshalb lassen sich zur Wirksamkeit bei PCOS keine verlässlichen Schlüsse ziehen.
+      Ein systematischer Review mit Integritätsprüfung ([Perera 2026](https://pubmed.ncbi.nlm.nih.gov/42836929/)) bewertete alle vier randomisierten Studien zu Berberin bei PCOS (n=452) als hoch integritätsgefährdet, unter anderem wegen fehlender Registrierung, unplausibler Rekrutierungszeiten und möglicher Datenduplikate. Deshalb lassen sich zur Wirksamkeit bei PCOS keine verlässlichen Schlüsse ziehen.
 
       **Einordnung:** Für PCOS wird hier keine Wirkung behauptet. Die Aussagen zu Typ-2-Diabetes betrifft dieser Review nicht direkt; sie sollten aber regelmäßig auf Registrierung und Studienintegrität geprüft werden.
 
@@ -195,9 +194,9 @@ locales:
       Berberine shows clinically relevant blood glucose and LDL effects in RCTs for type 2 diabetes.
       Significant drug interactions and unclear EU regulatory status require caution.
     evidenceSummary: >-
-      Multiple RCTs and a meta-analysis (14 studies, n=1,068) document clinically relevant
-      reductions in HbA1c, fasting blood glucose, and LDL-cholesterol in patients with
-      type 2 diabetes — one RCT showed effects comparable to metformin. Data for healthy
+      Multiple RCTs and a meta-analysis (14 studies, n=1,068) show lower
+      HbA1c, fasting blood glucose, and LDL-cholesterol in patients with
+      type 2 diabetes. Study quality is generally low. In one RCT with 36 people, the effect on blood glucose was similar to metformin. Data for healthy
       adults without metabolic disease are largely absent. Clinically documented drug
       interactions via CYP450 inhibition. No EFSA health claims approved.
     body: |
@@ -205,15 +204,15 @@ locales:
 
       Berberine is an **isoquinoline alkaloid** found in the bark and roots of several plants: barberry (*Berberis vulgaris*), goldenseal (*Hydrastis canadensis*), and Chinese goldthread (*Coptis chinensis*), among others. Used in traditional Chinese and Ayurvedic medicine for centuries, berberine has gained significant commercial momentum as a purported natural alternative to pharmaceutical treatments — most prominently metformin, and more recently GLP-1 receptor agonists like semaglutide.
 
-      The metformin comparison is biologically grounded: both activate AMPK (AMP-activated protein kinase), suppress hepatic gluconeogenesis, and improve insulin sensitivity in peripheral tissues. The comparison to semaglutide, however, goes substantially further than the evidence supports.
+      The metformin comparison is biologically grounded: both activate AMPK (AMP-activated protein kinase) and suppress hepatic gluconeogenesis. In humans, better insulin sensitivity with berberine is not established: in a trial with 116 people, the difference from placebo was not significant (PMID 18397984). The comparison to semaglutide, however, goes substantially further than the evidence supports.
 
       ## Mechanisms of Action
 
       Berberine exerts effects through several partially overlapping pathways, some not yet fully characterised:
 
-      **AMPK Activation:** Berberine inhibits complex I of the mitochondrial electron transport chain, causing a drop in the ATP/AMP ratio that activates AMPK. This is mechanistically similar to metformin, but targets a different entry point in the respiratory chain.
+      **AMPK Activation:** Berberine inhibits complex I of the mitochondrial electron transport chain, causing a drop in the ATP/AMP ratio that activates AMPK. This is similar to metformin (experiments with muscle cells, PMID 18285556).
 
-      **LDLR Upregulation:** In human liver cancer cells, berberine stabilised the mRNA of the LDL receptor (LDLR), increasing LDL receptor density on hepatocytes and accelerating LDL clearance — a statin-independent mechanism (Kong et al. 2004, PMID 15531889). This pathway distinguishes berberine mechanistically from statins and is theoretically relevant for statin-intolerant patients.
+      **LDLR Upregulation:** In human liver cancer cells, berberine stabilised the mRNA of the LDL receptor (LDLR), so more LDL receptors were made — a different route from statins (Kong et al. 2004, PMID 15531889). The cell experiment did not measure whether this clears LDL faster. This pathway distinguishes berberine mechanistically from statins and is theoretically relevant for statin-intolerant patients.
 
       **Gut Microbiome Modulation:** Berberine is poorly absorbed systemically (bioavailability &lt;5%), but acts locally in the gut, shifting microbial composition toward butyrate-producing bacteria in animal models. Whether these microbiome effects explain any of the metabolic outcomes observed in humans has not been established.
 
@@ -225,7 +224,7 @@ locales:
 
       Two studies from 2008 matter here. Zhang et al. (PMID 18397984) compared 1 g berberine a day with placebo in 116 people: HbA1c fell from 7.5% to 6.6% and fasting blood glucose from 7.0 to 5.6 mmol/L. Yin et al. (PMID 18442638) compared berberine with metformin in 36 people, without a placebo group: HbA1c fell from **9.5% to 7.5%** with berberine, similar to metformin.
 
-      The meta-analysis by Dong et al. 2012 (PMID 23118793) covers 14 RCTs with 1,068 people. Added to lifestyle changes, berberine lowered fasting blood glucose by 0.87 mmol/L (95% CI 0.54–1.20), HbA1c by 0.72 percentage points (0.47–0.97) and post-meal glucose by 1.72 mmol/L. Compared with oral glucose-lowering drugs, berberine was not significantly better. The authors rate the study quality as generally low.
+      The meta-analysis by Dong et al. 2012 (PMID 23118793) covers 14 RCTs with 1,068 people. In 4 of them (271 people), berberine was added to lifestyle changes: it lowered fasting blood glucose by 0.87 mmol/L (95% CI 0.54–1.20), HbA1c by 0.72 percentage points (0.47–0.97) and post-meal glucose by 1.72 mmol/L. Compared with oral glucose-lowering drugs, berberine was not significantly better. The authors rate the study quality as generally low.
 
       **Critical limitations:** Studies were conducted almost exclusively in patients with type 2 diabetes or metabolic syndrome. Short study durations (typically 8–16 weeks), heterogeneous quality, and a heavy reliance on Chinese trials with potential publication bias. Generalisability to healthy adults without glucose dysregulation: **not established**.
 
@@ -235,19 +234,19 @@ locales:
 
       ### The "Nature's Ozempic" Narrative: Largely Marketing
 
-      GLP-1 receptor agonists like semaglutide produce weight losses of 10–15% in large RCTs via robust neuroendocrine mechanisms. Berberine has never been evaluated in a controlled weight-loss RCT with an active comparator. The few studies with weight as an endpoint show reductions of **1–3 kg** — clinically negligible by comparison. The analogy has no valid empirical basis and is driven by supplement marketing.
+      GLP-1 receptor agonists like semaglutide produce weight losses of 10–15% in large RCTs via robust neuroendocrine mechanisms. Berberine has never been evaluated in a controlled weight-loss RCT with an active comparator. We found no reliable study showing meaningful weight loss with berberine. The analogy has no valid empirical basis and is driven by supplement marketing.
 
       ## What Is Not Established
 
       - **Weight loss in healthy individuals:** No clinically meaningful effect documented
       - **Cardiovascular endpoints:** No RCTs on myocardial infarction, stroke, or cardiovascular mortality
-      - **Long-term effects:** Studies end at 3–6 months; no data beyond 1 year
+      - **Long-term effects:** The 18 trials in the lipid meta-analysis lasted 4 to 24 weeks; reliable long-term data are missing
       - **Efficacy without metabolic disease:** Barely systematically studied
       - **Anti-aging / longevity in humans:** Mechanistically interesting animal studies, but no human trials
 
       ## Dosage
 
-      Studies used **500 mg, 2–3× daily** (1,000–1,500 mg/day total), taken with meals. The low systemic bioavailability (&lt;5%) necessitates higher total doses. There is no consensus on optimal dosing.
+      In the trials of the lipid meta-analysis, participants took **900–1,500 mg per day** (PMID 36941490), usually split into several doses. These are study doses, not a recommendation. The low systemic bioavailability (&lt;5%) necessitates higher total doses. There is no consensus on optimal dosing.
 
       **Take with meals** for two reasons: first, fatty meals modestly improve absorption; second, berberine frequently causes gastrointestinal side effects on an empty stomach. Starting at 500 mg/day and titrating up gradually is recommended.
 
@@ -269,15 +268,15 @@ locales:
 
       ## EFSA & EU Regulation
 
-      EFSA has approved **no health claims for berberine**. Across the EU, berberine as a supplement is regulated inconsistently. Several member states have classified certain formulations or dosages as prescription-required pharmaceuticals (e.g. Slovenia at certain concentrations). In Germany, berberine is currently available without prescription, but the regulatory status is not stable and may change following future EFSA opinions or national measures.
+      EFSA has approved **no health claims for berberine**. Across the EU, berberine as a supplement is regulated inconsistently. Several member states have classified certain formulations or dosages as medicines that need an authorisation (e.g. Slovenia at certain concentrations). In Germany, berberine is currently available without prescription, but the regulatory status is not stable and may change following future EFSA opinions or national measures.
 
       ## Safety & Side Effects
 
-      At typical study doses (1,000–1,500 mg/day), berberine is considered **moderately well tolerated**.
+      In trials with 900–1,500 mg/day for up to 24 weeks, short-term use appeared safe. Good data on **long-term safety** are missing.
 
       **Common side effects:**
-      - Gastrointestinal complaints (nausea, diarrhoea, abdominal cramps): in 10–20% of study participants, typically in the first few weeks
-      - Dose titration reduces GI side effects
+      - Gastrointestinal complaints (nausea, diarrhoea, abdominal cramps): in one meta-analysis 2–23% with berberine versus 2–15% with placebo (PMID 36941490), in a smaller study 34.5% (PMID 18442638)
+      - Starting with a low dose is often recommended; we found no studies on this
 
       **Absolute contraindications:**
       - **Pregnancy and breastfeeding:** Berberine is **contraindicated** — animal studies demonstrate embryotoxic effects and berberine can cross the placenta
@@ -287,7 +286,7 @@ locales:
 
       ## Summary
 
-      Berberine has been studied comparatively often for a botanical supplement — but mostly in low-quality trials and almost exclusively in patients with type 2 diabetes or metabolic syndrome. Blood glucose– and LDL-lowering effects have been reproduced across multiple RCTs and a meta-analysis, reaching clinically relevant effect sizes that were similar to metformin in one trial with 36 people.
+      Berberine has been studied comparatively often for a botanical supplement — but mostly in low-quality trials and almost exclusively in patients with type 2 diabetes or metabolic syndrome. Blood glucose– and LDL-lowering effects have been found in multiple RCTs and meta-analyses; for blood glucose, the effect was similar to metformin in one trial with 36 people. There is no such comparison here for LDL.
 
       The popular metformin comparisons overstate what the evidence shows — and the "nature's Ozempic" framing has no valid basis. The safety profile warrants caution: CYP450-mediated drug interactions are clinically documented and can be serious, particularly with anticoagulants and immunosuppressants. The unresolved EU regulatory status adds further uncertainty.
 
@@ -295,7 +294,7 @@ locales:
 
       ## Trial quality: berberine in PCOS
 
-      A 2026 systematic review with an integrity assessment rated all four randomised trials of berberine in PCOS (n=452) as being at high risk of compromised integrity, for example missing trial registration, implausible recruitment timelines and possible data duplication. No reliable conclusions about efficacy in PCOS can therefore be drawn.
+      A systematic review with an integrity assessment ([Perera 2026](https://pubmed.ncbi.nlm.nih.gov/42836929/)) rated all four randomised trials of berberine in PCOS (n=452) as being at high risk of compromised integrity, for example missing trial registration, implausible recruitment timelines and possible data duplication. No reliable conclusions about efficacy in PCOS can therefore be drawn.
 
       **Takeaway:** No effect in PCOS is claimed here. The type 2 diabetes statements are not directly affected by this review, but they should be checked regularly for registration and trial integrity.
 
@@ -381,7 +380,7 @@ relations:
     target: nw-magen-darm-beschwerden
     direction: outgoing
     confidence: 0.85
-    note: "Übelkeit, Durchfall, Bauchkrämpfe bei 10-20% der Studienteilnehmer"
+    note: "Übelkeit, Durchfall, Bauchkrämpfe: 2-23 % mit Berberin, 2-15 % mit Placebo (PMID 36941490)"
 
   - relation: hat_nebenwirkung
     target: nw-blutzuckerabfall

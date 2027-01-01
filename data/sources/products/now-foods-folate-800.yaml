@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 8
     explanation:
-      de: "Aktives Folat unterstützt DNA-Synthese, Schwangerschaftsplanung und Homocysteinmanagement."
-      en: "Active folate supports DNA synthesis, preconception health, and homocysteine management."
+      de: "Folat trägt zu einem normalen Homocystein-Stoffwechsel bei. Die großen Studien rund um die Empfängnis nutzten Folsäure, nicht 5-MTHF."
+      en: "Folate contributes to normal homocysteine metabolism. The large trials around conception used folic acid, not 5-MTHF."
   valueForMoney:
     score: 10
     explanation:
@@ -53,31 +53,31 @@ ratings:
 
 locales:
   de:
-    summary: "Metafolin basiertes Folat mit 800 mcg DFE pro Tablette, Non-GMO und besonders geeignet für MTHFR-Träger oder präkonzeptionelle Strategien."
-    verdictNote: "Preisgünstiges aktives Folat für gesundes Altern- und Schwangerschaftsprotokolle."
+    summary: "Metafolin basiertes Folat mit 800 mcg DFE pro Tablette, Non-GMO. Ein Vorteil bei MTHFR-Varianten ist nicht gezeigt."
+    verdictNote: "Preisgünstiges 5-MTHF. Bei Kinderwunsch und in der Schwangerschaft ist Folsäure besser untersucht; die Wahl gehört ärztlich besprochen."
     body:
-      description: "Die Folat-Tabletten liefern 800 mcg Dietary Folate Equivalents als patentiertes Metafolin (L-5-Methyltetrahydrofolat). Dadurch entfällt die Umwandlung in der Leber, was besonders für Personen mit MTHFR-Polymorphismen wichtig ist."
+      description: "Die Folat-Tabletten liefern 800 mcg Dietary Folate Equivalents als patentiertes Metafolin (L-5-Methyltetrahydrofolat). Dadurch entfällt ein Umwandlungsschritt im Körper. Ein gesundheitlicher Vorteil gegenüber Folsäure ist auch bei MTHFR-Varianten nicht gezeigt."
       pros:
-        - "**Aktive Form:** L-5-MTHF übergeht Konversionsprobleme"
+        - "**Aktive Form:** L-5-MTHF muss nicht erst umgewandelt werden"
         - "**Non-GMO & allergenarm:** Frei von typischen Problemstoffen"
         - "**Große Packung:** 250 Portionen reichen für mehr als acht Monate"
         - "**Guter Hersteller:** NOW ist für strenge Qualitätskontrollen bekannt"
       cons:
         - "**Keine Drittzertifizierung:** Wäre bei so kritischem Nährstoff wünschenswert"
         - "**Tablettenform:** Nicht ideal für Menschen mit Schluckbeschwerden"
-      usage: "Täglich 1 Tablette zu einer Mahlzeit mit Fett einnehmen. Bei Homocystein-Protokollen oft mit B6 und B12 kombinieren."
+      usage: "Täglich 1 Tablette zu einer Mahlzeit mit Fett einnehmen. Bei hohen Homocysteinwerten ärztlich klären, ob auch Vitamin B12 fehlt."
   en:
-    summary: "Metafolin-based folate, 800 mcg DFE per tablet, Non-GMO — well-suited for MTHFR variants or preconception use."
-    verdictNote: "Affordable active folate for healthy aging and pregnancy protocols."
+    summary: "Metafolin-based folate, 800 mcg DFE per tablet, Non-GMO. An advantage for MTHFR variants has not been shown."
+    verdictNote: "Affordable 5-MTHF. When planning a pregnancy and during pregnancy, folic acid is better studied; discuss the choice with a doctor."
     body:
-      description: "These folate tablets deliver 800 mcg Dietary Folate Equivalents as patented Metafolin (L-5-methyltetrahydrofolate). This bypasses liver conversion, which is especially relevant for individuals with MTHFR polymorphisms."
+      description: "These folate tablets deliver 800 mcg Dietary Folate Equivalents as patented Metafolin (L-5-methyltetrahydrofolate). This skips a conversion step in the body. A health advantage over folic acid has not been shown, including for MTHFR variants."
       pros:
-        - "**Active form:** L-5-MTHF bypasses conversion issues"
+        - "**Active form:** L-5-MTHF does not need to be converted first"
         - "**Non-GMO & low-allergen:** Free from common problem ingredients"
         - "**Large pack:** 250 servings — over eight months' supply"
         - "**Reputable manufacturer:** NOW is known for strict quality controls"
       cons:
         - "**No third-party certification:** Would be preferable for such a critical nutrient"
         - "**Tablet form:** Not ideal for those with swallowing difficulties"
-      usage: "1 tablet daily with a meal containing fat. Often combined with B6 and B12 in homocysteine-lowering protocols."
+      usage: "1 tablet daily with a meal containing fat. If homocysteine is high, ask a doctor to check for a vitamin B12 deficiency too."
 ---

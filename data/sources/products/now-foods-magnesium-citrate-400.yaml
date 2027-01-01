@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 8
     explanation:
-      de: "Magnesium unterstützt mehr als 300 Enzyme, mit Evidenz für Muskelkrämpfe und Schlafqualität."
-      en: "Magnesium supports over 300 enzymes, with evidence for reducing muscle cramps and improving sleep quality."
+      de: "Magnesium trägt zu einer normalen Muskel- und Nervenfunktion bei (zugelassene EU-Angaben). Ein Nutzen gegen Muskelkrämpfe ist bei älteren Menschen laut Cochrane (2020) unwahrscheinlich. Zum Schlaf gibt es hier nur eine kleine Studie mit 46 älteren Menschen und 500 mg pro Tag."
+      en: "Magnesium contributes to normal muscle and nervous system function (authorised EU claims). According to Cochrane (2020), a benefit for muscle cramps is unlikely in older people. For sleep there is only one small trial here, with 46 older people and 500 mg a day."
   valueForMoney:
     score: 10
     explanation:
@@ -62,32 +62,32 @@ safetyCap:
 
 locales:
   de:
-    summary: "Günstigste 400-mg-Magnesiumcitrat-Tabletten mit GMP-Herkunft und guter Löslichkeit."
+    summary: "Sehr günstiges Magnesiumcitrat aus GMP-Produktion, 400 mg Magnesium in zwei Tabletten."
     verdictNote: "Günstiges Magnesiumcitrat. Die volle Tagesportion liegt über der Obergrenze, 1 Tablette (200 mg) darunter."
     body:
-      description: "Die Tabletten liefern 400 mg elementares Magnesium aus Magnesiumcitrat in zwei Tabletten. Das Citrat löst sich schnell und ist dadurch gut bioverfügbar."
+      description: "Die Tabletten liefern 400 mg elementares Magnesium aus Magnesiumcitrat in zwei Tabletten. Citrat gilt als gut aufnehmbare Form."
       pros:
         - "Sehr niedriger Tagespreis"
         - "Citratform für gute Aufnahme"
         - "GMP-zertifizierte Produktion"
         - "Tabletten lassen sich teilen oder auflösen"
       cons:
-        - "400 mg pro Tag liegen über der europäischen Obergrenze von 250 mg Magnesium aus Präparaten und angereicherten Lebensmitteln; höhere Mengen können abführend wirken"
+        - "400 mg pro Tag liegen über der europäischen Obergrenze von 250 mg Magnesium aus Präparaten, angereicherten Lebensmitteln und Getränken; höhere Mengen können abführend wirken"
         - "Kann bei empfindlichen Personen abführend wirken"
         - "Tabletten enthalten etwas Stearinsäure als Presshilfe"
       usage: "1 Tablette (200 mg) täglich mit Wasser. 2 Tabletten nur nach ärztlicher Rücksprache."
   en:
-    summary: "One of the cheapest 400 mg magnesium citrate tablets with GMP production and good solubility."
+    summary: "Very inexpensive magnesium citrate from GMP production, 400 mg magnesium in two tablets."
     verdictNote: "Inexpensive magnesium citrate. The full daily serving is above the upper level; 1 tablet (200 mg) is below it."
     body:
-      description: "Two tablets deliver 400 mg elemental magnesium from magnesium citrate. The citrate form dissolves quickly, which contributes to good bioavailability."
+      description: "Two tablets deliver 400 mg elemental magnesium from magnesium citrate. Citrate is considered a well-absorbed form."
       pros:
         - "Very low daily cost"
         - "Citrate form for good absorption"
         - "GMP-certified production"
         - "Tablets can be split or dissolved"
       cons:
-        - "400 mg per day is above the European upper level of 250 mg of magnesium from supplements and fortified foods; higher amounts can have a laxative effect"
+        - "400 mg per day is above the European upper level of 250 mg of magnesium from supplements, fortified foods and drinks; higher amounts can have a laxative effect"
         - "May have a laxative effect in sensitive individuals"
         - "Tablets contain some stearic acid as a pressing aid"
       usage: "1 tablet (200 mg) daily with water. Take 2 tablets only on medical advice."
