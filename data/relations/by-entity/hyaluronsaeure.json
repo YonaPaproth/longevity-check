@@ -81,10 +81,18 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-41422283",
+      "target": "studie-25014997",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:41422283",
+      "source": "pmid:25014997",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-18208600",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:18208600",
       "evidence_level": "human_rct"
     }
   ]

@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1322,
-    "high": 569,
-    "medium": 753
+    "total": 1319,
+    "high": 567,
+    "medium": 752
   },
   "entries": [
     {
@@ -2425,6 +2425,14 @@
       "excerpt": "evidenceSummary: \"RCTs zeigen moderate Reduktion von CRP, IL-6 und TNF-α sowie Effekte auf Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Long…"
     },
     {
+      "fingerprint": "34f12251b9dbc6b9",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/glutathion.mdx",
+      "match": "erhöht",
+      "excerpt": "- Tägliches orales Glutathion erhöht die Blutwerte: herkömmliches in einer placebokontrollierten Studie (Richie 2015), liposomales in einer kleinen Pilotstudie ohne Placebo (Sinha…"
+    },
+    {
       "fingerprint": "34ffa9ff06f24ece",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2567,14 +2575,6 @@
       "file": "src/content/products/jarrow-5-htp-50.mdx",
       "match": "Schlaf",
       "excerpt": "summary: \"Griffonia-basiertes 5-HTP in veganen Kapseln für flexible Schlaf- und Stimmungs-Kontexte.\""
-    },
-    {
-      "fingerprint": "384c8f9737046c47",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/myo-inositol.mdx",
-      "match": "diabetes",
-      "excerpt": "- **Fertility findings need larger trials:** IVF and gestational diabetes data is promising but not yet definitive."
     },
     {
       "fingerprint": "3877b3aba19085c8",
@@ -2871,14 +2871,6 @@
       "file": "src/pages/en/ingredients/by-effect/index.astro",
       "match": "Stress",
       "excerpt": "'stress': '🧘 Stress',"
-    },
-    {
-      "fingerprint": "403cd0b5025a9c20",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/hyaluronsaeure.mdx",
-      "match": "wirksam",
-      "excerpt": "Die Studie von Dolečková et al. (2025) zeigt, dass 120 mg/Tag genauso wirksam sein kann wie höhere Dosen. 240 mg bieten nach aktuellem Stand keinen klar stärkeren Effekt."
     },
     {
       "fingerprint": "40a7f11959d7dec8",
@@ -3329,14 +3321,6 @@
       "excerpt": "finding: \"Review of adaptogens as a group: studies in animals and nerve cells suggest protection under stress, and some clinical trials suggest less fatigue. For schisandra alone …"
     },
     {
-      "fingerprint": "4b10eb94fc2357d3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-inositol-500.mdx",
-      "match": "Stimmung",
-      "excerpt": "explanation: \"Myo-Inositol hat gute Daten zu PCOS, Insulin und Stimmung.\""
-    },
-    {
       "fingerprint": "4b43d355adf55c6b",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -3399,14 +3383,6 @@
       "file": "src/content/en/research-review/2026-06-20.mdx",
       "match": "diabetes",
       "excerpt": "summary: \"Taurine at the crossroads of metabolism & aging; phosphatidylserine improves vascular function in type 2 diabetes (RCT); astaxanthin reduces TNF-α and MCP-1 in heart fai…"
-    },
-    {
-      "fingerprint": "4c628e5a849f8bc6",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/glutathion.mdx",
-      "match": "wirksam",
-      "excerpt": "Glutathion hat einen **sehr guten biologischen Ruf, der als Supplement bisher nicht gut eingelöst wurde**. Die biologische Zentralität ist unbestreitbar. Aber orale Bioverfügbarke…"
     },
     {
       "fingerprint": "4c7314c29d84077e",
@@ -6753,14 +6729,6 @@
       "excerpt": "- Stress-Scores und subjektive Schlafqualität sind anfällig für Placebo-Effekte; doppelverblindete Studien sind schwierig, da Ashwagandha einen charakteristischen Geruch hat"
     },
     {
-      "fingerprint": "a40ad7b5bb32da47",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/myo-inositol.mdx",
-      "match": "longevity",
-      "excerpt": "evidenceSummary: \"Multiple RCTs demonstrate significant improvements in ovulation rate, menstrual regularity, and insulin sensitivity in PCOS. A 2007 RCT (n=92) showed ovulation r…"
-    },
-    {
       "fingerprint": "a4213b73afff5f09",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -7559,6 +7527,14 @@
       "file": "src/content/claims/l-theanin-gegen-stress.mdx",
       "match": "stress",
       "excerpt": "- label: \"Human study on L-theanine, stress and cognitive function\""
+    },
+    {
+      "fingerprint": "b7573e9ae75b1b99",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/myo-inositol.mdx",
+      "match": "longevity",
+      "excerpt": "evidenceSummary: \"In PCOS, myo-inositol lowered fasting insulin and the HOMA index in a meta-analysis. The review for the 2023 international PCOS guideline calls the overall evide…"
     },
     {
       "fingerprint": "b772d4abcf61932e",
@@ -9049,14 +9025,6 @@
       "excerpt": "## Ist Gynostemma sicher?"
     },
     {
-      "fingerprint": "da81955b2c0456a4",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/glutathion.mdx",
-      "match": "erhöht",
-      "excerpt": "- Liposomales GSH erhöht zuverlässig die Blutspiegel gegenüber Ausgangswert (Richie 2015, Sinha 2018)."
-    },
-    {
       "fingerprint": "da99f9f612cf7ace",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -10175,6 +10143,14 @@
       "file": "src/content/claims/safran-preis-gesundheit.mdx",
       "match": "Depression",
       "excerpt": "- label: \"Hausenblas et al. 2013 – Meta-Analyse zu Safran und Depression\""
+    },
+    {
+      "fingerprint": "f62b43c4ee35d18f",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/glutathion.mdx",
+      "match": "wirksam",
+      "excerpt": "Glutathion hat einen **sehr guten biologischen Ruf, der als Supplement bisher nicht gut eingelöst wurde**. Die biologische Zentralität ist unbestreitbar. Tägliche Einnahme kann di…"
     },
     {
       "fingerprint": "f64f2bb1a7a3772d",
