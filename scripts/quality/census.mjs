@@ -7,7 +7,7 @@ import { sha256 } from '../qa/benchmark/config.mjs';
 const matter = createRequire(import.meta.url)('gray-matter');
 const yaml = (file) => matter(`---\n${fs.readFileSync(file, 'utf8').replace(/^---\r?\n/, '').replace(/\r?\n---\s*$/, '')}\n---\n`).data;
 const list = (dir, ext) => fs.readdirSync(dir).filter((f) => f.endsWith(ext)).sort();
-const SAFETY = ['kontraindiziert_bei', 'hat_interaktion_mit', 'hat_nebenwirkung'], SCORES = ['evidenceForIngredient', 'valueForMoney', 'productQuality', 'labelHonesty', 'thirdPartyTesting'];
+const SAFETY = ['kontraindiziert_bei', 'abgeraten_bei', 'hat_interaktion_mit', 'hat_nebenwirkung'], SCORES = ['evidenceForIngredient', 'valueForMoney', 'productQuality', 'labelHonesty', 'thirdPartyTesting'];
 const LABEL = ['priceEur', 'doseMg', 'servingsPerPack'];
 
 /** One cent of tolerance for rounding. `servingIntervalDays` is the number of days one serving covers. */

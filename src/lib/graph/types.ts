@@ -53,6 +53,7 @@ export type RelationType =
   | 'hat_interaktion_mit'
   | 'hat_regulatorischen_status'
   | 'kontraindiziert_bei'
+  | 'abgeraten_bei'
   | 'hat_nebenwirkung'
   | 'zielt_auf'
   | 'bezieht_sich_auf'
@@ -68,6 +69,7 @@ export const RELATION_TYPES: readonly RelationType[] = [
   'hat_interaktion_mit',
   'hat_regulatorischen_status',
   'kontraindiziert_bei',
+  'abgeraten_bei',
   'hat_nebenwirkung',
   'zielt_auf',
   'bezieht_sich_auf',

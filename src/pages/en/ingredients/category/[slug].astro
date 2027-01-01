@@ -22,7 +22,7 @@ if (isContra) {
   const files = fs.readdirSync(byEntityDir).filter(f => f.endsWith('.json'));
   for (const file of files) {
     const data = JSON.parse(fs.readFileSync(path.join(byEntityDir, file), 'utf-8'));
-    const hasContra = data.relations?.some((r: any) => ['kontraindiziert_bei', 'hat_interaktion_mit'].includes(r.relation) && r.direction === 'outgoing' && r.target === slug);
+    const hasContra = data.relations?.some((r: any) => ['kontraindiziert_bei', 'abgeraten_bei', 'hat_interaktion_mit'].includes(r.relation) && r.direction === 'outgoing' && r.target === slug);
     if (hasContra) ingredientSlugs.push(data.entity);
   }
 } else {

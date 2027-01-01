@@ -188,7 +188,7 @@ export function buildFullGraph(
 
     for (const [, e2] of edgeMap) {
       if (e2.source !== ingredientId) continue;
-      if (e2.relation !== 'wird_eingesetzt_fuer' && e2.relation !== 'kontraindiziert_bei') continue;
+      if (e2.relation !== 'wird_eingesetzt_fuer' && e2.relation !== 'kontraindiziert_bei' && e2.relation !== 'abgeraten_bei') continue;
       if (!nodeMap.has(e2.target) || drugIntake.has(e2.target)) continue;
 
       if (!mechToTargets.has(mechanismId)) mechToTargets.set(mechanismId, new Set());

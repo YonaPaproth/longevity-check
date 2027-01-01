@@ -110,28 +110,33 @@
       "confidence": 0.7
     },
     {
-      "relation": "kontraindiziert_bei",
+      "relation": "abgeraten_bei",
       "target": "kontra-schwangerschaft",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.9,
+      "note": "BfR (2024) und NCCIH raten von der Einnahme ab"
     },
     {
-      "relation": "kontraindiziert_bei",
+      "relation": "abgeraten_bei",
       "target": "kontra-lebererkrankung",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.9,
+      "note": "BfR (2024) rät bei bestehender oder früherer Lebererkrankung ab"
     },
     {
-      "relation": "kontraindiziert_bei",
+      "relation": "abgeraten_bei",
       "target": "kontra-schilddruesenerkrankung",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.9,
+      "note": "NCCIH rät bei Schilddrüsenerkrankungen ab"
     },
     {
-      "relation": "kontraindiziert_bei",
+      "relation": "hat_interaktion_mit",
       "target": "kontra-organtransplantation",
       "direction": "outgoing",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "pmid:33305135",
+      "note": "Vorsicht: ein Fallbericht über eine Abstoßung nach Nierentransplantation"
     },
     {
       "relation": "hat_nebenwirkung",

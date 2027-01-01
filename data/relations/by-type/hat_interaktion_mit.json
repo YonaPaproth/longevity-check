@@ -1,6 +1,6 @@
 {
   "type": "hat_interaktion_mit",
-  "count": 63,
+  "count": 64,
   "relations": [
     {
       "subject": "5-htp",
@@ -41,6 +41,13 @@
       "subject": "ashwagandha",
       "target": "nr",
       "confidence": 0.7
+    },
+    {
+      "subject": "ashwagandha",
+      "target": "kontra-organtransplantation",
+      "confidence": 0.7,
+      "source": "pmid:33305135",
+      "note": "Vorsicht: ein Fallbericht über eine Abstoßung nach Nierentransplantation"
     },
     {
       "subject": "berberine",

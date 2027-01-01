@@ -2,14 +2,16 @@
   "entity": "kontra-organtransplantation",
   "relations": [
     {
-      "relation": "kontraindiziert_bei",
-      "target": "quercetin",
+      "relation": "hat_interaktion_mit",
+      "target": "ashwagandha",
       "direction": "incoming",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "source": "pmid:33305135",
+      "note": "Vorsicht: ein Fallbericht über eine Abstoßung nach Nierentransplantation"
     },
     {
       "relation": "kontraindiziert_bei",
-      "target": "ashwagandha",
+      "target": "quercetin",
       "direction": "incoming",
       "confidence": 0.7
     },
