@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1268,
-    "high": 550,
-    "medium": 718
+    "total": 1261,
+    "high": 547,
+    "medium": 714
   },
   "entries": [
     {
@@ -247,6 +247,14 @@
       "file": "src/pages/en/nutrient-check.astro",
       "match": "stress",
       "excerpt": "mittel:  'Focus on magnesium-rich foods, especially with exercise and stress.',"
+    },
+    {
+      "fingerprint": "05b95a0c82b8c7d0",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "sicher",
+      "excerpt": "L-Theanin gilt bei üblichen Dosen als **wahrscheinlich sicher**. In Japan ist es seit Jahrzehnten als Lebensmittelzusatz (\"FOSHU\") zugelassen. In einer Meta-Analyse von 31 RCTs wu…"
     },
     {
       "fingerprint": "05c2bb581d07001a",
@@ -537,14 +545,6 @@
       "excerpt": "**Too early.** Taurine is a scientifically interesting compound with a plausible biological role in ageing processes. But claiming that the Science study \"proves\" that taurine ext…"
     },
     {
-      "fingerprint": "0ab9c9202f33d2ce",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/resveratrol.mdx",
-      "match": "Longevity",
-      "excerpt": "Resveratrol ist eines der wissenschaftlich faszinierendsten Moleküle der Longevity-Forschung — und gleichzeitig eines der bislang größten Enttäuschungen im Translation von Tier- a…"
-    },
-    {
       "fingerprint": "0abfe47475f2a178",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -769,6 +769,14 @@
       "excerpt": "- label: \"Hausenblas et al. 2013 — Meta-analysis on saffron and depression\""
     },
     {
+      "fingerprint": "0e3a4aba3c1171e5",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/curcumin.mdx",
+      "match": "longevity",
+      "excerpt": "evidenceSummary: \"RCTs show a reduction in the inflammatory marker CRP and less joint pain. Most trials are small, and absorption depends strongly on the formulation (BCM-95, Meri…"
+    },
+    {
       "fingerprint": "0e53a37aaaadcd9f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -815,6 +823,14 @@
       "file": "src/content/en/ingredients/lutein-zeaxanthin.mdx",
       "match": "stress",
       "excerpt": "In modern work environments, cumulative blue light exposure from digital displays is unavoidable. Blue wavelengths (380–500 nm) penetrate deep into the retina and generate oxidati…"
+    },
+    {
+      "fingerprint": "0f499d8b15629653",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/curcumin.mdx",
+      "match": "longevity",
+      "excerpt": "Curcumin modulates inflammatory and oxidative signalling pathways. RCTs show lower CRP levels and less joint pain, mainly in people with complaints; most trials are small and shor…"
     },
     {
       "fingerprint": "0f86e81229489c74",
@@ -903,6 +919,14 @@
       "file": "src/content/en/ingredients/gaba.mdx",
       "match": "stress",
       "excerpt": "Additional studies have reported modest improvements in sleep onset or stress markers, but most are underpowered, lack adequate controls, or suffer from high heterogeneity in dosi…"
+    },
+    {
+      "fingerprint": "11a1ad437214557c",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/curcumin.mdx",
+      "match": "longevity",
+      "excerpt": "2. **No human longevity data.** A longer lifespan has been observed in animal studies; human RCTs with this endpoint are missing."
     },
     {
       "fingerprint": "11a466999467e575",
@@ -1015,6 +1039,14 @@
       "file": "src/content/en/products/bloom-naturals-selen-3-fach-komplex.mdx",
       "match": "anti-aging",
       "excerpt": "explanation: \"The product communicates source, dosage, and standard benefits clearly. No excessive anti-aging hype, but standard micronutrient marketing is still present.\""
+    },
+    {
+      "fingerprint": "149cc6ebfd5b2248",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/eisen.mdx",
+      "match": "wirksam",
+      "excerpt": "summary: \"Essenziell für Sauerstofftransport, Energiestoffwechsel und Immunfunktion. Bei bestätigtem Mangel klar wirksam; ohne Labordiagnose sollte Eisen nicht eingenommen werden.\""
     },
     {
       "fingerprint": "14a05404be0a2870",
@@ -1241,6 +1273,14 @@
       "excerpt": "- **Oxidativer Stress**: Freies (nicht transferrin-gebundenes) Eisen katalysiert die Bildung reaktiver Sauerstoffspezies (Fenton-Reaktion) — oxidative Schäden an DNA, Lipiden und …"
     },
     {
+      "fingerprint": "18f02d95151c8015",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "Schlaf",
+      "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber schnellere Reaktionen nach einer Einzeldosis sind vergleichsweise gut gezeigt. Der Effekt a…"
+    },
+    {
       "fingerprint": "192e691b80811a6c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1351,6 +1391,14 @@
       "file": "src/content/en/claims/saffron-worth-the-price-for-health.mdx",
       "match": "depression",
       "excerpt": "- label: \"Marx et al. 2019 — Meta-analysis on saffron for mild to moderate depression\""
+    },
+    {
+      "fingerprint": "1b4fed5c7c6a5c5f",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "Fokus",
+      "excerpt": "**Alpha-Wellen:** In einer Studie mit 35 jungen Gesunden stieg nach 50 mg L-Theanin die Alpha-Aktivität im EEG stärker als mit Placebo (Nobre 2008, PMID 18296328). Alpha-Wellen (8…"
     },
     {
       "fingerprint": "1b73ba27bc150ffe",
@@ -2401,14 +2449,6 @@
       "excerpt": "Das ist kein kardiovaskulärer Endpunkttrial — aber ein sauberer Biomarker-RCT mit frauenspezifischem Fokus. Für das Astaxanthin-Dossier im Sportkontext ist das ein relevantes, met…"
     },
     {
-      "fingerprint": "35c11597d81bb024",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/curcumin.mdx",
-      "match": "Longevity",
-      "excerpt": "2. **Keine Longevity-Daten beim Menschen** — Tierversuche mit Curcumin zeigen Lifespan-Effekte, aber RCTs bei älteren Menschen ohne Erkrankung fehlen völlig."
-    },
-    {
       "fingerprint": "35cb0d52ddc3be0b",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -2513,6 +2553,14 @@
       "excerpt": "- **Depression symptoms**: A meta-analysis reports improvements but rates the studies as methodologically weak and rarely placebo-controlled; results vary widely between studies (…"
     },
     {
+      "fingerprint": "3896943725a99238",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/resveratrol.mdx",
+      "match": "Longevity",
+      "excerpt": "Resveratrol ist eines der wissenschaftlich faszinierendsten Moleküle der Longevity-Forschung — und gleichzeitig bisher eine der größten Enttäuschungen bei der Übertragung von Tier…"
+    },
+    {
       "fingerprint": "3a396379810c467c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -2543,14 +2591,6 @@
       "file": "src/content/en/ingredients/phosphor.mdx",
       "match": "longevity",
       "excerpt": "For supplement stacks aimed at healthy aging and longevity optimization, phosphorus should not be included unless there is documented hypophosphatemia or a specific medical indica…"
-    },
-    {
-      "fingerprint": "3b64b029a851f216",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/curcumin.mdx",
-      "match": "longevity",
-      "excerpt": "Curcumin modulates inflammatory and oxidative signaling pathways and shows moderate effects on inflammatory markers and joint pain in RCTs—**but only with enhanced formulations or…"
     },
     {
       "fingerprint": "3b9116925e53fc3b",
@@ -2623,14 +2663,6 @@
       "file": "src/content/en/ingredients/berberine.mdx",
       "match": "diabetes",
       "excerpt": "finding: \"Pilot study in type 2 diabetes: in the RCT part with 36 people (berberine or metformin, each 500 mg three times a day, 3 months), HbA1c fell from 9.5% to 7.5% with berbe…"
-    },
-    {
-      "fingerprint": "3d093d735c1bb00d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Schlaf",
-      "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung. Zusammen mit Koffein sind die E…"
     },
     {
       "fingerprint": "3d488fdc55869065",
@@ -2855,6 +2887,14 @@
       "file": "src/pages/tools/api.astro",
       "match": "stress",
       "excerpt": "# 2. Finde ashwagandha → wird_eingesetzt_fuer → stress"
+    },
+    {
+      "fingerprint": "42446d9aaa8a8f98",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "Stress",
+      "excerpt": "**Stress:** In a crossover study in 12 people, L-theanine dampened the rise in heart rate and salivary IgA during a mental arithmetic task (Kimura et al. 2007). A meta-analysis of…"
     },
     {
       "fingerprint": "4258ae3484a1f054",
@@ -3329,22 +3369,6 @@
       "excerpt": "summary: \"Classic adaptogenic berry used for stress resilience and liver support. Traditional use is extensive, but human clinical evidence remains modest and inconsistent.\""
     },
     {
-      "fingerprint": "4da40000693aa201",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/resveratrol.mdx",
-      "match": "diabetes",
-      "excerpt": "**2026 Umbrella Review — Ghalichi et al. (PMID 42268476)**: This review pooled results from 10 meta-analyses examining resveratrol in type 2 diabetes patients. The findings are so…"
-    },
-    {
-      "fingerprint": "4da40000693aa201",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/resveratrol.mdx",
-      "match": "diabetes",
-      "excerpt": "**2026 Umbrella Review — Ghalichi et al. (PMID 42268476)**: This review pooled results from 10 meta-analyses examining resveratrol in type 2 diabetes patients. The findings are so…"
-    },
-    {
       "fingerprint": "4ddaef1d5ecdea89",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3481,6 +3505,14 @@
       "excerpt": "- Bei Nahrungsmengen: **sicher**"
     },
     {
+      "fingerprint": "51f914a555f88261",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/resveratrol.mdx",
+      "match": "Diabetes",
+      "excerpt": "finding: \"Umbrella-Review über 10 Meta-Analysen bei Typ-2-Diabetes: kein signifikanter Gesamteffekt auf Blutzucker, HbA1c, Insulin, HOMA-IR oder Blutfette. In einer Teilauswertung…"
+    },
+    {
       "fingerprint": "5226acd2c0551a5c",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -3591,14 +3623,6 @@
       "file": "src/content/en/ingredients/phosphatidylserin.mdx",
       "match": "stress",
       "excerpt": "In 2010, EFSA assessed claims on memory, cognitive function and stress. It concluded that a cause and effect relationship could not be established, because the substance was not s…"
-    },
-    {
-      "fingerprint": "554c5ef701afd837",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/thorne-basic-nutrients-2day.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"Multivitamins demonstrate benefit for closing nutritional gaps, especially under athletic stress.\""
     },
     {
       "fingerprint": "5599441d7a14811d",
@@ -4113,14 +4137,6 @@
       "excerpt": "Die stärkste Evidenz dieser Woche kommt von **Safran**: In *Nutritional Neuroscience* erschien eine **GRADE-bewertete systematische Review und Meta-Analyse von 34 randomisierten k…"
     },
     {
-      "fingerprint": "623ef9fb67fb6616",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/curcumin.mdx",
-      "match": "Longevity",
-      "excerpt": "evidenceSummary: \"RCTs zeigen eine Senkung des Entzündungsmarkers CRP und weniger Gelenkschmerzen. Wirkung stark formulierungsabhängig (BCM-95, Meriva, Theracurmin). Longevity-Evi…"
-    },
-    {
       "fingerprint": "62b73fbb8028c76d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -4305,6 +4321,14 @@
       "excerpt": "Key findings across the literature include signals for stress-buffering effects, with improvements in cortisol patterns and mood in small populations; some evidence for modest imp…"
     },
     {
+      "fingerprint": "66cf3eac09df9de7",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "anti-aging",
+      "excerpt": "L-theanine is one of the **more reasonable nootropics**: no miracle effects, but faster reactions after a single dose are comparatively well shown. The effect on stress is small. …"
+    },
+    {
       "fingerprint": "67018d0751199397",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4335,14 +4359,6 @@
       "file": "src/content/en/ingredients/lithium-orotat.mdx",
       "match": "longevity",
       "excerpt": "**The problem:** All of this evidence applies to lithium at therapeutic serum levels. The pharmacology of micro-dosing—5 mg elemental lithium—is essentially unknown in randomized …"
-    },
-    {
-      "fingerprint": "67d5fd02d0f02370",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "stress",
-      "excerpt": "summary: \"L-theanine promotes relaxed alertness via alpha-wave activation. Results with caffeine are mixed and depend on the dose; small effects on stress. Alone, cognitive benefi…"
     },
     {
       "fingerprint": "683701e4ca15e261",
@@ -4465,6 +4481,14 @@
       "excerpt": "Neu hinzugekommen ist eine **GRADE-bewertete systematische Review und Meta-Analyse von 34 RCTs (2026)**. Das stärkt die Gesamtaussage für Stimmung, Depression und teils Angst deut…"
     },
     {
+      "fingerprint": "6bbf52bbd7a2bf41",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/curcumin.mdx",
+      "match": "Longevity",
+      "excerpt": "evidenceSummary: \"RCTs zeigen eine Senkung des Entzündungsmarkers CRP und weniger Gelenkschmerzen. Die Studien sind meist klein, und die Aufnahme hängt stark von der Formulierung …"
+    },
+    {
       "fingerprint": "6bfd485bd96c0e62",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4511,14 +4535,6 @@
       "file": "src/content/research-review/2026-07-04.mdx",
       "match": "depression",
       "excerpt": "- **Effect of saffron on depression, anxiety and mood disorder: a GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials.**"
-    },
-    {
-      "fingerprint": "6cf4db13d4e1c720",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-melatonin-3mg.mdx",
-      "match": "Schlaf",
-      "excerpt": "summary: \"3 mg Melatonin pro Tablette, teilbar und gut geeignet bei Jetlag oder in Schlaf-Kontexten.\""
     },
     {
       "fingerprint": "6d08ad28934e7d64",
@@ -4631,6 +4647,14 @@
       "file": "src/content/en/ingredients/ashwagandha.mdx",
       "match": "stress",
       "excerpt": "### Best studied: stress"
+    },
+    {
+      "fingerprint": "6feaaa217b28a8b2",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "Anti-Aging",
+      "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber schnellere Reaktionen nach einer Einzeldosis sind vergleichsweise gut gezeigt. Der Effekt a…"
     },
     {
       "fingerprint": "703414f705286796",
@@ -4753,14 +4777,6 @@
       "excerpt": "- **Bisphosphonate** (Osteoporose-Medikamente): Nicht gleichzeitig einnehmen"
     },
     {
-      "fingerprint": "7305b0bc00de4a98",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/products/thorne-quercetin-phytosome.mdx",
-      "match": "verbessert",
-      "excerpt": "Thorne koppelt Quercetin an Phospholipide (Phytosome), was die Aufnahme in Darm und Lymphe deutlich verbessert. Jede Kapsel liefert 250 mg reine aktive Verbindung ohne Farbstoffe."
-    },
-    {
       "fingerprint": "730efe7949b09ba4",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4817,14 +4833,6 @@
       "excerpt": "explanation: \"Magnesium unterstützt mehr als 300 Enzyme, mit Evidenz für Muskelkrämpfe und Schlafqualität.\""
     },
     {
-      "fingerprint": "74de2cfca5937465",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "anti-aging",
-      "excerpt": "L-theanine is one of the **more reasonable nootropics**: no miracle effects, but measurable—if moderate—evidence for relaxation. Together with caffeine, results are mixed and depe…"
-    },
-    {
       "fingerprint": "75115afe1bb43212",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4863,14 +4871,6 @@
       "file": "src/content/products/now-foods-kelp-325.mdx",
       "match": "Ideal",
       "excerpt": "Die Tabletten enthalten getrocknetes Kelp-Pulver, das pro Portion 325 mcg Jod liefert. Ideal für Personen, die wenig Meeresfrüchte essen, aber natürliche Quellen bevorzugen."
-    },
-    {
-      "fingerprint": "75ce4c53009872b1",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Anti-Aging",
-      "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung. Zusammen mit Koffein sind die E…"
     },
     {
       "fingerprint": "7608915cc8392a88",
@@ -5049,6 +5049,14 @@
       "excerpt": "explanation: \"Glutamine can help with gut stress and recovery; evidence for healthy individuals is mixed.\""
     },
     {
+      "fingerprint": "7b1c37e8484ddbdf",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/curcumin.mdx",
+      "match": "Longevity",
+      "excerpt": "Curcumin moduliert entzündliche und oxidative Signalwege. RCTs zeigen niedrigere CRP-Werte und weniger Gelenkschmerzen, vor allem bei Menschen mit Beschwerden; die Studien sind me…"
+    },
+    {
       "fingerprint": "7b7b9e001346f392",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5185,12 +5193,12 @@
       "excerpt": "efsa_notes: \"Für Mangan sind in der EU Claims zu Energiestoffwechsel, Bindegewebe, Knochen und Schutz vor oxidativem Stress zugelassen. Diese Claims rechtfertigen keine beliebig h…"
     },
     {
-      "fingerprint": "80498b031e7986ee",
+      "fingerprint": "7feb49f6712e17e7",
       "severity": "high",
       "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/curcumin.mdx",
-      "match": "longevity",
-      "excerpt": "evidenceSummary: \"RCTs show a reduction in the inflammatory marker CRP and less joint pain. Efficacy is strongly formulation-dependent (BCM-95, Meriva, Theracurmin). Human longevi…"
+      "file": "src/content/ingredients/curcumin.mdx",
+      "match": "Longevity",
+      "excerpt": "2. **Keine Longevity-Daten beim Menschen** — In Tierversuchen wurde eine längere Lebensspanne beobachtet; RCTs am Menschen mit diesem Endpunkt fehlen."
     },
     {
       "fingerprint": "807986cb214d2556",
@@ -5505,14 +5513,6 @@
       "excerpt": "**Calcitonin** wirkt gegenregulatorisch: Es hemmt die Osteoklasten bei hohem Blutcalcium."
     },
     {
-      "fingerprint": "89979268a3a034f7",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/curcumin.mdx",
-      "match": "Longevity",
-      "excerpt": "Curcumin moduliert entzündliche und oxidative Signalwege und zeigt in RCTs moderate Effekte auf Entzündungsmarker und Gelenkschmerzen — aber **nur mit verbesserten Formulierungen …"
-    },
-    {
       "fingerprint": "89cea7688006ab28",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5809,6 +5809,14 @@
       "excerpt": "ONE Daily provides active B vitamins, buffered vitamin C, carotenoids, minerals, and trace elements in a single capsule. Ideal for keeping a supplement routine simple."
     },
     {
+      "fingerprint": "904135af9e1786d0",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/resveratrol.mdx",
+      "match": "diabetes",
+      "excerpt": "finding: \"Umbrella review of 10 meta-analyses in type 2 diabetes: no significant overall effect on blood glucose, HbA1c, insulin, HOMA-IR or blood lipids. In one sub-analysis (SMD…"
+    },
+    {
       "fingerprint": "904a1cb3dafbe046",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -5975,6 +5983,14 @@
       "file": "src/content/en/products/elevant-prime-nmn-125.mdx",
       "match": "longevity",
       "excerpt": "explanation: \"Clear labeling including batch information; no overstated longevity claims.\""
+    },
+    {
+      "fingerprint": "94fad59c2df64fac",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/eisen.mdx",
+      "match": "wirksam",
+      "excerpt": "- **Tetracycline, Chinolone**: Bilden mit Eisen unlösliche Verbindungen → beides weniger wirksam; mindestens 2 Stunden Abstand"
     },
     {
       "fingerprint": "9544026ef8fe11bc",
@@ -6345,6 +6361,22 @@
       "excerpt": "evidenceSummary: \"Several small human RCTs show that NMN raises blood NAD+ levels. Whether that translates into health or longevity benefits remains unproven. Most striking result…"
     },
     {
+      "fingerprint": "9fcc40ff5d4756e1",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/resveratrol.mdx",
+      "match": "diabetes",
+      "excerpt": "**Umbrella review Ghalichi et al. (2026, PMID 42268476):** The paper pools 10 meta-analyses in type 2 diabetes. Blood glucose, HbA1c, insulin, HOMA-IR and blood lipids **did not c…"
+    },
+    {
+      "fingerprint": "9fcc40ff5d4756e1",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/resveratrol.mdx",
+      "match": "diabetes",
+      "excerpt": "**Umbrella review Ghalichi et al. (2026, PMID 42268476):** The paper pools 10 meta-analyses in type 2 diabetes. Blood glucose, HbA1c, insulin, HOMA-IR and blood lipids **did not c…"
+    },
+    {
       "fingerprint": "9fe28765ce9661e5",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6569,14 +6601,6 @@
       "excerpt": "- Cognitive enhancement or anti-aging effects beyond correcting deficiency"
     },
     {
-      "fingerprint": "a45dacd38a84864e",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/curcumin.mdx",
-      "match": "longevity",
-      "excerpt": "2. **No human longevity data.** Animal studies show lifespan extension with curcumin; no RCTs exist in aging humans without disease."
-    },
-    {
       "fingerprint": "a49e103a8b4f8f0c",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -6679,14 +6703,6 @@
       "file": "src/content/en/ingredients/beta-alanin.mdx",
       "match": "longevity",
       "excerpt": "summary: \"Beta-alanine elevates muscle carnosine and improves high-intensity exercise performance in 60–240-second efforts; it's a sports tool, not a longevity supplement.\""
-    },
-    {
-      "fingerprint": "a6d734cbe98744b3",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/eisen.mdx",
-      "match": "verbessert",
-      "excerpt": "Eisen ist essenziell — und bei Mangel macht ein gezielte Supplementierung einen echten, messbaren Unterschied: Ferritinwerte steigen, Müdigkeit nimmt ab, kognitive Funktion verbes…"
     },
     {
       "fingerprint": "a6f4aa2bc7d5b96e",
@@ -6817,14 +6833,6 @@
       "excerpt": "Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es erste Hinwe…"
     },
     {
-      "fingerprint": "ab4c4eec96f75cea",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Fokus",
-      "excerpt": "**Alpha-Wellen-Aktivierung:** EEG-Studien zeigen konsistent, dass bereits 50 mg L-Theanin die Alpha-Wellenkraft im Gehirn signifikant erhöhen. Alpha-Wellen (8–12 Hz) sind charakte…"
-    },
-    {
       "fingerprint": "ab4fbae06d462ed6",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -6839,6 +6847,14 @@
       "file": "src/content/en/ingredients/inulin.mdx",
       "match": "longevity",
       "excerpt": "Inulin is a solidly evidence-based prebiotic with genuine if modest effects on bowel function and microbiota composition. It is safe, accessible, and practical. But it is best vie…"
+    },
+    {
+      "fingerprint": "ac1bd77b820eb646",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "Stress",
+      "excerpt": "summary: \"L-Theanin wird für Aufmerksamkeit und Ruhe untersucht. Eine Einzeldosis verkürzt Reaktionszeiten; der Effekt auf Stress ist klein. Mit Koffein hängen die Ergebnisse von …"
     },
     {
       "fingerprint": "ac8231b190446e4c",
@@ -7233,22 +7249,6 @@
       "excerpt": "Nutricost KSM-66 Ashwagandha liefert **600 mg des klinisch geprüften KSM-66-Extrakts pro Kapsel** — standardisiert auf Withanolide, den wichtigsten Wirkstoffkomplex. KSM-66 ist de…"
     },
     {
-      "fingerprint": "b6b0faf357e3bf05",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/resveratrol.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Umbrella review of 10 meta-analyses: Resveratrol showed no significant effects on fasting glucose, HbA1c, insulin, HOMA-IR, HDL, triglycerides, or total cholesterol in t…"
-    },
-    {
-      "fingerprint": "b6b0faf357e3bf05",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/resveratrol.mdx",
-      "match": "diabetes",
-      "excerpt": "finding: \"Umbrella review of 10 meta-analyses: Resveratrol showed no significant effects on fasting glucose, HbA1c, insulin, HOMA-IR, HDL, triglycerides, or total cholesterol in t…"
-    },
-    {
       "fingerprint": "b6c865393c91f1a9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7617,14 +7617,6 @@
       "excerpt": "- Stress scores and subjective sleep quality are susceptible to placebo effects; double-blinding is difficult because ashwagandha has a distinctive odour"
     },
     {
-      "fingerprint": "be7889137b26b76f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/eisen.mdx",
-      "match": "wirksam",
-      "excerpt": "summary: \"Essenziell für Sauerstofftransport, Energiestoffwechsel und Immunfunktion. Bei bestätigtem Mangel klar wirksam — ohne Labordiagnose sollte Eisen nicht blind supplementie…"
-    },
-    {
       "fingerprint": "be8552abaf4803fc",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7761,14 +7753,6 @@
       "excerpt": "- **Phosphatidylserin:** Erster RCT mit mechanistischer Erklärung für vaskuläre Verbesserungen bei Typ-2-Diabetes"
     },
     {
-      "fingerprint": "c121f458d1f2f382",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/resveratrol.mdx",
-      "match": "longevity",
-      "excerpt": "Resveratrol is one of the scientifically most compelling molecules in longevity research — and simultaneously one of its most consistent disappointments in translating from animal…"
-    },
-    {
       "fingerprint": "c13995b989abe7f2",
       "severity": "high",
       "rule": "disease-treatment",
@@ -7823,14 +7807,6 @@
       "file": "src/content/en/ingredients/same.mdx",
       "match": "depression",
       "excerpt": "If you are considering SAMe for depression, consult a psychiatrist or physician. It is not appropriate for bipolar disorder. For other indications, the risk-benefit calculation is…"
-    },
-    {
-      "fingerprint": "c3bfd50583f256b4",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "Stress",
-      "excerpt": "**Stress:** In a crossover study in 12 people, 200 mg of L-theanine dampened heart rate and salivary IgA during a mental arithmetic task (Kimura et al. 2007). A meta-analysis of 3…"
     },
     {
       "fingerprint": "c421c61147085e6f",
@@ -7937,30 +7913,6 @@
       "excerpt": "## Ist Vitamin E sicher?"
     },
     {
-      "fingerprint": "c70bb3f7e6cc7038",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Crossover study (n=12): 200 mg L-theanine significantly reduced heart rate and salivary IgA increase as physiological stress markers during a mental arithmetic stress ta…"
-    },
-    {
-      "fingerprint": "c70bb3f7e6cc7038",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "stress",
-      "excerpt": "finding: \"Crossover study (n=12): 200 mg L-theanine significantly reduced heart rate and salivary IgA increase as physiological stress markers during a mental arithmetic stress ta…"
-    },
-    {
-      "fingerprint": "c71502a900fdfc96",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/resveratrol.mdx",
-      "match": "Diabetes",
-      "excerpt": "finding: \"Systematischer Review (10 RCTs mit älteren Erwachsenen): gemischte Ergebnisse. Zusammen mit Training besserte sich die Muskelfunktion, bei Übergewicht die Kognition. Bei…"
-    },
-    {
       "fingerprint": "c7294de407d563e4",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8041,6 +7993,14 @@
       "excerpt": "Journal: *Diabetes Res Clin Pract*"
     },
     {
+      "fingerprint": "c896f28ce4350c93",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "stress",
+      "excerpt": "L-theanine is one of the **more reasonable nootropics**: no miracle effects, but faster reactions after a single dose are comparatively well shown. The effect on stress is small. …"
+    },
+    {
       "fingerprint": "c89e3119201320f4",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -8113,14 +8073,6 @@
       "excerpt": "evidenceSummary: \"Die größte Meta-Analyse (34 RCTs, 1769 Teilnehmer) zeigt ein geteiltes Bild: Safran verbesserte Selbstbewertungs-Scores für Depression und Angst signifikant, zei…"
     },
     {
-      "fingerprint": "ca02dda386d8a0fb",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Stress",
-      "excerpt": "finding: \"Crossover-Studie (n=12): 200 mg L-Theanin reduzierte Herzrate und salivären IgA-Anstieg als physiologische Stressmarker bei einem mentalen Stress-Task signifikant gegenü…"
-    },
-    {
       "fingerprint": "ca2998d9c5678df2",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8175,6 +8127,14 @@
       "file": "src/content/claims/ashwagandha-cortisol-senken.mdx",
       "match": "Stress",
       "excerpt": "summary: \"Ashwagandha wird zu Stress- und Cortisol-Themen untersucht. Die beobachteten Effekte sind begrenzt, populationsabhängig und keine Grundlage für Totalversprechen.\""
+    },
+    {
+      "fingerprint": "cbd2ced22aaa2de8",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/en/ingredients/resveratrol.mdx",
+      "match": "longevity",
+      "excerpt": "Resveratrol is one of the scientifically most compelling molecules in longevity research — and simultaneously so far one of its biggest disappointments in translating from animal …"
     },
     {
       "fingerprint": "cbd49fd1ec20f8e8",
@@ -8327,14 +8287,6 @@
       "file": "src/content/research-review/2026-07-11.mdx",
       "match": "Diabetes",
       "excerpt": "Die methodisch stärkste Arbeit dieser Ausgabe ist eine **Umbrella-Review mit Meta-Analyse** zu den Effekten von Resveratrol auf glykämische Marker und Lipidprofile bei Typ-2-Diabe…"
-    },
-    {
-      "fingerprint": "cfe3089b34f1e895",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "sicher",
-      "excerpt": "L-Theanin gilt bei üblichen Dosen als **wahrscheinlich sicher**. In Japan ist es seit Jahrzehnten als Lebensmittelzusatz (\"FOSHU\") zugelassen. In Humanstudien wurden bis 400 mg/Ta…"
     },
     {
       "fingerprint": "cff2805fb4b0da3d",
@@ -8929,14 +8881,6 @@
       "excerpt": "verdictNote: \"Hochwertige CoQ10-Formulierung mit liposomaler Absorption. Ideal für Herz- und Energiestoffwechsel.\""
     },
     {
-      "fingerprint": "e06c673ea830932d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/eisen.mdx",
-      "match": "sicher",
-      "excerpt": "- **Akute Vergiftung bei Kindern**: Eisenpräparate sind eine häufige Ursache für akute Vergiftungen im Kindesalter — sicher aufbewahren"
-    },
-    {
       "fingerprint": "e073f19b59d1f505",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9137,6 +9081,14 @@
       "excerpt": "- **Thioredoxin** (reduces oxidative stress)"
     },
     {
+      "fingerprint": "e49240734a136b58",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/eisen.mdx",
+      "match": "sicher",
+      "excerpt": "- **Akute Vergiftung bei Kindern**: Eisenpräparate können kleine Kinder schwer vergiften; sicher aufbewahren"
+    },
+    {
       "fingerprint": "e4b3d237a07ee1d0",
       "severity": "high",
       "rule": "disease-treatment",
@@ -9151,6 +9103,14 @@
       "file": "src/content/en/products/now-foods-folate-800.mdx",
       "match": "ideal",
       "excerpt": "- **Tablet form:** Not ideal for those with swallowing difficulties"
+    },
+    {
+      "fingerprint": "e53c0456340aba54",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "stress",
+      "excerpt": "summary: \"L-theanine is studied for attention and calm. A single dose shortens reaction times; the effect on stress is small. With caffeine, results depend on the dose.\""
     },
     {
       "fingerprint": "e59ecbb08a946f96",
@@ -9511,14 +9471,6 @@
       "file": "src/content/ingredients/kreatin.mdx",
       "match": "gut belegt",
       "excerpt": "Die Meta-Analyse von Chilibeck et al. (2017, 22 RCTs) zeigte, dass ältere Erwachsene mit Kreatin+Krafttraining durchschnittlich +1,37 kg mehr fettfreie Masse gewannen als mit Trai…"
-    },
-    {
-      "fingerprint": "ef4e8a60695b1574",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/eisen.mdx",
-      "match": "wirksam",
-      "excerpt": "- **Tetracycline, Chinolone**: Eisenchelate mit Antibiotika → beides weniger wirksam"
     },
     {
       "fingerprint": "ef898983ee24a04c",
@@ -10143,14 +10095,6 @@
       "file": "src/content/en/ingredients/rhodiola.mdx",
       "match": "stress",
       "excerpt": "| **Best use case** | Exams, night shifts, acute stress | Burnout prevention, sleep, testosterone |"
-    },
-    {
-      "fingerprint": "ff6389855b2b65a2",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-melatonin-1mg.mdx",
-      "match": "Schlaf",
-      "excerpt": "summary: \"Ultra-niedrige 1-mg-Tabletten lösen sich schnell auf und erlauben eine feinere Dosierung im Schlaf-Kontext.\""
     }
   ]
 }
