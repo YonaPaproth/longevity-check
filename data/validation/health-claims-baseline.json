@@ -1697,14 +1697,6 @@
       "excerpt": "In der Longevity-Forschung ist Rapamycin ein Sonderfall: Es ist **der einzige Wirkstoff**, der in mehreren unabhängigen, qualitativ hochwertigen Tierstudien konsistent die Lebenss…"
     },
     {
-      "fingerprint": "2671a358aae4414d",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/vitamin-d3.mdx",
-      "match": "Depression",
-      "excerpt": "**Depression und Kognition:** Beobachtungsstudien zeigen Assoziationen, aber RCTs sind inkonsistent. Für Personen ohne Mangel kein belегter Nutzen."
-    },
-    {
       "fingerprint": "267408a3ee88c7ec",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -2767,6 +2759,14 @@
       "file": "src/content/ingredients/l-tyrosin.mdx",
       "match": "sicher",
       "excerpt": "## Ist L-Tyrosin sicher?"
+    },
+    {
+      "fingerprint": "454222905768de2c",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/now-foods-l-theanine-200.mdx",
+      "match": "Stress",
+      "excerpt": "1 Kapsel täglich, zum Beispiel 30 bis 60 Minuten vor einer geistig fordernden Aufgabe. Der Effekt auf Stress ist klein. Mit Koffein sind die Ergebnisse gemischt."
     },
     {
       "fingerprint": "456084c88b913f5e",
@@ -4135,6 +4135,14 @@
       "file": "src/content/claims/gefilterter-kaffee-cholesterin.mdx",
       "match": "Konzentration",
       "excerpt": "Espresso liegt zwischen den Extremen. Die Konzentration an Cafestol ist im Espresso teils hoch, die **Portionsgröße ist aber klein** (25–30 ml statt 200 ml). Wer regelmäßig mehrer…"
+    },
+    {
+      "fingerprint": "69f57c7be5763f2d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-theanin.mdx",
+      "match": "Stress",
+      "excerpt": "summary: \"L-Theanin wird für Aufmerksamkeit und Ruhe untersucht. Eine Einzeldosis verkürzt Reaktionszeiten; der Effekt auf Stress ist klein. Mit Koffein sind die Ergebnisse gemisc…"
     },
     {
       "fingerprint": "69fd05b020f2effe",
@@ -6377,14 +6385,6 @@
       "excerpt": "Inulin is a solidly evidence-based prebiotic with genuine if modest effects on bowel function and microbiota composition. It is safe, accessible, and practical. But it is best vie…"
     },
     {
-      "fingerprint": "ac1bd77b820eb646",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-theanin.mdx",
-      "match": "Stress",
-      "excerpt": "summary: \"L-Theanin wird für Aufmerksamkeit und Ruhe untersucht. Eine Einzeldosis verkürzt Reaktionszeiten; der Effekt auf Stress ist klein. Mit Koffein hängen die Ergebnisse von …"
-    },
-    {
       "fingerprint": "ac8231b190446e4c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -6975,6 +6975,14 @@
       "file": "src/content/en/ingredients/myo-inositol.mdx",
       "match": "diabetes",
       "excerpt": "Multiple RCTs have also investigated myo-inositol for gestational diabetes prevention in high-risk women, with some trials showing meaningful reductions in incidence. This remains…"
+    },
+    {
+      "fingerprint": "ba89ce66f5225b98",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/vitamin-d3.mdx",
+      "match": "Depression",
+      "excerpt": "**Depression und Kognition:** Beobachtungsstudien zeigen Assoziationen, aber RCTs sind inkonsistent. Für Personen ohne Mangel kein belegter Nutzen."
     },
     {
       "fingerprint": "bac2cfd6f975a70e",
@@ -8569,14 +8577,6 @@
       "excerpt": "- **Tablet form:** Not ideal for those with swallowing difficulties"
     },
     {
-      "fingerprint": "e53c0456340aba54",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-theanin.mdx",
-      "match": "stress",
-      "excerpt": "summary: \"L-theanine is studied for attention and calm. A single dose shortens reaction times; the effect on stress is small. With caffeine, results depend on the dose.\""
-    },
-    {
       "fingerprint": "e59ecbb08a946f96",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8655,14 +8655,6 @@
       "file": "src/content/ingredients/coq10.mdx",
       "match": "Herzinsuffizienz",
       "excerpt": "evidenceSummary: \"Q-SYMBIO (n=420): weniger schwere Ereignisse bei mittelschwerer bis schwerer Herzinsuffizienz, zusätzlich zur Standardtherapie. KiSel-10 (n=443, ältere Menschen)…"
-    },
-    {
-      "fingerprint": "e840e36425b1557f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/now-foods-l-theanine-200.mdx",
-      "match": "Stress",
-      "excerpt": "1 Kapsel täglich, zum Beispiel 30 bis 60 Minuten vor einer geistig fordernden Aufgabe. Der Effekt auf Stress ist klein. Mit Koffein sind die Ergebnisse gemischt und hängen von der…"
     },
     {
       "fingerprint": "e8cd20f5ee46198e",
@@ -9231,6 +9223,14 @@
       "file": "src/content/en/products/now-foods-gaba-500.mdx",
       "match": "stress",
       "excerpt": "explanation: \"Oral GABA has mixed data, but small studies suggest stress reduction.\""
+    },
+    {
+      "fingerprint": "f879fa8807113b36",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/ingredients/l-theanin.mdx",
+      "match": "stress",
+      "excerpt": "summary: \"L-theanine is studied for attention and calm. A single dose shortens reaction times; the effect on stress is small. With caffeine, results are mixed.\""
     },
     {
       "fingerprint": "f89147f889e69049",

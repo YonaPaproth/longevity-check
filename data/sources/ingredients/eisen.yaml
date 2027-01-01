@@ -31,9 +31,9 @@ key_studies:
     targets: [fertilitat]
     finding:
       de: >-
-        US-Gesundheitserhebung NHANES: Der Anteil nicht schwangerer Frauen von 12 bis 49 Jahren mit Eisenmangel (Ferritin höchstens 15 ng/mL) stieg zwischen 2003 und 2023 von 11,6 % auf 17,4 %.
+        US-Gesundheitserhebung NHANES: Der Anteil der Frauen von 12 bis 49 Jahren mit Eisenmangel (Ferritin höchstens 15 ng/mL) stieg zwischen 2003 und 2023 von 11,6 % auf 17,4 %. Schwangere und Stillende von 20 bis 44 Jahren waren ausgeschlossen.
       en: >-
-        US health survey NHANES: the share of non-pregnant women aged 12 to 49 with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4% between 2003 and 2023.
+        US health survey NHANES: the share of women aged 12 to 49 with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4% between 2003 and 2023. Pregnant and breastfeeding women aged 20 to 44 were excluded.
   - ref: pmid-2681512
     targets: [energie]
     finding:
@@ -52,9 +52,9 @@ key_studies:
     targets: [fertilitat]
     finding:
       de: >-
-        PANDA-Studie (Teilauswertung, 135 von 300 Schwangeren ohne Blutarmut): 200 mg Eisensulfat täglich, jeden zweiten Tag oder dreimal pro Woche. Ferritin, Transferrinsättigung und Hepcidin sanken in allen Gruppen. Der Bedarfsmarker sTfR stieg nur bei täglicher Einnahme nicht signifikant (p = 0,084). Die Autoren sehen die tägliche Einnahme vorn; zwischen den Gruppen gab es aber keinen signifikanten Unterschied.
+        PANDA-Studie (Teilauswertung, 135 von 300 Schwangeren ohne Blutarmut): 200 mg Eisensulfat täglich, jeden zweiten Tag oder dreimal pro Woche. Ferritin, Transferrinsättigung und Hepcidin sanken in allen Gruppen. Der Bedarfsmarker sTfR stieg nur bei täglicher Einnahme nicht signifikant (p = 0,084). Die Autoren sehen die tägliche Einnahme vorn; der einzige signifikante Unterschied zwischen den Gruppen war aber, dass Hepcidin bei Einnahme jeden zweiten Tag stärker sank als bei täglicher (p = 0,027).
       en: >-
-        PANDA trial (subset, 135 of 300 pregnant women without anaemia): 200 mg ferrous sulfate daily, every other day or three times per week. Ferritin, transferrin saturation and hepcidin fell in all groups. Only with daily intake did the demand marker sTfR not rise significantly (p = 0.084). The authors favour daily intake, but there was no significant difference between the groups.
+        PANDA trial (subset, 135 of 300 pregnant women without anaemia): 200 mg ferrous sulfate daily, every other day or three times per week. Ferritin, transferrin saturation and hepcidin fell in all groups. Only with daily intake did the demand marker sTfR not rise significantly (p = 0.084). The authors favour daily intake, but the only significant difference between the groups was that hepcidin fell more with intake every other day than with daily intake (p = 0.027).
   - ref: pmid-20200263
     targets: [energie]
     finding:
@@ -73,9 +73,9 @@ key_studies:
     targets: [verdauung]
     finding:
       de: >-
-        EFSA-Gutachten: Eine Höchstmenge (UL) ließ sich nicht ableiten. Als sichere Zufuhr aus allen Quellen nennt die EFSA 40 mg/Tag für Erwachsene, auch in Schwangerschaft und Stillzeit.
+        EFSA-Gutachten: Eine Höchstmenge (UL) ließ sich nicht ableiten. Als sichere Zufuhr aus allen Quellen nennt die EFSA 40 mg/Tag für Erwachsene, auch in Schwangerschaft und Stillzeit. Für Menschen mit Hämochromatose gilt der Wert nicht.
       en: >-
-        EFSA opinion: no upper level (UL) could be derived. As a safe intake from all sources, EFSA sets 40 mg/day for adults, including during pregnancy and breastfeeding.
+        EFSA opinion: no upper level (UL) could be derived. As a safe intake from all sources, EFSA sets 40 mg/day for adults, including during pregnancy and breastfeeding. The value does not apply to people with haemochromatosis.
   - ref: pmid-36728680
     targets: [verdauung]
     finding:
@@ -148,7 +148,7 @@ locales:
 
       ### Eisenmangel-Prävalenz und Diagnose
 
-      **US-Erhebung NHANES (Pfeiffer et al. 2026, PMID 42163863):** Zwischen 2003 und 2023 stieg der Anteil nicht schwangerer Frauen von 12 bis 49 Jahren mit Eisenmangel (Ferritin höchstens 15 ng/mL) von 11,6 % auf 17,4 %.
+      **US-Erhebung NHANES (Pfeiffer et al. 2026, PMID 42163863):** Zwischen 2003 und 2023 stieg der Anteil der Frauen von 12 bis 49 Jahren mit Eisenmangel (Ferritin höchstens 15 ng/mL) von 11,6 % auf 17,4 %. Schwangere und Stillende von 20 bis 44 Jahren waren ausgeschlossen.
 
       **Cochrane-Review (Garcia-Casal, Pasricha et al. 2021, PMID 34028001):** Bei Erwachsenen, die ärztlichen Rat suchen, erkennt ein Ferritin **unter 30 µg/L** einen Eisenmangel mit 79 % Sensitivität und 98 % Spezifität; die Sicherheit dieser Evidenz ist niedrig. Ob der Wert auch für Menschen ohne Beschwerden taugt, ist offen. Der Review prüfte die Messgenauigkeit, nicht den Nutzen einer Einnahme ab diesem Wert. Einschränkung: Bei einer Entzündung (erhöhtes CRP) kann Ferritin trotz Mangel normal aussehen. Dann hilft zusätzlich die Transferrinsättigung.
 
@@ -197,7 +197,7 @@ locales:
       | **Einnahmetiming** | Nüchtern oder mit Vitamin-C-Quelle — nicht gleichzeitig mit Kaffee, Tee, Calcium oder Antazida |
       | **Kontrolle** | Ferritin vor und ~8–12 Wochen nach Supplementierungsbeginn kontrollieren |
 
-      **Täglich oder jeden zweiten Tag?** Eine tägliche Dosis kann Hepcidin erhöhen und so die Aufnahme am nächsten Tag senken. Ob die Einnahme jeden zweiten Tag deshalb besser ist, ist offen: In der PANDA-Studie (135 ausgewertete Schwangere ohne Blutarmut, PMID 42024457) sank Ferritin bei jedem Schema. Die Autoren sehen die tägliche Einnahme vorn, ein signifikanter Unterschied zwischen den Schemata fand sich aber nicht. Das Schema gehört ärztlich besprochen.
+      **Täglich oder jeden zweiten Tag?** Eine tägliche Dosis kann Hepcidin erhöhen und so die Aufnahme am nächsten Tag senken. Ob die Einnahme jeden zweiten Tag deshalb besser ist, ist offen: In der PANDA-Studie (135 ausgewertete Schwangere ohne Blutarmut, PMID 42024457) sank Ferritin bei jedem Schema. Die Autoren sehen die tägliche Einnahme vorn, zwischen den Schemata unterschied sich aber nur Hepcidin signifikant: Es sank bei Einnahme jeden zweiten Tag stärker als bei täglicher. Das Schema gehört ärztlich besprochen.
 
       **Ist Bisglycinat besser verträglich?** Bei Schwangeren ja: In einer Meta-Analyse (Fischer 2023, PMID 36728680) gab es damit weniger Magen-Darm-Beschwerden als mit anderen Eisenpräparaten. Für Männer und nicht schwangere Frauen reichen die Studien für eine Aussage nicht aus.
 
@@ -311,7 +311,7 @@ locales:
 
       ### Deficiency Prevalence and Diagnosis
 
-      **US survey NHANES (Pfeiffer et al. 2026, PMID 42163863):** Between 2003 and 2023, the share of non-pregnant women aged 12 to 49 with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4%.
+      **US survey NHANES (Pfeiffer et al. 2026, PMID 42163863):** Between 2003 and 2023, the share of women aged 12 to 49 with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4%. Pregnant and breastfeeding women aged 20 to 44 were excluded.
 
       **Cochrane review (Garcia-Casal, Pasricha et al. 2021, PMID 34028001):** In adults presenting for medical care, ferritin **below 30 µg/L** detects iron deficiency with 79% sensitivity and 98% specificity; the certainty of this evidence is low. Whether the value also works for people without symptoms is open. The review tested accuracy, not the benefit of taking iron from this value. Limitation: during inflammation (raised CRP), ferritin can look normal despite deficiency. Transferrin saturation then helps.
 
@@ -374,7 +374,7 @@ locales:
       | **Timing** | Fasting or with vitamin C — not with coffee, tea, calcium, or antacids |
       | **Monitoring** | Check ferritin before starting and ~8–12 weeks after |
 
-      **Alternate-day dosing:** A daily dose can raise hepcidin and so lower absorption the next day. Whether taking iron every other day is therefore better is open: in the PANDA trial (135 pregnant women without anaemia analysed, PMID 42024457), ferritin fell with every schedule. The authors favour daily intake, but there was no significant difference between the schedules. Discuss the schedule with a doctor.
+      **Alternate-day dosing:** A daily dose can raise hepcidin and so lower absorption the next day. Whether taking iron every other day is therefore better is open: in the PANDA trial (135 pregnant women without anaemia analysed, PMID 42024457), ferritin fell with every schedule. The authors favour daily intake, but only hepcidin differed significantly between the schedules: it fell more with intake every other day than with daily intake. Discuss the schedule with a doctor.
 
       ---
 
