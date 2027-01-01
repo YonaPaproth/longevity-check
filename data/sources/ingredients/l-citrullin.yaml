@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 6000
   publishedAt: "2026-05-23"
-  updatedAt: "2026-12-30"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -37,107 +37,114 @@ key_studies:
     targets: [blutdruck, herz-kreislauf]
     finding:
       de: >-
-        Review mehrerer RCTs: L-Citrullin zeigte in Studien moderate Reduktionen des systolischen Blutdrucks bei Personen mit leicht erhöhten Ausgangswerten.
+        Meta-Analyse (8 Studien mit je 12 bis 34 Personen, 3 bis 9 g/Tag, 1 bis 17 Wochen): Der systolische Blutdruck war im Mittel 4,1 mmHg niedriger (95%-KI 0,3 bis 7,9). Beim diastolischen Wert war der Unterschied nur ab 6 g/Tag signifikant.
       en: >-
-        Review of multiple RCTs: L-citrulline showed moderate reductions in systolic blood pressure in individuals with mildly elevated baseline values.
+        Meta-analysis (8 trials with 12 to 34 people each, 3 to 9 g/day, 1 to 17 weeks): systolic blood pressure was 4.1 mmHg lower on average (95% CI 0.3 to 7.9). For the diastolic value the difference was significant only from 6 g/day.
   - ref: pmid-42356270
-    targets: [verdauung]
+    targets: [muskel]
     finding:
       de: >-
-        Mechanistischer Beitrag: Citrullin → Arginin-Konversion im Nierenmetabolismus, Grundlage der NO-Synthese-Hypothese.
+        Meta-Analyse (30 RCTs, 644 Personen): Citrullinmalat verbesserte die Leistung im Mittel nur wenig (g = 0,16; p = 0,01). Die empfundene Anstrengung änderte sich nicht signifikant. Die Sicherheit der Aussage ist gering bis sehr gering.
       en: >-
-        Mechanistic contribution: Citrulline → arginine conversion in renal metabolism, the basis of the NO synthesis hypothesis.
+        Meta-analysis (30 RCTs, 644 people): citrulline malate improved performance only slightly on average (g = 0.16; p = 0.01). Perceived exertion did not change significantly. The certainty of the evidence is low to very low.
   - ref: pmid-21195829
-    targets: [herz-kreislauf, fertilitat]
+    targets: [fertilitat]
     finding:
       de: >-
-        Kleine RCT (n=24): 1,5 g/Tag L-Citrullin zeigte in Studien Verbesserungen bei Erektionshärte – unter Umständen durch erhöhte NO-Verfügbarkeit.
+        Einfach verblindete Studie ohne Zufallsverteilung (24 Männer mit leichter Erektionsstörung, erst 1 Monat Placebo, dann 1 Monat 1,5 g/Tag): Bei 12 von 24 Männern normalisierte sich die Erektionshärte mit Citrullin, bei 2 von 24 mit Placebo.
       en: >-
-        Small RCT (n=24): 1.5 g/day L-citrulline showed improvements in erectile hardness—possibly mediated by increased NO availability.
+        Single-blind trial without reported randomisation (24 men with mild erectile dysfunction, 1 month of placebo, then 1 month of 1.5 g/day): erection hardness became normal in 12 of 24 men with citrulline and in 2 of 24 with placebo.
   - ref: pmid-42162613
     targets: [muskel, energie]
     finding:
       de: >-
-        Pilot-RCT (n=20 aktive ältere Frauen, 60–75 Jahre): Citrullinmalat-Supplementierung verbesserte in Studien signifikant die Sit-to-Stand-Leistung und zeigte positive Trends bei Gehstrecke und körperlicher Leistungsfähigkeit – erster Hinweis auf funktionelle Unterstützung bei älteren Erwachsenen.
+        Pilot-RCT (20 aktive Frauen, 60 bis 75 Jahre, 6 Wochen Training plus 3 g/Tag Citrullinmalat oder Placebo): Mit Citrullinmalat besserte sich der Aufstehtest. Bei Gehstrecke und körperlicher Leistungsfähigkeit war der Unterschied zwischen den Gruppen nicht signifikant.
       en: >-
-        Pilot RCT (n=20 active older women, 60–75 years): Citrulline malate supplementation significantly improved sit-to-stand performance and showed positive trends in walking distance and physical function—the first indication of functional support in older adults.
+        Pilot RCT (20 active women, 60 to 75 years, 6 weeks of training plus 3 g/day citrulline malate or placebo): the sit-to-stand test improved with citrulline malate. For walking distance and physical function the difference between the groups was not significant.
+  - ref: pmid-17662090
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Randomisierte Crossover-Studie (20 Gesunde, je 1 Woche): Citrullin hob den Argininspiegel im Blut stärker an als Arginin selbst. Die Gefäßfunktion (FMD) besserte sich mit keiner der Dosen gegenüber dem Ausgangswert.
+      en: >-
+        Randomised crossover trial (20 healthy people, 1 week each): citrulline raised blood arginine more than arginine itself. Vascular function (FMD) did not improve over baseline with any dose.
 
 locales:
   de:
     summary: >-
-      L-Citrullin kann die Stickstoffmonoxid-Produktion steigern und wird in Studien mit verbesserter Durchblutung sowie Ausdauerleistung bei körperlicher Belastung in Verbindung gebracht.
+      L-Citrullin hebt den Argininspiegel. Kleine Studien zeigen etwas niedrigeren Blutdruck. Der Nutzen für die sportliche Leistung ist klein und unsicher.
     evidenceSummary: >-
-      Mehrere RCTs zeigen bei 6–8 g/Tag Verbesserungen bei Ausdauerleistung, Muskelermüdung und Blutdruckreduktion. Die Evidenzlage ist vielversprechend, aber weniger konsistent und umfangreich als bei Kreatin oder Koffein. Langzeitstudien über Wochen und Monate fehlen weitgehend.
+      Meta-Analysen kleiner Studien fanden einen um rund 4 mmHg niedrigeren systolischen Blutdruck. Bei Citrullinmalat im Sport war der Vorteil klein (30 RCTs, g = 0,16) und die Aussage unsicher. Die Studien dauerten höchstens einige Monate.
     body: |
       ## Was ist L-Citrullin?
-      
+
       L-Citrullin ist eine nicht-proteinogene Aminosäure, die natürlicherweise in Wassermelonen und anderen Kürbisgewächsen vorkommt. Im Körper wird L-Citrullin in der Niere zu **L-Arginin** umgewandelt – und L-Arginin ist wiederum der wichtigste Baustein für die Synthese von **Stickstoffmonoxid (NO)** in den Blutgefäßen.
-      
+
       Dieser Umweg über Citrullin ist entscheidend: Direkt eingenommenes L-Arginin wird im Darm und in der Leber stark abgebaut (First-Pass-Effekt), sodass wenig davon im Blut ankommt. L-Citrullin hingegen umgeht diesen Abbau weitgehend und steigert die Arginin-Spiegel im Blut in Studien effektiver als äquivalente Dosen L-Arginin selbst.
-      
+
       **NO** bewirkt eine Erschlaffung der Gefäßmuskulatur (Vasodilatation) und kann dadurch die Durchblutung verbessern – ein Mechanismus, der sowohl für Muskelversorgung bei Belastung als auch für den Blutdruck relevant ist.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Positive Befunde
-      - Mehrere RCTs zeigen, dass **6–8 g Citrullinmalat** vor dem Training in Studien Leistungsgewinne bei Kraft- und Ausdauerbelastungen bewirken können – etwa mehr Wiederholungen, geringere Ermüdungswahrnehmung.
-      - Einige Studien deuten auf moderate **Blutdruckeffekte** bei Personen mit leicht erhöhtem Ausgangswert hin.
-      - L-Citrullin steigert die L-Arginin-Plasmaspiegel zuverlässiger als L-Arginin selbst.
-      
+      - **Krafttraining:** 6–8 g Citrullinmalat vor dem Training brachten in 8 Studien im Mittel 3 Wiederholungen mehr (rund 6 %, PMID 34010809). Über alle Sportarten war der Vorteil in 30 RCTs klein und unsicher (PMID 42356270).
+      - **Blutdruck:** In 15 RCTs mit 415 Menschen mittleren und höheren Alters war der systolische Wert mit L-Citrullin oder Wassermelone im Mittel 4 mmHg niedriger (PMID 40789388).
+      - L-Citrullin hebt den Argininspiegel im Blut stärker an als L-Arginin selbst. Die Gefäßfunktion besserte sich in dieser Studie nach einer Woche aber nicht (PMID 17662090).
+
       ### Limitierungen
       - Viele Studien verwenden **Citrullinmalat** (Citrullin gebunden an Äpfelsäure), nicht reines L-Citrullin. Der separate Beitrag der Äpfelsäure ist nicht vollständig geklärt.
       - Effektgrößen sind moderat; Reproduzierbarkeit zwischen verschiedenen Labors ist uneinheitlich.
       - Studien sind oft **kurz** (akuter Einmaldosis-Test) mit kleinen Stichproben. Wochen- oder Monatsstudien zur Langzeitwirkung sind selten.
       - Belastbare Langzeitdaten zu Blutdruck oder kardiovaskulärer Gesundheit fehlen.
-      
-      > **Bottom Line:** Die Datenlage ist vielversprechend, insbesondere für hochintensive Trainingsformen. Die Evidenz ist jedoch weniger robust und konsistent als bei Kreatin oder Koffein.
-      
+
+      > **Bottom Line:** Ein kleiner Nutzen bei Krafttraining und Blutdruck ist möglich, die Studien sind aber klein und die Ergebnisse unsicher.
+
       ## Mechanismus: Citrullin → Arginin → NO
-      
+
       Das Stickstoffmonoxid-System läuft über folgende Schritte:
-      
+
       1. **L-Citrullin** wird oral eingenommen und gelangt in die Niere.
       2. In der Niere wird Citrullin durch das Enzym **Argininosuccinate Synthetase** und weitere Schritte des Harnstoffzyklus zu **L-Arginin** umgewandelt.
       3. L-Arginin ist das Substrat für **eNOS (endotheliale Stickstoffmonoxid-Synthase)** in den Gefäßwänden.
       4. eNOS produziert NO, welches die glatte Gefäßmuskulatur entspannt → **Vasodilatation**.
       5. Bessere Durchblutung kann Muskeln in Studien unter Umständen schneller mit Sauerstoff und Nährstoffen versorgen.
-      
+
       ## Dosierung und Einnahme
-      
+
       - **Trainingszweck (in Studien verwendet):** 6–8 g Citrullinmalat oder 3–6 g reines L-Citrullin, 30–60 Minuten vor dem Training.
       - **Blutdruckstudien:** 3–5 g/Tag L-Citrullin, dauerhaft.
       - Die Äquivalenz zwischen **Citrullinmalat und reinem L-Citrullin** ist nicht linear. Übliche Handelsware enthält Citrullinmalat im Verhältnis 2:1 (Citrullin:Äpfelsäure nach Gewicht).
-      
+
       ## Wechselwirkungen
-      
+
       - **PDE-5-Hemmer** (Sildenafil, Tadalafil): L-Citrullin verstärkt theoretisch den NO-Signalweg – eine gleichzeitige Einnahme mit diesen Medikamenten ist nicht empfehlenswert, da unter Umständen starke Blutdruckabfälle möglich sind.
       - **Antihypertensiva**: Additive blutdrucksenkende Effekte sind möglich. Rücksprache mit Arzt empfohlen.
       - Keine bekannten Interaktionen mit den meisten gängigen Nahrungsergänzungsmitteln.
-      
+
       ## Ist L-Citrullin sicher?
-      
-      L-Citrullin gilt in üblichen Dosierungen als **wahrscheinlich sicher**. In Studien werden Mengen bis 15 g/Tag ohne schwerwiegende Nebenwirkungen berichtet. Magen-Darm-Beschwerden (Übelkeit, Weichstühle) sind bei höheren Dosen möglich. Für gesunde Erwachsene ohne Kreislaufprobleme oder Medikamenteneinnahme gibt es keine Hinweise auf Organschäden.
-      
+
+      L-Citrullin gilt in üblichen Dosierungen als **wahrscheinlich sicher**. Einzeldosen bis 15 g vertrugen 8 gesunde Männer ohne Nebenwirkungen (PMID 17953788). Daten zu langer Einnahme hoher Mengen fehlen. Magen-Darm-Beschwerden (Übelkeit, Weichstühle) sind bei höheren Dosen möglich.
+
       Bestimmte Personengruppen sollten Rücksprache mit einem Arzt halten:
       - Personen mit bekannten Nieren- oder Lebererkrankungen (Harnstoffzyklus-Beteiligung)
       - Menschen unter Blutdrucksenkern oder anderen Gefäßmedikamenten
       - Personen mit seltenen Stoffwechselstörungen (z. B. Harnstoffzyklusdefekte)
-      
+
       ## Regulatorischer Status in Deutschland und der EU
-      
+
       - L-Citrullin gilt in der EU **nicht als Novel Food** und darf als Nahrungsergänzungsmittel vertrieben werden.
       - **Health Claims:** Die EFSA hat für L-Citrullin **keine** Gesundheitsaussagen zu Blutdruck, Durchblutung oder sportlicher Leistung zugelassen. Marketingaussagen müssen neutral bleiben.
       - Citrullinmalat ist ebenfalls verkehrsfähig; die Kombination unterliegt keinen besonderen Zulassungspflichten, solange sie als Lebensmittel deklariert wird.
-      
+
       ## Fazit
-      
-      L-Citrullin ist ein interessanter Wirkstoff mit plausiblem Mechanismus und soliden Kurzzeitstudiendaten. Für Sportler, die hochintensive Belastungen absolvieren und ihre Ausdauer oder Erholungszeiten optimieren möchten, kann es unter Umständen ein sinnvolles Supplement sein. Klare Langzeitdaten und robuste Dosis-Wirkungs-Kurven fehlen jedoch. Für allgemeine Gesundheits- oder Longevity-Ziele ist die Datenlage dünn.
+
+      L-Citrullin hebt den Argininspiegel verlässlich an. Der Nutzen für Training und Blutdruck ist klein und beruht auf kleinen, kurzen Studien. Für allgemeine Gesundheits- oder Longevity-Ziele ist die Datenlage dünn.
 
   en:
     summary: >-
-      L-citrulline may boost nitric oxide production and is linked in studies to improved blood flow and endurance performance during physical exertion.
+      L-citrulline raises blood arginine. Small trials show slightly lower blood pressure. The benefit for exercise performance is small and uncertain.
     evidenceSummary: >-
-      Multiple RCTs at 6–8 g/day show improvements in endurance performance, muscle fatigue, and blood pressure reduction. The evidence is promising but less consistent and extensive than with creatine or caffeine. Long-term studies spanning weeks to months are largely absent.
+      Meta-analyses of small trials found systolic blood pressure about 4 mmHg lower. For citrulline malate in sport, the advantage was small (30 RCTs, g = 0.16) and uncertain. The trials lasted a few months at most.
     body: |
       ## What is L-Citrulline?
 
@@ -150,9 +157,9 @@ locales:
       ## What Do the Studies Actually Show?
 
       ### Positive Findings
-      - Multiple RCTs demonstrate that **6–8 g citrulline malate** before training can boost performance during high-intensity and endurance efforts—such as more repetitions, lower perceived fatigue.
-      - Some studies suggest modest **blood pressure benefits** in people with mildly elevated baseline values.
-      - L-citrulline reliably raises L-arginine plasma levels more effectively than L-arginine supplementation alone.
+      - **Strength training:** 6–8 g citrulline malate before training gave 3 more repetitions on average in 8 trials (about 6%, PMID 34010809). Across all types of exercise, the advantage in 30 RCTs was small and uncertain (PMID 42356270).
+      - **Blood pressure:** in 15 RCTs with 415 middle-aged and older people, the systolic value was 4 mmHg lower on average with L-citrulline or watermelon (PMID 40789388).
+      - L-citrulline raises blood arginine more than L-arginine itself. Vascular function did not improve after one week in this trial, though (PMID 17662090).
 
       ### Limitations
       - Many studies use **citrulline malate** (citrulline bound to malic acid), not pure L-citrulline. The separate contribution of malic acid is not fully established.
@@ -160,7 +167,7 @@ locales:
       - Studies are often **brief** (acute single-dose tests) with small sample sizes. Multi-week or multi-month studies of long-term effects are rare.
       - Robust long-term data on blood pressure or cardiovascular health are lacking.
 
-      > **Bottom Line:** The evidence is promising, especially for high-intensity training. However, it is less robust and consistent than with creatine or caffeine.
+      > **Bottom Line:** A small benefit for strength training and blood pressure is possible, but the trials are small and the results uncertain.
 
       ## Mechanism: Citrulline → Arginine → NO
 
@@ -186,7 +193,7 @@ locales:
 
       ## Is L-Citrulline Safe?
 
-      L-citrulline is considered **likely safe** at usual doses. Studies report amounts up to 15 g/day without serious adverse effects. Gastrointestinal disturbances (nausea, loose stools) are possible at higher doses. For healthy adults without circulatory problems or concurrent medications, there is no evidence of organ damage.
+      L-citrulline is considered **likely safe** at usual doses. Single doses of up to 15 g were tolerated by 8 healthy men without side effects (PMID 17953788). Data on long-term use of high amounts are missing. Gastrointestinal disturbances (nausea, loose stools) are possible at higher doses.
 
       Certain populations should consult a physician:
       - People with known kidney or liver disease (urea cycle involvement)
@@ -201,7 +208,7 @@ locales:
 
       ## Conclusion
 
-      L-citrulline is an interesting supplement with a plausible mechanism and solid short-term study data. For athletes performing high-intensity efforts who want to optimize endurance or recovery times, it may be a worthwhile supplement. However, clear long-term data and robust dose-response curves are lacking. For general health or longevity goals, the evidence base is limited.
+      L-citrulline reliably raises blood arginine. The benefit for training and blood pressure is small and rests on small, short trials. For general health or longevity goals, the evidence base is limited.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -278,7 +285,7 @@ relations:
     target: studie-42356270
     direction: outgoing
     confidence: 0.9
-    source: "pmid:17953788"
+    source: "pmid:42356270"
   - relation: basiert_auf_studie
     target: studie-21195829
     direction: outgoing
@@ -289,3 +296,8 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:42162613"
+  - relation: basiert_auf_studie
+    target: studie-17662090
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:17662090"

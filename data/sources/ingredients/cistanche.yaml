@@ -12,109 +12,110 @@ meta:
     - "Rou Cong Rong"
   category: adaptogens
   evidenceLevel: "4"
-  safety_rating: likely-safe
+  safety_rating: insufficient-data
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
-    Für Cistanche gibt es in der EU keine zugelassenen Health Claims zu Energie, Libido oder Langlebigkeit.
+    Für Cistanche gibt es in der EU keine zugelassenen Health Claims. Die EFSA sah 2021 die Sicherheit eines Wasserextrakts aus Cistanche tubulosa als nicht belegt an. Die EU-Kommission beendete danach das Zulassungsverfahren als neuartiges Lebensmittel.
   en: >-
-    No EU-approved health claims exist for Cistanche related to energy, libido, or longevity.
+    No health claims for Cistanche are authorised in the EU. In 2021 EFSA concluded that the safety of a water extract of Cistanche tubulosa had not been established. The European Commission then ended the authorisation procedure as a novel food.
 
 key_studies:
   - ref: pmid-41829896
-    targets: [energie, neuroprotektiv]
+    targets: [neuroprotektiv]
     finding:
       de: >-
-        Review: präklinisch interessante Wirkungen, aber kaum belastbare Human-Endpunkte.
+        Übersichtsarbeit zu den Phenylethanoid-Glykosiden aus Cistanche deserticola: beschreibt Aufbau und Effekte vor allem im Labor und fordert weitere Untersuchungen zur Sicherheit.
       en: >-
-        Review: preclinically interesting effects, but few reliable human endpoints.
-  - ref: pmid-35583806
-    targets: [energie, neuroprotektiv, fertilitat]
+        Review of the phenylethanoid glycosides from Cistanche deserticola: describes their structure and effects, mainly in the laboratory, and calls for more research on safety.
+  - ref: pmid-38972848
+    targets: [kognition]
     finding:
       de: >-
-        Zusammenfassung der Wirkstoffe und präklinischen Daten.
+        RCT (100 Erwachsene mittleren und höheren Alters, 90 Tage): Mit Extrakten aus Cistanche tubulosa und Ginkgo stieg der MoCA-Gedächtniswert von 23,4 auf 25,3 Punkte und damit stärker als mit Placebo. Der Anteil von Cistanche lässt sich nicht trennen.
       en: >-
-        Comprehensive summary of active compounds and preclinical mechanisms.
-  - ref: pmid-24095831
-    targets: [schlaf]
+        RCT (100 middle-aged and older adults, 90 days): with extracts of Cistanche tubulosa and ginkgo, the MoCA cognition score rose from 23.4 to 25.3 points, more than with placebo. The share of Cistanche cannot be separated.
+  - ref: pmid-33477648
+    targets: [muskel]
     finding:
       de: >-
-        Traditionsreiche Nutzung, moderne klinische Evidenz aber noch begrenzt.
+        RCT (26 ausgewertete Personen mit beginnenden Bewegungseinschränkungen, 12 Wochen): Schrittweite und Gehtempo besserten sich bei über 60-Jährigen stärker als mit Placebo (p = 0,046). Die Muskelmasse blieb gleich.
       en: >-
-        Rich traditional use, but modern clinical evidence remains limited.
+        RCT (26 people with early mobility limits analysed, 12 weeks): step width and walking speed improved more than with placebo in people over 60 (p = 0.046). Muscle mass did not change.
+  - ref: pmid-41010491
+    targets: [muskel]
+    finding:
+      de: >-
+        RCT (48 Männer, 8 Wochen Krafttraining, 2 × 5 g Extrakt am Tag laut Methodenteil): Die Kraft stieg stärker als mit Placebo. Die Menge liegt weit über üblichen Kapseln, und Studie und Zusammenfassung nennen verschiedene Tagesmengen.
+      en: >-
+        RCT (48 men, 8 weeks of resistance training, 2 × 5 g extract a day according to the methods): strength rose more than with placebo. The amount is far above usual capsules, and the abstract gives different daily amounts.
 
 locales:
   de:
     summary: >-
-      Cistanche ist ein TCM-Stoff mit wachsender gesundes Altern-Popularität. Die Human-Evidenz ist bislang aber sehr begrenzt.
+      Cistanche ist eine Pflanze der chinesischen Medizin. Es gibt einige kleine Studien am Menschen. Die EFSA hält die Sicherheit eines Extrakts für nicht belegt.
     evidenceSummary: >-
-      Cistanche ist präklinisch interessant, etwa für Fatigue, neurobiologische Forschung und altersbezogene Mechanismen. Die Human-Evidenz bleibt jedoch dünn. Viele moderne gesundes Altern-Claims basieren eher auf Tierdaten und traditioneller Nutzung als auf robusten klinischen Belegen.
+      Kleine RCTs berichten Vorteile bei Gedächtnis (zusammen mit Ginkgo), Gehtempo und Kraft. Sie sind kurz, nutzen verschiedene Arten und Extrakte und wurden kaum wiederholt. Die EFSA sah 2021 die Sicherheit eines Extrakts aus Cistanche tubulosa als nicht belegt an.
     body: |
       ## Was ist Cistanche?
-      
-      Cistanche ist eine traditionelle Heilpflanze, die inzwischen auch in westlichen gesundes-Alten-Kreisen auftaucht.
-      
-      ## Was ist der aktuelle Stand?
-      
-      - interessante präklinische Daten
-      - starke Story
-      - noch wenig harte Human-Evidenz
-      
+
+      Cistanche (Rou Cong Rong) ist eine Wüstenpflanze aus Zentral- und Ostasien, die in der chinesischen Medizin verwendet wird. Im Handel sind vor allem zwei Arten: *Cistanche deserticola* und *Cistanche tubulosa*.
+
+      ## Was sagen die Studien am Menschen?
+
+      - **Gedächtnis:** In einer RCT mit 100 Personen stiegen Gedächtniswerte in 90 Tagen stärker als mit Placebo. Das Produkt enthielt aber auch Ginkgo (PMID 38972848).
+      - **Gehen:** 26 Personen wurden nach 12 Wochen ausgewertet. Schrittweite und Gehtempo waren bei über 60-Jährigen besser als mit Placebo, die Muskelmasse blieb gleich (PMID 33477648).
+      - **Kraft:** 48 Männer trainierten 8 Wochen. Die Kraft stieg mit Cistanche stärker, bei mehreren Gramm Extrakt am Tag (PMID 41010491).
+
+      Alle Studien sind klein und kurz. Zu Libido und Langlebigkeit haben wir keine Studie gefunden, die einen Nutzen belegt.
+
+      ## Sicherheit: laut EFSA nicht belegt
+
+      Die EFSA prüfte 2021 einen Wasserextrakt aus *Cistanche tubulosa* (bis 2 g am Tag). Ihr Ergebnis: [Die Sicherheit ist nicht belegt](https://doi.org/10.2903/j.efsa.2021.6346).
+
+      - In drei Studien mit 1.076 Patienten galten 12 unerwünschte Ereignisse als möglicherweise, wahrscheinlich oder sicher mit dem Extrakt verbunden. Zwei davon waren schwer: eine Hirnblutung und ein epileptischer Anfall.
+      - Die Laborstudien zur Erbgutschädigung und zur längeren Einnahme entsprachen nicht den Vorgaben.
+
+      Die EU-Kommission beendete im Juni 2021 das Zulassungsverfahren. Das beweist nicht, dass jedes Produkt schadet. Es heißt: Die nötigen Nachweise fehlen.
+
       ## Fazit
-      
-      Cistanche ist **früh spannend, aber noch nicht klinisch überzeugend**.
+
+      Erste Studien am Menschen sind interessant, aber klein. Weil die Sicherheit offen ist, **raten wir zur Zurückhaltung**.
 
   en:
     summary: >-
-      Cistanche is a TCM botanical gaining longevity popularity, but human evidence remains limited and mainly rests on preclinical data.
+      Cistanche is a plant from Chinese medicine. There are a few small trials in people. EFSA considers the safety of one extract not established.
     evidenceSummary: >-
-      Cistanche shows preclinical promise for fatigue, neuroprotection, and aging-related mechanisms, but clinical evidence in humans is sparse. Most longevity claims rely on animal studies and traditional use rather than robust human trials. The category rating (4) reflects this significant evidence gap and the lack of EU-approved health claims.
+      Small RCTs report benefits for memory (together with ginkgo), walking speed and strength. They are short, use different species and extracts, and have hardly been repeated. In 2021 EFSA concluded that the safety of an extract of Cistanche tubulosa had not been established.
     body: |
-      ## What Is Cistanche?
+      ## What is Cistanche?
 
-      Cistanche (often referring to *Cistanche deserticola* or *Cistanche tubulosa*) is a parasitic plant native to desert regions of Central Asia and China. Known in Traditional Chinese Medicine as "Rou Cong Rong" (肉蓯蓉), it has been used for centuries in Asian medicine to support energy, sexual function, and longevity. In recent years, Cistanche has gained attention in Western longevity circles, marketed as a natural adaptogen with potential anti-aging properties. However, despite this growing popularity, the scientific evidence supporting these claims in humans remains surprisingly weak.
+      Cistanche (Rou Cong Rong) is a desert plant from Central and East Asia used in Chinese medicine. Two species are mainly sold: *Cistanche deserticola* and *Cistanche tubulosa*.
 
-      ## Active Compounds and Mechanism
+      ## What do the trials in people show?
 
-      Cistanche contains several bioactive phytochemicals, including phenylethanoid glycosides (particularly echinacoside and acteoside), iridoid glycosides, and various polysaccharides. Preclinical research suggests these compounds may influence cellular signaling pathways related to mitochondrial function, oxidative stress, and autophagy—processes theoretically relevant to aging. In cell and animal models, Cistanche extracts have demonstrated antioxidant activity, potential neuroprotective effects, and modulation of inflammatory markers. However, it is critical to emphasize that *in vitro* and rodent studies do not reliably predict human outcomes, and many "longevity botanicals" show dramatic preclinical effects that fail to translate clinically.
+      - **Memory:** in an RCT with 100 people, memory scores rose more than with placebo over 90 days. The product also contained ginkgo, though (PMID 38972848).
+      - **Walking:** 26 people were analysed after 12 weeks. Step width and walking speed were better than with placebo in people over 60; muscle mass did not change (PMID 33477648).
+      - **Strength:** 48 men trained for 8 weeks. Strength rose more with Cistanche, at several grams of extract a day (PMID 41010491).
 
-      ## Current Evidence: Preclinical vs. Clinical
+      All trials are small and short. We found no trial that shows a benefit for libido or longevity.
 
-      The evidence for Cistanche falls into a familiar pattern: rich preclinical data, limited clinical research. The available human studies are small, often poorly controlled, and frequently conducted in Asian populations using traditional herbal formulations—making it difficult to isolate Cistanche's specific effects or generalize findings to Western populations. Published human research has primarily examined fatigue, sexual function, and general vitality markers rather than objective biomarkers of aging or longevity.
+      ## Safety: not established according to EFSA
 
-      A 2016 review by Jiang and colleagues highlighted precisely this gap: Cistanche shows "preclinically interesting effects" but has "few reliable human endpoints." A 2021 phytochemistry review by Li et al. focused on characterizing active compounds and mechanisms in laboratory models rather than clinical efficacy. The 2017 paper by Wang et al. acknowledged Cistanche's "rich traditional use" while noting that "modern clinical evidence remains limited." This consensus—that traditional use and early-stage research are not the same as clinical proof—should shape expectations.
+      In 2021 EFSA assessed a water extract of *Cistanche tubulosa* (up to 2 g a day). Its conclusion: [safety has not been established](https://doi.org/10.2903/j.efsa.2021.6346).
 
-      ## Potential Benefits (Limited Evidence)
+      - In three trials with 1,076 patients, 12 adverse events were judged possibly, probably or definitely related to the extract. Two were severe: a cerebral haemorrhage and epilepsy.
+      - The laboratory studies on genetic damage and longer use did not meet the requirements.
 
-      - **Sexual Function & Libido:** Some small studies suggest possible effects, but effect sizes are modest and study quality is inconsistent. Most positive results come from traditional preparations in Asian populations.
-      - **Fatigue & Energy:** Preclinical data and anecdotal reports suggest potential, but no large, well-controlled Western trials exist.
-      - **Neuroprotection:** Animal models show promise for protecting neurons against oxidative stress and supporting cognitive function, but human data are absent.
-      - **Mitochondrial Function:** Theoretical interest based on cellular studies, but no direct human evidence.
+      In June 2021 the European Commission ended the authorisation procedure. This does not prove that every product is harmful. It means that the necessary evidence is missing.
 
-      ## Safety Profile
+      ## Bottom line
 
-      Cistanche is rated "likely-safe" based on its long history of traditional use and absence of serious adverse events in available literature. Typical doses range from 500–1,000 mg/day of standardized extract. No major toxicity has been reported, and it does not appear to cause severe organ damage at conventional doses. However, controlled safety trials in Western populations are limited, so vigilance for unexpected interactions or effects remains appropriate. Individuals with kidney disease, liver disease, or those taking immunosuppressants should consult a healthcare provider before use.
-
-      ## Regulatory Status
-
-      **In the EU:** Cistanche has no approved health claims under EFSA regulations for energy, sexual function, or longevity. It may be sold as a dietary supplement or herbal product, but claims must be carefully framed to avoid implying medical benefit.
-
-      **In the US:** Cistanche is not regulated as a drug and can be marketed as a dietary supplement under the Dietary Supplement Health and Education Act (DSHEA), allowing broader labeling claims as long as they include a disclaimer that the FDA has not evaluated the claim.
-
-      ## Bottom Line
-
-      Cistanche is a legitimate botanical with traditional use and intriguing preclinical data, but it remains far from proven for human longevity or anti-aging benefits. The gap between animal models and clinical reality is substantial. If you are considering Cistanche, understand that:
-
-      - You are relying primarily on traditional use and mechanism-of-action arguments, not robust human evidence
-      - Most longevity claims are extrapolations from preclinical work and lack controlled human validation
-      - The typical dose (500 mg/day) is associated with minimal risk but also minimal documented benefit
-      - Cistanche works best as part of a broader lifestyle foundation (sleep, exercise, diet), not as a stand-alone anti-aging intervention
-
-      For individuals interested in aging research and willing to accept early-stage compounds, Cistanche may be worth monitoring as evidence accumulates. However, it should not be positioned as equivalent to interventions with stronger clinical support (e.g., caloric restriction, exercise, verified supplements). The honest assessment: promising but preliminary.
+      The first trials in people are interesting but small. Because safety is open, **we advise restraint**.
 
 relations:
   - relation: benoetigt_biomarker_check
@@ -131,12 +132,17 @@ relations:
     confidence: 0.9
     source: "pmid:41829896"
   - relation: basiert_auf_studie
-    target: studie-35583806
+    target: studie-38972848
     direction: outgoing
     confidence: 0.9
-    source: "pmid:34145276"
+    source: "pmid:38972848"
   - relation: basiert_auf_studie
-    target: studie-24095831
+    target: studie-33477648
     direction: outgoing
     confidence: 0.9
-    source: "pmid:28167794"
+    source: "pmid:33477648"
+  - relation: basiert_auf_studie
+    target: studie-41010491
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:41010491"

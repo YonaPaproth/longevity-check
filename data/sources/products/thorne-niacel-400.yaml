@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: ["nsf","informed-choice"]
-  verdict: akzeptabel
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -43,20 +43,29 @@ ratings:
   labelHonesty:
     score: 9
     explanation:
-      de: "Deklariert Wirkstoff als Nicotinamid Ribosid Chlorid mit klarer Malat-Angabe."
-      en: "Declares the active as nicotinamide riboside chloride with clear malate specification."
+      de: "Deklariert Form und Menge klar: 415 mg Nicotinamid-Ribosid-Hydrogenmalat."
+      en: "Form and amount clearly declared: 415 mg nicotinamide riboside hydrogen malate."
   thirdPartyTesting:
     score: 9
     explanation:
       de: "NSF Certified for Sport und regelmäßige Informed-Choice-Prüfungen."
       en: "NSF Certified for Sport with regular Informed Choice testing."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "In der EU ist nur Nicotinamid-Ribosid-Chlorid zugelassen, für Erwachsene bis 300 mg am Tag (Durchführungsverordnung (EU) 2020/16). Dieses Produkt enthält laut Etikett 415 mg Nicotinamid-Ribosid-Hydrogenmalat am Tag. Eine Zulassung für diese Form haben wir nicht gefunden. Das ist kein Nachweis, dass das Produkt unsicher oder illegal ist. Liegt eine Zulassung vor, bewerten wir neu."
+    en: "In the EU only nicotinamide riboside chloride is authorised, up to 300 mg a day for adults (Implementing Regulation (EU) 2020/16). According to its label, this product provides 415 mg of nicotinamide riboside hydrogen malate a day. We found no authorisation for this form. This is no proof that the product is unsafe or illegal. If an authorisation is granted, we will review the verdict."
+  sourceLabel: "Regulation (EU) 2020/16"
+  sourceUrl: "https://eur-lex.europa.eu/eli/reg_impl/2020/16/oj"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
-    summary: "NR-Kapseln mit 415 mg Nicotinamid Ribosid malat pro Portion und NSF-zertifizierter Produktion."
-    verdictNote: "Top-Qualität, aber hoher Preis pro Portion lässt das Produkt nur für Hardcore-NAD-Fans sinnvoll erscheinen."
+    summary: "Kapseln mit 415 mg Nicotinamid-Ribosid-Hydrogenmalat. In der EU ist nur die Chlorid-Form zugelassen, bis 300 mg am Tag."
+    verdictNote: "Nicht empfehlenswert: Für diese NR-Form haben wir keine EU-Zulassung gefunden."
     body:
-      description: "NiaCel 400 kombiniert Nicotinamid-Ribosid mit Malat als Kofaktor. Thorne kapselt in einer NSF-zertifizierten Anlage und liefert lückenlose Chargenprotokolle."
+      description: "NiaCel 400 enthält pro Kapsel 415 mg Nicotinamid-Ribosid-Hydrogenmalat und 85 mg Betain. Thorne kapselt in einer NSF-zertifizierten Anlage und liefert lückenlose Chargenprotokolle."
       pros:
         - "Sehr niedriger Restlösemittel-Gehalt"
         - "Verträgt sich gut mit nüchterner Einnahme"
@@ -64,12 +73,12 @@ locales:
       cons:
         - "Kostenintensiver als die meisten NR-Pulver"
         - "Keine größeren Packungsgrößen für Vielnutzer"
-      usage: "1 Kapsel morgens oder vor dem Training. Mit Co-Faktoren wie Magnesium oder Resveratrol kombinieren, um NAD+-Turnover zu stützen."
+      usage: "Der Hersteller nennt 1 Kapsel am Tag. Wir empfehlen das Produkt nicht."
   en:
-    summary: "NR capsules with 415 mg nicotinamide riboside malate per serving, NSF-certified production."
-    verdictNote: "Top quality, but the high cost per serving makes it worthwhile mainly for committed NAD+ enthusiasts."
+    summary: "Capsules with 415 mg nicotinamide riboside hydrogen malate. In the EU only the chloride form is authorised, up to 300 mg a day."
+    verdictNote: "Not recommended: we found no EU authorisation for this form of NR."
     body:
-      description: "NiaCel 400 combines nicotinamide riboside with malate as a cofactor. Thorne encapsulates in an NSF-certified facility with complete batch documentation."
+      description: "NiaCel 400 contains 415 mg nicotinamide riboside hydrogen malate and 85 mg betaine per capsule. Thorne encapsulates in an NSF-certified facility with complete batch documentation."
       pros:
         - "Very low residual solvent content"
         - "Well-tolerated on an empty stomach"
@@ -77,5 +86,5 @@ locales:
       cons:
         - "More expensive than most NR powders"
         - "No larger pack sizes for heavy users"
-      usage: "1 capsule in the morning or before training. Combine with cofactors like magnesium or resveratrol to support NAD+ turnover."
+      usage: "The manufacturer states 1 capsule a day. We do not recommend the product."
 ---

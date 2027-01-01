@@ -12,11 +12,11 @@ meta:
     - "Alpha-GPC"
   category: other
   evidenceLevel: "3"
-  safety_rating: likely-safe
+  safety_rating: caution
   efsa_health_claims_allowed: false
   typical_dose_mg: 300
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -29,108 +29,107 @@ key_studies:
     targets: [kognition]
     finding:
       de: >-
-        Ältere klinische Daten deuten auf kognitive Vorteile in bestimmten Populationen hin, aber die Evidenz ist nicht modern und nicht sehr breit repliziert.
+        Übersichtsarbeit zu älteren Menschen mit leichten depressiven Beschwerden: Die Autoren halten Alpha-GPC dort für nützlich. Sie fassen Labor- und klinische Studien zusammen, ohne deren Ergebnisse gemeinsam auszuwerten.
       en: >-
-        Older clinical data suggest cognitive benefits in specific populations, but evidence is dated and not widely replicated in modern studies.
+        Review on older people with mild depressive symptoms: the authors consider alpha-GPC useful there. They summarise laboratory and clinical studies without pooling the results.
   - ref: pmid-36683513
-    targets: [kognition, verdauung]
+    targets: [kognition]
     finding:
       de: >-
-        Review: Alpha-GPC ist interessant, aber keine magische Abkürzung zu mehr Kognition.
+        Meta-Analyse (7 RCTs und 1 Kohortenstudie, Patienten mit neurologischen Erkrankungen): Mit Alpha-GPC war die Kognition besser als mit Placebo oder anderen Mitteln (Differenz 3,50 Punkte, 95%-KI 0,36 bis 6,63). Zusammen mit dem Arzneimittel Donepezil betrug der Vorteil 1,72 Punkte. Für Gesunde sagt die Arbeit nichts aus.
       en: >-
-        Review: Alpha-GPC is mechanistically sound but not a shortcut to cognitive enhancement; effects are modest and context-dependent."
+        Meta-analysis (7 RCTs and 1 cohort study, patients with neurological conditions): cognition was better with alpha-GPC than with placebo or other medicines (difference 3.50 points, 95% CI 0.36 to 6.63). Combined with the medicine donepezil, the advantage was 1.72 points. It says nothing about healthy people.
+  - ref: pmid-12637119
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT (261 Patienten mit leichter bis mittelschwerer Alzheimer-Demenz, 180 Tage, 3 × 400 mg/Tag): Der Kognitionswert ADAS-Cog besserte sich mit Alpha-GPC um 3,2 Punkte und verschlechterte sich mit Placebo um 2,9 Punkte.
+      en: >-
+        RCT (261 patients with mild to moderate Alzheimer's dementia, 180 days, 3 × 400 mg/day): the cognition score ADAS-Cog improved by 3.2 points with alpha-GPC and worsened by 2.9 points with placebo.
+  - ref: pmid-34817582
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Kohortenstudie aus Südkorea (12 Mio. Menschen ab 50 Jahren): Wer Alpha-GPC verschrieben bekam, hatte in den folgenden 10 Jahren häufiger einen Schlaganfall (Risiko nach Abgleich 43 % höher). Bei längerer Einnahme war der Zusammenhang stärker. Eine Ursache beweist die Studie nicht.
+      en: >-
+        Cohort study from South Korea (12 million people aged 50 or older): people prescribed alpha-GPC had more strokes over the following 10 years (43% higher risk after matching). The link was stronger with longer use. The study does not prove a cause.
 
 locales:
   de:
     summary: >-
-      Alpha-GPC ist eine cholinerge Verbindung mit guter Gehirn-Plausibilität. Die Daten für Fokus und Kognition sind interessant, aber nicht überragend robust.
+      Alpha-GPC ist eine Cholinform. Studien zeigen Vorteile bei Menschen mit Demenz, für Gesunde ist wenig belegt. Eine große Beobachtungsstudie fand mehr Schlaganfälle bei Anwendern.
     evidenceSummary: >-
-      Alpha-GPC ist eine Cholinform mit guter Bioverfügbarkeit und plausibler Wirkung auf Acetylcholin. Es gibt einige klinische Daten zu Kognition und einzelne Daten zu Leistungsfähigkeit, aber die Evidenz ist insgesamt moderat und nicht frei von Fragezeichen.
+      In RCTs mit Patienten, die an Demenz oder anderen neurologischen Erkrankungen leiden, war die Kognition mit Alpha-GPC besser als mit Placebo. Für Gesunde gibt es nur kleine, kurze Studien mit gemischten Ergebnissen. Eine südkoreanische Kohortenstudie fand bei Anwendern ein um 43 % höheres Schlaganfallrisiko; ob Alpha-GPC die Ursache ist, ist offen.
     body: |
       ## Was ist Alpha-GPC?
-      
-      Alpha-GPC ist eine **hoch bioverfügbare Cholinform**, die oft als Nootropic vermarktet wird.
-      
-      ## Warum ist es beliebt?
-      
-      Weil es:
-      - Acetylcholin unterstützen kann
-      - fürs Gehirn plausibel ist
-      - oft besser „brainy“ klingt als normales Cholin
-      
-      ## Reality Check
-      
-      Die Daten sind **interessant, aber nicht bombensicher**. Das ist eher ein Stoff mit Substanz als reiner Quatsch – aber auch kein garantierter Fokus-Button.
-      
+
+      Alpha-GPC (Cholinalfoscerat) ist eine **Cholinform**. Der Körper kann daraus den Botenstoff Acetylcholin bilden. In einigen Ländern ist es ein Arzneimittel, als Nahrungsergänzung wird es meist für Fokus und Gedächtnis beworben.
+
+      ## Was sagen die Studien?
+
+      ### Menschen mit Demenz
+
+      - In einer RCT mit 261 Patienten mit Alzheimer-Demenz besserte sich die Kognition über 180 Tage mit 3 × 400 mg am Tag, mit Placebo verschlechterte sie sich (PMID 12637119).
+      - Eine Meta-Analyse von 7 RCTs und 1 Kohortenstudie fand ebenfalls bessere Werte, allein und zusammen mit dem Arzneimittel Donepezil (PMID 36683513).
+
+      Diese Ergebnisse gelten für Patienten unter ärztlicher Betreuung. Auf Gesunde lassen sie sich nicht übertragen.
+
+      ### Gesunde und Sport
+
+      - 13 junge Männer, 600 mg am Tag für 6 Tage: mehr Kraft im Unterkörper, im Oberkörper kein gesicherter Unterschied (PMID 26582972).
+      - 48 junge Männer, 250 oder 500 mg am Tag für 7 Tage: kein Unterschied bei Maximalkraft und Reaktionstest, aber Vorteile bei einzelnen Sprungwerten (PMID 29042830).
+
+      Das sind kleine und kurze Studien. Ein verlässlicher Nutzen folgt daraus nicht.
+
+      ## Sicherheit: Hinweis auf mehr Schlaganfälle
+
+      Eine Kohortenstudie mit 12 Millionen Menschen ab 50 Jahren aus Südkorea verglich Anwender und Nichtanwender. Anwender hatten über 10 Jahre ein **um 43 % höheres Schlaganfallrisiko**, bei längerer Einnahme war der Zusammenhang stärker (PMID 34817582).
+
+      Solche Daten beweisen keine Ursache, denn Alpha-GPC bekamen oft Menschen, die schon gesundheitliche Probleme hatten. Die Frage ist aber offen. Wer ein erhöhtes Schlaganfallrisiko hat, sollte Alpha-GPC nur nach ärztlicher Rücksprache nehmen.
+
       ## Fazit
-      
-      Alpha-GPC ist ein **brauchbarer Kandidat im Nootropics-Bereich**, aber definitiv kein Selbstläufer.
+
+      Für Patienten mit Demenz gibt es ernstzunehmende Studien. Als Mittel für mehr Fokus bei Gesunden ist Alpha-GPC **nicht belegt**, und der Hinweis auf Schlaganfälle spricht gegen eine sorglose Dauereinnahme.
 
   en:
     summary: >-
-      Alpha-GPC is a bioavailable choline form with solid brain plausibility. Data for focus and cognition are interesting but not robustly compelling.
+      Alpha-GPC is a form of choline. Trials show benefits in people with dementia; little is shown for healthy people. A large observational study found more strokes among users.
     evidenceSummary: >-
-      Alpha-GPC (choline alphoscerate) is a high-bioavailability choline precursor with plausible acetylcholine-supporting mechanism. Clinical evidence for cognition exists but is moderate in quality and effect size; single studies on athletic performance are underpowered.
+      In RCTs in patients with dementia or other neurological conditions, cognition was better with alpha-GPC than with placebo. For healthy people there are only small, short trials with mixed results. A South Korean cohort study found a 43% higher stroke risk among users; whether alpha-GPC is the cause is open.
     body: |
-      ## What is Alpha-GPC?
+      ## What is alpha-GPC?
 
-      Alpha-GPC (L-alpha-glycerylphosphorylcholine, also known as choline alphoscerate) is a form of choline that crosses the blood-brain barrier efficiently and accumulates in neural tissue. In the brain, it serves as a substrate for acetylcholine synthesis and as a component of phospholipid membranes. The compound is derived naturally from the breakdown of phosphatidylcholine in cell membranes; it is also synthesized industrially and included in nootropic stacks worldwide.
+      Alpha-GPC (choline alphoscerate) is a **form of choline**. The body can use it to make the messenger acetylcholine. In some countries it is a medicine; as a supplement it is mostly promoted for focus and memory.
 
-      ## Mechanism
+      ## What do the studies show?
 
-      - **Acetylcholine support:** Alpha-GPC is deacetylated to free choline, which enters the presynaptic neuron and is acetylated by choline acetyltransferase to form acetylcholine, a neurotransmitter critical for attention, memory consolidation, and executive function.
-      - **Membrane integrity:** The glycerol-phosphate backbone supports phospholipid synthesis, maintaining neuronal membrane fluidity and signaling.
-      - **Bioavailability:** Alpha-GPC has approximately 70–90% oral bioavailability and crosses the blood-brain barrier more effectively than simple choline salts.
+      ### People with dementia
 
-      ## What does the evidence show?
+      - In an RCT with 261 patients with Alzheimer's dementia, cognition improved over 180 days with 3 × 400 mg a day and worsened with placebo (PMID 12637119).
+      - A meta-analysis of 7 RCTs and 1 cohort study also found better scores, alone and together with the medicine donepezil (PMID 36683513).
 
-      ### Cognitive studies
-      - Several RCTs from the 1980s–2000s in older adults with age-related cognitive decline reported modest improvements in memory and processing speed over 12–24 weeks at 1.2 g/day.
-      - Effect sizes are small to moderate (standardized mean differences of ~0.3–0.5), consistent with *real but non-dramatic* effects.
-      - Most positive studies originate from Italian research groups; replication in independent Western cohorts is limited.
-      - No large, high-quality RCTs in healthy younger individuals exist.
+      These results apply to patients under medical care. They cannot be transferred to healthy people.
 
-      ### Athletic performance
-      - A single small study (n=13, Ziegenfuss 2008) suggested acute Alpha-GPC improved force output and power output in trained athletes at 600 mg acutely pre-workout.
-      - This finding has not been reliably replicated; meta-analyses of choline supplementation for athletic performance show inconsistent results.
+      ### Healthy people and sport
 
-      ### Limitations
-      - Most cognitive trials are dated (20+ years old) and use older methodology; blinding and control procedures are not always transparent.
-      - Direct evidence for healthy individuals (below age 60) is sparse.
-      - Many studies were industry-funded or conducted at manufacturers' research centers, raising publication bias concerns.
-      - The clinical magnitude of benefit in real-world cognition and quality of life is unclear.
+      - 13 young men, 600 mg a day for 6 days: more force in the lower body, no confirmed difference in the upper body (PMID 26582972).
+      - 48 young men, 250 or 500 mg a day for 7 days: no difference in maximum strength or a reaction test, but advantages in some jump measures (PMID 29042830).
 
-      > **Bottom line:** Alpha-GPC is mechanistically sound and shows modest cognitive benefit in older populations. For healthy younger individuals seeking a cognitive edge, the evidence is weaker and more speculative than marketing suggests.
+      These trials are small and short. They do not show a reliable benefit.
 
-      ## Dosage in studies
+      ## Safety: a signal for more strokes
 
-      - **Cognitive studies:** 1.2 g/day, divided into 2–3 doses.
-      - **Athletic performance:** 600 mg acute dose pre-workout (single study only).
-      - Effects typically require 4–12 weeks of consistent use to manifest in cognition studies.
+      A cohort study of 12 million people aged 50 or older in South Korea compared users and non-users. Users had a **43% higher risk of stroke** over 10 years, and the link was stronger with longer use (PMID 34817582).
 
-      ## Safety profile
+      Such data do not prove a cause, because alpha-GPC was often given to people who already had health problems. The question is open, though. Anyone with a raised stroke risk should take alpha-GPC only after talking to a doctor.
 
-      Alpha-GPC is **well-tolerated**:
-      - Side effects are rare in trials; occasional mild GI upset or headache reported.
-      - No organ toxicity at typical supplemental doses.
-      - Long-term safety data (&gt;6 months) are limited.
+      ## Regulatory status
 
-      ## EFSA regulatory status
-
-      - No approved EFSA health claims for Alpha-GPC regarding memory, focus, or cognitive performance.
-      - Marketing claims like "brain performance," "memory support," or "focus enhancement" are not evidence-based per EU standards.
-
-      ## Comparison to other cholines
-
-      - **Choline bitartrate:** Cheaper, but bioavailability is lower and it does not cross the blood-brain barrier well.
-      - **CDP-choline (citicoline):** Similar mechanism, slightly better-studied in some cognitive contexts, comparable cost.
-      - **Phosphatidylcholine (lecithin):** Dietary form; less targeted delivery to brain.
+      No health claims for memory, focus or cognitive performance are authorised for alpha-GPC in the EU.
 
       ## Bottom line
 
-      Alpha-GPC is a legitimate nootropic with reasonable mechanistic support and modest clinical evidence in aging populations. It is not a cognitive enhancement shortcut for healthy, well-rested individuals with normal choline intake from diet. If you eat eggs, fish, or meat, you likely obtain adequate choline. If you are interested in cognitive experimentation, Alpha-GPC is a reasonable (if expensive) addition to a stack—but temper expectations and prioritize sleep, cardiovascular fitness, cognitive engagement, and stress management, which have far stronger evidence bases.
-
-
+      There are serious trials in patients with dementia. As a way for healthy people to gain focus, alpha-GPC is **not proven**, and the stroke signal argues against careless long-term use.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -150,4 +149,14 @@ relations:
     target: studie-36683513
     direction: outgoing
     confidence: 0.9
-    source: "pmid:23912283"
+    source: "pmid:36683513"
+  - relation: basiert_auf_studie
+    target: studie-12637119
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:12637119"
+  - relation: basiert_auf_studie
+    target: studie-34817582
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:34817582"

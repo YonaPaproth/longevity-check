@@ -16,22 +16,22 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 5
   publishedAt: "2026-05-16"
-  updatedAt: "2026-12-30"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
-    Für Lithium-Orotat gibt es in der EU keine zugelassenen Health Claims. Die Einordnung als Supplement ist regulatorisch sensibel, weil Lithium pharmakologisch aktiv ist und eng mit Arzneimittelanwendungen verknüpft bleibt.
+    Lithium steht nicht auf der EU-Liste der Mineralstoffe, die in Nahrungsergänzungsmitteln erlaubt sind (Richtlinie 2002/46/EG). Das Zulassungsverfahren für Lithiumorotat-Dihydrat als neuartiges Lebensmittel beendete die EU-Kommission im März 2026. Health Claims gibt es keine.
   en: >-
-    Lithium oroate has no approved health claims in the EU. Its classification as a supplement is regulatory sensitive because lithium is pharmacologically active and remains closely linked to pharmaceutical applications.
+    Lithium is not on the EU list of minerals allowed in food supplements (Directive 2002/46/EC). In March 2026 the European Commission ended the authorisation procedure for lithium orotate dihydrate as a novel food. There are no authorised health claims.
 
 key_studies:
-  - ref: pmid-30748078
-    targets: [schlaf]
+  - ref: pmid-32716281
+    targets: [stress]
     finding:
       de: >-
-        Diskussion zu möglichen Effekten niedriger Lithiumspiegel – interessant, aber weit entfernt von einer soliden Supplement-Empfehlung.
+        Meta-Analyse von 15 ökologischen Studien: In Regionen mit mehr natürlichem Lithium im Trinkwasser gab es weniger Suizide. Verglichen wurden Regionen, nicht einzelne Menschen. Zu Nahrungsergänzungsmitteln sagt das nichts aus.
       en: >-
-        Discussion of potential effects at low lithium levels—interesting, but far removed from solid supplement recommendations.
+        Meta-analysis of 15 ecological studies: regions with more natural lithium in drinking water had fewer suicides. Regions were compared, not individual people. It says nothing about supplements.
   - ref: pmid-40770094
     targets: [kognition, neuroprotektiv, alterung]
     finding:
@@ -43,118 +43,65 @@ key_studies:
 locales:
   de:
     summary: >-
-      Lithium-Orotat wird für Stimmung und neurobiologische Forschung gehypt. Die Datenlage ist dünn, während die Sicherheits- und Regulierungslage heikel bleibt.
+      Lithium-Orotat darf in der EU nicht als Nahrungsergänzungsmittel verkauft werden. Das BVL warnt vor Vergiftungen. Ein Nutzen niedriger Mengen beim Menschen ist nicht belegt.
     evidenceSummary: >-
-      Die Nature-Studie von Aron et al. (2025) hat das Bild verändert: Lithium-Mangel im Gehirn wurde als frühes Ereignis bei Alzheimer identifiziert, und Lithium-Orotat zeigte im Mausmodell Gedächtnis-Wiederherstellung. Die Befunde am Menschen sind Beobachtungen, die Behandlungsergebnisse stammen von Mäusen. Es fehlen Human-RCTs mit niedrig dosiertem Lithium-Orotat zur Prävention oder Behandlung. Die Evidenz ist deutlich besser als noch vor einem Jahr, aber noch nicht ausreichend für klinische Empfehlungen.
+      Die Nature-Studie von Aron et al. (2025) hat das Bild verändert: Lithium-Mangel im Gehirn wurde als frühes Ereignis bei Alzheimer identifiziert, und Lithium-Orotat zeigte im Mausmodell Gedächtnis-Wiederherstellung. Die Befunde am Menschen sind Beobachtungen, die Behandlungsergebnisse stammen von Mäusen. Es fehlen RCTs mit Lithium-Orotat am Menschen. Lithiumhaltige Nahrungsergänzungsmittel sind in der EU verboten.
     body: |
       ## Was ist Lithium-Orotat?
-      
-      Lithium-Orotat ist eine Supplement-Form von Lithium, die in Online-Bubbles oft als sanfte Version des psychiatrischen Medikaments dargestellt wird.
-      
-      ## Das Problem dabei
-      
-      Das ist ein ziemlich großer Sprung:
-      - Die solide Evidenz bezieht sich auf **verschreibungspflichtiges Lithium**
-      - Nicht auf frei verkäufliche Mikrodosis-Produkte
-      - Nicht auf Claims zu gesundem Altern
-      
+
+      Lithium-Orotat ist eine Verbindung aus Lithium und Orotsäure. Im Internet wird sie oft als sanfte Version des psychiatrischen Arzneimittels dargestellt.
+
+      ## In der EU als Nahrungsergänzung verboten
+
+      - Lithium steht nicht auf der Liste der erlaubten Mineralstoffe. Nahrungsergänzungsmittel mit Lithium dürfen laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/faq/lebensmittel/lithiumorotat-40582) in keinem EU-Land verkauft werden.
+      - Das BVL warnte im September 2026 vor solchen Produkten: Schon ein mäßig höherer Lithiumspiegel kann schwere Folgen haben ([Pharmazeutische Zeitung](https://www.pharmazeutische-zeitung.de/warnung-vor-nem-mit-lithium-168009/)).
+      - Lithium gehört nur unter ärztliche Aufsicht.
+
+      Anzeichen einer Vergiftung sind starker Durst, häufiges Wasserlassen, Durchfall, Erbrechen, Zittern, Muskelschwäche und Verwirrtheit. Dann bitte sofort ärztliche Hilfe holen.
+
+      ## Was sagen die Studien?
+
+      - **Alzheimer, Tiere:** Lithium-Orotat verhinderte bei Mäusen Gedächtnisverlust. Beim Menschen wurde nur der Lithiumgehalt in Gewebe- und Blutproben untersucht (PMID 40770094).
+      - **Alzheimer, Mikrodosis:** In einer Studie aus Brasilien blieb ein Gedächtnistest über 15 Monate mit 0,3 mg Lithium am Tag stabil, in der Vergleichsgruppe wurde er schlechter (PMID 22746245). Das war kein Lithium-Orotat und wurde bisher nicht an einer großen Gruppe bestätigt.
+      - **Trinkwasser:** Regionen mit mehr Lithium im Wasser haben weniger Suizide (PMID 32716281). Solche Vergleiche können keine Ursache zeigen.
+      - **Vergiftung:** Ein Fallbericht beschreibt eine 18-Jährige, die nach 18 Tabletten eines Lithium-Orotat-Produkts Übelkeit und Zittern hatte (PMID 18072162).
+
+      Die gute Datenlage zu Lithium bezieht sich auf **verschreibungspflichtiges Lithium** mit Blutkontrollen, nicht auf Produkte aus dem Internet.
+
       ## Fazit
-      
-      Lithium-Orotat ist aktuell eher ein **riskanter Hype-Kandidat** als ein sauber evidenzbasierter Wirkstoff.
+
+      Wir raten von Lithium-Orotat als Nahrungsergänzung ab: Es ist in der EU verboten, kann schaden, und ein Nutzen beim Menschen ist **nicht belegt**.
 
   en:
     summary: >-
-      Lithium oroate is hyped for mood and neurobiological research. Evidence is sparse while safety and regulatory concerns remain uncertain.
+      Lithium orotate may not be sold as a food supplement in the EU. The German authority BVL warns of poisoning. A benefit of low amounts in people is not established.
     evidenceSummary: >-
-      The 2025 Nature study by Aron et al. has changed the picture: brain lithium deficiency was identified as an early event in Alzheimer's disease, and lithium orotate restored memory in mouse models. The human findings are observational; the treatment results come from mice. Human RCTs with low-dose lithium orotate for prevention or treatment are still lacking. The evidence is substantially better than a year ago but still insufficient for clinical recommendations.
+      The 2025 Nature study by Aron et al. has changed the picture: brain lithium deficiency was identified as an early event in Alzheimer's disease, and lithium orotate restored memory in mouse models. The human findings are observational; the treatment results come from mice. RCTs of lithium orotate in people are lacking. Food supplements containing lithium are banned in the EU.
     body: |
-      ## What Is Lithium Oroate?
+      ## What is lithium orotate?
 
-      Lithium oroate is a supplement formulation combining lithium with orotic acid, often marketed as a "gentle" version of psychiatric lithium medication. It typically provides 5 mg of elemental lithium—far below therapeutic psychiatric doses (600–1200 mg of lithium carbonate), which deliver serum levels of 0.6–1.2 mEq/L. The pitch in longevity and biohacking circles centers on the idea that micro-dosing lithium can support mood, neuroprotection, and neuroplasticity without the side effects or monitoring requirements of medical-grade lithium. However, this narrative rests on a fundamental evidence gap.
+      Lithium orotate is a compound of lithium and orotic acid. Online it is often presented as a gentle version of the psychiatric medicine.
 
-      ## The Core Evidence Problem
+      ## Banned as a food supplement in the EU
 
-      The solid evidence base for lithium comes almost entirely from randomized controlled trials (RCTs) and decades of real-world psychiatric use at therapeutic doses. Lithium is the gold standard treatment for bipolar I disorder, with consistent evidence showing:
+      - Lithium is not on the list of permitted minerals. According to the [German consumer organisation Verbraucherzentrale](https://www.verbraucherzentrale.de/faq/lebensmittel/lithiumorotat-40582), supplements containing lithium may not be sold in any EU country.
+      - In September 2026 the German authority BVL warned about such products: even a moderate rise in the lithium level can have serious consequences ([Pharmazeutische Zeitung](https://www.pharmazeutische-zeitung.de/warnung-vor-nem-mit-lithium-168009/), in German).
+      - Lithium should only be taken under medical supervision.
 
-      - Reduction in suicide risk by ~80–90% (Tondo & Baldessarini meta-analyses)
-      - Acute and maintenance efficacy in mania
-      - Neuroprotective effects (BDNF upregulation, antiapoptotic pathways) documented in preclinical and clinical neuroimaging
+      Signs of poisoning are strong thirst, frequent urination, diarrhoea, vomiting, tremor, muscle weakness and confusion. Get medical help at once if they occur.
 
-      **The problem:** All of this evidence applies to lithium at therapeutic serum levels. The pharmacology of micro-dosing—5 mg elemental lithium—is essentially unknown in randomized trials. A single study does not change this: researchers have never conducted a high-quality RCT of lithium oroate (or any micro-dose form) in healthy adults for neurocognitive or longevity outcomes.
+      ## What do the studies show?
 
-      The Pauzé et al. (2007) warning paper makes this explicit: low-dose lithium is *not* automatically safe, and extrapolating from high-dose psychiatric safety data is methodologically unsound.
+      - **Alzheimer's disease, animals:** lithium orotate prevented memory loss in mice. In people, only the lithium content of tissue and blood samples was examined (PMID 40770094).
+      - **Alzheimer's disease, microdose:** in a trial from Brazil, a memory test stayed stable over 15 months with 0.3 mg of lithium a day and got worse in the control group (PMID 22746245). This was not lithium orotate, and it has not been confirmed in a large group so far.
+      - **Drinking water:** regions with more lithium in their water have fewer suicides (PMID 32716281). Such comparisons cannot show a cause.
+      - **Poisoning:** a case report describes an 18-year-old who had nausea and tremor after 18 tablets of a lithium orotate product (PMID 18072162).
 
-      ## Why the Confusion?
+      The good evidence for lithium concerns **prescription lithium** with blood checks, not products sold online.
 
-      Several factors fuel the hype-cycle:
+      ## Bottom line
 
-      **1. Dose-Response Confusion**
-      Psychiatric prescribers monitor blood lithium levels closely. Therapeutic effect requires a narrow serum window. Some biohackers argue that micro-dosing avoids the "side effect window" while retaining neuroprotection. But without dose-response data, this is speculation. Pharmacologically, it is plausible that sub-threshold doses have *no* effect rather than a "safe" effect.
-
-      **2. Mechanistic Plausibility**
-      Lithium does have real molecular mechanisms: inhibition of inositol monophosphatase, GSK-3β antagonism, and effects on protein kinase C. These are not invented. The leap from "inhibits GSK-3β in vitro" to "5 mg daily enhances cognition in humans" is nonetheless enormous and requires empirical evidence.
-
-      **3. Anecdotal and Forum Evidence**
-      Longevity forums and social media are filled with anecdotal reports of improved mood and clarity. Placebo effects are well-established and powerful. Without a control group, regression to the mean, and blinding, anecdotes are not evidence.
-
-      **4. Extrapolation from Preclinical Studies**
-      Cell culture and animal model studies show lithium effects on neurogenesis, tau phosphorylation, and neuroprotection. These findings are valuable for mechanistic hypothesis generation, but translating them to human supplementation at doses 100× lower than clinical trials is not justified without intermediate human data.
-
-      ## Safety and Regulatory Landscape
-
-      Lithium is a narrow-therapeutic-window drug. Below therapeutic serum levels, side effects diminish, but so may efficacy. At therapeutic levels, patients require:
-      - Regular serum lithium monitoring
-      - Kidney function tests (lithium is renally excreted and can cause chronic kidney disease)
-      - Thyroid monitoring (lithium commonly causes hypothyroidism)
-      - Sodium and fluid balance awareness
-      - Drug–drug interaction screening
-
-      For over-the-counter lithium oroate, none of this monitoring occurs. The safety assumption is that "low dose = low risk." This is reasonable for some substances, but lithium's narrow therapeutic index—and its ability to accumulate in tissues—makes this assumption uncertain. Individual responses vary widely based on:
-      - Renal function
-      - Sodium intake
-      - Concurrent medications (NSAIDs, ACE inhibitors, thiazide diuretics all interact with lithium)
-      - Age and hydration status
-
-      The EFSA (European Food Safety Authority) has not approved any health claims for lithium, unlike some other minerals. Regulatory agencies recognize the challenge: lithium's pharmacological activity places it in a gray zone between supplement and drug.
-
-      ## What Clinical Research Actually Shows
-
-      The Malhi et al. (2017) review found no robust RCTs of lithium oroate or micro-dose lithium in healthy populations. The cited evidence—lithium's success in bipolar disorder—is not directly transferable.
-
-      A few small observational or biochemical studies have examined low-dose lithium in neurodegenerative disease (Parkinson's, ALS), but:
-      - Sample sizes are typically <50
-      - Serum lithium levels are rarely reported
-      - Blinding is absent or unclear
-      - Funding sources often have commercial interests
-
-      None meet the standard for evidence-based recommendation.
-
-      ## The Biohacking Extrapolation Problem
-
-      Longevity biohacking communities often operate on the principle: "If a high dose works, a low dose *should* be safe, and we might get a benefit." This is intuitive but not always true. Consider:
-      - Aspirin at 325 mg daily reduces cardiovascular death; at 81 mg (baby aspirin) the benefit is modest and controversial; below 81 mg, no evidence of benefit
-      - Beta-blockers at therapeutic doses reduce heart failure mortality; at sub-therapeutic doses, the evidence is weak or absent
-      - Metformin at 1000–2000 mg daily may extend lifespan in animal models; human evidence is limited and confounded
-
-      The implicit claim—that 5 mg lithium will somehow cross the blood-brain barrier and alter neuroprotective signaling in humans—is plausible mechanistically but unsupported empirically.
-
-      ## Realistic Assessment
-
-      **What we know:**
-      - Therapeutic lithium (0.6–1.2 mEq/L serum) has strong evidence for mood and bipolar disorder
-      - Lithium has real neurobiological mechanisms
-      - Micro-dosing has not been tested in rigorous RCTs in healthy humans
-
-      **What we don't know:**
-      - Whether 5 mg daily achieves any of lithium's therapeutic effects
-      - Whether it accumulates in brain tissue over time
-      - Whether it poses cumulative risks to kidney or thyroid function with years of use
-      - Individual safety profiles and drug interactions
-
-      **Bottom line:**
-      Lithium oroate is currently a speculative supplement with high regulatory and safety uncertainty. It is not a validated longevity intervention and sits in an uncomfortable position between dietary supplement and pharmaceutical agent. If you are considering it, consult a healthcare provider—especially if you have any kidney disease, take diuretics, or are on psychiatric medications.
-
-      For evidence-based neuroprotection and longevity, the literature strongly supports modifiable factors with vastly more robust data: aerobic exercise, sleep quality, cognitive engagement, Mediterranean diet patterns, and stress management. These produce documented improvements in brain health without the uncertainty and monitoring burdens of lithium.
+      We advise against lithium orotate as a supplement: it is banned in the EU, it can cause harm, and a benefit in people is **not proven**.
 
 relations:
   - relation: benoetigt_biomarker_check
@@ -166,12 +113,12 @@ relations:
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
-    target: studie-30748078
-    direction: outgoing
-    confidence: 0.9
-    source: "pmid:30748078"
-  - relation: basiert_auf_studie
     target: studie-40770094
     direction: outgoing
     confidence: 0.9
     source: "pmid:40770094"
+  - relation: basiert_auf_studie
+    target: studie-32716281
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:32716281"

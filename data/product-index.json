@@ -410,7 +410,7 @@
     "doseMg": 500,
     "pricePerDayEur": 0.63,
     "form": "capsule",
-    "verdict": "akzeptabel",
+    "verdict": "nicht-empfehlenswert",
     "servingsPerPack": 60
   },
   {
@@ -838,7 +838,7 @@
     "slug": "jarrow-citrulline-1500",
     "title": "Jarrow Formulas Citrulline Malate 1500mg",
     "vendor": "Jarrow Formulas",
-    "ingredient": "taurin",
+    "ingredient": "l-citrullin",
     "containedIngredients": [
       "l-citrullin"
     ],
@@ -1492,7 +1492,7 @@
     "doseMg": 1,
     "pricePerDayEur": 0.14,
     "form": "tablet",
-    "verdict": "akzeptabel",
+    "verdict": "nicht-empfehlenswert",
     "servingsPerPack": 100
   },
   {
@@ -1514,10 +1514,10 @@
     ],
     "priceEur": 54,
     "doseMg": 3000,
-    "pricePerDayEur": 0.6,
+    "pricePerDayEur": 1.8,
     "form": "tablet",
-    "verdict": "empfehlenswert",
-    "servingsPerPack": 90
+    "verdict": "akzeptabel",
+    "servingsPerPack": 30
   },
   {
     "slug": "life-extension-lutein-zeaxanthin",
@@ -3403,21 +3403,6 @@
     "servingsPerPack": 60
   },
   {
-    "slug": "pure-encapsulations-lions-mane",
-    "title": "Pure Encapsulations Lion's Mane 500",
-    "vendor": "Pure Encapsulations",
-    "ingredient": "lion-s-mane",
-    "containedIngredients": [
-      "lion-s-mane"
-    ],
-    "priceEur": 54,
-    "doseMg": 500,
-    "pricePerDayEur": 0.6,
-    "form": "capsule",
-    "verdict": "empfehlenswert",
-    "servingsPerPack": 90
-  },
-  {
     "slug": "pure-encapsulations-magnesium-citrate",
     "title": "Pure Encapsulations Magnesium Citrate",
     "vendor": "Pure Encapsulations",
@@ -4343,7 +4328,7 @@
     "doseMg": 415,
     "pricePerDayEur": 1.53,
     "form": "capsule",
-    "verdict": "empfehlenswert",
+    "verdict": "nicht-empfehlenswert",
     "servingsPerPack": 60
   },
   {
@@ -4404,10 +4389,10 @@
     ],
     "priceEur": 118,
     "doseMg": 415,
-    "pricePerDayEur": 1.97,
+    "pricePerDayEur": 3.93,
     "form": "capsule",
-    "verdict": "empfehlenswert",
-    "servingsPerPack": 60
+    "verdict": "nicht-empfehlenswert",
+    "servingsPerPack": 30
   },
   {
     "slug": "thorne-selenomethionine-200",

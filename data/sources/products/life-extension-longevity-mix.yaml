@@ -21,17 +21,18 @@ meta:
   affiliateUrl: ""
   priceEur: 54
   doseMg: 3000
-  servingsPerPack: 90
-  pricePerDayEur: 0.6
+  servingsPerPack: 30
+  pricePerDayEur: 1.8
   form: tablet
   availableInDE: true
   publishedAt: "2026-05-17"
+  updatedAt: "2027-01-01"
   lastPriceCheck: "2026-05-17"
   featuredImage: ""
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -40,10 +41,10 @@ ratings:
       de: "Breites Spektrum aus B-Vitaminen, Mineralien und sekundären Pflanzenstoffen deckt die wichtigsten Basisnutrien ab."
       en: "Broad spectrum of B vitamins, minerals, and phytonutrients covers the most important baseline nutrients."
   valueForMoney:
-    score: 7
+    score: 4
     explanation:
-      de: "0,60 € pro Portion für 78 Zutaten ist fair, auch wenn einige Dosierungen moderat bleiben."
-      en: "€0.60 per serving for 78 ingredients is fair, even if some doses remain modest."
+      de: "Bei 8 Tabletten täglich kostet ein Tag rund 1,80 €. Das ist viel für ein Multipräparat."
+      en: "At 8 tablets a day, one day costs about €1.80. That is a lot for a multinutrient product."
   productQuality:
     score: 8
     explanation:
@@ -60,31 +61,42 @@ ratings:
       de: "Stichprobenuntersuchungen auf Schwermetalle und Potenz werden veröffentlicht."
       en: "Batch testing for heavy metals and potency is published."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion von 8 Tabletten enthält laut Etikett 105 mg Vitamin B6. Sie liegt weit über der Obergrenze von 12 mg pro Tag für Erwachsene, die Vitamin B6 aus der Nahrung einschließt."
+    en: "According to the label, the daily serving of 8 tablets contains 105 mg of vitamin B6. This is far above the upper level of 12 mg a day for adults, which includes vitamin B6 from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "Multinährstoff mit 78 Inhaltsstoffen inkl. aktiven B-Vitaminen, Carotinoiden und Pflanzenextrakten für tägliche Basisversorgung."
-    verdictNote: "Solider All-in-One-Komplex für alle, die nicht 10 Einzelpräparate dosieren wollen."
+    verdictNote: "Breites Multipräparat. Die Tagesportion enthält 105 mg Vitamin B6, fast das Neunfache der EFSA-Obergrenze von 12 mg pro Tag; nur nach ärztlicher Rücksprache."
     body:
       description: "Life Extension Mix Tablets liefern ein breites Fundament aus aktiven B-Vitaminen, organischen Mineralien, Carotinoiden, Standardisaten aus Brokkoli, Grüntee und Resveratrol sowie Spurenelementen wie Bor."
       pros:
         - "Aktive Coenzymformen (P-5-P, Methylfolat, Methylcobalamin)"
         - "Plant-based Antioxidantien wie Quercetin, PQQ, Lutein"
-        - "Tabletten lassen sich teilen, wenn halbe Dosis reicht"
       cons:
+        - "105 mg Vitamin B6 pro Tagesportion: Das liegt weit über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene"
+        - "8 Tabletten pro Tag"
         - "Einige Mineralien wie Magnesium sind nur symbolisch dosiert"
         - "Tabletten relativ groß und schwer zu schlucken"
-      usage: "3 Tabletten täglich zu Mahlzeiten mit Fett und Eiweiß aufteilen, um fettlösliche Carotinoide besser aufzunehmen."
+      usage: "Der Hersteller nennt 8 Tabletten täglich, auf die Mahlzeiten verteilt. Diese Menge enthält 105 mg Vitamin B6 und liegt weit über der EFSA-Obergrenze von 12 mg pro Tag für Erwachsene: nur nach ärztlicher Rücksprache einnehmen. Bei Kribbeln oder Taubheitsgefühl absetzen und ärztlich abklären lassen."
   en:
     summary: "Multinutrient with 78 ingredients including active B vitamins, carotenoids, and plant extracts for daily baseline nutrition."
-    verdictNote: "A solid all-in-one complex for those who don't want to manage 10 separate supplements."
+    verdictNote: "Broad multinutrient product. The daily serving contains 105 mg of vitamin B6, almost nine times the EFSA upper level of 12 mg per day; only on medical advice."
     body:
       description: "Life Extension Mix Tablets provide a broad foundation of active B vitamins, organic minerals, carotenoids, standardized extracts from broccoli, green tea, and resveratrol, plus trace minerals like boron."
       pros:
         - "Active coenzyme forms (P-5-P, methylfolate, methylcobalamin)"
         - "Plant-based antioxidants including quercetin, PQQ, and lutein"
-        - "Tablets can be split if a half dose is sufficient"
       cons:
+        - "105 mg of vitamin B6 per daily serving: this is far above the EFSA upper level of 12 mg per day for adults"
+        - "8 tablets a day"
         - "Some minerals like magnesium are only token-dosed"
         - "Tablets are relatively large and can be difficult to swallow"
-      usage: "Split 3 tablets across meals containing fat and protein to improve absorption of fat-soluble carotenoids."
+      usage: "The manufacturer states 8 tablets daily, divided over meals. This amount contains 105 mg of vitamin B6 and is far above the EFSA upper level of 12 mg per day for adults: take only on medical advice. If you notice tingling or numbness, stop and see a doctor."
 ---
