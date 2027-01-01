@@ -1,19 +1,19 @@
 ---
 /** Says why a safety rule limits the verdict of a product, whatever its score. */
 interface Props {
-  cap: { rule: 'eu-rule' | 'eu-unconfirmed' | 'upper-level'; reason: string; sourceLabel: string; sourceUrl: string; checkedAt: Date };
+  cap: { rule: 'eu-rule' | 'eu-unconfirmed' | 'upper-level' | 'official-advice'; reason: string; sourceLabel: string; sourceUrl: string; checkedAt: Date };
   locale: 'de' | 'en';
 }
 const { cap, locale } = Astro.props;
 const text = {
   de: {
-    title: { 'eu-rule': 'Sicherheitsregel: EU-Vorschrift', 'eu-unconfirmed': 'EU-Zulassung nicht bestätigt', 'upper-level': 'Sicherheitsregel: Obergrenze erreicht oder überschritten' },
-    effect: { 'eu-rule': 'Deshalb empfehlen wir das Produkt unabhängig vom Score nicht.', 'eu-unconfirmed': 'Bis dahin empfehlen wir das Produkt unabhängig vom Score nicht.', 'upper-level': 'Deshalb lautet das Urteil unabhängig vom Score höchstens „Akzeptabel“.' },
+    title: { 'eu-rule': 'Sicherheitsregel: EU-Vorschrift', 'eu-unconfirmed': 'EU-Zulassung nicht bestätigt', 'upper-level': 'Sicherheitsregel: Obergrenze erreicht oder überschritten', 'official-advice': 'Sicherheitsregel: Behörde rät ab' },
+    effect: { 'eu-rule': 'Deshalb empfehlen wir das Produkt unabhängig vom Score nicht.', 'eu-unconfirmed': 'Bis dahin empfehlen wir das Produkt unabhängig vom Score nicht.', 'upper-level': 'Deshalb lautet das Urteil unabhängig vom Score höchstens „Akzeptabel“.', 'official-advice': 'Deshalb lautet das Urteil unabhängig vom Score höchstens „Akzeptabel“.' },
     source: 'Quelle', checked: 'geprüft am',
   },
   en: {
-    title: { 'eu-rule': 'Safety rule: EU law', 'eu-unconfirmed': 'EU authorisation not confirmed', 'upper-level': 'Safety rule: upper level reached or exceeded' },
-    effect: { 'eu-rule': 'We therefore do not recommend this product, whatever its score.', 'eu-unconfirmed': 'Until then we do not recommend this product, whatever its score.', 'upper-level': 'The verdict is therefore “Acceptable” at most, whatever the score.' },
+    title: { 'eu-rule': 'Safety rule: EU law', 'eu-unconfirmed': 'EU authorisation not confirmed', 'upper-level': 'Safety rule: upper level reached or exceeded', 'official-advice': 'Safety rule: official advice against it' },
+    effect: { 'eu-rule': 'We therefore do not recommend this product, whatever its score.', 'eu-unconfirmed': 'Until then we do not recommend this product, whatever its score.', 'upper-level': 'The verdict is therefore “Acceptable” at most, whatever the score.', 'official-advice': 'The verdict is therefore “Acceptable” at most, whatever the score.' },
     source: 'Source', checked: 'checked on',
   },
 }[locale];

@@ -50,6 +50,15 @@ ratings:
       de: "Nutricost verweist auf Third-Party-Testing und NSF-zertifizierte GMP-Herstellung. Das ist stärker als bei vielen Budgetmarken, auch wenn es kein NSF Sport-Zertifikat ist."
       en: "Nutricost references third-party testing and NSF-certified GMP production — stronger than many budget brands, even if it is not NSF Sport certified."
 
+safetyCap:
+  rule: official-advice
+  reason:
+    de: "Das Bundesinstitut für Risikobewertung (BfR) rät von Nahrungsergänzungsmitteln mit Ashwagandha ab: Es gibt Fallberichte zu Leberschäden, und eine sichere Menge ist nicht bekannt."
+    en: "Germany's Federal Institute for Risk Assessment (BfR) advises against food supplements with ashwagandha: there are case reports of liver damage, and no safe amount is known."
+  sourceLabel: "BfR (2024)"
+  sourceUrl: "https://www.bfr.bund.de/cm/349/ashwagandha-food-supplements-with-potential-health-risks.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "KSM-66-Ashwagandha mit 600 mg pro Kapsel zu einem sehr guten Preis."

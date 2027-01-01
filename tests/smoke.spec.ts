@@ -110,6 +110,7 @@ test('product pages state the safety rule and show the capped verdict', async ({
     ['/produkte/thorne-red-yeast-rice-cholesterol', 'eu-rule', 'Nicht empfehlenswert'],
     ['/produkte/elevant-prime-nmn-125', 'eu-unconfirmed', 'Nicht empfehlenswert'],
     ['/en/products/now-foods-zinc-50', 'upper-level', 'Acceptable'],
+    ['/produkte/jarrow-ashwagandha-ksm66', 'official-advice', 'Akzeptabel'],
   ]) {
     await page.goto(url);
     await expect(page.locator(`[data-safety-cap="${rule}"] a`)).toHaveAttribute('href', /^https:/);

@@ -37,7 +37,7 @@ const feed = z.strictObject({
     ratings: z.record(dimensions, z.strictObject({ score, explanation: text })),
     transparencyScore: score, verdict: text, reasoning: text,
     safetyCap: z.strictObject({
-      rule: z.enum(['eu-rule', 'eu-unconfirmed', 'upper-level']), reason: text, sourceLabel: text, sourceUrl: z.url(), checkedAt: date,
+      rule: z.enum(['eu-rule', 'eu-unconfirmed', 'upper-level', 'official-advice']), reason: text, sourceLabel: text, sourceUrl: z.url(), checkedAt: date,
     }).nullable(),
   })),
   claims: z.array(z.strictObject({

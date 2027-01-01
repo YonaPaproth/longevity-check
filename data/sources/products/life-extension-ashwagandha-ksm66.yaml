@@ -51,6 +51,15 @@ ratings:
       de: "Jede Charge wird über unabhängige US-Labore auf Schwermetalle und Pestizide geprüft."
       en: "Each batch is tested by independent US labs for heavy metals and pesticides."
 
+safetyCap:
+  rule: official-advice
+  reason:
+    de: "Das Bundesinstitut für Risikobewertung (BfR) rät von Nahrungsergänzungsmitteln mit Ashwagandha ab: Es gibt Fallberichte zu Leberschäden, und eine sichere Menge ist nicht bekannt."
+    en: "Germany's Federal Institute for Risk Assessment (BfR) advises against food supplements with ashwagandha: there are case reports of liver damage, and no safe amount is known."
+  sourceLabel: "BfR (2024)"
+  sourceUrl: "https://www.bfr.bund.de/cm/349/ashwagandha-food-supplements-with-potential-health-risks.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "300 mg KSM-66 Markenextrakt pro Kapsel, drittanbieter-getestet für Stressmarker und Schlaf-Kontexte."
