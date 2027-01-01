@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1258,
-    "high": 547,
-    "medium": 711
+    "total": 1253,
+    "high": 545,
+    "medium": 708
   },
   "entries": [
     {
@@ -217,6 +217,14 @@
       "excerpt": "1 capsule daily with a meal. During acute stress, take one capsule morning and evening, provided stomach tolerability is maintained."
     },
     {
+      "fingerprint": "04b0ac7a991cb3ac",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/sunday-natural-ashwagandha-600.mdx",
+      "match": "cortisol",
+      "excerpt": "explanation: \"Ashwagandha (KSM-66) has been tested in several small RCTs. They show lower cortisol and better sleep; meta-analyses disagree on perceived stress.\""
+    },
+    {
       "fingerprint": "04b70d6571cfd7ca",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -287,14 +295,6 @@
       "file": "src/content/ingredients/l-tyrosin.mdx",
       "match": "Stress",
       "excerpt": "In Tierversuchen kann akuter **Stress** Noradrenalin und Dopamin im Gehirn verringern. Die Hypothese lautet, dass zusätzliches Tyrosin die Synthese dann stützt. Die hier genannten…"
-    },
-    {
-      "fingerprint": "061a42b70118a13d",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sunday-natural-ashwagandha-600.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "explanation: \"Ashwagandha (KSM-66) hat gute RCT-Evidenz für Stressreduktion, Cortisol und Schlafqualität.\""
     },
     {
       "fingerprint": "069ecc333e732c33",
@@ -1329,14 +1329,6 @@
       "excerpt": "Vitamin B3 is biochemically essential and interesting, but supplement evidence frequently doesn't match the enthusiasm of the longevity community. Use it as a baseline micronutrie…"
     },
     {
-      "fingerprint": "19e248d2b21be673",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sunday-natural-ashwagandha-600.mdx",
-      "match": "Cortisol",
-      "excerpt": "explanation: \"Ashwagandha (KSM-66) hat gute RCT-Evidenz für Stressreduktion, Cortisol und Schlafqualität.\""
-    },
-    {
       "fingerprint": "19fde23976918b68",
       "severity": "high",
       "rule": "disease-treatment",
@@ -1439,14 +1431,6 @@
       "file": "src/content/products/life-extension-optimized-saffron.mdx",
       "match": "Stimmung",
       "excerpt": "explanation: \"Satiereal ist ein patentierter Safranextrakt (Crocus sativus) mit eigenen klinischen Studien. Mehrere randomisierte, placebokontrollierte Studien zeigen signifikante…"
-    },
-    {
-      "fingerprint": "1c957573c59f2d2d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/resveratrol.mdx",
-      "match": "wirkt",
-      "excerpt": "- **Indirekte Aktivierung via AMPK**: Neuere Daten legen nahe, dass Resveratrol eher über PDE4-Hemmung → cAMP-Erhöhung → AMPK-Aktivierung → SIRT1-Deacetylierung wirkt"
     },
     {
       "fingerprint": "1cab931a20ce1acc",
@@ -1785,14 +1769,6 @@
       "excerpt": "Choudhary et al. (2017, n=50 mit leichter kognitiver Beeinträchtigung, 8 Wochen): Verbesserung von Gedächtnis, Aufmerksamkeit und Informationsverarbeitungsgeschwindigkeit auf stan…"
     },
     {
-      "fingerprint": "24b3350079a5ec6d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/lion-s-mane.mdx",
-      "match": "Anti-Aging",
-      "excerpt": "- **Anti-Aging oder Lebenserwartung**: Nicht untersucht"
-    },
-    {
       "fingerprint": "24d2a6bbeff07c92",
       "severity": "high",
       "rule": "disease-treatment",
@@ -1967,6 +1943,14 @@
       "file": "src/content/en/ingredients/ashwagandha.mdx",
       "match": "stress",
       "excerpt": "finding: \"Meta-analysis (7 studies on cortisol, 6 on perceived stress, 488 participants): cortisol fell by 1.16 µg/dL, perceived stress did not change significantly (SMD −0.36; p …"
+    },
+    {
+      "fingerprint": "286c3e9f7a343f75",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/lion-s-mane.mdx",
+      "match": "depression",
+      "excerpt": "Beyond NGF, BDNF-elevating effects have been documented in animal and cell studies. BDNF is particularly relevant for hippocampal neurogenesis and plasticity — processes linked to…"
     },
     {
       "fingerprint": "288164cfb65819c8",
@@ -2679,14 +2663,6 @@
       "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
       "match": "Stress",
       "excerpt": "explanation: \"Begrenzte Evidenz (Stufe 3): Kleine, kurze Studien fanden einzelne kognitive Vorteile unter akutem Stress, meist mit 100–150 mg/kg.\""
-    },
-    {
-      "fingerprint": "3d6ce623aa54a6b7",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/sunday-natural-ashwagandha-600.mdx",
-      "match": "Stressreduktion",
-      "excerpt": "explanation: \"Ashwagandha (KSM-66) hat gute RCT-Evidenz für Stressreduktion, Cortisol und Schlafqualität.\""
     },
     {
       "fingerprint": "3d8db348d4851111",
@@ -3505,6 +3481,14 @@
       "excerpt": "- Bei Nahrungsmengen: **sicher**"
     },
     {
+      "fingerprint": "5157728da99ff05d",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/en/products/sunday-natural-ashwagandha-600.mdx",
+      "match": "stress",
+      "excerpt": "explanation: \"Ashwagandha (KSM-66) has been tested in several small RCTs. They show lower cortisol and better sleep; meta-analyses disagree on perceived stress.\""
+    },
+    {
       "fingerprint": "51f914a555f88261",
       "severity": "high",
       "rule": "disease-treatment",
@@ -4031,14 +4015,6 @@
       "file": "src/content/en/ingredients/rhodiola.mdx",
       "match": "Burnout",
       "excerpt": "| **Best use case** | Exams, night shifts, acute stress | Burnout prevention, sleep, testosterone |"
-    },
-    {
-      "fingerprint": "60811bf2a8548728",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/resveratrol.mdx",
-      "match": "erhöht",
-      "excerpt": "- **PGC-1α und Mitochondrien**: Resveratrol erhöht in Tiermodellen die mitochondriale Biogenese und oxidative Kapazität"
     },
     {
       "fingerprint": "611972ad528550b8",
@@ -6777,14 +6753,6 @@
       "excerpt": "Feines Glycinpulver im 216-g-Beutel, jede Portion (1 Messlöffel) liefert 1 g reine Aminosäure ohne Geschmack. Ideal für Abenddrinks oder als Süßungsmittel in Proteinshakes."
     },
     {
-      "fingerprint": "a965e06b7448e4d3",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/sunday-natural-ashwagandha-600.mdx",
-      "match": "stress",
-      "excerpt": "explanation: \"Ashwagandha (KSM-66) has good RCT evidence for stress reduction, cortisol, and sleep quality.\""
-    },
-    {
       "fingerprint": "a999cd4ff21f2c6a",
       "severity": "high",
       "rule": "disease-treatment",
@@ -8041,14 +8009,6 @@
       "excerpt": "At 300–600 mg/day, ALA is considered **likely safe** in most people. Side effects at higher doses include nausea, rash, and in rare cases, hypoglycemia—particularly problematic in…"
     },
     {
-      "fingerprint": "c986cc533b92830f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/products/sunday-natural-ashwagandha-600.mdx",
-      "match": "cortisol",
-      "excerpt": "explanation: \"Ashwagandha (KSM-66) has good RCT evidence for stress reduction, cortisol, and sleep quality.\""
-    },
-    {
       "fingerprint": "c9963ec8efdb118c",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -8441,6 +8401,14 @@
       "excerpt": "Saffron is the dried stigma of *Crocus sativus*. As a culinary spice it is famously expensive; as a supplement it is usually sold as a standardised extract. In research, saffron i…"
     },
     {
+      "fingerprint": "d5ba52958b97bf48",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/lion-s-mane.mdx",
+      "match": "Anti-Aging",
+      "excerpt": "- **Anti-Aging oder Lebenserwartung**: Beim Menschen nicht untersucht"
+    },
+    {
       "fingerprint": "d5ec41fa2c1167a2",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8519,14 +8487,6 @@
       "file": "src/content/products/megfood-blood-builder-iron.mdx",
       "match": "wirkt",
       "excerpt": "explanation: \"Das Produkt wirkt durch den 'Blood Builder'-Ansatz etwas marketingnäher als nüchterne Apothekenprodukte. Trotzdem bleibt der Einsatzzweck nachvollziehbar.\""
-    },
-    {
-      "fingerprint": "d818172de53f5fc8",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/lion-s-mane.mdx",
-      "match": "depression",
-      "excerpt": "Beyond NGF, BDNF-elevating effects have been documented in animal and cell studies. BDNF is particularly relevant for hippocampal neurogenesis and synaptic plasticity — processes …"
     },
     {
       "fingerprint": "d82a2b6f8609e8d8",
