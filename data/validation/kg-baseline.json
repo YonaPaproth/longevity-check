@@ -3,8 +3,8 @@
   "tool": "validate-kg",
   "note": "Known KG findings accepted as a regression baseline. Do not edit by hand: regenerate with `pnpm validate:kg:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "errors": 69,
-    "warnings": 2
+    "errors": 68,
+    "warnings": 1
   },
   "entries": [
     {
@@ -62,14 +62,6 @@
       "rootCause": "study-relation-file-without-study-entity",
       "message": "Relation file \"data/relations/by-entity/studie-12791609.json\" references source entity \"studie-12791609\" which has no entity file",
       "file": "data/relations/by-entity/studie-12791609.json"
-    },
-    {
-      "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-17138823.json|Relation file \"data/relations/by-entity/studie-17138823.json\" references source entity \"studie-17138823\" which has no entity file",
-      "severity": "error",
-      "code": "MISSING_RELATION_SOURCE",
-      "rootCause": "study-relation-file-without-study-entity",
-      "message": "Relation file \"data/relations/by-entity/studie-17138823.json\" references source entity \"studie-17138823\" which has no entity file",
-      "file": "data/relations/by-entity/studie-17138823.json"
     },
     {
       "fingerprint": "error|MISSING_RELATION_SOURCE|data/relations/by-entity/studie-18072817.json|Relation file \"data/relations/by-entity/studie-18072817.json\" references source entity \"studie-18072817\" which has no entity file",
@@ -566,14 +558,6 @@
       "rootCause": "study-entity-migration-pending",
       "message": "Entity \"multivitamin\" references study target \"studie-42031092\" which has no entity file yet (migration pending)",
       "file": "data/relations/by-entity/multivitamin.json"
-    },
-    {
-      "fingerprint": "warning|MISSING_STUDY_ENTITY|data/relations/by-entity/vitamin-k2.json|Entity \"vitamin-k2\" references study target \"studie-17138823\" which has no entity file yet (migration pending)",
-      "severity": "warning",
-      "code": "MISSING_STUDY_ENTITY",
-      "rootCause": "study-entity-migration-pending",
-      "message": "Entity \"vitamin-k2\" references study target \"studie-17138823\" which has no entity file yet (migration pending)",
-      "file": "data/relations/by-entity/vitamin-k2.json"
     }
   ]
 }

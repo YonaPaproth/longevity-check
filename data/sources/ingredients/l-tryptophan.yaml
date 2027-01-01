@@ -28,48 +28,59 @@ key_studies:
     targets: [schlaf]
     finding:
       de: >-
-        Frühe Humanstudien zeigen potenzielle Vorteile für Einschlafzeit und Schlafqualität.
+        Review (40 kontrollierte Studien): Ab 1 g machte Tryptophan müder und verkürzte die Einschlafzeit, am ehesten bei leichter Schlaflosigkeit. Bei schwerer Schlaflosigkeit waren die Ergebnisse gemischt.
       en: >-
-        Early human studies show potential benefits for sleep onset time and sleep quality.
+        Review (40 controlled studies): from 1 g, tryptophan increased sleepiness and shortened the time to fall asleep, mainly in mild insomnia. In severe insomnia, results were mixed.
   - ref: pmid-20651948
-    targets: [verdauung]
+    targets: [depression]
     finding:
       de: >-
-        Review: Tryptophan ist neurobiologisch relevant, aber Effekte hängen stark vom Kontext ab.
+        Review: Tryptophan ist der einzige Vorläufer von Serotonin. Klinische Studien geben erste Hinweise auf einen Nutzen bei psychischen Erkrankungen, vor allem zusammen mit anderen Mitteln.
       en: >-
-        Review: Tryptophan is neurobiologically relevant, but effects depend strongly on context.
+        Review: tryptophan is the sole precursor of serotonin. Clinical trials give initial signs of a benefit in psychiatric disorders, particularly in combination with other agents.
   - ref: pmid-33574223
-    targets: [verdauung]
+    targets: [stress]
     finding:
       de: >-
-        Tryptophan beeinflusst serotonerge Systeme plausibel, aber Supplementeffekte sind nicht automatisch groß.
+        Systematischer Review (21 Studien) zu künstlich gesenktem Tryptophan: Weniger Tryptophan löste nicht durchgehend Angst aus. Die Einnahme von Tryptophan wurde hier nicht geprüft.
       en: >-
-        Tryptophan plausibly influences serotonergic systems, but supplementation effects are not automatically substantial.
+        Systematic review (21 studies) of artificially lowered tryptophan: less tryptophan did not consistently cause anxiety. Taking tryptophan was not tested here.
+  - ref: pmid-33942088
+    targets: [schlaf]
+    finding:
+      de: >-
+        Meta-Analyse (4 Studien ausgewertet): Mit Tryptophan waren Menschen nachts kürzer wach, deutlicher ab 1 g. Andere Schlafwerte änderten sich nicht.
+      en: >-
+        Meta-analysis (4 studies pooled): with tryptophan, people were awake for less time at night, more clearly from 1 g. Other sleep measures did not change.
 
 locales:
   de:
     summary: >-
       L-Tryptophan ist die Vorstufe von Serotonin und Melatonin. Für Schlaf- und Stimmungsfragen biologisch plausibel, aber die direkte Wirkung als Supplement bleibt begrenzt.
     evidenceSummary: >-
-      L-Tryptophan ist biologisch plausibel für Schlaf und Stimmung, da es Vorstufe von Serotonin und Melatonin ist. Es gibt positive Daten, aber die Effekte sind meist moderat und variabel. Die direkte Wirkung ist oft schwächer als bei gezielteren Stoffen wie 5-HTP oder Melatonin.
+      Eine Meta-Analyse fand kürzere Wachzeiten in der Nacht, deutlicher ab 1 g; andere Schlafwerte änderten sich nicht. Ein älterer Review beschreibt ab 1 g mehr Müdigkeit und schnelleres Einschlafen, vor allem bei leichter Schlaflosigkeit. Zur Stimmung gibt es nur erste Hinweise.
     body: |
       ## Was ist L-Tryptophan?
-      
+
       L-Tryptophan ist eine essenzielle Aminosäure und Vorstufe von **Serotonin** und **Melatonin**.
-      
+
+      ## Was zeigen die Studien?
+
+      Ab 1 g machte Tryptophan in älteren Studien müder und verkürzte die Einschlafzeit, am ehesten bei leichter Schlaflosigkeit (PMID 6764927). Eine Meta-Analyse fand kürzere Wachzeiten in der Nacht, aber keine Änderung anderer Schlafwerte (PMID 33942088).
+
       ## Was ist das Problem in der Praxis?
-      
+
       Die Umwandlung ist nicht automatisch effizient, und Tryptophan konkurriert mit anderen Aminosäuren beim Transport.
-      
+
       ## Fazit
-      
+
       L-Tryptophan ist **plausibel, aber nicht maximal effizient**. Eher ein sanfter Kandidat als ein klarer Gamechanger.
 
   en:
     summary: >-
       L-tryptophan is the precursor to serotonin and melatonin. Biologically plausible for sleep and mood, but direct supplementation effects remain limited and variable.
     evidenceSummary: >-
-      L-tryptophan is biologically plausible for sleep and mood because it serves as a precursor to both serotonin and melatonin. Evidence exists showing modest benefits, but effects are typically moderate and context-dependent. Direct supplementation is often weaker than more targeted alternatives such as 5-HTP or melatonin, and absorption depends on intestinal amino acid competition.
+      A meta-analysis found less time awake at night, more clearly from 1 g; other sleep measures did not change. An older review describes more sleepiness and faster sleep onset from 1 g, mainly in mild insomnia. For mood, there are only initial signs.
     body: |
       ## What is L-Tryptophan?
 
@@ -113,13 +124,11 @@ locales:
 
       ## Evidence from Clinical Studies
 
-      Early human studies from the 1970s and 1980s (Hartmann et al., 1982) showed that tryptophan supplementation could modestly improve sleep onset latency and slow-wave sleep in some individuals—reductions in time to sleep onset of roughly 10-20 minutes in responders, with mixed results on overall sleep quality. These studies, however, were small, lacked robust placebo controls, and had methodological limitations.
+      **Sleep:** A 1982 review of 40 controlled studies (Hartmann, PMID 6764927) found that 1 g or more increased sleepiness and shortened the time to fall asleep, mainly in people with mild insomnia. Results were mixed in severe insomnia. A newer meta-analysis (Sutanto et al. 2022, PMID 33942088) found less time awake at night, more clearly from 1 g. Other sleep measures did not change.
 
-      More recent meta-analyses and systematic reviews suggest tryptophan is less consistently effective than once hoped. A 2009 review by Richard et al. examining the role of tryptophan in mood and cognition concluded that while tryptophan is neurobiologically relevant, actual effects depend strongly on context—individual genetics, baseline inflammation, concurrent medications, diet, and stress all modulate the response.
+      **Mood:** A 2009 review (Richard et al., PMID 20651948) describes initial evidence of a benefit in psychiatric disorders, particularly in combination with other agents.
 
-      For mood, individual studies show variable results. Some suggest improvements in mood or anxiety in certain populations (particularly those with subclinical or mild mood symptoms), but large, well-controlled trials in clinical depression are limited. Effect sizes where reported are often small to moderate.
-
-      Young et al. (2013) highlighted that tryptophan depletion can acutely worsen mood in vulnerable individuals, suggesting that adequate tryptophan is necessary for normal mood. However, supplementing *beyond* adequacy does not show a dose-response improvement—more tryptophan does not necessarily equal better mood.
+      **Anxiety:** When tryptophan is artificially lowered, anxiety does not consistently increase, according to a systematic review of 21 studies (Schopman et al. 2021, PMID 33574223). This does not test taking tryptophan as a supplement.
 
       ## Comparison to Alternatives
 
@@ -141,7 +150,7 @@ locales:
 
       ## Conclusion
 
-      L-tryptophan is biologically plausible for sleep and mood support because it is the rate-limiting substrate for serotonin and melatonin synthesis. However, it is not maximally efficient in practice. Amino acid competition during digestion, variable enzymatic conversion, and context-dependent metabolism all reduce real-world efficacy. Clinical evidence shows modest, variable benefits at best—often comparable to placebo in well-designed studies.
+      L-tryptophan is biologically plausible for sleep and mood support because it is the rate-limiting substrate for serotonin and melatonin synthesis. However, it is not maximally efficient in practice. Amino acid competition during digestion, variable enzymatic conversion, and context-dependent metabolism all reduce real-world efficacy. Clinical studies show limited effects on sleep, mainly from 1 g, and only initial signs for mood.
 
       For individuals seeking targeted serotonergic or melatonergic support, 5-HTP or melatonin are typically more reliable choices. L-tryptophan remains a reasonable option for those wanting a gentle, indirect approach or for whom other interventions are not suitable, but it should not be expected to produce dramatic shifts in mood or sleep. It is best viewed as part of a broader nutritional and lifestyle foundation—ensuring adequate dietary protein, B vitamins, iron, and stress management—rather than as a standalone nootropic.
 
@@ -162,14 +171,19 @@ relations:
     target: studie-6764927
     direction: outgoing
     confidence: 0.9
-    source: "pmid:6818213"
+    source: "pmid:6764927"
   - relation: basiert_auf_studie
     target: studie-20651948
     direction: outgoing
     confidence: 0.9
-    source: "pmid:19734380"
+    source: "pmid:20651948"
   - relation: basiert_auf_studie
     target: studie-33574223
     direction: outgoing
     confidence: 0.9
-    source: "pmid:23689751"
+    source: "pmid:33574223"
+  - relation: basiert_auf_studie
+    target: studie-33942088
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:33942088"

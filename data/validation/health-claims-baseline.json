@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1253,
-    "high": 545,
-    "medium": 708
+    "total": 1244,
+    "high": 543,
+    "medium": 701
   },
   "entries": [
     {
@@ -737,14 +737,6 @@
       "excerpt": "title: \"Ashwagandha eliminates stress and lowers your cortisol permanently\""
     },
     {
-      "fingerprint": "0da9646d1f43ddea",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/l-tryptophan.mdx",
-      "match": "depression",
-      "excerpt": "For mood, individual studies show variable results. Some suggest improvements in mood or anxiety in certain populations (particularly those with subclinical or mild mood symptoms)…"
-    },
-    {
       "fingerprint": "0dbfbdcf7c3e7251",
       "severity": "high",
       "rule": "drug-comparison",
@@ -1281,14 +1273,6 @@
       "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber schnellere Reaktionen nach einer Einzeldosis sind vergleichsweise gut gezeigt. Der Effekt a…"
     },
     {
-      "fingerprint": "192e691b80811a6c",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-l-tryptophan-500.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "explanation: \"L-Tryptophan kann Schlafqualität und Stimmung moderat unterstützen, Datenlage ist ordentlich aber nicht überwältigend.\""
-    },
-    {
       "fingerprint": "195249884786b9ff",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -1471,14 +1455,6 @@
       "file": "src/content/en/ingredients/l-tryptophan.mdx",
       "match": "cortisol",
       "excerpt": "Moreover, tryptophan metabolism is subject to the kynurenine pathway. Under conditions of inflammation or immune activation (such as illness, stress, or high cortisol), an enzyme …"
-    },
-    {
-      "fingerprint": "1d3dd51e3b092c8f",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/l-tryptophan.mdx",
-      "match": "stress",
-      "excerpt": "More recent meta-analyses and systematic reviews suggest tryptophan is less consistently effective than once hoped. A 2009 review by Richard et al. examining the role of tryptopha…"
     },
     {
       "fingerprint": "1dbf30d5102321c2",
@@ -2439,14 +2415,6 @@
       "file": "src/content/en/claims/nmn-extends-lifespan.mdx",
       "match": "longevity",
       "excerpt": "**Exaggerated.** The underlying research area — NAD+ metabolism, sirtuins, and ageing biology — is a legitimate and active field of science. The direct claim that NMN extends huma…"
-    },
-    {
-      "fingerprint": "35d64e73acd9324a",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tryptophan.mdx",
-      "match": "Schlaf",
-      "excerpt": "evidenceSummary: \"L-Tryptophan ist biologisch plausibel für Schlaf und Stimmung, da es Vorstufe von Serotonin und Melatonin ist. Es gibt positive Daten, aber die Effekte sind meis…"
     },
     {
       "fingerprint": "360e0571b370be98",
@@ -4633,14 +4601,6 @@
       "excerpt": "L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber schnellere Reaktionen nach einer Einzeldosis sind vergleichsweise gut gezeigt. Der Effekt a…"
     },
     {
-      "fingerprint": "703414f705286796",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/betain.mdx",
-      "match": "longevity",
-      "excerpt": "Betaine is a functional methyl donor with plausible anabolic and homocysteine-lowering mechanisms, but evidence is modest and uneven. For **strength athletes**, a 2.5 g/day trial …"
-    },
-    {
       "fingerprint": "703d0f113b1c9d4a",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -4793,6 +4753,14 @@
       "excerpt": "summary: \"500 mg Hesperidin aus Zitrusfrüchten, GMP- und Non-GMO-zertifiziert – günstiger Bioflavonoid-Fokus für Gefäß-Kontext.\""
     },
     {
+      "fingerprint": "743f1d2003d56689",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/ingredients/l-tryptophan.mdx",
+      "match": "Stimmung",
+      "excerpt": "evidenceSummary: \"Eine Meta-Analyse fand kürzere Wachzeiten in der Nacht, deutlicher ab 1 g; andere Schlafwerte änderten sich nicht. Ein älterer Review beschreibt ab 1 g mehr Müdi…"
+    },
+    {
       "fingerprint": "746de63141d5830c",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4927,14 +4895,6 @@
       "file": "src/content/ingredients/sulforaphan.mdx",
       "match": "sicher",
       "excerpt": "Bei üblichen Supplement-Dosen (10–50 mg/Tag) gilt es als **wahrscheinlich sicher**. Bei sehr hohen Dosen mögliche Schilddrüsenprobleme (Isothiocyanate hemmen Jodaufnahme) – bei no…"
-    },
-    {
-      "fingerprint": "787ee188e43d885c",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/betain.mdx",
-      "match": "Longevity",
-      "excerpt": "Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es erste Hinwe…"
     },
     {
       "fingerprint": "789844a1590a247c",
@@ -5425,6 +5385,14 @@
       "excerpt": "mittel:  'Dein Bedarf ist teilweise gedeckt. Bei hohem Stress oder intensivem Sport kann die Versorgung knapp werden.',"
     },
     {
+      "fingerprint": "8747c35017339eb7",
+      "severity": "medium",
+      "rule": "sleep-stress-mood",
+      "file": "src/content/products/jarrow-l-tryptophan-500.mdx",
+      "match": "Stimmung",
+      "excerpt": "explanation: \"L-Tryptophan verkürzte in einer Meta-Analyse die Wachzeit in der Nacht, deutlicher ab 1 g (PMID 33942088). Zur Stimmung gibt es nur erste Hinweise.\""
+    },
+    {
       "fingerprint": "8759381c0772db8f",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5575,22 +5543,6 @@
       "file": "src/content/products/now-foods-gaba-750.mdx",
       "match": "Schlaf",
       "excerpt": "explanation: \"GABA als orales Supplement bleibt hinsichtlich seiner Fähigkeit, die Blut-Hirn-Schranke zu passieren, umstritten. Einige Studien zeigen Effekte auf Entspannung und S…"
-    },
-    {
-      "fingerprint": "8b0d9a1eafc266c6",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/mangan.mdx",
-      "match": "stress",
-      "excerpt": "Although occupational poisoning typically involves much higher exposure than oral supplements, the Martinez-Finley 2013 review systematically documented neurotoxic pathways: manga…"
-    },
-    {
-      "fingerprint": "8b22cf653baf0372",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/nr.mdx",
-      "match": "sicher",
-      "excerpt": "- Oral bioverfügbar und sicher bei Dosen bis 1.000 mg/Tag"
     },
     {
       "fingerprint": "8b4d40c379f0ef59",
@@ -5847,14 +5799,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Stimmung",
       "excerpt": "Safran ist **mehr als nur teures Gewürz-Marketing** — aber auch kein klar bewiesener Premium-Wirkstoff. Für Stimmung gibt es die interessantesten Daten. Für breite Gesundheitsvers…"
-    },
-    {
-      "fingerprint": "91be506bbe8d62c5",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/products/jarrow-l-tryptophan-500.mdx",
-      "match": "Stimmung",
-      "excerpt": "explanation: \"L-Tryptophan kann Schlafqualität und Stimmung moderat unterstützen, Datenlage ist ordentlich aber nicht überwältigend.\""
     },
     {
       "fingerprint": "92d142f7888cb1f9",
@@ -6785,14 +6729,6 @@
       "excerpt": "3. **\"Rewires your stress response\":** No mechanistic human data support lasting neuroplastic changes. This is speculative language."
     },
     {
-      "fingerprint": "aa3adf027a063a91",
-      "severity": "high",
-      "rule": "drug-comparison",
-      "file": "src/content/ingredients/betain.mdx",
-      "match": "ersetzt",
-      "excerpt": "Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es erste Hinwe…"
-    },
-    {
       "fingerprint": "ab4fbae06d462ed6",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -7441,6 +7377,14 @@
       "excerpt": "Cistanche contains several bioactive phytochemicals, including phenylethanoid glycosides (particularly echinacoside and acteoside), iridoid glycosides, and various polysaccharides…"
     },
     {
+      "fingerprint": "bb66a6d46dfa540e",
+      "severity": "high",
+      "rule": "drug-comparison",
+      "file": "src/content/ingredients/betain.mdx",
+      "match": "ersetzt",
+      "excerpt": "Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es Hinweise au…"
+    },
+    {
       "fingerprint": "bb68b75d3ec498cd",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -7751,6 +7695,14 @@
       "file": "src/pages/wirkstoffe/index.astro",
       "match": "Schlaf",
       "excerpt": "'schlaf': 'Schlaf',"
+    },
+    {
+      "fingerprint": "c274b3746f7998f6",
+      "severity": "high",
+      "rule": "unapproved-effect",
+      "file": "src/content/ingredients/betain.mdx",
+      "match": "Longevity",
+      "excerpt": "Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es Hinweise au…"
     },
     {
       "fingerprint": "c2d14f634dc6bd15",
@@ -9009,14 +8961,6 @@
       "excerpt": "- **Direct aging-related effects**: Despite ALA's theoretical role in oxidative stress, no human studies have tested whether it extends healthspan or reverses aging-related declin…"
     },
     {
-      "fingerprint": "e449d9688357b7a7",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tryptophan.mdx",
-      "match": "Schlafqualität",
-      "excerpt": "finding: \"Frühe Humanstudien zeigen potenzielle Vorteile für Einschlafzeit und Schlafqualität.\""
-    },
-    {
       "fingerprint": "e455785eb056ef21",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9665,14 +9609,6 @@
       "excerpt": "verdictNote: \"Hoch dosierter Reishi für Immun- und Schlaf-Kontexte mit 1-g-Portion.\""
     },
     {
-      "fingerprint": "f6ab6b9b65377ff8",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/betain.mdx",
-      "match": "sicher",
-      "excerpt": "Betain gilt in üblichen Dosierungen (bis ~6 g/Tag) als **wahrscheinlich sicher** für gesunde Erwachsene. In Studien werden keine schwerwiegenden Nebenwirkungen berichtet; gelegent…"
-    },
-    {
       "fingerprint": "f7356bf793dcc22e",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9927,14 +9863,6 @@
       "file": "src/content/en/products/thorne-berberine-phytosome.mdx",
       "match": "stress",
       "excerpt": "- Phytosome delivers better absorption with less GI stress"
-    },
-    {
-      "fingerprint": "fb8d9ee91cf59578",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/l-tryptophan.mdx",
-      "match": "Stimmung",
-      "excerpt": "evidenceSummary: \"L-Tryptophan ist biologisch plausibel für Schlaf und Stimmung, da es Vorstufe von Serotonin und Melatonin ist. Es gibt positive Daten, aber die Effekte sind meis…"
     },
     {
       "fingerprint": "fbaf82de4fcad465",

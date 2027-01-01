@@ -1,12 +1,12 @@
 {
-  "entity": "studie-42216548",
+  "entity": "studie-38075631",
   "relations": [
     {
       "relation": "untersucht",
       "target": "gelenke",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42216548",
+      "source": "pmid:38075631",
       "evidence_level": "expert_review"
     },
     {
@@ -14,15 +14,7 @@
       "target": "knochen",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:42216548",
-      "evidence_level": "expert_review"
-    },
-    {
-      "relation": "untersucht",
-      "target": "schlaf",
-      "direction": "outgoing",
-      "confidence": 0.9,
-      "source": "pmid:42216548",
+      "source": "pmid:38075631",
       "evidence_level": "expert_review"
     }
   ]

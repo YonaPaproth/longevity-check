@@ -27,7 +27,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:41641880",
-      "evidence_level": "systematic_review"
+      "evidence_level": "meta_analysis"
     },
     {
       "relation": "basiert_auf_studie",
@@ -36,6 +36,14 @@
       "confidence": 0.9,
       "source": "pmid:11772128",
       "evidence_level": "systematic_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-19017911",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19017911",
+      "evidence_level": "human_rct"
     }
   ]
 }

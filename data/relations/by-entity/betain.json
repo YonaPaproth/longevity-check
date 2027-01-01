@@ -87,7 +87,7 @@
     },
     {
       "relation": "hat_regulatorischen_status",
-      "target": "efsa-nicht-zugelassen",
+      "target": "efsa-zugelassen",
       "direction": "outgoing",
       "confidence": 1
     },
@@ -105,22 +105,38 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:39514262",
-      "evidence_level": "systematic_review"
+      "evidence_level": "meta_analysis"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-21414230",
+      "target": "studie-22080324",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:21414230",
-      "evidence_level": "expert_review"
+      "source": "pmid:22080324",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-16002808",
+      "target": "studie-14652361",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:16002808",
+      "source": "pmid:14652361",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-15916468",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:15916468",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-23967897",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23967897",
       "evidence_level": "human_rct"
     }
   ]
