@@ -51,6 +51,15 @@ ratings:
       de: "KSM-66 wird standardmäßig getestet, zusätzliche COAs auf Anfrage."
       en: "KSM-66 is routinely tested; additional COAs available on request."
 
+safetyCap:
+  rule: official-advice
+  reason:
+    de: "Das Bundesinstitut für Risikobewertung (BfR) rät von Nahrungsergänzungsmitteln mit Ashwagandha ab: Es gibt Fallberichte zu Leberschäden, und eine sichere Menge ist nicht bekannt."
+    en: "Germany's Federal Institute for Risk Assessment (BfR) advises against food supplements with ashwagandha: there are case reports of liver damage, and no safe amount is known."
+  sourceLabel: "BfR (2024)"
+  sourceUrl: "https://www.bfr.bund.de/cm/349/ashwagandha-food-supplements-with-potential-health-risks.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "KSM-66-Vollspektrum-Wurzelextrakt mit 5% Withanoliden für Stress- und Schlaf-Kontexte."

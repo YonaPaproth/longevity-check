@@ -15,11 +15,13 @@ test('safety cap: an EU rule or an unconfirmed EU authorisation always ends in "
     for (const score of [2, 6, 9.9]) assert.equal(autoVerdict(score, 9, rule), 'nicht-empfehlenswert');
 });
 
-test('safety cap: an upper level allows "acceptable" at most and never raises a verdict', () => {
-  assert.equal(autoVerdict(9.9, 9, 'upper-level'), 'akzeptabel');
-  assert.equal(autoVerdict(6, 9, 'upper-level'), 'akzeptabel');
-  assert.equal(autoVerdict(4, 9, 'upper-level'), 'nicht-empfehlenswert');
-  assert.equal(autoVerdict(9.9, 2, 'upper-level'), 'nicht-empfehlenswert');
+test('safety cap: an upper level or official advice allows "acceptable" at most and never raises a verdict', () => {
+  for (const rule of ['upper-level', 'official-advice']) {
+    assert.equal(autoVerdict(9.9, 9, rule), 'akzeptabel');
+    assert.equal(autoVerdict(6, 9, rule), 'akzeptabel');
+    assert.equal(autoVerdict(4, 9, rule), 'nicht-empfehlenswert');
+    assert.equal(autoVerdict(9.9, 2, rule), 'nicht-empfehlenswert');
+  }
 });
 
 test('safety cap: without a rule the verdict is unchanged, and an unknown rule is an error', () => {
@@ -53,4 +55,12 @@ test('safety cap: NMN products stay capped until their EU authorisation is confi
     .filter((p) => (p.meta.containedIngredients ?? []).some((i) => i.slug === 'nmn'));
   assert.ok(all.length >= 10);
   for (const p of all) assert.ok(p.safetyCap?.rule.startsWith('eu-'), `${p.id}: confirm the EU authorisation and at most 300 mg a day before removing the cap`);
+});
+
+test('safety cap: ashwagandha products stay capped while the BfR advises against them', () => {
+  const all = readdirSync(at('data/sources/products')).filter((f) => f.endsWith('.yaml'))
+    .map((f) => matter(readFileSync(at('data/sources/products', f), 'utf8')).data)
+    .filter((p) => (p.meta.containedIngredients ?? []).some((i) => i.slug === 'ashwagandha'));
+  assert.ok(all.length >= 5);
+  for (const p of all) assert.equal(p.safetyCap?.rule, 'official-advice', `${p.id}: read the current BfR advice before removing the cap`);
 });
