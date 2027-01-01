@@ -148,6 +148,22 @@
       "confidence": 0.9,
       "source": "pmid:38956196",
       "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-27405810",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:27405810",
+      "evidence_level": "meta_analysis"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-19402938",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19402938",
+      "evidence_level": "human_rct"
     }
   ]
 }

@@ -30,9 +30,9 @@ key_studies:
     targets: [alterung, entzuendung]
     finding:
       de: >-
-        Offene Pilotstudie zu Dasatinib plus Quercetin (D+Q) mit 14 Personen mit Lungenfibrose (IPF), 3 Tage pro Woche über 3 Wochen: Gehstrecke, Gehtempo und Aufstehtest besserten sich, Lungenfunktion und Befinden nicht. Ohne Kontrollgruppe und ohne Gruppe nur mit Quercetin.
+        Offene Pilotstudie zu Dasatinib plus Quercetin (D+Q) mit 14 Personen mit Lungenfibrose (IPF), 3 Tage pro Woche über 3 Wochen: Gehstrecke, Gehtempo und Aufstehtest besserten sich, Lungenfunktion und Befinden nicht. Ohne Kontrollgruppe und ohne Gruppe nur mit Quercetin. Die Autoren raten von einer Anwendung außerhalb klinischer Studien ab.
       en: >-
-        Open-label pilot study of dasatinib plus quercetin (D+Q) in 14 people with pulmonary fibrosis (IPF), 3 days per week for 3 weeks: walking distance, gait speed and chair stands improved, lung function and reported health did not. No control group and no quercetin-only arm.
+        Open-label pilot study of dasatinib plus quercetin (D+Q) in 14 people with pulmonary fibrosis (IPF), 3 days per week for 3 weeks: walking distance, gait speed and chair stands improved, lung function and reported health did not. No control group and no quercetin-only arm. The authors advise against use outside clinical trials.
   - ref: pmid-41564845
     targets: [alterung, entzuendung]
     finding:
@@ -44,9 +44,9 @@ key_studies:
     targets: [oxidativer-stress, entzuendung]
     finding:
       de: >-
-        Doppelblind-RCT Phase II: Quercetin als Prophylaxe gegen akute Höhenkrankheit (AMS) vor einem Höhenaufstieg. Neue Indikation jenseits der üblichen entzündlichen oder kardiovaskulären Studien. Mechanistisch plausibel über antioxidativen Schutz unter hypoxischem Stress. Effektgröße und genaue Dosierung aus Abstract nicht vollständig ersichtlich.
+        RCT mit 110 gesunden Männern aus dem Flachland, 500 mg Quercetin pro Tag als Riegel über 15 Tage: Akute Höhenkrankheit trat am Ende bei 2 % auf, mit Placebo bei 25 %. Blutdruck und Sauerstoffsättigung waren ebenfalls günstiger.
       en: >-
-        Double-blind Phase II RCT: Quercetin for prophylaxis of acute mountain sickness (AMS) before high-altitude ascent. A novel indication beyond the usual inflammatory or cardiovascular studies. Mechanistically plausible via antioxidant protection under hypoxic stress. Effect size and exact dosing not fully extractable from abstract alone.
+        RCT in 110 healthy men from the lowlands, 500 mg of quercetin per day in a food bar for 15 days: at the end, 2% had acute mountain sickness versus 25% with placebo. Blood pressure and oxygen saturation were also more favourable.
   - ref: pmid-31542391
     targets: [alterung]
     finding:
@@ -61,6 +61,20 @@ key_studies:
         RCT mit 60 Frauen nach den Wechseljahren: Dasatinib plus Quercetin in Intervallen veränderte den Marker für Knochenabbau nach 20 Wochen nicht (p = 0,611). Der Hauptendpunkt wurde damit nicht erreicht.
       en: >-
         RCT in 60 postmenopausal women: intermittent dasatinib plus quercetin did not change the bone resorption marker after 20 weeks (p = 0.611). The primary endpoint was therefore not met.
+  - ref: pmid-27405810
+    targets: [blutdruck]
+    finding:
+      de: >-
+        Meta-Analyse (7 RCTs, 587 Personen): Der obere Blutdruckwert sank im Mittel um 3,04 mmHg, in Studien ab 500 mg/Tag um 4,45 mmHg. Unter 500 mg/Tag war der Effekt nicht signifikant; ein Unterschied zwischen den Dosen ließ sich aber nicht sichern.
+      en: >-
+        Meta-analysis (7 RCTs, 587 people): systolic blood pressure fell by 3.04 mmHg on average, and by 4.45 mmHg in trials with 500 mg/day or more. Below 500 mg/day, the effect was not significant, but a difference between doses could not be confirmed.
+  - ref: pmid-19402938
+    targets: [blutdruck, herz-kreislauf]
+    finding:
+      de: >-
+        Crossover-RCT mit 93 übergewichtigen Personen, 150 mg/Tag über 6 Wochen: Der obere Blutdruckwert sank um 2,6 mmHg, oxidiertes LDL ebenfalls. Auch das HDL-Cholesterin sank; CRP und TNF-α blieben gleich.
+      en: >-
+        Crossover RCT in 93 overweight people, 150 mg/day for 6 weeks: systolic blood pressure fell by 2.6 mmHg, and oxidised LDL also fell. HDL cholesterol fell as well; CRP and TNF-α were unchanged.
 
 locales:
   de:
@@ -90,7 +104,7 @@ locales:
 
       In Zellkulturen und Tiermodellen zeigt Quercetin robuste antioxidative und entzündungshemmende Effekte. In Humanstudien sind die Befunde deutlich bescheidener:
 
-      **Blutdruck:** Die bislang größte Meta-Analyse (7 RCTs, n=587) zeigte eine durchschnittliche Reduktion des systolischen Blutdrucks um **~3,09 mmHg** bei Dosen ≥500 mg/Tag und einer Mindestdauer von 8 Wochen. Dieser Effekt ist statistisch signifikant, aber klinisch klein (zum Vergleich: Lebensstiländerungen können 5–10 mmHg erreichen).
+      **Blutdruck:** Eine Meta-Analyse (Serban 2016, PMID 27405810; 7 RCTs, 587 Personen) fand einen um **3,04 mmHg** niedrigeren oberen Blutdruckwert, in Studien ab 500 mg/Tag um 4,45 mmHg. Eine einzelne RCT fand schon mit 150 mg/Tag über 6 Wochen 2,6 mmHg weniger (Egert 2009, PMID 19402938). Der Effekt ist klein.
 
       **Entzündungsmarker:** Einige RCTs zeigen leichte Reduktionen bei CRP und Interleukin-6. Die Effekte sind inkonsistent zwischen Studien und meist gering.
 
@@ -178,7 +192,7 @@ locales:
 
       In cell cultures and animal models, quercetin demonstrates robust antioxidant and anti-inflammatory effects. In human studies, findings are considerably more modest.
 
-      **Blood pressure:** The largest meta-analysis to date (Serban et al., 2016 — 7 RCTs, n=587) found an average systolic blood pressure reduction of **~3.09 mmHg** at doses ≥500 mg/day and treatment durations of at least 8 weeks. This effect is statistically significant but clinically small — for reference, regular aerobic exercise can reduce systolic BP by 5–10 mmHg.
+      **Blood pressure:** A meta-analysis (Serban et al. 2016, PMID 27405810; 7 RCTs, 587 people) found systolic blood pressure **3.04 mmHg** lower, and 4.45 mmHg lower in trials with 500 mg/day or more. A single RCT already found 2.6 mmHg less with 150 mg/day for 6 weeks (Egert 2009, PMID 19402938). The effect is small.
 
       **Inflammatory markers:** Several RCTs report modest reductions in CRP and interleukin-6. Effects are inconsistent across studies and generally small in magnitude.
 
@@ -210,7 +224,7 @@ locales:
 
       ## Dosing and Available Formulations
 
-      - **Antioxidant / cardiovascular context (as studied):** 150–1000 mg/day, typically as quercetin dihydrate or aglycone. Significant blood pressure effects required ≥500 mg/day for ≥8 weeks.
+      - **Antioxidant / cardiovascular context (as studied):** 150–1000 mg/day, typically as quercetin dihydrate or aglycone. The blood pressure effect was clearest at 500 mg/day or more, but one trial also found it at 150 mg/day.
       - **Senolytic protocol (D+Q, only in supervised clinical studies):** 3 days per week for 3 weeks (Justice 2019) or 3 days once (Hickson 2019). This is not a schedule for self-use, and Dasatinib requires a prescription.
       - **Quercefit phytosome:** 250 mg claimed equivalent to higher standard quercetin doses; clinical validation rests on a single small pharmacokinetic study.
 
@@ -341,3 +355,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:38956196"
+  - relation: basiert_auf_studie
+    target: studie-27405810
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27405810"
+  - relation: basiert_auf_studie
+    target: studie-19402938
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:19402938"

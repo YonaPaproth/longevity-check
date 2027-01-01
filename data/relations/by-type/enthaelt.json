@@ -1,6 +1,6 @@
 {
   "type": "enthaelt",
-  "count": 385,
+  "count": 386,
   "relations": [
     {
       "subject": "alive-by-science-nmn-sublingual",
@@ -1594,19 +1594,25 @@
     },
     {
       "subject": "pure-encapsulations-b-complex",
-      "target": "cholin",
-      "confidence": 1,
-      "source": "product-yaml"
-    },
-    {
-      "subject": "pure-encapsulations-b-complex",
-      "target": "myo-inositol",
-      "confidence": 1,
-      "source": "product-yaml"
-    },
-    {
-      "subject": "pure-encapsulations-b-complex",
       "target": "vitamin-b2",
+      "confidence": 1,
+      "source": "product-yaml"
+    },
+    {
+      "subject": "pure-encapsulations-b-complex",
+      "target": "vitamin-b3",
+      "confidence": 1,
+      "source": "product-yaml"
+    },
+    {
+      "subject": "pure-encapsulations-b-complex",
+      "target": "vitamin-b5",
+      "confidence": 1,
+      "source": "product-yaml"
+    },
+    {
+      "subject": "pure-encapsulations-b-complex",
+      "target": "vitamin-b7",
       "confidence": 1,
       "source": "product-yaml"
     },
@@ -2086,7 +2092,7 @@
     },
     {
       "subject": "thorne-basic-nutrients-2day",
-      "target": "cholin",
+      "target": "vitamin-b6",
       "confidence": 1,
       "source": "product-yaml"
     },

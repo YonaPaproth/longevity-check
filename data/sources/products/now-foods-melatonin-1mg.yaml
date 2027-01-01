@@ -28,8 +28,8 @@ ratings:
   evidenceForIngredient:
     score: 9
     explanation:
-      de: "Melatonin verkürzt Einschlaflatenz und hilft bei Jetlag, besonders in niedrigen Dosen."
-      en: "Melatonin reduces sleep onset latency and helps with jet lag, particularly at low doses."
+      de: "Melatonin verkürzt die Einschlafzeit im Mittel um etwa 4 Minuten (PMID 15649737). Bei Jetlag fand ein Cochrane-Review einen klaren Nutzen (PMID 12076414), eine Meta-Analyse von 2006 keine kürzere Einschlafzeit (PMID 16473858)."
+      en: "Melatonin shortens the time to fall asleep by about 4 minutes on average (PMID 15649737). For jet lag, a Cochrane review found a clear benefit (PMID 12076414), while a 2006 meta-analysis found no shorter time to fall asleep (PMID 16473858)."
   valueForMoney:
     score: 9
     explanation:
@@ -58,7 +58,7 @@ locales:
     body:
       description: "Die kleinen Tabletten bestehen aus Melatonin, etwas Cellulose und natürlichen Pfefferminzaromen. Sie sind glutenfrei und vegan."
       pros:
-        - "1 mg ist ideal für Rebound-schonende Nutzung"
+        - "1 mg entspricht der EU-Bedingung für die Aussage zur Einschlafzeit"
         - "Tabletten lassen sich vierteln für 0,25 mg"
         - "Gelöst in Wasser auch sublingual nutzbar"
       cons:
@@ -71,7 +71,7 @@ locales:
     body:
       description: "Small tablets containing melatonin, a little cellulose, and natural peppermint flavoring. Gluten-free and vegan."
       pros:
-        - "1 mg is ideal for rebound-conscious use"
+        - "1 mg matches the EU condition for the claim on time to fall asleep"
         - "Tablets can be quartered for 0.25 mg doses"
         - "Can be dissolved in water for sublingual use"
       cons:

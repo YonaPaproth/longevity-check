@@ -7,6 +7,22 @@
       "direction": "incoming",
       "confidence": 0.9,
       "source": "pmid:19402938"
+    },
+    {
+      "relation": "untersucht",
+      "target": "blutdruck",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19402938",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "herz-kreislauf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19402938",
+      "evidence_level": "human_rct"
     }
   ]
 }
