@@ -38,7 +38,7 @@ export const SAFETY_CAPS = {
   'eu-rule': 'nicht-empfehlenswert',
   /** An EU rule requires an authorisation, and we could not confirm that it covers this product. */
   'eu-unconfirmed': 'nicht-empfehlenswert',
-  /** The full daily serving alone reaches or exceeds an upper intake level (UL). */
+  /** The full daily serving alone reaches or exceeds an upper intake level (UL) or an EFSA acceptable daily intake (ADI, 70 kg adult). */
   'upper-level': 'akzeptabel',
   /** An official authority advises against supplements with this ingredient in general. */
   'official-advice': 'akzeptabel',

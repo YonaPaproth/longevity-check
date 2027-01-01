@@ -23,7 +23,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -51,6 +51,15 @@ ratings:
     explanation:
       de: "Non-GMO Project Verified, C3 Complex ist patentiert und klinisch getestet."
       en: "Non-GMO Project Verified; C3 Complex is patented and clinically tested."
+
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion von 1 Kapsel enthält 500 mg Curcumin C3 Complex mit 95 % Curcuminoiden. Das ist mehr als doppelt so viel wie die Menge, die laut EFSA auf Dauer täglich duldbar ist: 3 mg pro kg Körpergewicht, also 210 mg bei 70 kg."
+    en: "The daily serving of 1 softgel contains 500 mg of Curcumin C3 Complex with 95% curcuminoids. That is more than twice the acceptable daily intake set by EFSA: 3 mg per kg of body weight, so 210 mg at 70 kg."
+  sourceLabel: "BfR, Stellungnahme 040/2021"
+  sourceUrl: "https://www.bfr.bund.de/cm/349/curcumin-in-food-supplements-acceptable-daily-intake-may-be-exceeded.pdf"
+  checkedAt: "2027-01-01"
 
 locales:
   de:
