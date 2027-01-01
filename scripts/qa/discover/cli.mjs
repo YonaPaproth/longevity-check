@@ -104,18 +104,19 @@ export async function discover({ root, name, dossiers = null, regression = null,
     const live_ = path.join(store, 'live'), budget = new Budget(live_, config.limits), release = budget.acquire();
     try {
       const { allowance } = await ready(provider, finders(config)), mine = new Set(p.calls.map((c) => `discover-${c.key}`)), byId = new Map(units.map((u) => [u.id, u]));
-      let errors = 0;
+      let errors = 0; const spent = new Set(); // a finder at its own limit sits out, the other one goes on
       for (const c of p.calls) {
         const id = `discover-${c.key}`, started = budget.calls();
-        if (stored(c.key) || started.has(id)) continue; // a lost call may have been charged, so it is not repeated
+        if (stored(c.key) || started.has(id) || spent.has(c.model)) continue; // a lost call may have been charged, so it is not repeated
         if ([...started].filter(([k]) => mine.has(k)).reduce((s, [, e]) => s + e.amount.usd, 0) + c.worst_usd > ok.max_usd) { stopped = 'approved-amount-reached'; break; }
         const model = config.models.find((m) => m.id === c.model); let r;
-        try { r = await call({ config, provider, budget, model, attempt: id, messages: messages(byId.get(c.unit)), schema: answerJsonSchema, now: () => performance.now() }); } catch (error) { if (error instanceof Refused && error.code.startsWith('budget-')) { stopped = error.code; break; } throw error; }
+        try { r = await call({ config, provider, budget, model, attempt: id, messages: messages(byId.get(c.unit)), schema: answerJsonSchema, now: () => performance.now() }); } catch (error) { if (error instanceof Refused && error.code === 'budget-model') { spent.add(c.model); continue; } if (error instanceof Refused && error.code.startsWith('budget-')) { stopped = error.code; break; } throw error; }
         if (r.error && NOT_RUN.includes(r.error.code)) { stopped = r.error.code; break; }
         save(at(c.key), { key: c.key, model: c.model, format: FORMAT, at: now().toISOString(), raw: r.done?.text ?? null, error: r.error?.code ?? null, violations: r.stop ?? null, finish: r.done?.finish ?? null, usage: r.usage ?? null, usd: r.charged, pass_usd: r.done?.passUsd ?? null, unpriced: r.unpriced, seconds: r.seconds });
         errors = r.error ? errors + 1 : 0; stopped = r.stop ?? (errors >= 3 ? 'three-errors-in-a-row' : null);
         if (stopped) break;
       }
+      if (spent.size && !stopped) stopped = `budget-model: ${[...spent].join(', ')}`;
       const after = await provider.allowance().catch(() => null), paid = after?.balance == null ? null : allowance.balance - after.balance;
       if (paid === null || paid > 1e-9) stopped = [stopped, paid === null ? 'balance-not-readable-after-run' : 'credit-balance-fell'].filter(Boolean).join('+');
       save(path.join(dir, 'runs', `${now().toISOString().replace(/[:.]/g, '-')}.json`), { paid_usd: paid, pass_left_usd: after?.pass ?? null, stopped });

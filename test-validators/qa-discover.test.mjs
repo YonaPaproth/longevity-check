@@ -140,6 +140,13 @@ test('a run stops when paid credit falls', async (t) => {
   await assert.rejects(go({ live: true, provider: { ...gateway(calls), allowance: async () => ({ balance: left--, pass: 50 }) } }), (e) => /credit-balance-fell/.test(e.message));
 });
 
+test('a finder at its own limit sits out and the other one goes on', async (t) => {
+  const { go, approve, store } = setup(t), calls = []; approve((await go(START)).plan);
+  write(path.join(store, 'live/ledger.jsonl'), `${JSON.stringify({ at: '2026-01-01T00:00:00Z', type: 'settle', id: 'old', model: FINDERS[0], amount: { input: 0, output: 0, seconds: 0, usd: config.limits.per_model.usd } })}\n`);
+  await assert.rejects(go({ live: true, provider: gateway(calls) }), (e) => e.message.includes(`budget-model: ${FINDERS[0]}`));
+  assert.equal(calls.length, 4);
+});
+
 test('low-cost findings stay hidden until the independent review is in', async (t) => {
   const { go, approve, review, lines, dir } = setup(t), { batch, plan } = await go(START); approve(plan);
   const before = await go({ live: true, provider: gateway([]) });

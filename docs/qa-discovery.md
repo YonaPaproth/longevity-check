@@ -72,7 +72,7 @@ minutes, unresolved items. An unknown value is `null`, never zero.
 - A live run needs `approval.json` in the batch folder: `approved_by`, `approved_at`, `words`, `plan_sha256`, `max_usd`. It holds
   for this plan only. The run stops before a call that could exceed `max_usd`.
 - The ledger and the money limits of `qa:benchmark` also apply. Only the token and time limits are higher, because a unit holds up to
-  20 claims.
+  20 claims. A model at its own limit sits out and the other one goes on.
 - A stored answer is found by what the model received. The same text is never requested again, on any day or in any batch.
 - A run stops if the paid balance falls, after three errors in a row, or if the pinned model changed.
 
