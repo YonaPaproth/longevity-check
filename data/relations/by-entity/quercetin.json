@@ -132,6 +132,22 @@
       "confidence": 0.9,
       "source": "pmid:42435069",
       "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-31542391",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31542391",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-38956196",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:38956196",
+      "evidence_level": "human_rct"
     }
   ]
 }

@@ -18,7 +18,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 20
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -28,78 +28,99 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-42163863
-    targets: [fertilitat, oxidativer-stress]
+    targets: [fertilitat]
     finding:
       de: >-
-        Nationale US-Querschnittsstudie: Eisenmangel (Ferritin &lt;12 µg/L) betrifft ~9–11 % der Frauen im gebärfähigen Alter, ~2 % der Männer. In der Gesamtbevölkerung ist Eisenmangel die häufigste Nährstoffdefizit-Ursache für Anämie.
+        US-Gesundheitserhebung NHANES: Der Anteil der Frauen im gebärfähigen Alter mit Eisenmangel (Ferritin höchstens 15 ng/mL) stieg zwischen 1999 und 2023 von 11,6 % auf 17,4 %.
       en: >-
-        National US cross-sectional survey: iron deficiency (ferritin &lt;12 µg/L) affected ~9–11% of women of reproductive age and ~2% of men. Iron deficiency anaemia is the most common nutrient-deficiency cause of anaemia worldwide.
+        US health survey NHANES: the share of women of reproductive age with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4% between 1999 and 2023.
   - ref: pmid-2681512
-    targets: [energie, immunsystem]
+    targets: [energie]
     finding:
       de: >-
-        Review: Nicht-Hämeisen (Pflanzen) hat eine Absorption von ~2–20 % vs. Hämeisen (Fleisch) ~25 %. Vitamin C (50–100 mg) erhöht die Nicht-Hämeisen-Absorption um das 3–6-fache. Phytate (Getreide, Hülsenfrüchte), Polyphenole (Kaffee, Tee) und Calcium hemmen die Absorption signifikant.
+        Review: Aus Häm-Eisen (Fleisch) wird etwa ein Viertel aufgenommen, unabhängig von der übrigen Mahlzeit. Bei Nicht-Häm-Eisen fördern Fleisch und Vitamin C die Aufnahme, Polyphenole und Phytate hemmen sie.
       en: >-
-        Review: non-haem iron (plant sources) has an absorption rate of ~2–20% vs. haem iron (meat) ~25%. Vitamin C (50–100 mg) increases non-haem iron absorption 3–6-fold. Phytates (grains, legumes), polyphenols (coffee, tea), and calcium significantly inhibit absorption.
+        Review: about one quarter of haem iron (meat) is absorbed, regardless of the rest of the meal. For non-haem iron, meat and vitamin C promote absorption, polyphenols and phytates inhibit it.
   - ref: pmid-34028001
     targets: [entzuendung]
     finding:
       de: >-
-        Review: Ferritin &lt;30 µg/L als funktioneller Eisenmangel-Schwellenwert (auch ohne manifeste Anämie) hat höhere klinische Sensitivität als der klassische Wert &lt;12 µg/L. Bei chronischer Entzündung ist Ferritin als alleiniger Marker unzureichend — CRP sollte gleichzeitig bestimmt werden.
+        Cochrane-Review zur Messgenauigkeit: Bei Erwachsenen, die ärztlichen Rat suchen, erkennt Ferritin unter 30 µg/L einen Eisenmangel mit 79 % Sensitivität und 98 % Spezifität (niedrige Sicherheit der Evidenz). Für beschwerdefreie Menschen reichen die Daten nicht. Bei Entzündungen ist Ferritin erhöht.
       en: >-
-        Review: ferritin &lt;30 µg/L as a functional iron deficiency threshold (even without overt anaemia) has higher clinical sensitivity than the classical cutoff of &lt;12 µg/L. During chronic inflammation, ferritin alone is insufficient as a marker — CRP should be measured simultaneously to avoid false-normal readings.
+        Cochrane review of test accuracy: in adults presenting for medical care, ferritin below 30 µg/L detects iron deficiency with 79% sensitivity and 98% specificity (low certainty of evidence). For people without symptoms, the data are insufficient. Ferritin is raised during inflammation.
   - ref: pmid-42024457
-    targets: [leber, verdauung]
+    targets: [fertilitat]
     finding:
       de: >-
-        PANDA-Trial-Analyse: Vergleich verschiedener oraler Eisen-Dosierungsschemata (täglich vs. alternierend vs. wöchentlich) auf Eisenmarker in der Schwangerschaft. Praktisch relevant: alternierende Gabe kann ähnliche Eiseneffekte bei besserer Verträglichkeit liefern — wichtig für Compliance und Nebenwirkungsmanagement (Übelkeit, Obstipation) in der Schwangerschaft.
+        PANDA-Studie mit 135 Schwangeren ohne Blutarmut: 200 mg Eisensulfat täglich, jeden zweiten Tag oder dreimal pro Woche. Die Eisenwerte sanken in allen Gruppen. Der Bedarfsmarker sTfR stieg nur bei täglicher Einnahme nicht an; die Autoren sehen die tägliche Einnahme deshalb vorn, halten aber größere Studien für nötig.
       en: >-
-        PANDA trial analysis: comparison of oral iron dosing regimens (daily vs. alternate-day vs. weekly) on iron biomarkers during pregnancy. Clinically practical: alternate-day dosing can deliver similar iron outcomes with better tolerability — relevant for compliance and side-effect management (nausea, constipation) during pregnancy.
+        PANDA trial in 135 pregnant women without anaemia: 200 mg ferrous sulfate daily, every other day or three times per week. Iron markers fell in all groups. Only with daily intake did the demand marker sTfR not rise; the authors therefore favour daily intake but call for larger trials.
+  - ref: pmid-20200263
+    targets: [energie]
+    finding:
+      de: >-
+        Review: Ohne gefüllte Eisenspeicher werden aus gemischter Kost etwa 14–18 % des Eisens aufgenommen, aus vegetarischer Kost 5–12 %. Einzelne Nahrungsbestandteile wirken in abwechslungsreicher Kost schwächer als in Versuchen mit einer einzigen Mahlzeit.
+      en: >-
+        Review: in people without iron stores, about 14–18% of iron is absorbed from mixed diets and 5–12% from vegetarian diets. Single food components matter less in a varied diet than in single-meal experiments.
+  - ref: pmid-27880062
+    targets: [energie]
+    finding:
+      de: >-
+        Meta-Analyse (24 Querschnittsstudien): Das Ferritin lag bei vegetarisch lebenden Erwachsenen im Mittel 29,7 µg/L niedriger als bei anderen; bei Frauen vor den Wechseljahren 17,7 µg/L, bei Männern 61,9 µg/L.
+      en: >-
+        Meta-analysis (24 cross-sectional studies): ferritin was on average 29.7 µg/L lower in vegetarian adults than in others; 17.7 µg/L lower in premenopausal women and 61.9 µg/L lower in men.
+  - ref: pmid-38868106
+    targets: [verdauung]
+    finding:
+      de: >-
+        EFSA-Gutachten: Eine Höchstmenge (UL) ließ sich nicht ableiten. Als sichere Zufuhr aus allen Quellen nennt die EFSA 40 mg/Tag für Erwachsene, auch in Schwangerschaft und Stillzeit.
+      en: >-
+        EFSA opinion: no upper level (UL) could be derived. As a safe intake from all sources, EFSA sets 40 mg/day for adults, including during pregnancy and breastfeeding.
 
 locales:
   de:
     summary: >-
       Essenziell für Sauerstofftransport, Energiestoffwechsel und Immunfunktion. Bei bestätigtem Mangel klar wirksam — ohne Labordiagnose sollte Eisen nicht blind supplementiert werden.
     evidenceSummary: >-
-      Eisen ist ein essenzieller Mineralstoff mit umfangreicher klinischer Evidenz. Vegetarier und Veganer haben ein 2–3-fach erhöhtes Mangelrisiko. Eisenmangel betrifft weltweit ~30 % aller Frauen im gebärfähigen Alter. Ferritin &lt;30 µg/L gilt als sensitiver Mangel-Marker. Eisenbisglycinat zeigt bessere Verträglichkeit bei vergleichbarer Wirksamkeit vs. Sulfat. Ungezieltes Supplementieren ohne Labordiagnose ist kontraindiziert.
+      Eisen ist ein essenzieller Mineralstoff mit umfangreicher klinischer Evidenz. Vegetarisch lebende Erwachsene haben im Mittel niedrigere Ferritinwerte. In den USA hatten zuletzt 17,4 % der Frauen im gebärfähigen Alter einen Eisenmangel. Ferritin unter 30 µg/L spricht bei Menschen mit ärztlicher Abklärung deutlich für einen Mangel. Eisenbisglycinat zeigt bessere Verträglichkeit bei vergleichbarer Wirksamkeit vs. Sulfat. Ungezieltes Supplementieren ohne Labordiagnose ist kontraindiziert.
     body: |
       ## Was ist Eisen?
-      
+
       Eisen ist ein **essenzielles Spurenelement**, das in nahezu jeder Körperzelle vorkommt — und das der Körper nicht selbst herstellen kann. Als Zentralatom des Hämoglobins in den roten Blutkörperchen transportiert Eisen Sauerstoff von der Lunge in alle Gewebe. Als Bestandteil des Myoglobins speichert es Sauerstoff in der Muskulatur.
-      
+
       Eisen ist damit keine optionale Ergänzung, sondern ein biochemisches Fundament — mit einer kritischen Besonderheit: Es ist **einer der wenigen Stoffe, bei denen sowohl Mangel als auch Überschuss schaden**.
-      
+
       ### Eisen im menschlichen Körper
-      
+
       | Kompartiment | Anteil am Körpereisen | Funktion |
       |---|---|---|
       | Hämoglobin (rote Blutkörperchen) | ~65 % | Sauerstofftransport |
       | Ferritin / Hämosiderin (Speicher) | ~25 % | Eisenreserve in Leber, Milz, Knochenmark |
       | Myoglobin (Muskel) | ~10 % | Sauerstoffspeicher für Muskelarbeit |
       | Enzyme, Transport | &lt;1 % | Cytochrome, Eisentransferrin |
-      
+
       ### Risikogruppen für Eisenmangel
-      
+
       - Menstruierende Frauen (Verlust ~15–20 mg/Zyklus)
       - Schwangere (erhöhter Bedarf ~27 mg/Tag)
       - Veganer und Vegetarier (nur Nicht-Hämeisen aus Pflanzen)
       - Leistungssportler (Hämolyse, Schweißverlust)
       - Personen mit Zöliakie, Morbus Crohn oder anderen Malabsorptionserkrankungen
-      
+
       ---
-      
+
       ## Mechanismus: Hämeisen vs. Nicht-Hämeisen
-      
+
       Die **Bioverfügbarkeit** ist das entscheidende Thema bei Eisen — und sie unterscheidet sich dramatisch zwischen Nahrungsquellen.
-      
+
       ### Zwei Formen in der Nahrung
-      
+
       **Hämeisen (tierische Quellen):** Kommt als Häm-Komplex in Fleisch, Fisch und Geflügel vor. Absorptionsrate: **~25 %** — wenig beeinflusst von anderen Nahrungsbestandteilen.
-      
+
       **Nicht-Hämeisen (pflanzliche Quellen):** Liegt als Fe³⁺ vor, das zunächst im Darm zu Fe²⁺ reduziert werden muss. Absorptionsrate: **~2–20 %** — stark beeinflusst durch Enhancer und Inhibitoren.
-      
+
       ### Enhancer und Inhibitoren
-      
+
       | Faktor | Effekt | Mechanismus |
       |---|---|---|
       | Vitamin C (50–100 mg) | +300–600 % Absorption | Reduziert Fe³⁺ zu Fe²⁺; chelatiert lösliche Komplexe |
@@ -108,120 +129,120 @@ locales:
       | Kaffee, schwarzer Tee | −60–90 % | Polyphenole binden Eisen |
       | Calcium | −50 % bei gleichzeitiger Einnahme | Kompetitiver Mechanismus |
       | Phytate (Getreide) | −30–80 % | Chelatierung; Einweichen/Fermentation reduziert |
-      
+
       ### Eisenregulation im Körper
-      
+
       Der Körper hat keine aktive Ausscheidung für Eisen — er reguliert ausschließlich über die Absorption. Das Protein **Hepcidin** (in der Leber produziert) ist der zentrale Regulator: Bei vollen Eisenspeichern wird Hepcidin hochreguliert und blockiert die intestinale Absorption. Bei Entzündungen steigt Hepcidin ebenfalls — weshalb Laborwerte bei Infekten nicht zuverlässig sind.
-      
+
       ---
-      
+
       ## Studienlage
-      
+
       ### Eisenmangel-Prävalenz und Diagnose
-      
-      **Looker et al. (PMID 23107545):** In nationalen US-Daten betrifft Eisenmangel (Ferritin &lt;12 µg/L) ~9–11 % der Frauen im gebärfähigen Alter und ~2 % der Männer. Eisenmangelanämie ist damit die häufigste Nährstoffmangelursache für Anämie weltweit.
-      
-      **Pasricha et al. 2021 (PMID 31174214):** Der klassische Ferritin-Schwellenwert von &lt;12 µg/L erkennt nur manifesten Mangel. Ein **funktioneller Eisenmangel** (eingeschränkte Erythropoese, Müdigkeit ohne Anämie) liegt bereits bei Ferritin **&lt;30 µg/L** vor. Empfehlung: Ferritin &lt;30 µg/L als klinisch relevante Interventionsschwelle werten — auch ohne klassische Anämie. Einschränkung: Bei gleichzeitiger Entzündung (erhöhtes CRP) kann Ferritin falsch-normal erhöht sein. Dann ergänzend Transferrinsättigung bestimmen.
-      
+
+      **US-Erhebung NHANES (Pfeiffer et al. 2026, PMID 42163863):** Zwischen 1999 und 2023 stieg der Anteil der Frauen im gebärfähigen Alter mit Eisenmangel (Ferritin höchstens 15 ng/mL) von 11,6 % auf 17,4 %.
+
+      **Cochrane-Review (Garcia-Casal, Pasricha et al. 2021, PMID 34028001):** Bei Erwachsenen, die ärztlichen Rat suchen, erkennt ein Ferritin **unter 30 µg/L** einen Eisenmangel mit 79 % Sensitivität und 98 % Spezifität; die Sicherheit dieser Evidenz ist niedrig. Ob der Wert auch für Menschen ohne Beschwerden taugt, ist offen. Der Review prüfte die Messgenauigkeit, nicht den Nutzen einer Einnahme ab diesem Wert. Einschränkung: Bei einer Entzündung (erhöhtes CRP) kann Ferritin trotz Mangel normal aussehen. Dann hilft zusätzlich die Transferrinsättigung.
+
       ### Vegetarier und Veganer: erhöhtes Mangelrisiko
-      
-      **Haider et al. 2018 (PMID 27880062):** Der umfassendste systematische Review zur Eisenversorgung bei pflanzlich essenden Menschen. Wesentliche Befunde:
-      
-      - Vegetarische Frauen: Ferritin im Mittel ~20 µg/L vs. ~35 µg/L bei Omnivorinnen
-      - Eisenmangel-Prävalenz bei vegetarischen Frauen: **~30–40 %** (je nach Definition)
-      - Eisenmangel-Anämie: 2–3-fach häufiger bei Vegetariern
-      - Interessant: Körper kompensiert durch erhöhte Absorptionsrate (~40 % höher als bei Omnivoren mit Fleischkonsum)
-      
+
+      **Haider et al. 2018 (PMID 27880062):** Meta-Analyse aus 24 Querschnittsstudien. Das Ferritin lag bei vegetarisch lebenden Erwachsenen im Mittel niedriger als bei anderen:
+
+      - Alle Erwachsenen: 29,7 µg/L niedriger
+      - Frauen vor den Wechseljahren: 17,7 µg/L niedriger
+      - Männer: 61,9 µg/L niedriger
+
+      Niedrigere Speicher sind nicht dasselbe wie ein Mangel. Wie viel häufiger ein Mangel ist, sagt die Zusammenfassung der Arbeit nicht.
+
       Praktische Konsequenz: Vegetarier sollten Ferritin regelmäßig kontrollieren und bei Werten &lt;30 µg/L supplementieren oder die Ernährung gezielt anpassen.
-      
+
       ### Bioverfügbarkeit pflanzlicher Eisenquellen
-      
-      **Hurrell & Egli 2010 (PMID 29155946):** Grundlegende Arbeit zur Eisenabsorption aus pflanzlichen Quellen. Kernaussagen mit Zahlen:
-      
-      - Nicht-Hämeisen-Absorptionsrate ohne Enhancer: **~2–5 %**
-      - Mit 50 mg Vitamin C gleichzeitig: **~15–20 %** (3–6-fach erhöht)
-      - Kaffee oder schwarzer Tee zur gleichen Mahlzeit: Reduktion um **60–90 %**
-      - Fermentiertes Brot (Sauerteig) vs. Hefebrot: +2–3-fach durch Phytatabbau
-      - Einweichen von Hülsenfrüchten vor dem Kochen: ~25–50 % Phytatreduktion
-      
-      Diese Zahlen erklären, warum Pflanzen-basierte Ernährung ohne bewusstes Vorgehen strukturell zu niedrigem Eisenstatus führt.
-      
+
+      **Hurrell und Egli 2010 (PMID 20200263):** Übersichtsarbeit zur Eisenaufnahme aus der Nahrung. Kernaussagen für Menschen ohne gefüllte Eisenspeicher:
+
+      - Gemischte Kost: etwa **14–18 %** des Eisens werden aufgenommen
+      - Vegetarische Kost: etwa **5–12 %**
+      - Vitamin C und Fleisch fördern die Aufnahme, Phytate, Polyphenole (Kaffee, Tee) und Calcium hemmen sie
+      - In Versuchen mit einer einzelnen Mahlzeit ist der Einfluss groß, bei abwechslungsreicher Kost über mehrere Mahlzeiten kleiner
+      - Der eigene Eisenstatus beeinflusst die Aufnahme meist stärker als die Zusammensetzung der Kost
+
       ---
-      
+
       ## Was nicht belegt ist
-      
+
       - **Eisensupplementation bei normalem Ferritin für mehr Energie**: Kein RCT-Beleg; Eisenüberschuss ist oxidativ schädlich
       - **Eisensupplemente zur Leistungssteigerung bei gesunden Sportlern ohne Mangel**: Nicht evidenzbasiert
       - **Vorbeugende Einnahme ohne Diagnostik**: Kontraindiziert — kann bei Hämochromatose-Anlageträgern schaden
       - **Eisensupplemente als Anti-Fatigue-Supplement bei nicht-eisenbedingter Müdigkeit**: Zahlreiche andere Ursachen; Eisen hilft nur bei Eisenmangel-bedingter Fatigue
-      
+
       ---
-      
+
       ## Dosierung & Einnahme
-      
+
       | Parameter | Studien / Praxis |
       |---|---|
       | **DGE-Referenzwert** | 10–15 mg/Tag (Frauen: 15 mg; Männer: 10 mg; Schwangerschaft: 27 mg) |
-      | **Therapeutische Dosen bei Mangel** | 50–200 mg elementares Eisen/Tag, aufgeteilt |
+      | **Sichere Zufuhr (EFSA 2024)** | 40 mg/Tag aus allen Quellen für Erwachsene, auch in Schwangerschaft und Stillzeit (PMID 38868106) |
+      | **Bei nachgewiesenem Mangel** | Höhere Dosen nur nach Labordiagnose und mit ärztlicher Begleitung |
       | **Erhaltungsdosis** | 14–20 mg/Tag (präventiv bei Risikogruppen) |
       | **Bevorzugte Formen** | Eisenbisglycinat (beste Verträglichkeit, gute Absorption), Eisensulfat (günstig, GI-Beschwerden häufiger) |
       | **Einnahmetiming** | Nüchtern oder mit Vitamin-C-Quelle — nicht gleichzeitig mit Kaffee, Tee, Calcium oder Antazida |
       | **Kontrolle** | Ferritin vor und ~8–12 Wochen nach Supplementierungsbeginn kontrollieren |
-      
+
       **Warum Bisglycinat bevorzugen?** Eisenbisglycinat (cheliertes Eisen) zeigt in Studien weniger Magen-Darm-Beschwerden als Eisensulfat bei ähnlicher Absorptionsrate — relevant für die Compliance bei Langzeitsupplementierung.
-      
+
       ---
-      
+
       ## EFSA & Regulierung in der EU
-      
+
       Eisen gehört zu den Mineralien mit **mehreren zugelassenen EFSA-Health Claims:**
-      
+
       - „Eisen trägt zur normalen kognitiven Funktion bei" ✓
       - „Eisen trägt zur normalen Bildung von roten Blutkörperchen und Hämoglobin bei" ✓
       - „Eisen trägt zum normalen Sauerstofftransport im Körper bei" ✓
       - „Eisen trägt zu einem normalen Energiestoffwechsel bei" ✓
       - „Eisen trägt zur normalen Funktion des Immunsystems bei" ✓
       - „Eisen trägt zur Verringerung von Müdigkeit und Erschöpfung bei" ✓
-      
+
       Diese Claims sind wissenschaftlich valide — beziehen sich aber auf die Korrektur eines Mangels. Sie legitimieren keine Pauschal-Supplementierung ohne diagnostischen Anlass.
-      
+
       ---
-      
+
       ## Sicherheit & Nebenwirkungen
-      
+
       Eisen ist **eines der wenigen Supplemente, bei denen Überdosierung klinisch gefährlich ist.**
-      
+
       **Häufige Nebenwirkungen bei Supplementierung:**
       - Verstopfung, dunkler Stuhl (erwartet; kein Alarmsignal)
       - Übelkeit, Magenbeschwerden (besonders Eisensulfat)
       - Metallischer Nachgeschmack
-      
+
       **Ernstere Risiken:**
       - **Oxidativer Stress**: Freies (nicht transferrin-gebundenes) Eisen katalysiert die Bildung reaktiver Sauerstoffspezies (Fenton-Reaktion) — oxidative Schäden an DNA, Lipiden und Proteinen
       - **Hämochromatose (hereditär)**: ~1:200–400 in der DACH-Bevölkerung sind homozygote Träger der HFE-Mutation; Eisenüberlastung kann zu Leber-, Herz- und Pankreasbeschwerden führen
       - **Akute Vergiftung bei Kindern**: Eisenpräparate sind eine häufige Ursache für akute Vergiftungen im Kindesalter — sicher aufbewahren
-      
+
       **Wechselwirkungen:**
       - **Calcium**: Hemmt Eisenabsorption — zeitlich trennen (mind. 2 Stunden)
       - **Antazida, PPIs**: Reduzieren Magensäure → schlechtere Eisenabsorption
       - **Tetracycline, Chinolone**: Eisenchelate mit Antibiotika → beides weniger wirksam
       - **Levothyroxin**: Mind. 2–4 Stunden Abstand einhalten
-      
+
       ---
-      
+
       ## Fazit
-      
+
       Eisen ist essenziell — und bei Mangel macht ein gezielte Supplementierung einen echten, messbaren Unterschied: Ferritinwerte steigen, Müdigkeit nimmt ab, kognitive Funktion verbessert sich. Die Evidenz dafür ist solide.
-      
+
       Aber Eisen ist **kein Wellness-Supplement für alle**. Ohne Labordiagnostik (Ferritin, ggf. Transferrinsättigung und CRP) zu supplementieren ist nicht nur unsinnig, sondern kann bei empfindlichen Personen oder Hämochromatose-Trägern aktiv schaden. Das Mantra gilt hier besonders: **Erst testen, dann supplementieren.**
-      
+
       Risikogruppen — menstruierende Frauen, Veganer, Schwangere, Leistungssportler — sollten Ferritin mindestens einmal jährlich kontrollieren lassen.
 
   en:
     summary: >-
       Essential for oxygen transport, energy metabolism, and immune function. Clearly effective when deficiency is confirmed — do not supplement without a lab diagnosis.
     evidenceSummary: >-
-      Iron is an essential mineral with robust clinical evidence for correcting deficiency. Vegetarians and vegans face a 2–3-fold higher deficiency risk; global prevalence in women of reproductive age reaches ~30%. Ferritin &lt;30 µg/L is the most sensitive deficiency marker. Iron bisglycinate shows better tolerability than sulfate at comparable efficacy. Supplementing without a lab diagnosis is contraindicated.
+      Iron is an essential mineral with robust clinical evidence for correcting deficiency. Vegetarian adults have lower ferritin levels on average. In the US, 17.4% of women of reproductive age recently had iron deficiency. Ferritin below 30 µg/L strongly suggests deficiency in people presenting for medical care. Iron bisglycinate shows better tolerability than sulfate at comparable efficacy. Supplementing without a lab diagnosis is contraindicated.
     body: |
       ## What Is Iron?
 
@@ -280,32 +301,31 @@ locales:
 
       ### Deficiency Prevalence and Diagnosis
 
-      **Looker et al. (PMID 23107545):** In nationally representative US data, iron deficiency (ferritin &lt;12 µg/L) affected ~9–11% of women of reproductive age and ~2% of men. Iron deficiency anaemia is the single most common nutrient-deficiency cause of anaemia worldwide.
+      **US survey NHANES (Pfeiffer et al. 2026, PMID 42163863):** Between 1999 and 2023, the share of women of reproductive age with iron deficiency (ferritin 15 ng/mL or less) rose from 11.6% to 17.4%.
 
-      **Pasricha et al. 2021 (PMID 31174214):** The classical ferritin threshold of &lt;12 µg/L detects only overt deficiency. **Functional iron deficiency** — impaired erythropoiesis and fatigue without full anaemia — occurs already at ferritin **&lt;30 µg/L**. Clinical recommendation: treat ferritin &lt;30 µg/L as a relevant intervention threshold even in the absence of classical anaemia. Key limitation: during concurrent inflammation (elevated CRP), ferritin can be falsely elevated into the normal range. In these cases, transferrin saturation should be measured alongside.
+      **Cochrane review (Garcia-Casal, Pasricha et al. 2021, PMID 34028001):** In adults presenting for medical care, ferritin **below 30 µg/L** detects iron deficiency with 79% sensitivity and 98% specificity; the certainty of this evidence is low. Whether the value also works for people without symptoms is open. The review tested accuracy, not the benefit of taking iron from this value. Limitation: during inflammation (raised CRP), ferritin can look normal despite deficiency. Transferrin saturation then helps.
 
       ### Vegetarians and Vegans: Elevated Risk
 
-      **Haider et al. 2018 (PMID 27880062):** The most comprehensive systematic review on iron status in plant-based eaters. Key findings:
+      **Haider et al. 2018 (PMID 27880062):** Meta-analysis of 24 cross-sectional studies. On average, ferritin was lower in vegetarian adults than in others:
 
-      - Vegetarian women: mean ferritin ~20 µg/L vs. ~35 µg/L in omnivorous women
-      - Iron deficiency prevalence in vegetarian women: **~30–40%** depending on the threshold used
-      - Iron deficiency anaemia: 2–3-fold more common in vegetarians
-      - Adaptive response: the body compensates with ~40% higher absorption rates compared to omnivores consuming meat
+      - All adults: 29.7 µg/L lower
+      - Premenopausal women: 17.7 µg/L lower
+      - Men: 61.9 µg/L lower
+
+      Lower stores are not the same as a deficiency. The abstract does not say how much more common deficiency is.
 
       Practical implication: people on plant-based diets should monitor ferritin at least annually and supplement or adjust dietary strategies when ferritin falls below 30 µg/L.
 
       ### Bioavailability of Plant Iron Sources
 
-      **Hurrell & Egli 2010 (PMID 29155946):** Foundational work on non-haem iron absorption. Key numbers:
+      **Hurrell and Egli 2010 (PMID 20200263):** Review of iron absorption from food. Key points for people without iron stores:
 
-      - Non-haem iron absorption without enhancers: **~2–5%**
-      - With 50 mg vitamin C co-ingested: **~15–20%** (3–6-fold increase)
-      - Coffee or black tea with the same meal: absorption reduced by **60–90%**
-      - Sourdough bread vs. yeast bread: +2–3-fold through phytate degradation
-      - Soaking legumes before cooking: ~25–50% phytate reduction
-
-      These figures explain why plant-based diets without deliberate dietary strategies structurally lead to lower iron status.
+      - Mixed diets: about **14–18%** of iron is absorbed
+      - Vegetarian diets: about **5–12%**
+      - Vitamin C and meat promote absorption; phytates, polyphenols (coffee, tea) and calcium inhibit it
+      - The influence is large in single-meal experiments and smaller in a varied diet over several meals
+      - A person's own iron status usually affects absorption more than the composition of the diet
 
       ---
 
@@ -337,7 +357,8 @@ locales:
       | Parameter | Evidence / Practice |
       |---|---|
       | **RDA (EU/US)** | 8–18 mg/day (women 18 mg; men 8 mg; pregnancy 27 mg) |
-      | **Therapeutic dose for deficiency** | 50–200 mg elemental iron/day, divided doses |
+      | **Safe intake (EFSA 2024)** | 40 mg/day from all sources for adults, including during pregnancy and breastfeeding (PMID 38868106) |
+      | **Treating a deficiency** | Higher doses only after a lab diagnosis and under medical supervision |
       | **Maintenance dose** | 14–20 mg/day (preventive in at-risk groups) |
       | **Preferred forms** | Iron bisglycinate (best tolerability), iron sulfate (cost-effective) |
       | **Timing** | Fasting or with vitamin C — not with coffee, tea, calcium, or antacids |
@@ -475,10 +496,6 @@ relations:
     target: chrom
     direction: outgoing
     confidence: 0.7
-  - relation: kontraindiziert_bei
-    target: kontra-schwangerschaft
-    direction: outgoing
-    confidence: 0.7
   - relation: hat_nebenwirkung
     target: nw-magen-darm-beschwerden
     direction: outgoing
@@ -523,3 +540,18 @@ relations:
     target: vitamin-c
     direction: incoming
     confidence: 0.7
+  - relation: basiert_auf_studie
+    target: studie-20200263
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:20200263"
+  - relation: basiert_auf_studie
+    target: studie-27880062
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:27880062"
+  - relation: basiert_auf_studie
+    target: studie-38868106
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38868106"

@@ -16,7 +16,7 @@ meta:
   efsa_health_claims_allowed: true
   typical_dose_mg: 1
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -39,6 +39,20 @@ key_studies:
         Meta-Analyse: keine Belege dafür, dass Melatonin die Einschlafzeit bei sekundären Schlafstörungen (6 RCTs, 97 Teilnehmende; -13,2 min, 95-%-KI -27,3 bis 0,9) oder bei Schlafstörungen durch Schlafeinschränkung wie Jetlag und Schichtarbeit (9 RCTs, 427 Teilnehmende; -1,0 min, -2,3 bis 0,3) verändert. In 17 RCTs mit 651 Teilnehmenden gab es bei Anwendung bis zu drei Monaten keine Hinweise auf unerwünschte Wirkungen.
       en: >-
         Meta-analysis: no evidence that melatonin changed sleep onset latency in secondary sleep disorders (6 RCTs, 97 participants; -13.2 min, 95% CI -27.3 to 0.9) or in sleep disorders accompanying sleep restriction such as jet lag and shift work (9 RCTs, 427 participants; -1.0 min, -2.3 to 0.3). In 17 RCTs with 651 participants, there was no evidence of adverse effects with use of up to three months.
+  - ref: pmid-29318587
+    targets: [schlaf]
+    finding:
+      de: >-
+        Review: Placebokontrollierte Studien beschreiben Effekte vor allem dort, wo der körpereigene Melatonin-Rhythmus vermindert oder verschoben ist, etwa bei Schlafstörungen der inneren Uhr.
+      en: >-
+        Review: placebo-controlled trials describe effects mainly where the body's own melatonin rhythm is reduced or shifted, such as circadian sleep disorders.
+  - ref: pmid-22739839
+    targets: [oxidativer-stress]
+    finding:
+      de: >-
+        Review zu Zell- und Tierversuchen: Melatonin fängt freie Radikale ab, regt antioxidative Enzyme an und erhält die Funktion der Mitochondrien.
+      en: >-
+        Review of cell and animal experiments: melatonin scavenges free radicals, stimulates antioxidant enzymes and preserves mitochondrial function.
 
 locales:
   de:
@@ -48,40 +62,40 @@ locales:
       Vergleichsweise gute Datenlage (mehrere Metaanalysen) für Verbesserung der Schlafqualität, Einschlafzeit und Jetlag. Antioxidative und potenziell zytoprotektive Effekte präklinisch vergleichsweise gut untersucht. gesundes Altern-Endpunkte beim gesunden Menschen nicht direkt untersucht.
     body: |
       ## Was ist Melatonin?
-      
+
       Melatonin ist ein **körpereigenes Hormon**, das in der Zirbeldrüse produziert wird und den **circadianen Rhythmus** (Tag-Nacht-Zyklus) reguliert. Bei Dunkelheit steigt der Spiegel an, signalisiert dem Körper „Nacht" und bereitet ihn auf den Schlaf vor.
-      
+
       Mit dem Alter sinken die Melatonin-Spiegel deutlich: Im Alter von 60–70 Jahren produzieren Menschen oft nur noch 50 % der Menge wie Jüngere. Das trägt zu schlechterem Schlaf, gestörten circadianen Rhythmen und möglicherweise zu erhöhtem oxidativem Stress bei.
-      
+
       ## Der Kontext gesunden Alterns
-      
+
       Melatonin ist nicht nur ein Schlafhormon, sondern auch ein **potentes endogenes Antioxidans** – es überquert alle Zellmembranen und schützt mitochondriale DNA direkt. In Tierversuchen verlängerte es die Lebensspanne verschiedener Organismen.
-      
+
       Für Menschen gilt: Schlechter Schlaf ist ein relevanter Risikofaktor für verschiedene altersbezogene Gesundheitsprobleme. Melatonin, das im Schlaf-Kontext Verbesserungen zeigt, könnte daher indirekt gesundes-Altern-relevant sein – auch wenn das nicht direkt gemessen wurde.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Klar belegt (EFSA-zugelassen)
       - Verkürzte Einschlafzeit (0,5 mg, 30 min vor Schlaf)
       - Jetlag-Linderung (0,5–1 mg)
       - Verbesserter Schlaf bei Schichtarbeitern
-      
+
       ### Vergleichsweise gut untersuchte Wirkung
       - Schlafstörungen ab 55 Jahren (alter Rhythmus: besonders untersucht)
       - Antioxidative Wirkung: Glutathion- und SOD-Induktion präklinisch solide
-      
+
       ### Nicht belegt
       - Direkte Lebensverlängerung beim Menschen
       - Wirksamkeit über zirkadiane Effekte hinaus bei Gesunden
-      
+
       ## Der deutsche Sonderfall: Verschreibungspflicht
-      
+
       In Deutschland ist Melatonin ab **0,5 mg Tagesdosis** verschreibungspflichtig (Arzneimittel). Das bedeutet: Über 0,5 mg offiziell nur mit Rezept. Produkte unter 0,5 mg sind als NEM erhältlich. In vielen anderen EU-Ländern (Niederlande, UK, Österreich) ist Melatonin frei verkäuflich in höheren Dosen.
-      
+
       > Wer regulär in Deutschland kauft, findet daher meist nur 0,5 mg-Produkte – was nach der EFSA-Datenlage auch die untersuchte Dosis ist.
-      
+
       ## Ist Melatonin sicher?
-      
+
       Bei 0,5–5 mg kurzfristig ist es in Studien **vergleichsweise gut untersucht; die Verträglichkeit wurde meist als unauffällig beschrieben**. Nicht für Kinder ohne ärztliche Empfehlung. Nicht zusammen mit Alkohol. Kann Wechselwirkungen mit Antikoagulantien, Antidepressiva und blutzuckerwirksamen Medikamenten haben.
 
   en:
@@ -100,7 +114,7 @@ locales:
 
       Melatonin levels decline substantially with age. By age 60–70, many people produce only about 50% of the melatonin they did in their twenties. This age-related decline correlates with worsening sleep quality, circadian fragmentation, and increased oxidative stress — all of which are relevant risk factors for age-related health outcomes.
 
-      Beyond sleep, melatonin is one of the body's most potent **endogenous antioxidants**. Unlike water-soluble antioxidants, melatonin crosses all biological membranes — including the blood–brain barrier and the inner mitochondrial membrane — and directly scavenges reactive oxygen species (ROS). It also upregulates antioxidant enzymes such as glutathione peroxidase and superoxide dismutase (SOD). Protection of mitochondrial DNA from oxidative damage has been demonstrated in multiple preclinical studies (PMID: 22471152).
+      Beyond sleep, melatonin is one of the body's most potent **endogenous antioxidants**. Unlike water-soluble antioxidants, melatonin crosses all biological membranes — including the blood–brain barrier and the inner mitochondrial membrane — and directly scavenges reactive oxygen species (ROS). It also upregulates antioxidant enzymes such as glutathione peroxidase and superoxide dismutase (SOD). A review of cell and animal experiments describes that melatonin reduces the formation of free radicals and preserves mitochondrial function (Pandi-Perumal 2013, PMID: 22739839).
 
       In animal models, melatonin supplementation has extended lifespan in several species. Whether this translates to humans remains unproven, but the mechanistic rationale — circadian restoration plus antioxidant protection — is scientifically coherent.
 
@@ -117,9 +131,9 @@ locales:
 
       ### Comparatively Well-Studied
 
-      - **Sleep in older adults (≥55 years):** This age group shows the clearest benefit, consistent with the natural decline in endogenous melatonin (Zisapel 2018, PMID: 29676709). Effects are chronobiological — melatonin works best when taken at the right circadian time, not simply "before bed."
+      - **Sleep in older adults (≥55 years):** The body's own melatonin declines with age. According to a review, effects are seen mainly where the melatonin rhythm is reduced or shifted (Zisapel 2018, PMID: 29318587). Effects are chronobiological — melatonin works best when taken at the right circadian time, not simply "before bed."
       - **Shift workers:** Improved sleep quality during daytime sleep has been demonstrated in controlled studies.
-      - **Antioxidant effects:** Preclinical evidence for ROS scavenging and enzyme induction is solid (Hardeland 2012, PMID: 22471152), though clinical translation to hard health endpoints is unproven.
+      - **Antioxidant effects:** Preclinical evidence for ROS scavenging and enzyme induction is solid (Pandi-Perumal 2013, PMID: 22739839), though clinical translation to hard health endpoints is unproven.
 
       ### Not Established
 
@@ -231,3 +245,13 @@ relations:
     direction: outgoing
     confidence: 0.9
     source: "pmid:16473858"
+  - relation: basiert_auf_studie
+    target: studie-29318587
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:29318587"
+  - relation: basiert_auf_studie
+    target: studie-22739839
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:22739839"

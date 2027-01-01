@@ -1,0 +1,21 @@
+{
+  "entity": "studie-31118969",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "depression",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31118969",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "untersucht",
+      "target": "schlaf",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:31118969",
+      "evidence_level": "human_trial"
+    }
+  ]
+}
