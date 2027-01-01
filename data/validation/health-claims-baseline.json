@@ -3,8 +3,8 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1215,
-    "high": 524,
+    "total": 1214,
+    "high": 523,
     "medium": 691
   },
   "entries": [
@@ -847,14 +847,6 @@
       "file": "src/content/en/ingredients/vitamin-a.mdx",
       "match": "Longevity",
       "excerpt": "**Longevity and healthy aging**: There is no robust evidence that extra vitamin A supplementation extends lifespan or improves age-related outcomes in well-nourished adults."
-    },
-    {
-      "fingerprint": "112576617cb72c1c",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/kreatin.mdx",
-      "match": "erhöht",
-      "excerpt": "Kreatin gilt bei gesunden Erwachsenen als **sehr gut untersucht und in üblichen Dosierungen gut verträglich**. Langzeitstudien (bis 5 Jahre) zeigen keine Nierentoxizität bei Perso…"
     },
     {
       "fingerprint": "114bce0fd068cfc7",
@@ -2559,14 +2551,6 @@
       "file": "src/content/products/alpha-flow-l-tyrosine-1000-mg.mdx",
       "match": "Stress",
       "excerpt": "explanation: \"Begrenzte Evidenz (Stufe 3): Kleine, kurze Studien fanden einzelne kognitive Vorteile unter akutem Stress, meist mit 100–150 mg/kg.\""
-    },
-    {
-      "fingerprint": "3d8db348d4851111",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Therapie",
-      "excerpt": "| Blutdruckunterstützung | 100–200 mg/Tag | 12 Wochen | Keine First-Line-Therapie; adjuvant zu etablierten Verfahren |"
     },
     {
       "fingerprint": "3d98bddd4db3ecef",
@@ -4911,14 +4895,6 @@
       "file": "src/content/en/ingredients/piperin.mdx",
       "match": "longevity",
       "excerpt": "However, piperine is not a benign absorption helper—it's a systemic modifier of drug metabolism. Anyone on chronic medications should discuss piperine supplementation with their d…"
-    },
-    {
-      "fingerprint": "7c8d6150b6456778",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/folsaeure.mdx",
-      "match": "sicher",
-      "excerpt": "Bei 200–400 µg/Tag: **wahrscheinlich sicher** für alle. Obere tolerierbare Zufuhrmenge (EFSA): 1.000 µg/Tag synthetische Folsäure (keine Obergrenze für natürliches Folat). Hauptri…"
     },
     {
       "fingerprint": "7d070b64f1584ae9",
@@ -8185,6 +8161,14 @@
       "excerpt": "Alpha Flow liefert 1000 mg reines L-Tyrosin — die Aminosäure, die als Vorstufe für Dopamin, Noradrenalin und Adrenalin dient. Kleine Studien fanden unter akutem Stress einzelne ko…"
     },
     {
+      "fingerprint": "d6503c7f520b332f",
+      "severity": "medium",
+      "rule": "absolute-safety-marketing",
+      "file": "src/content/ingredients/folsaeure.mdx",
+      "match": "sicher",
+      "excerpt": "Für Erwachsene gelten 200–400 µg/Tag als **wahrscheinlich sicher**. Die EFSA-Obergrenze ([2023](https://doi.org/10.2903/j.efsa.2023.8353)) liegt für Erwachsene bei 1.000 µg Folsäu…"
+    },
+    {
       "fingerprint": "d6b1977e821409c3",
       "severity": "high",
       "rule": "unapproved-effect",
@@ -9423,6 +9407,14 @@
       "file": "src/content/en/ingredients/baicalin.mdx",
       "match": "stress",
       "excerpt": "Baicalin is mechanistically fascinating and traditional Chinese medicine has a long history of use. However, the gap between preclinical promise and clinical reality is wide. Unti…"
+    },
+    {
+      "fingerprint": "f7868b04efdb52f0",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Therapie",
+      "excerpt": "| Systolischer Blutdruck | 100–200 mg/Tag | 12 Wochen | Keine First-Line-Therapie; adjuvant zu etablierten Verfahren |"
     },
     {
       "fingerprint": "f7b744b6aa5f7af0",

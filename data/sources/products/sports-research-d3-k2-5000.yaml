@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Non-GMO Project Verified, USP-zertifizierte Inhaltsstoffe."
       en: "Non-GMO Project Verified; USP-certified ingredients."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion liefert 125 µg (5000 IE) Vitamin D. Das liegt über der Obergrenze von 100 µg (4000 IE) pro Tag für Erwachsene, die Vitamin D aus der Nahrung einschließt."
+    en: "The daily serving provides 125 µg (5,000 IU) of vitamin D. This is above the upper level of 100 µg (4,000 IU) a day for adults, which includes vitamin D from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "Veganes D3 aus Flechten (5000 IU) plus K2 als MK-7 (100 µg) in Kokosöl-Softgel, pflanzlich."
-    verdictNote: "Veganes D3+K2 in Öl-Softgel — optimale Bioverfügbarkeit für fettlösliche Vitamine. Gute Wahl für pflanzliche Ernährung."
+    verdictNote: "Veganes D3+K2, aber über der Obergrenze pro Tag dosiert. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert."
     body:
       description: "Sports Research kombiniert veganes Vitamin D3 aus Flechten (5000 IU) mit Vitamin K2 als MK-7 (100 µg) in einem Kokosöl-Softgel. Die Öl-Basis ist für fettlösliche Vitamine ideal, da sie die Absorption ohne zusätzliche Fettquelle ermöglicht."
       pros:
@@ -65,13 +74,13 @@ locales:
         - "Plant-based Softgel-Hülle"
       cons:
         - "Über den BfR-Empfehlungen für Nahrungsergänzungsmittel (5000 IE D3, 100 µg K2; auch über der EFSA-Obergrenze von 4000 IE; empfohlen sind bis etwa 800 IE D3 und höchstens 25 µg K2 pro Tag)"
-        - "5000 IU ist für tägliche Dauereinnahme ohne Bluttest möglicherweise zu hoch"
+        - "5000 IE täglich sind mehr, als die EFSA für Erwachsene als Obergrenze nennt (4000 IE aus allen Quellen)"
         - "60 Softgels = 2 Monate, relativ kleine Packung"
         - "Kein all-trans MK-7 spezifiziert"
-      usage: "1 Softgel täglich zu einer Mahlzeit. Bei Dauersupplementierung >4000 IU regelmäßig 25-OH-Vitamin-D im Blut kontrollieren lassen."
+      usage: "1 Softgel täglich liegt über der EFSA-Obergrenze von 100 µg (4000 IE) Vitamin D pro Tag. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert einnehmen, zu einer Mahlzeit. Nicht zusammen mit Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin einnehmen: Schon kleine Mengen MK-7 können die Gerinnungswerte verändern."
   en:
     summary: "Vegan D3 from lichen (5000 IU) plus K2 as MK-7 (100 µg) in a coconut oil softgel — plant-based."
-    verdictNote: "Vegan D3+K2 in an oil softgel — optimal bioavailability for fat-soluble vitamins. Good choice for plant-based diets."
+    verdictNote: "Vegan D3+K2, but dosed above the daily upper level. Only on medical advice and with your blood level checked."
     body:
       description: "Sports Research combines vegan vitamin D3 from lichen (5000 IU) with vitamin K2 as MK-7 (100 µg) in a coconut oil softgel. The oil base is ideal for fat-soluble vitamins, enabling absorption without an additional fat source."
       pros:
@@ -82,8 +91,8 @@ locales:
         - "Plant-based softgel shell"
       cons:
         - "Above the BfR recommendations for food supplements (5000 IU D3, 100 µg K2; also above the EFSA upper level of 4000 IU; recommended are up to about 800 IU D3 and at most 25 µg K2 per day)"
-        - "5000 IU may be too high for daily long-term use without a blood test"
+        - "5000 IU a day is more than the EFSA upper level for adults (4000 IU from all sources)"
         - "60 softgels = 2-month supply, relatively small pack"
         - "Not specified as all-trans MK-7"
-      usage: "1 softgel daily with a meal. For continuous supplementation above 4000 IU, have 25-OH vitamin D checked regularly."
+      usage: "1 softgel daily is above the EFSA upper level of 100 µg (4,000 IU) of vitamin D a day. Take it only on medical advice and with your blood level checked, with a meal. Do not take it together with vitamin K antagonists such as phenprocoumon or warfarin: even small amounts of MK-7 can change clotting values."
 ---

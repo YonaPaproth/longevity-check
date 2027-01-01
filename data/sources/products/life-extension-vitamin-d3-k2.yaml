@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "COAs für Ärzte erhältlich, unabhängige Analysen publiziert."
       en: "COAs available to healthcare professionals; independent analyses published."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion liefert 125 µg (5000 IE) Vitamin D. Das liegt über der Obergrenze von 100 µg (4000 IE) pro Tag für Erwachsene, die Vitamin D aus der Nahrung einschließt."
+    en: "The daily serving provides 125 µg (5,000 IU) of vitamin D. This is above the upper level of 100 µg (4,000 IU) a day for adults, which includes vitamin D from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
-    summary: "125 µg D3 plus 100 µg MK-7 pro Tageskapsel, hoch dosierte Kombination."
-    verdictNote: "Für Anwender, die höhere D3-Mengen mit MK-7 kombinieren wollen, ein sauberes Komplettpaket."
+    summary: "125 µg (5000 IE) D3 plus 100 µg MK-7 pro Tageskapsel. Das liegt über der EFSA-Obergrenze von 100 µg Vitamin D am Tag."
+    verdictNote: "Sauber deklariert, aber über der Obergrenze pro Tag dosiert. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert."
     body:
       description: "Eine Kapsel liefert 125 µg Vitamin D3 (5000 IU) plus 100 µg Vitamin K2 als Menaquinon-7 sowie 10 mg Phosphatidylcholin als Träger. Die Formulierung ist frei von Calcium und unnötigen Füllstoffen."
       pros:
@@ -65,10 +74,10 @@ locales:
         - "Über den BfR-Empfehlungen für Nahrungsergänzungsmittel (5000 IE D3, 100 µg K2; auch über der EFSA-Obergrenze von 4000 IE; empfohlen sind bis etwa 800 IE D3 und höchstens 25 µg K2 pro Tag)"
         - "Nicht vegan (Lanolin-basiert)"
         - "Keine kindgerechte Dosierung"
-      usage: "1 Kapsel täglich zu einer fetthaltigen Mahlzeit, vorzugsweise mittags. Bei hohen Blutwerten auf 1 Kapsel alle zwei Tage reduzieren und 25-OH-D regelmäßig messen."
+      usage: "1 Kapsel täglich liegt über der EFSA-Obergrenze von 100 µg (4000 IE) Vitamin D pro Tag. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert einnehmen, zu einer fetthaltigen Mahlzeit. Nicht zusammen mit Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin einnehmen: Schon kleine Mengen MK-7 können die Gerinnungswerte verändern."
   en:
-    summary: "125 µg D3 plus 100 µg MK-7 per daily capsule, a high-dose combination."
-    verdictNote: "A clean, complete package for those wanting higher D3 doses combined with MK-7."
+    summary: "125 µg (5000 IU) D3 plus 100 µg MK-7 per daily capsule. This is above the EFSA upper level of 100 µg vitamin D a day."
+    verdictNote: "Clearly labelled, but dosed above the daily upper level. Only on medical advice and with your blood level checked."
     body:
       description: "One capsule delivers 125 µg vitamin D3 (5000 IU) plus 100 µg vitamin K2 as menaquinone-7, with 10 mg phosphatidylcholine as a carrier. The formula is free from calcium and unnecessary fillers."
       pros:
@@ -79,5 +88,5 @@ locales:
         - "Above the BfR recommendations for food supplements (5000 IU D3, 100 µg K2; also above the EFSA upper level of 4000 IU; recommended are up to about 800 IU D3 and at most 25 µg K2 per day)"
         - "Not vegan (lanolin-sourced D3)"
         - "No child-appropriate dosage option"
-      usage: "1 capsule daily with a fat-containing meal, preferably at lunch. If blood levels are high, reduce to 1 capsule every other day and monitor 25-OH-D regularly."
+      usage: "1 capsule daily is above the EFSA upper level of 100 µg (4,000 IU) of vitamin D a day. Take it only on medical advice and with your blood level checked, with a fat-containing meal. Do not take it together with vitamin K antagonists such as phenprocoumon or warfarin: even small amounts of MK-7 can change clotting values."
 ---

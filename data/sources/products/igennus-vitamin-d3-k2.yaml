@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Igennus testet intern nach UK Pharmacopeia, COAs auf Anfrage."
       en: "Igennus tests internally to UK Pharmacopoeia standards; COAs available on request."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion liefert 100 µg (4000 IE) Vitamin D. Das erreicht allein schon die Obergrenze von 100 µg pro Tag für Erwachsene, die Vitamin D aus der Nahrung einschließt."
+    en: "The daily serving provides 100 µg (4,000 IU) of vitamin D. This alone reaches the upper level of 100 µg a day for adults, which includes vitamin D from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "4000 IE Vitamin D3 plus 100 mcg MK-7 in Triglyceridöl, entwickelt von britischen Kliniker:innen mit Fokus auf Stabilität."
-    verdictNote: "Für alle, die D3 hoch dosieren und K2 gleich mit abdecken wollen, ein Preis-Leistungs-Tipp."
+    verdictNote: "Günstig, aber 1 Softgel erreicht schon die Obergrenze pro Tag. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert."
     body:
       description: "Igennus ist ein britisches Unternehmen mit klinischem Hintergrund. Die Softgel liefert 4000 IE Vitamin D3 aus Lanolin sowie 100 mcg MK-7 (all-trans) in Kokosöl. Ein Schutz der Gefäße ist für diese Kombination bei Gesunden nicht gezeigt."
       pros:
@@ -66,10 +75,10 @@ locales:
         - "Über den BfR-Empfehlungen für Nahrungsergänzungsmittel (4000 IE D3, 100 µg K2; empfohlen sind bis etwa 800 IE D3 und höchstens 25 µg K2 pro Tag)"
         - "Nicht vegan (Lanolinquelle)"
         - "Keine niedrig dosierte Variante für den Sommer"
-      usage: "1 Softgel täglich zu einer fetthaltigen Mahlzeit. Blutwerte nach 3 Monaten kontrollieren und Dosis anpassen."
+      usage: "1 Softgel täglich erreicht allein schon die EFSA-Obergrenze von 100 µg (4000 IE) Vitamin D pro Tag. Nur nach ärztlicher Rücksprache und mit kontrolliertem Blutwert einnehmen, zu einer fetthaltigen Mahlzeit. Nicht zusammen mit Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin einnehmen: Schon kleine Mengen MK-7 können die Gerinnungswerte verändern."
   en:
     summary: "4000 IU vitamin D3 plus 100 mcg MK-7 in triglyceride oil, developed by UK clinicians with a focus on stability."
-    verdictNote: "A solid value pick for anyone combining high-dose D3 with K2 in a single softgel."
+    verdictNote: "Inexpensive, but 1 softgel already reaches the daily upper level. Only on medical advice and with your blood level checked."
     body:
       description: "Igennus is a UK company with a clinical background. Each softgel delivers 4000 IU vitamin D3 from lanolin and 100 mcg all-trans MK-7 in coconut oil. Protection of blood vessels has not been shown for this combination in healthy people."
       pros:
@@ -81,5 +90,5 @@ locales:
         - "Above the BfR recommendations for food supplements (4000 IU D3, 100 µg K2; recommended are up to about 800 IU D3 and at most 25 µg K2 per day)"
         - "Not vegan (lanolin-derived D3)"
         - "No lower-dose option for summer use"
-      usage: "1 softgel daily with a fatty meal. Check blood levels after 3 months and adjust dose accordingly."
+      usage: "1 softgel daily alone reaches the EFSA upper level of 100 µg (4,000 IU) of vitamin D a day. Take it only on medical advice and with your blood level checked, with a fatty meal. Do not take it together with vitamin K antagonists such as phenprocoumon or warfarin: even small amounts of MK-7 can change clotting values."
 ---

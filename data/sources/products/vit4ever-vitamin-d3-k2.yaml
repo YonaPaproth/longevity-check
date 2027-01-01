@@ -13,7 +13,8 @@ meta:
   priceEur: 19.9
   doseMg: 0.5
   servingsPerPack: 120
-  pricePerDayEur: 0.17
+  servingIntervalDays: 14
+  pricePerDayEur: 0.01
   form: capsule
   availableInDE: true
   publishedAt: "2026-05-17"
@@ -33,8 +34,8 @@ ratings:
   valueForMoney:
     score: 10
     explanation:
-      de: "0,17 € für eine hochdosierte Depotkapsel ist unschlagbar günstig."
-      en: "€0.17 for a high-dose depot capsule is unbeatable value."
+      de: "0,17 € pro Kapsel, bei einer Kapsel alle 14 Tage rund 0,01 € pro Tag, ist unschlagbar günstig."
+      en: "€0.17 per capsule, or about €0.01 per day at one capsule every 14 days, is unbeatable value."
   productQuality:
     score: 8
     explanation:
@@ -53,33 +54,31 @@ ratings:
 
 locales:
   de:
-    summary: "Depot-Kapseln mit 20000 IU Vitamin D3 plus 200 µg MK-7, hergestellt und laborgeprüft in Deutschland."
-    verdictNote: "Depot-Strategen erhalten hier maximale Flexibilität zum Budgetpreis."
+    summary: "Depot-Kapseln mit 20.000 IE (500 µg) Vitamin D3 und 200 µg MK-7. Auf keinen Fall täglich: Das wäre das Fünffache der EFSA-Obergrenze."
+    verdictNote: "Günstiges Depotprodukt mit sehr hoher Einzeldosis. Nur auf ärztliche Anweisung und nie täglich."
     body:
-      description: "Jede vegane Kapsel liefert 20000 IU (500 µg) Vitamin D3 aus Lanolin plus 200 µg Vitamin K2 als all-trans Menaquinon-7. Als Trägeröl dient kaltgepresstes Olivenöl."
+      description: "Jede Kapsel liefert 20000 IU (500 µg) Vitamin D3 aus Lanolin plus 200 µg Vitamin K2 als all-trans Menaquinon-7. Als Trägeröl dient kaltgepresstes Olivenöl."
       pros:
         - "Hergestellt und abgefüllt in Deutschland"
         - "Enthält K2 als all-trans MK-7"
         - "Sehr günstiger Preis pro Depotportion"
-        - "Vegane Softgels trotz Ölträger"
       cons:
         - "20.000 IE auf einmal: Hohe Einzeldosen sollten laut BfR nur auf ärztliche Anweisung eingenommen werden"
         - "Depotdosierung erfordert verantwortungsvolle Anwendung"
-        - "Enthält Sojalecithin als Emulgator"
-      usage: "1 Kapsel alle 7–14 Tage mit einer fettreichen Mahlzeit, je nach Blutwerten. Einnahmeplan mit Laborwerten (25-OH-D3) abstimmen."
+        - "Nicht vegan: Vitamin D3 aus Lanolin (Wollfett). Enthält Sojalecithin als Emulgator"
+      usage: "Nicht täglich einnehmen. Den Abstand zwischen zwei Kapseln legt die Ärztin oder der Arzt nach dem Blutwert fest; wir rechnen hier mit einer Kapsel alle 14 Tage. Das aktuelle Etikett konnten wir nicht einsehen: Nennt es einen längeren Abstand, gilt dieser. Nicht zusammen mit Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin einnehmen: Schon kleine Mengen MK-7 können die Gerinnungswerte verändern."
   en:
-    summary: "High-dose depot capsules with 20,000 IU vitamin D3 plus 200 µg MK-7 — made and lab-tested in Germany."
-    verdictNote: "Depot users get maximum flexibility at a budget price."
+    summary: "Depot capsules with 20,000 IU (500 µg) vitamin D3 and 200 µg MK-7. Never daily: that would be five times the EFSA upper level."
+    verdictNote: "Inexpensive depot product with a very high single dose. Only on medical advice and never daily."
     body:
-      description: "Each vegan capsule delivers 20,000 IU (500 µg) vitamin D3 from lanolin plus 200 µg vitamin K2 as all-trans menaquinone-7. Cold-pressed olive oil serves as the carrier."
+      description: "Each capsule delivers 20,000 IU (500 µg) vitamin D3 from lanolin plus 200 µg vitamin K2 as all-trans menaquinone-7. Cold-pressed olive oil serves as the carrier."
       pros:
         - "Manufactured and filled in Germany"
         - "Contains K2 as all-trans MK-7"
         - "Very affordable price per depot serving"
-        - "Vegan softgels despite oil carrier"
       cons:
         - "20,000 IU at once: according to the BfR, high single doses should only be taken on medical advice"
         - "Depot dosing requires responsible use"
-        - "Contains soy lecithin as emulsifier"
-      usage: "1 capsule every 7–14 days with a fat-rich meal, depending on blood levels. Align dosing schedule with lab values (25-OH-D3)."
+        - "Not vegan: vitamin D3 from lanolin (wool fat). Contains soy lecithin as emulsifier"
+      usage: "Do not take it daily. A doctor sets the interval between two capsules based on your blood level; we calculate here with one capsule every 14 days. We could not view the current label: if it states a longer interval, follow that. Do not take it together with vitamin K antagonists such as phenprocoumon or warfarin: even small amounts of MK-7 can change clotting values."
 ---
