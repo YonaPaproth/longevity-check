@@ -15,129 +15,142 @@ meta:
   category: metabolic
   evidenceLevel: "2"
   safety_rating: likely-safe
-  efsa_health_claims_allowed: false
+  efsa_health_claims_allowed: true
   typical_dose_mg: 2500
   publishedAt: "2026-05-23"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
-    Für Betain gibt es in der EU keine zugelassenen Health Claims. Homocystein-bezogene Claims sind aktuell nicht zugelassen – Vitamin B6, B12 und Folat haben entsprechende Claims für normalen Homocystein-Stoffwechsel.
+    In der EU ist für Betain eine Angabe zugelassen: Betain trägt zu einem normalen Homocystein-Stoffwechsel bei (Verordnung (EU) Nr. 432/2012; positive Wirkung bei 1,5 g pro Tag). Pflichthinweis: Mehr als 4 g pro Tag können den Cholesterinspiegel deutlich ansteigen lassen. Angaben zu Kraft oder Ausdauer sind nicht zugelassen.
   en: >-
-    No EFSA health claims are approved for betaine. Homocysteine-related claims are not permitted for betaine; B vitamins (B6, B12, folate) hold those claims.
+    One claim is authorised in the EU for betaine: betaine contributes to normal homocysteine metabolism (Regulation (EU) No 432/2012; the effect is obtained with 1.5 g a day). Mandatory warning: more than 4 g a day may significantly increase blood cholesterol. Claims on strength or endurance are not authorised.
 
 key_studies:
   - ref: pmid-22976217
     targets: [muskel]
     finding:
       de: >-
-        RCT (n=12): 2,5 g/Tag Betain zeigte in Studien Veränderungen bei anabolen Hormonsignalen nach Krafttraining.
+        Crossover-RCT mit 12 trainierten Männern, 2,5 g/Tag über 2 Wochen: Nach dem Training war IGF-1 höher und Cortisol niedriger als mit Placebo, zwei Signalproteine im Muskel waren aktiver. Kraft oder Muskelaufbau wurden hier nicht gezeigt.
       en: >-
-        RCT (n=12): 2.5 g/day betaine showed changes in anabolic hormone signaling and mTOR/Akt pathways post-resistance training."
+        Crossover RCT in 12 trained men, 2.5 g/day for 2 weeks: after exercise, IGF-1 was higher and cortisol lower than with placebo, and two muscle signalling proteins were more active. This does not show gains in strength or muscle.
   - ref: pmid-39514262
     targets: [muskel]
     finding:
       de: >-
-        RCT (n=23): 2,5 g/Tag über 14 Tage – moderate Verbesserungen bei Kraftleistung und Körperzusammensetzung versus Placebo.
+        Meta-Analyse (17 Studien, 317 Personen): Betain über mindestens 7 Tage verbesserte die Maximalkraft, vor allem in den Beinen. Für Oberkörperkraft, Kraftausdauer und Sprintleistung auf dem Rad fand sich kein Effekt.
       en: >-
-        RCT (n=23): 2.5 g/day for 14 days showed moderate improvements in strength performance and body composition vs. placebo."
-  - ref: pmid-21414230
+        Meta-analysis (17 studies, 317 people): betaine for at least 7 days improved maximal strength, mainly in the lower body. No effect was found for upper body strength, muscular endurance or cycling sprint power.
+  - ref: pmid-22080324
     targets: [muskel]
     finding:
       de: >-
-        RCT (n=24): 2,5 g/Tag über 15 Tage – Verbesserungen bei Kraft und Ausdauerleistung in einigen, aber nicht allen gemessenen Parametern.
+        Crossover-RCT mit trainierten Männern, 2,5 g/Tag über 14 Tage: etwa 6,5 % mehr Wiederholungen und Trainingsvolumen beim Bankdrücken. Die übrigen Leistungstests besserten sich nicht.
       en: >-
-        RCT (n=24): 2.5 g/day for 15 days improved some strength and endurance metrics but not others; results inconsistent."
-  - ref: pmid-16002808
+        Crossover RCT in trained men, 2.5 g/day for 14 days: about 6.5% more repetitions and volume in the bench press. The other performance tests did not improve.
+  - ref: pmid-14652361
     targets: [herz-kreislauf]
     finding:
       de: >-
-        Kontrollierte Studie: 6 g/Tag Betain senkte Homocystein-Plasmaspiegel; Effekt war bei gleichzeitig hohem Methionin-Konsum stärker ausgeprägt.
+        Placebokontrollierte Studie (4 Gruppen mit je 19 Gesunden, 6 Wochen): Homocystein lag mit 1,5 g Betain am Tag 12 %, mit 3 g 15 % und mit 6 g 20 % niedriger als mit Placebo.
       en: >-
-        Controlled study: 6 g/day betaine lowered plasma homocysteine; effect was greater in high-methionine dietary contexts."
+        Placebo-controlled study (4 groups of 19 healthy people, 6 weeks): homocysteine was 12% lower than with placebo at 1.5 g of betaine a day, 15% lower at 3 g and 20% lower at 6 g.
+  - ref: pmid-15916468
+    targets: [herz-kreislauf]
+    finding:
+      de: >-
+        Auswertung von drei RCTs (151 Gesunde): 6 g Betain am Tag erhöhten das LDL-Cholesterin nach 6 Wochen um 0,36 mmol/l und die Triglyceride um 0,14 mmol/l. Bei kleineren Mengen war der Anstieg nicht signifikant.
+      en: >-
+        Analysis of three RCTs (151 healthy people): 6 g of betaine a day raised LDL cholesterol by 0.36 mmol/l and triglycerides by 0.14 mmol/l after 6 weeks. At lower amounts, the rise was not significant.
+  - ref: pmid-23967897
+    targets: [muskel]
+    finding:
+      de: >-
+        RCT (23 trainierte Männer, 6 Wochen, 2,5 g/Tag): Fettanteil und Magermasse besserten sich nur mit Betain. Die Kraft stieg nicht stärker als mit Placebo.
+      en: >-
+        RCT (23 trained men, 6 weeks, 2.5 g/day): body fat and lean mass improved only with betaine. Strength did not rise more than with placebo.
 
 locales:
   de:
     summary: >-
-      Betain ist ein natürlicher Methylgruppenspender, der Homocystein abbaut und in Studien mit moderaten Kraft- und Ausdauergewinnen in Verbindung gebracht wird.
+      Betain ist ein natürlicher Methylgruppenspender. Homocystein war damit niedriger, und es verbesserte in kleinen Studien die Maximalkraft. 6 g am Tag erhöhten das LDL-Cholesterin.
     evidenceSummary: >-
-      Einige RCTs zeigen Effekte auf Kraft, Körperzusammensetzung und Homocystein-Spiegel. Die Datenlage ist jedoch uneinheitlich, und viele positive Studien wurden von Betain-Herstellern kofinanziert. Langzeitdaten fehlen weitgehend.
+      Eine Meta-Analyse (17 Studien, 317 Personen) fand mehr Maximalkraft, vor allem in den Beinen, aber keinen Effekt auf Oberkörperkraft oder Kraftausdauer. Homocystein sinkt je nach Menge um 12 bis 20 %. Ob das Herz-Kreislauf-Erkrankungen verhindert, ist offen. 6 g am Tag erhöhten das LDL-Cholesterin.
     body: |
       ## Was ist Betain?
-      
+
       Betain (chemisch: Trimethylglycin, TMG) ist eine natürlich vorkommende Verbindung, die aus der Aminosäure Glycin mit drei zusätzlichen Methylgruppen besteht. Es kommt in nennenswerten Mengen in **Rote Bete, Weizen, Spinat und Quinoa** vor – mit Rote Bete als besonders reicher Nahrungsquelle (daher der Name).
-      
+
       Betain erfüllt im Körper zwei Hauptfunktionen:
-      
+
       1. **Methylgruppenspender (One-Carbon-Metabolismus):** Betain überträgt eine seiner drei Methylgruppen auf Homocystein und wandelt dieses zu Methionin um – ein wichtiger Schritt im Homocystein-Abbau.
       2. **Osmolyt:** In Zellen wirkt Betain als Schutzstoff gegen osmotischen Stress. Es kann Zellen in Studien helfen, ihren Wasserhaushalt unter Belastung aufrechtzuerhalten.
-      
+
       Als Nahrungsergänzungsmittel wird **Betain-Anhydrat** (wasserfreie Form) verwendet, das in Trainingsboostern und spezifischen Supplements erhältlich ist.
-      
+
       ## Was sagen die Studien wirklich?
-      
+
       ### Positive Befunde
-      - Mehrere RCTs zeigen moderate Verbesserungen bei **Kraft, Ausdauer und Körperzusammensetzung** – typischerweise bei 2,5 g/Tag über 6–15 Wochen.
-      - Betain kann in Studien **Homocystein-Spiegel senken**, was theoretisch kardiovaskulär relevant sein könnte.
-      - Als Osmolyt kann Betain in Studien unter Umständen die **Zellhydratation** verbessern – ein Mechanismus, der dem von Kreatin ähnelt.
-      
+      - **Kraft:** Eine Meta-Analyse (Zawieja 2024, PMID 39514262; 17 Studien, 317 Personen) fand mehr Maximalkraft, vor allem in den Beinen. Oberkörperkraft, Kraftausdauer und Sprintleistung besserten sich nicht.
+      - **Körperzusammensetzung:** In einer RCT mit 23 trainierten Männern (Cholewa 2013, PMID 23967897; 2,5 g/Tag, 6 Wochen) besserten sich Fettanteil und Magermasse nur mit Betain. Die Kraft stieg nicht stärker als mit Placebo.
+      - **Homocystein:** 1,5 bis 6 g am Tag senkten es um 12 bis 20 % (Olthof 2003, PMID 14652361).
+
       ### Limitierungen
-      - Viele Betain-Studien haben **kleine Stichproben** (n &lt; 30) und wurden mit Herstellerunterstützung durchgeführt.
+      - Viele Betain-Studien sind **klein** (oft unter 30 Personen).
       - Ergebnisse sind **inkonsistent**: Einige Studien zeigen Effekte bei Kraft, andere nicht; Körperzusammensetzungs-Daten sind widersprüchlich.
       - Die klinische Bedeutung der Homocystein-Senkung durch Betain (vs. B-Vitamine) ist unklar.
-      - Langzeitstudien (&gt;3 Monate) mit harten Endpunkten (Muskelmasse, Leistung, Biomarker) fehlen weitgehend.
-      
+      - Die hier genannten Studien dauerten 2 bis 6 Wochen. Daten zur längeren Einnahme fehlen auf dieser Seite.
+
       > **Bottom Line:** Betain ist ein interessanter Wirkstoff mit plausiblem Mechanismus, aber die Evidenz ist weniger konsistent als bei etablierten Supplements wie Kreatin. Für den Einsatz in der allgemeinen Bevölkerung gibt es keine starke Datengrundlage.
-      
+
       ## Mechanismus: Methylgruppenspender und Osmolyt
-      
+
       ### Homocystein-Stoffwechsel
       Homocystein entsteht als Abbauprodukt von Methionin und ist bei dauerhaft erhöhten Spiegeln mit kardiovaskulären Risiken assoziiert. Betain überträgt eine Methylgruppe auf Homocystein (via Betain-Homocystein-Methyltransferase, BHMT) und wandelt es dabei zu **Methionin** um. Dieser Weg ist besonders aktiv in Leber und Niere.
-      
+
       ### Kraft und Ausdauer
       Der genaue Mechanismus für Leistungseffekte ist noch nicht abschließend geklärt. Diskutiert werden:
       - **Erhöhte Kreatinsynthese** (Betain liefert Methylgruppen für Guanidinoacetat-Methylierung)
       - **Osmolytische Zellanpassung** (verbesserte Zellhydratation ähnlich Kreatin)
       - **Veränderungen bei anabolen Signalwegen** (Insulin-like Growth Factor, mTOR) – aber Daten sind vorläufig
-      
+
       ## Dosierung
-      
-      - **In Studien verwendet:** 2,5 g/Tag, aufgeteilt auf 2 Gaben (morgens und vor dem Training).
-      - Einige Studien verwenden 1,25–3 g/Tag; 2,5 g gilt als gut untersuchter Richtwert.
-      - Einnahme mit Mahlzeit wird wegen besserer Verträglichkeit empfohlen.
-      
+
+      - **In den Kraftstudien verwendet:** 2,5 g/Tag.
+      - **EU-Angabe zu Homocystein:** 1,5 g/Tag. Mehr als 4 g/Tag können den Cholesterinspiegel deutlich ansteigen lassen; dieser Hinweis ist in der EU Pflicht.
+
       ## Wechselwirkungen
-      
-      - **Methionin-reiche Diäten:** Bei sehr hoher Methionin-Zufuhr kann Betain den Homocystein-Spiegel paradoxerweise weniger senken oder ihn sogar erhöhen – da Methionin ebenfalls zu Homocystein abgebaut wird.
-      - **B-Vitamine (B6, B12, Folat):** Diese haben ähnliche und ergänzende Effekte auf den Homocystein-Abbau; eine Überversorgung beider Systeme ist selten nötig.
-      - Keine bekannten schwerwiegenden Arzneimittelinteraktionen bei üblichen Dosierungen.
-      
+
+      - **B-Vitamine (B6, B12, Folat):** Auch sie tragen zum Abbau von Homocystein bei.
+      - Gezielte Studien zu Wechselwirkungen mit Arzneimitteln haben wir nicht ausgewertet.
+
       ## Ist Betain sicher?
-      
-      Betain gilt in üblichen Dosierungen (bis ~6 g/Tag) als **wahrscheinlich sicher** für gesunde Erwachsene. In Studien werden keine schwerwiegenden Nebenwirkungen berichtet; gelegentlich treten **Übelkeit oder Magen-Darm-Beschwerden** bei hohen Einzelgaben auf.
-      
-      Hinweis: Bei sehr hohen Dosen (&gt;6 g/Tag) wurde in einzelnen Studien ein Anstieg des **LDL-Cholesterins** beobachtet – dieser Effekt ist reversibel, aber beachtenswert für Personen mit erhöhten Cholesterin-Ausgangswerten.
-      
+
+      Gelegentlich treten **Übelkeit oder Magen-Darm-Beschwerden** auf.
+
+      **LDL-Cholesterin:** 6 g Betain am Tag erhöhten das LDL-Cholesterin in drei RCTs mit Gesunden um 0,36 mmol/l, schon nach 2 Wochen war der Anstieg zu sehen (Olthof 2005, PMID 15916468). Bei kleineren Mengen stieg es ebenfalls, aber nicht signifikant.
+
       Personengruppen, die Rücksprache mit einem Arzt halten sollten:
       - Personen mit Fettstoffwechselstörungen oder erhöhtem LDL
       - Menschen mit Homocystinurie (seltene Erbkrankheit) – hier kann Betain therapeutisch eingesetzt werden, aber unter ärztlicher Aufsicht
       - Schwangere und Stillende (mangelnde Sicherheitsdaten)
-      
+
       ## Regulatorischer Status in Deutschland und der EU
-      
-      - Betain-Anhydrat ist in der EU **kein Novel Food** und darf als Nahrungsergänzung verkauft werden.
-      - **Health Claims:** Die EFSA hat für Betain **keine** Gesundheitsaussagen zugelassen. Homocystein-bezogene Claims – die biologisch plausibel wären – sind für Betain nicht genehmigt. Diese Claims sind für Vitamin B6, B12 und Folsäure vorbehalten.
-      - Marketingaussagen zu Kraft, Ausdauer oder Herzgesundheit auf Betain-Produkten sind nicht durch EU-Health-Claims gedeckt.
-      
+
+      - **Zugelassene Angabe:** Betain trägt zu einem normalen Homocystein-Stoffwechsel bei ([Verordnung (EU) Nr. 432/2012](https://www.legislation.gov.uk/eur/2012/432/annex/data.pdf)). Das Produkt muss mindestens 500 mg pro Portion enthalten und darauf hinweisen, dass die positive Wirkung bei 1,5 g am Tag eintritt.
+      - **Pflichthinweis:** Mehr als 4 g am Tag können den Cholesterinspiegel deutlich ansteigen lassen.
+      - Die EU hat Betain 2019 als neuartiges Lebensmittel zugelassen (Durchführungsverordnung (EU) 2019/1294). Für welche Produkte das gilt, haben wir nicht geprüft.
+      - Aussagen zu Kraft oder Ausdauer sind für Betain nicht zugelassen.
+
       ## Fazit
-      
-      Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es erste Hinweise auf moderate Leistungseffekte, jedoch ist die Evidenz inkonsistent und methodisch begrenzt. Als Longevity-Supplement fehlt die Datenbasis. Wer auf gut belegte Kraft-Supplements setzen will, ist mit Kreatin besser bedient; Betain kann unter Umständen ergänzend interessant sein, ersetzt Kreatin jedoch nicht.
+
+      Betain ist ein funktioneller Methylgruppenspender mit interessantem Mechanismus im Bereich Aminosäurestoffwechsel und Homocystein-Regulation. Für Kraftsportler gibt es Hinweise auf etwas mehr Maximalkraft in den Beinen, die Studien sind aber klein. Als Longevity-Supplement fehlt die Datenbasis. Wer auf gut belegte Kraft-Supplements setzen will, ist mit Kreatin besser bedient; Betain kann unter Umständen ergänzend interessant sein, ersetzt Kreatin jedoch nicht.
 
   en:
     summary: >-
-      Betaine is a natural methyl donor that lowers homocysteine and shows modest strength gains in some studies, but evidence is inconsistent and limited.
+      Betaine is a natural methyl donor. It lowers homocysteine and improved maximal strength in small studies. At 6 g a day, it raised LDL cholesterol.
     evidenceSummary: >-
-      Some RCTs show effects on strength, body composition, and homocysteine levels. However, data are uneven, many positive studies were manufacturer-funded, and long-term human efficacy for healthy aging is absent.
+      A meta-analysis (17 studies, 317 people) found more maximal strength, mainly in the lower body, but no effect on upper body strength or muscular endurance. Homocysteine falls by 12 to 20% depending on the amount. Whether this prevents cardiovascular disease is open. At 6 g a day, LDL cholesterol rose.
     body: |
       ## What is betaine?
 
@@ -151,7 +164,7 @@ locales:
       ## Mechanisms: Homocysteine reduction and osmolytic support
 
       ### Homocysteine metabolism
-      Homocysteine is an amino acid byproduct of methionine metabolism. Chronically elevated homocysteine (hyperhomocysteinemia) is associated with cardiovascular risk, but whether *lowering* homocysteine actually reduces disease remains debated. Betaine reduces homocysteine via BHMT-mediated remethylation, a real biochemical effect. However, B vitamins (B6, B12, folate) also lower homocysteine via the folate cycle and have stronger clinical evidence for cardiovascular benefit.
+      Homocysteine is an amino acid byproduct of methionine metabolism. Chronically elevated homocysteine (hyperhomocysteinemia) is associated with cardiovascular risk, but whether *lowering* homocysteine actually reduces disease remains debated. Betaine reduces homocysteine via BHMT-mediated remethylation, a real biochemical effect. B vitamins (B6, B12, folate) also lower homocysteine via the folate cycle.
 
       ### Osmolytic and training effects
       Betaine maintains cellular hydration during stress. In theory, better cell hydration supports force production and muscle protein synthesis. The mechanism is similar to creatine, though less directly proven. Proposed anabolic pathways involve mTOR and IGF signaling, but human evidence is limited.
@@ -159,63 +172,54 @@ locales:
       ## What do the studies show?
 
       ### Positive findings
-      - **Strength and power:** A few RCTs (Cholewa 2013, n=23; Trepanowski 2011, n=24) reported modest improvements in bench press strength, squat performance, or total training volume after 2.5 g/day betaine for 2–4 weeks.
-      - **Body composition:** One study (Cholewa 2013) reported modest lean mass gains or fat loss with betaine + training.
-      - **Homocysteine:** Olthof & Verhoef (2005) showed that 6 g/day betaine significantly lowered plasma homocysteine in healthy adults, with effects proportional to baseline homocysteine and methionine intake.
-      - **Mechanism signals:** Apicella et al. (2013) found betaine enhanced phosphorylation of Akt (a key anabolic signaling node) in muscle post-resistance exercise.
+      - **Strength:** A meta-analysis (Zawieja 2024, PMID 39514262; 17 studies, 317 people) found more maximal strength, mainly in the lower body. Upper body strength, muscular endurance and sprint power did not improve. In a crossover RCT (Trepanowski 2011, PMID 22080324; 2.5 g/day, 14 days), men managed about 6.5% more bench press repetitions, while the other tests were unchanged.
+      - **Body composition:** In an RCT in 23 trained men (Cholewa 2013, PMID 23967897; 2.5 g/day, 6 weeks), body fat and lean mass improved only with betaine. Strength did not rise more than with placebo.
+      - **Homocysteine:** 1.5 to 6 g a day lowered it by 12 to 20% (Olthof 2003, PMID 14652361).
+      - **Mechanism signals:** Apicella et al. (2013, PMID 22976217) found more active Akt, a growth signal in muscle, in 12 trained men.
 
       ### Critical limitations
       - **Small sample sizes:** Most betaine studies are n &lt; 30, limiting statistical power.
       - **Inconsistent outcomes:** Not all studies show strength or body composition gains; results are mixed even among positive investigations.
-      - **Short duration:** Trials last 2–4 weeks; long-term efficacy (&gt;8 weeks) is unknown.
-      - **Manufacturer funding:** Many positive betaine studies were supported by supplement makers, raising publication bias concerns.
-      - **Modest effect sizes:** Where improvements are found, they are typically 3–7% gains, smaller than those from established ergogenic aids like creatine.
-      - **Homocysteine reduction vs. cardiovascular benefit:** While betaine lowers homocysteine, it is unclear whether this translates to real cardiovascular or aging benefits. B vitamins (which also lower homocysteine) have stronger clinical endorsement for heart health.
+      - **Short duration:** The trials named here lasted 2 to 6 weeks.
+      - **Homocysteine reduction vs. cardiovascular benefit:** While betaine lowers homocysteine, it is unclear whether this prevents cardiovascular disease.
 
       > **Bottom line:** Betaine has a plausible mechanism and shows modest signals in small studies, particularly for strength. However, evidence is much less consistent than for creatine, and long-term efficacy for longevity or general health is absent.
 
       ## Dosage in trials
 
-      - **Typical dose:** 2.5 g/day, often split into 2 doses (morning and pre-workout).
-      - **Range in studies:** 1.25–6 g/day; 2.5 g is the most studied dose.
-      - **Timeframe:** Effects typically assessed after 2–4 weeks, though some studies run 6–12 weeks.
+      - **Used in the strength trials:** 2.5 g/day.
+      - **EU claim on homocysteine:** 1.5 g/day. More than 4 g/day may significantly increase blood cholesterol; this warning is mandatory in the EU.
 
       ## Safety profile
 
-      Betaine is **generally well-tolerated** at supplemental doses (up to ~6 g/day):
-      - Occasional GI upset, nausea, or loose stools at higher doses.
-      - No organ toxicity reported in short- or medium-term studies.
-      - **Potential concern:** At very high doses (&gt;6 g/day), some studies observed modest increases in LDL-cholesterol. This is reversible but worth monitoring in individuals with pre-existing dyslipidemia.
-      - Long-term safety (&gt;6 months) has not been rigorously studied.
+      - Occasional stomach upset, nausea or loose stools.
+      - **LDL cholesterol:** 6 g of betaine a day raised LDL cholesterol by 0.36 mmol/l in three RCTs in healthy people, and the rise was visible after only 2 weeks (Olthof 2005, PMID 15916468). It also rose at lower amounts, but not significantly.
+      - Long-term safety has not been studied in the trials named here.
 
       ### Special populations needing caution
-      - **Elevated cholesterol:** Monitor lipid panel if using high-dose betaine (≥6 g/day).
+      - **Elevated cholesterol:** Talk to a doctor first and have blood lipids checked. The EU warning applies above 4 g/day.
       - **Homocystinuria (rare genetic condition):** Betaine is used therapeutically but under medical supervision.
       - **Pregnant/nursing:** Insufficient safety data; not recommended.
 
       ## Interactions
 
-      - **High-methionine diets:** Paradoxically, betaine may be less effective at lowering homocysteine in high-methionine contexts (e.g., very high protein intake), since methionine is a precursor to homocysteine.
-      - **B vitamins (B6, B12, folate):** These have complementary homocysteine-lowering effects; combining both systems is seldom necessary.
-      - No major drug interactions at typical supplemental doses.
+      - **B vitamins (B6, B12, folate):** These also lower homocysteine.
+      - We have not reviewed studies on interactions with medicines.
 
       ## Regulatory status in the EU
 
-      - Betaine anhydrous is **not a novel food** in the EU; it is permitted as a supplement ingredient.
-      - **EFSA health claims:** None approved for betaine. Homocysteine-related claims—while biologically plausible—are reserved for B vitamins (B6, B12, folate).
-      - Marketing claims about "strength support," "muscle growth," or "heart health" are not evidence-based per EU standards.
+      - **Authorised claim:** Betaine contributes to normal homocysteine metabolism ([Regulation (EU) No 432/2012](https://www.legislation.gov.uk/eur/2012/432/annex/data.pdf)). The product must contain at least 500 mg per portion and state that the effect is obtained with 1.5 g a day.
+      - **Mandatory warning:** More than 4 g a day may significantly increase blood cholesterol.
+      - The EU authorised betaine as a novel food in 2019 (Implementing Regulation (EU) 2019/1294). We have not checked which products this covers.
+      - Claims on strength or endurance are not authorised for betaine.
 
       ## Comparison to creatine
 
-      Creatine monohydrate is far better studied, more effective for strength and muscle gain, and cheaper. Betaine is sometimes positioned as an alternative or adjunct:
-      - **Creatine:** Strong, consistent evidence for 5–15% strength gains; increases body water; cheaper.
-      - **Betaine:** Weaker, less consistent evidence; may not increase water weight; more expensive than creatine.
-
-      For pure strength and muscle building, **creatine is the evidence-backed choice.** Betaine might be a supplementary tool, but it does not replace creatine.
+      Creatine is much better studied for strength and muscle. Betaine may be an addition, but it does not replace creatine.
 
       ## Bottom line
 
-      Betaine is a functional methyl donor with plausible anabolic and homocysteine-lowering mechanisms, but evidence is modest and uneven. For **strength athletes**, a 2.5 g/day trial for 4–6 weeks may be worth testing, especially if combined with creatine and resistance training. For **healthy aging and longevity**, there is no data; if homocysteine reduction is a goal, **B vitamins (especially folate and B12) have stronger clinical support** and should be prioritized. Betaine is not harmful but should be viewed as a speculative add-on rather than a foundation supplement.
+      Betaine is a functional methyl donor with plausible anabolic and homocysteine-lowering mechanisms, but evidence is modest and uneven. For **strength**, there are signs of slightly more maximal strength in the lower body, but the studies are small. For **healthy aging**, the page names no data. At high amounts, betaine raises LDL cholesterol.
 
 
 
@@ -277,7 +281,7 @@ relations:
     direction: outgoing
     confidence: 0.7
   - relation: hat_regulatorischen_status
-    target: efsa-nicht-zugelassen
+    target: efsa-zugelassen
     direction: outgoing
     confidence: 1
   - relation: basiert_auf_studie
@@ -289,14 +293,24 @@ relations:
     target: studie-39514262
     direction: outgoing
     confidence: 0.9
-    source: "pmid:23374455"
+    source: "pmid:39514262"
   - relation: basiert_auf_studie
-    target: studie-21414230
+    target: studie-22080324
     direction: outgoing
     confidence: 0.9
-    source: "pmid:21969991"
+    source: "pmid:22080324"
   - relation: basiert_auf_studie
-    target: studie-16002808
+    target: studie-14652361
     direction: outgoing
     confidence: 0.9
-    source: "pmid:15655131"
+    source: "pmid:14652361"
+  - relation: basiert_auf_studie
+    target: studie-15916468
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:15916468"
+  - relation: basiert_auf_studie
+    target: studie-23967897
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:23967897"

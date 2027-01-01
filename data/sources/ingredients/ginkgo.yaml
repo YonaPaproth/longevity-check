@@ -16,64 +16,78 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 120
   publishedAt: "2026-05-16"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
     Für Ginkgo gibt es in der EU keine breit zugelassenen Claims zu Gedächtnis, Konzentration oder Durchblutung im freiverkäuflichen Supplement-Kontext.
   en: >-
-    In the EU, ginkgo lacks approved health claims for memory, concentration, or blood circulation in the over-the-counter supplement category. Traditional herbal registrations exist but do not permit cognitive or vascular claims.
+    In the EU, ginkgo lacks approved health claims for memory, concentration, or blood circulation in the over-the-counter supplement category. Herbal medicines with ginkgo follow separate rules.
 
 key_studies:
   - ref: pmid-19160216
-    targets: [kognition, oxidativer-stress]
+    targets: [kognition]
     finding:
       de: >-
-        Gemischte Datenlage mit teils kleinen Vorteilen in bestimmten Populationen, aber keine klare Universalantwort.
+        Ältere Cochrane-Auswertung (36 Studien): Hinweise auf einen Nutzen bei Demenz oder kognitiver Beeinträchtigung sind uneinheitlich und unzuverlässig. Nebenwirkungen waren nicht häufiger als mit Placebo.
       en: >-
-        Mixed evidence with modest benefits in some populations, but no clear universal benefit across all cognitive domains or patient groups.
+        Older Cochrane review (36 trials): evidence of a benefit in dementia or cognitive impairment is inconsistent and unreliable. Side effects were no more frequent than with placebo.
   - ref: pmid-41641880
-    targets: [verdauung]
+    targets: [kognition]
     finding:
       de: >-
-        Heterogene Ergebnisse, abhängig von Population und Studiendesign.
+        Cochrane-Review 2026 (82 Studien, 10.613 Personen): Bei leichter kognitiver Störung hat Ginkgo nach 6 Monaten wahrscheinlich kaum oder keinen Effekt. Bei Demenz kann es kleine bis mittlere Vorteile geben; die Sicherheit dieser Evidenz ist niedrig.
       en: >-
-        Heterogeneous results dependent on study population and design. Variability likely reflects differences in extract quality, dosing, duration, and outcome measures.
+        Cochrane review 2026 (82 studies, 10,613 people): in mild cognitive impairment, ginkgo probably has little or no effect at 6 months. In dementia, there may be small to moderate benefits; the certainty of this evidence is low.
   - ref: pmid-11772128
-    targets: [verdauung]
+    targets: [kognition]
     finding:
       de: >-
-        Wichtige Interaktionsfrage, vor allem im Kontext Blutverdünnung.
+        Systematischer Review zu Wechselwirkungen pflanzlicher Mittel: Für Ginkgo sind Fälle von Blutungen mit Warfarin, höherem Blutdruck mit einem Thiazid-Diuretikum und Koma mit Trazodon beschrieben.
       en: >-
-        Critical interaction concern, particularly with anticoagulants and antiplatelet agents. Ginkgo may potentiate bleeding risk; caution advised in patients on blood thinners.
+        Systematic review of herb-drug interactions: for ginkgo, cases of bleeding with warfarin, raised blood pressure with a thiazide diuretic and coma with trazodone are described.
+  - ref: pmid-19017911
+    targets: [kognition]
+    finding:
+      de: >-
+        RCT mit 3.069 Personen ab 75 Jahren, im Mittel 6,1 Jahre: 240 mg Ginkgo-Extrakt am Tag senkten die Zahl neuer Demenzfälle nicht (277 mit Ginkgo, 246 mit Placebo).
+      en: >-
+        RCT in 3,069 people aged 75 and over, median 6.1 years: 240 mg of ginkgo extract a day did not reduce new dementia cases (277 with ginkgo, 246 with placebo).
 
 locales:
   de:
     summary: >-
       Ginkgo ist ein berühmter Gehirn- und Durchblutungsstoff. Die Evidenz ist gemischt, und die Blutungs-/Interaktionsfrage sollte man nicht wegwinken.
     evidenceSummary: >-
-      Ginkgo ist breit untersucht, vor allem für Kognition und periphere Durchblutung. Die Gesamtdatenlage ist heterogen und liefert keine überzeugende Basis für allgemeine Cognitive-Enhancement-Versprechen bei Gesunden. Wichtig sind potenzielle Interaktionen mit Antikoagulanzien.
+      Ein Cochrane-Review von 2026 (82 Studien) fand bei leichter kognitiver Störung wahrscheinlich kaum oder keinen Effekt, bei Demenz mögliche kleine bis mittlere Vorteile mit niedriger Sicherheit. In einer RCT mit 3.069 Älteren beugte Ginkgo einer Demenz nicht vor. Wer Blutverdünner nimmt, klärt die Einnahme vorher ärztlich ab.
     body: |
       ## Was ist Ginkgo?
-      
+
       Ginkgo biloba ist einer der bekanntesten Pflanzenstoffe für Gedächtnis und Durchblutung.
-      
-      ## Warum ist er schwierig zu bewerten?
-      
-      Weil:
-      - viel untersucht wurde
-      - die Ergebnisse aber erstaunlich uneinheitlich sind
-      - Sicherheits- und Interaktionsfragen nicht ganz trivial sind
-      
+
+      ## Was zeigen die Studien?
+
+      - **Ältere ohne Demenz:** In einer RCT mit 3.069 Personen ab 75 Jahren senkte Ginkgo die Zahl neuer Demenzfälle nicht (PMID 19017911).
+      - **Leichte kognitive Störung:** wahrscheinlich kaum oder kein Effekt nach 6 Monaten (Cochrane 2026, PMID 41641880).
+      - **Demenz:** mögliche kleine bis mittlere Vorteile, niedrige Sicherheit der Evidenz (Cochrane 2026).
+      - **Schaufensterkrankheit:** Ein Cochrane-Review (14 Studien, PMID 23744597) fand keinen gesicherten Nutzen für die Gehstrecke.
+
+      ## Sicherheit
+
+      - **Blutungen:** Fälle von Blutungen sind beschrieben, auch zusammen mit Warfarin (PMID 11772128). In einer großen US-Datenbank kamen Blutungen mit Warfarin plus Ginkgo häufiger vor (PMID 26958257). Die [EMA-Monographie](https://www.ema.europa.eu/en/medicines/herbal/ginkgo-folium) sieht in den Warfarin-Studien dagegen keine Wechselwirkung. Sie rät: bei Blutungsneigung oder Blutverdünnern nur nach ärztlicher Rücksprache, und 3 bis 4 Tage vor einer Operation absetzen.
+      - **Schwangerschaft:** laut EMA-Monographie nicht anwenden. In der Stillzeit nicht empfohlen.
+      - **Epilepsie:** Weitere Anfälle sind laut EMA-Monographie nicht auszuschließen.
+      - **Efavirenz:** nicht zusammen einnehmen. Vorsicht auch mit Dabigatran und Nifedipin.
+
       ## Fazit
-      
+
       Ginkgo ist **bekannt, aber nicht klar gewonnen**.
 
   en:
     summary: >-
       Popular nootropic extract with mixed evidence for memory and circulation. Heterogeneous study results and significant interaction risk with anticoagulants require careful consideration.
     evidenceSummary: >-
-      Ginkgo is extensively studied, primarily for cognitive function and peripheral vascular health. Overall evidence is heterogeneous, providing no convincing foundation for general cognitive-enhancement claims in healthy individuals. Potential interactions with anticoagulants and antiplatelet agents are a critical safety concern that should not be overlooked.
+      A 2026 Cochrane review (82 studies) found probably little or no effect in mild cognitive impairment, and possible small to moderate benefits in dementia with low certainty. In an RCT in 3,069 older adults, ginkgo did not prevent dementia. Anyone taking blood thinners should check with a doctor first.
     body: |
       ## What is Ginkgo?
 
@@ -85,7 +99,7 @@ locales:
 
       **Antioxidant and antiinflammatory action:** The flavonoid and terpene components scavenge free radicals and may suppress pro-inflammatory signaling, theoretically protecting neurons from oxidative damage.
 
-      **Antiplatelet effects:** Ginkgo contains ginkgolide B, which antagonizes platelet-activating factor (PAF), potentially improving blood flow and reducing thrombotic risk. This same mechanism, however, underlies its bleeding risk.
+      **Antiplatelet effects:** Ginkgo contains ginkgolide B, which blocks platelet-activating factor (PAF). This could explain a higher tendency to bleed.
 
       **Mitochondrial support:** Some preclinical evidence suggests ginkgo improves mitochondrial function and cellular energy production, though human data are limited.
 
@@ -93,31 +107,31 @@ locales:
 
       ## Evidence for Cognitive Function
 
-      The clinical evidence for ginkgo and cognition is complex and often contradictory. Large randomized trials in cognitively normal older adults, such as the Ginkgo Evaluation of Memory (GEM) study, found minimal benefit for preventing cognitive decline or dementia in healthy individuals over 5 years of follow-up. This landmark negative result tempered initial enthusiasm.
+      **Prevention:** In the Ginkgo Evaluation of Memory (GEM) trial, 3,069 people aged 75 and over took 240 mg of extract a day or placebo for a median of 6.1 years. Ginkgo did not reduce new dementia cases (277 versus 246 with placebo; PMID 19017911).
 
-      However, some smaller trials in patients with mild cognitive impairment (MCI) or early dementia have reported modest improvements in cognitive test scores after 12–26 weeks of supplementation. The issue is that these studies vary widely in extract type, dosing (typically 120–240 mg daily), study duration, and outcome measures, making synthesis difficult.
+      **Mild cognitive impairment:** A 2026 Cochrane review (82 studies, PMID 41641880) found that ginkgo probably has little or no effect at 6 months.
 
-      A 2009 Cochrane review on ginkgo for cognitive impairment concluded that results were mixed, with some small benefits in certain populations but no clear universal benefit. Effect sizes, when positive, tend to be small and may reflect publication bias or methodological heterogeneity rather than true efficacy.
+      **Dementia:** The same review found possible small to moderate benefits at 6 months for global status, cognition and daily living. The certainty of this evidence is low, and the trials differ widely.
 
       ## Vascular Outcomes
 
-      Ginkgo is also marketed for peripheral vascular disease and intermittent claudication (leg pain on exertion due to poor blood flow). Several European trials have shown modest improvements in walking distance in claudication patients, but the magnitude of benefit is small and clinically meaningful only in specific subgroups. Moreover, few high-quality trials have compared ginkgo to standard vascular interventions (e.g., exercise, cilostazol) in modern patient cohorts.
+      Ginkgo is also marketed for intermittent claudication (leg pain on walking due to poor blood flow). A Cochrane review (14 trials, 739 people, PMID 23744597) found no confirmed benefit for walking distance, and publication bias probably inflated the result.
 
       ## Safety and Bleeding Risk
 
-      This is where ginkgo's safety profile becomes problematic. Ginkgo has anticoagulant and antiplatelet properties through its PAF-antagonist effects. Case reports and observational data have documented increased bleeding risk, particularly when combined with warfarin, aspirin, or other anticoagulants and antiplatelet drugs.
-
-      While prospective randomized trials specifically testing ginkgo + anticoagulants in large patient populations are lacking, the mechanism is biologically plausible, and the totality of safety evidence suggests that concurrent use should be avoided or at minimum closely monitored. Patients on blood thinners or with a history of bleeding disorders should not use ginkgo without medical oversight.
-
-      Additional reported side effects include mild gastrointestinal upset, headache, and rarely, allergic reactions (ginkgo seeds can cause contact dermatitis and gastrointestinal toxicity).
+      - **Bleeding:** Cases of bleeding have been described, including together with warfarin (PMID 11772128). In a large US database, bleeding was more frequent with warfarin plus ginkgo (PMID 26958257). The [EMA monograph](https://www.ema.europa.eu/en/medicines/herbal/ginkgo-folium), on the other hand, sees no interaction in the warfarin studies. Its advice: with a tendency to bleed or with blood thinners, use only after consulting a doctor, and stop 3 to 4 days before surgery.
+      - **Pregnancy:** contraindicated according to the EMA monograph. Not recommended while breastfeeding.
+      - **Epilepsy:** according to the EMA monograph, further seizures cannot be excluded.
+      - **Efavirenz:** do not combine. Caution also with dabigatran and nifedipine.
+      - **Side effects:** headache is the most common one; stomach upset and allergic reactions have been reported.
 
       ## Regulatory Status
 
-      In the European Union, ginkgo extract is listed in traditional herbal registries and permitted as a herbal medicine, but health claims for memory, concentration, or circulation are not approved under EFSA regulations. In the United States, ginkgo is an over-the-counter dietary supplement with no FDA-approved claims. Germany permits ginkgo for age-related cognitive complaints under Commission E guidelines, a more permissive stance than the EU.
+      In the EU, health claims on memory, concentration or circulation are not authorised for ginkgo in food supplements. Medicines are a separate category: the EMA's herbal committee accepts a specific dry extract for adults with mild dementia, and powdered leaf on the basis of traditional use for heavy legs and cold hands or feet.
 
       ## Bottom Line
 
-      Ginkgo is extensively researched but results do not support broad claims for cognitive enhancement in healthy individuals. Evidence for mild cognitive impairment or vascular disease is modest at best. The significant interaction risk with anticoagulants, combined with the modest and inconsistent efficacy signal, argues against routine supplementation in healthy people, particularly those on blood-thinning medications. If used, it should be under medical supervision, with careful attention to concurrent medications and bleeding risk.
+      Ginkgo is extensively researched but results do not support broad claims for cognitive enhancement in healthy individuals. In mild cognitive impairment there is probably little or no effect, and in dementia possible small benefits with low certainty. The significant interaction risk with anticoagulants, combined with the modest and inconsistent efficacy signal, argues against routine supplementation in healthy people, particularly those on blood-thinning medications. If used, it should be under medical supervision, with careful attention to concurrent medications and bleeding risk.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -132,14 +146,19 @@ relations:
     target: studie-19160216
     direction: outgoing
     confidence: 0.9
-    source: "pmid:19821345"
+    source: "pmid:19160216"
   - relation: basiert_auf_studie
     target: studie-41641880
     direction: outgoing
     confidence: 0.9
-    source: "pmid:22440494"
+    source: "pmid:41641880"
   - relation: basiert_auf_studie
     target: studie-11772128
     direction: outgoing
     confidence: 0.9
-    source: "pmid:16007253"
+    source: "pmid:11772128"
+  - relation: basiert_auf_studie
+    target: studie-19017911
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:19017911"

@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 300
   publishedAt: "2026-05-14"
-  updatedAt: "2026-12-31"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -27,76 +27,78 @@ efsa_notes:
 
 key_studies:
   - ref: pmid-27721479
-    targets: [alterung, energie]
+    targets: [energie]
     finding:
       de: >-
-        Erste Humanpharmakokinetik-Studie: NR wird oral aufgenommen und war mit höheren Werten verbunden in Studien den NAD+-Metabolismus im Blut.
+        Erste Studie zur Aufnahme beim Menschen: Einzeldosen von 100, 300 und 1.000 mg NR erhöhten NAD+-Stoffwechselprodukte im Blut, je mehr, desto stärker. Ein gesundheitlicher Nutzen wurde nicht geprüft.
       en: >-
-        First human pharmacokinetic study: NR is orally absorbed and raises NAD+ metabolism in blood.
+        First study of absorption in humans: single doses of 100, 300 and 1,000 mg of NR raised NAD+ metabolites in the blood in a dose-dependent way. A health benefit was not tested.
   - ref: pmid-29599478
     targets: [blutdruck]
     finding:
       de: >-
-        6-wöchige NR-Einnahme (500 mg/Tag) war mit höheren Werten verbundene NAD+ im Blut um ~60%, war mit Veränderungen verbundene aber Blutdruck und arterielle Steifigkeit nicht signifikant.
+        Crossover-RCT mit gesunden Menschen im mittleren und höheren Alter, zweimal täglich 500 mg über 6 Wochen: NAD+ in Blutzellen stieg um etwa 60 %. Blutdruck und Steifigkeit der Arterien besserten sich nicht signifikant.
       en: >-
-        6-week NR supplementation (500 mg/day) raised blood NAD+ by ~60% but did not significantly improve blood pressure or arterial stiffness.
-  - ref: pmid-41957052
-    targets: [blutzucker, herz-kreislauf]
+        Crossover RCT in healthy middle-aged and older adults, 500 mg twice a day for 6 weeks: NAD+ in blood cells rose by about 60%. Blood pressure and arterial stiffness did not improve significantly.
+  - ref: pmid-29992272
+    targets: [blutzucker]
     finding:
       de: >-
-        12-wöchige RCT bei übergewichtigen Männern: NR war mit höheren Werten verbundene NAD+, war mit Veränderungen verbundene aber Insulinsensitivität, Lipidprofil oder Mitochondrienfunktion nicht signifikant.
+        RCT mit 40 Männern mit Adipositas, 2.000 mg/Tag über 12 Wochen: Insulinempfindlichkeit, Zuckerstoffwechsel, Fettverbrennung und Körperzusammensetzung besserten sich nicht.
       en: >-
-        12-week RCT in overweight men: NR raised NAD+ but did not significantly improve insulin sensitivity, lipid profile, or mitochondrial function.
+        RCT in 40 men with obesity, 2,000 mg/day for 12 weeks: insulin sensitivity, glucose metabolism, fat burning and body composition did not improve.
   - ref: pmid-42135539
     targets: [alterung, energie]
     finding:
       de: >-
-        NAD+-Spiegel im Vollblut variieren weder mit dem Alter noch mit Lebensstilinterventionen – stellt die Grundannahme vieler NAD+-Supplement-Versprechen infrage.
+        Messungen in sieben Gruppen von Menschen: NAD+ im Vollblut blieb mit dem Alter und bei Änderungen des Lebensstils stabil, stieg aber mit NR. Als Marker für das Altern taugt der Blutwert demnach kaum.
       en: >-
-        Whole-blood NAD+ levels vary neither with age nor with lifestyle interventions — challenges the core assumption behind many NAD+ supplement claims.
+        Measurements in seven groups of people: whole-blood NAD+ stayed stable with age and lifestyle changes, but rose with NR. This speaks against the blood value as a marker of ageing.
 
 locales:
   de:
     summary: >-
       NR ist wie NMN ein NAD+-Vorläufer und seit 2020 in der EU als Novel Food zugelassen. Humanstudien zeigen NAD+-Erhöhung, klinische Vorteile sind noch unklar.
     evidenceSummary: >-
-      Mehrere RCTs am Menschen zeigen, dass NR den NAD+-Spiegel im Blut zuverlässig war mit höheren Werten verbunden. Klinisch relevante Wirkungen (Energie, Muskelfunktion, kognitive Leistung) sind in großen Studien bisher nicht konsistent belegt. Die Evidenzlage ist vergleichbar mit NMN.
+      Mehrere RCTs am Menschen zeigen, dass NR den NAD+-Spiegel im Blut anhebt. Klinisch relevante Wirkungen (Energie, Muskelfunktion, kognitive Leistung) sind in großen Studien bisher nicht konsistent belegt. Die Evidenzlage ist vergleichbar mit NMN.
     body: |
       ## NR vs. NMN — was ist der Unterschied?
-      
+
       Beide erhöhen NAD+-Spiegel im Körper, gehen aber unterschiedliche biochemische Wege. Auch die EU-Regeln unterscheiden sich: **NR ist seit 2020 als Novel Food zugelassen**. NMN ist es ab dem 4. Januar 2027, höchstens 300 mg pro Tag und bis 2032 nur vom Hersteller EffePharm.
-      
+
       | | NR | NMN |
       |---|---|---|
-      | EU Novel Food | Ja (seit 2020) | Ab 4. Januar 2027, höchstens 300 mg/Tag |
+      | EU Novel Food | Ja (seit 2020), höchstens 300 mg/Tag | Ab 4. Januar 2027, höchstens 300 mg/Tag |
       | EFSA Health Claims | Nein | Nein |
       | Humanstudien | ~10 RCTs | ~8 RCTs |
       | Bekanntheit | Tru Niagen, ChromaDex | Breiter Markt |
       | Preis/Tag | ~1,20–1,80 € | ~0,80–1,50 € |
-      
+
       ## Was sagen die Studien?
-      
+
       ### Klar gezeigt
-      - NR war mit höheren Werten verbunden den NAD+-Spiegel im Blut zuverlässig — das ist gut repliziert
-      - Oral bioverfügbar und sicher bei Dosen bis 1.000 mg/Tag
-      
+      - NR hebt den NAD+-Spiegel im Blut; das haben mehrere Studien gezeigt
+      - NR wird über den Darm aufgenommen
+
       ### Nicht gezeigt
-      - Verbesserung der Insulinsensitivität: In der größten randomisierten Studie kein Effekt
-      - Blutdrucksenkung: Kein konsistenter Effekt
+      - Verbesserung der Insulinempfindlichkeit: kein Effekt in einer RCT mit 40 Männern mit Adipositas (PMID 29992272)
+      - Blutdrucksenkung: kein signifikanter Effekt (PMID 29599478)
       - Kognitive Verbesserung: Keine ausreichend großen Humanstudien
       - Lebensverlängerung: Nicht untersucht
-      
+
       ## Das NAD+-Problem
-      
+
       Sowohl NR als auch NMN stoßen auf dasselbe grundlegende Problem: NAD+ im Blut zu erhöhen ist kein klinischer Endpunkt. Ob höhere NAD+-Spiegel im Blut tatsächlich bedeuten, dass auch die Zellen mehr NAD+ haben und dies klinisch relevant ist, wird noch erforscht.
-      
+
       ## Ist NR besser als NMN?
-      
+
       Rechtlich ist NR in der EU länger etabliert. Aus Evidenzsicht sind beide vergleichbar schwach was klinische Endpunkte angeht. NR hat den Vorteil, dass ChromaDex (Hersteller von Tru Niagen) ein umfangreiches klinisches Programm unterhält und sehr transparent über Studien berichtet.
-      
+
       ## Sicherheit
-      
-      Bis 1.000 mg/Tag gut verträglich in Studien. Keine ernsthaften Nebenwirkungen bekannt. Flush (Hautrötung) tritt seltener auf als bei klassischem Niacin.
+
+      **EU-Höchstmenge:** NR-Chlorid ist in Nahrungsergänzungsmitteln für Erwachsene bis 300 mg am Tag zugelassen, in Schwangerschaft und Stillzeit bis 230 mg ([Verordnung (EU) 2020/16](https://eur-lex.europa.eu/eli/reg/2020/16/oj)).
+
+      In einer RCT mit 40 Männern traten bei 2.000 mg am Tag über 12 Wochen keine schweren Nebenwirkungen auf (PMID 29992272). Zur längeren Einnahme sagt das nichts. Flush (Hautrötung) tritt seltener auf als bei klassischem Niacin.
 
   en:
     summary: >-
@@ -105,40 +107,42 @@ locales:
       Multiple human RCTs show that NR reliably raises blood NAD+ levels. Clinically relevant outcomes (energy, muscle function, cognition) have not been consistently demonstrated in large trials. Evidence is comparable to NMN.
     body: |
       ## NR vs. NMN — What Is the Difference?
-      
+
       Both raise NAD+ levels in the body via different biochemical pathways. The EU rules differ too: **NR has been authorised as a novel food since 2020**. NMN is authorised from 4 January 2027, at no more than 300 mg a day and until 2032 only from the manufacturer EffePharm.
-      
+
       | | NR | NMN |
       |---|---|---|
-      | EU Novel Food | Yes (since 2020) | From 4 January 2027, at most 300 mg/day |
+      | EU Novel Food | Yes (since 2020), at most 300 mg/day | From 4 January 2027, at most 300 mg/day |
       | EFSA Health Claims | No | No |
       | Human studies | ~10 RCTs | ~8 RCTs |
       | Brand recognition | Tru Niagen, ChromaDex | Broad market |
       | Price per day | ~€1.20–1.80 | ~€0.80–1.50 |
-      
+
       ## What Do the Studies Show?
-      
+
       ### Clearly established
       - NR reliably raises blood NAD+ levels — this is well replicated
-      - Orally bioavailable and safe at doses up to 1,000 mg/day
-      
+      - NR is absorbed when taken by mouth
+
       ### Not established
-      - Improvement in insulin sensitivity: no effect in the largest randomised trial
-      - Blood pressure reduction: no consistent effect
+      - Improvement in insulin sensitivity: no effect in an RCT in 40 men with obesity (PMID 29992272)
+      - Blood pressure reduction: no significant effect (PMID 29599478)
       - Cognitive improvement: no adequately powered human studies
       - Life extension: not studied
-      
+
       ## The NAD+ Problem
-      
+
       Both NR and NMN face the same fundamental limitation: raising blood NAD+ is not a clinical endpoint. Whether higher blood NAD+ levels actually mean cells have more NAD+, and whether this is clinically meaningful, is still being investigated.
-      
+
       ## Is NR Better Than NMN?
-      
+
       NR has been authorised in the EU for longer. From an evidence standpoint, both are comparably weak on clinical endpoints. NR has the advantage that ChromaDex (maker of Tru Niagen) runs an extensive clinical programme and communicates transparently about study results.
-      
+
       ## Safety
-      
-      Well tolerated up to 1,000 mg/day in studies. No serious adverse effects known. Flushing (skin redness) occurs less often than with classic niacin.
+
+      **EU maximum:** NR chloride is authorised in food supplements at up to 300 mg a day for adults, and up to 230 mg during pregnancy and breastfeeding ([Regulation (EU) 2020/16](https://eur-lex.europa.eu/eli/reg/2020/16/oj)).
+
+      In an RCT in 40 men, no serious side effects occurred at 2,000 mg a day for 12 weeks (PMID 29992272). This says nothing about longer use. Flushing (skin redness) occurs less often than with classic niacin.
 
 relations:
   - relation: hat_interaktion_mit
@@ -212,10 +216,10 @@ relations:
     confidence: 0.9
     source: "pmid:29599478"
   - relation: basiert_auf_studie
-    target: studie-41957052
+    target: studie-29992272
     direction: outgoing
     confidence: 0.9
-    source: "pmid:41957052"
+    source: "pmid:29992272"
   - relation: basiert_auf_studie
     target: studie-42135539
     direction: outgoing

@@ -53,11 +53,11 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-28756183",
+      "target": "studie-25694037",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:28756183",
-      "evidence_level": "expert_review"
+      "source": "pmid:25694037",
+      "evidence_level": "human_rct"
     },
     {
       "relation": "basiert_auf_studie",
@@ -69,10 +69,27 @@
     },
     {
       "relation": "basiert_auf_studie",
-      "target": "studie-17138823",
+      "target": "studie-17158229",
       "direction": "outgoing",
       "confidence": 0.9,
-      "source": "pmid:17138823"
+      "source": "pmid:17158229",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-42268593",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:42268593",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-19937427",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:19937427",
+      "evidence_level": "human_rct"
     }
   ]
 }

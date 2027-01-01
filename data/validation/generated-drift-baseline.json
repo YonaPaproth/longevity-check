@@ -3,75 +3,15 @@
   "tool": "check-generated-drift",
   "note": "Known drift between committed generated files and what the generators produce from the YAML sources. Known, not approved: regenerate and commit these files in a separate reviewed PR, then shrink this baseline with `pnpm validate:drift:update-baseline`. New drift must be fixed by regenerating, not added here.",
   "counts": {
-    "modified": 10,
-    "new": 41
+    "modified": 1,
+    "new": 39
   },
   "entries": [
     {
-      "fingerprint": "modified|data/index.json|992cd4b5e16eefc7",
+      "fingerprint": "modified|data/index.json|c69963be8d08b038",
       "kind": "modified",
       "file": "data/index.json",
-      "changedLines": 44
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-17138823.json|1479ca03752a8049",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-17138823.json",
-      "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/studie-23525894.json|291bf37132657eee",
-      "kind": "modified",
-      "file": "data/relations/by-entity/studie-23525894.json",
-      "changedLines": 16
-    },
-    {
-      "fingerprint": "modified|data/relations/by-entity/vitamin-k2.json|05fc0f73dc057e00",
-      "kind": "modified",
-      "file": "data/relations/by-entity/vitamin-k2.json",
-      "changedLines": 7
-    },
-    {
-      "fingerprint": "modified|data/relations/by-type/basiert_auf_studie.json|28989aa2b2eabe05",
-      "kind": "modified",
-      "file": "data/relations/by-type/basiert_auf_studie.json",
-      "changedLines": 8
-    },
-    {
-      "fingerprint": "modified|data/relations/by-type/untersucht.json|b1e142d521a01c45",
-      "kind": "modified",
-      "file": "data/relations/by-type/untersucht.json",
-      "changedLines": 38
-    },
-    {
-      "fingerprint": "modified|data/study-index.csv|c5dcd48472213edd",
-      "kind": "modified",
-      "file": "data/study-index.csv",
-      "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|data/study-index.json|6392ae08c376db31",
-      "kind": "modified",
-      "file": "data/study-index.json",
-      "changedLines": 6
-    },
-    {
-      "fingerprint": "modified|src/content/en/ingredients/vitamin-k2.mdx|da9c0f9b38d249c8",
-      "kind": "modified",
-      "file": "src/content/en/ingredients/vitamin-k2.mdx",
-      "changedLines": 2
-    },
-    {
-      "fingerprint": "modified|src/content/ingredients/vitamin-k2.mdx|da9c0f9b38d249c8",
-      "kind": "modified",
-      "file": "src/content/ingredients/vitamin-k2.mdx",
-      "changedLines": 2
-    },
-    {
-      "fingerprint": "new|data/entities/studies/studie-17138823.json|488bd353d153e1cb",
-      "kind": "new",
-      "file": "data/entities/studies/studie-17138823.json",
-      "changedLines": 0
+      "changedLines": 41
     },
     {
       "fingerprint": "new|data/entities/studies/studie-41766347.json|befd29c779d005c1",
@@ -305,12 +245,6 @@
       "fingerprint": "new|data/entities/studies/studie-43210617.json|d36e03e54766f923",
       "kind": "new",
       "file": "data/entities/studies/studie-43210617.json",
-      "changedLines": 0
-    },
-    {
-      "fingerprint": "new|data/relations/by-entity/studie-28756183.json|02366c9706c10a7d",
-      "kind": "new",
-      "file": "data/relations/by-entity/studie-28756183.json",
       "changedLines": 0
     }
   ]
