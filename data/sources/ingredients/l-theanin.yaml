@@ -36,16 +36,16 @@ key_studies:
     targets: [muskel, oxidativer-stress]
     finding:
       de: >-
-        Doppelblind-Crossover: 50 mg L-Theanin erhöhte Alpha-Wellenkraft im EEG signifikant. Alpha-Wellen gelten als Marker entspannter Wachheit ohne Sedierung.
+        RCT mit 35 jungen Gesunden (16 mit 50 mg L-Theanin, 19 mit Placebo): Die Alpha-Aktivität im EEG stieg mit L-Theanin stärker. Alpha-Wellen gelten als Zeichen entspannter Wachheit; einen Nutzen im Alltag prüfte die Studie nicht.
       en: >-
-        Double-blind crossover: 50 mg L-theanine significantly increased alpha wave power on EEG. Alpha waves are considered a marker of relaxed alertness without sedation.
+        RCT in 35 healthy young people (16 on 50 mg of L-theanine, 19 on placebo): alpha activity on EEG rose more with L-theanine. Alpha waves are considered a sign of relaxed alertness; the study did not test a benefit in daily life.
   - ref: pmid-16930802
     targets: [stress, kognition]
     finding:
       de: >-
-        Crossover-Studie (n=12): 200 mg L-Theanin reduzierte Herzrate und salivären IgA-Anstieg als physiologische Stressmarker bei einem mentalen Stress-Task signifikant gegenüber Placebo.
+        Crossover-Studie mit 12 Personen: L-Theanin dämpfte bei einer Rechenaufgabe unter Stress den Anstieg von Herzrate und Speichel-IgA gegenüber Placebo.
       en: >-
-        Crossover study (n=12): 200 mg L-theanine significantly reduced heart rate and salivary IgA increase as physiological stress markers during a mental arithmetic stress task vs. placebo.
+        Crossover study in 12 people: during a stressful mental arithmetic task, L-theanine dampened the rise in heart rate and salivary IgA compared with placebo.
   - ref: pmid-25761837
     targets: [kognition]
     finding:
@@ -78,9 +78,9 @@ key_studies:
 locales:
   de:
     summary: >-
-      L-Theanin gehört zu den populäreren Nootropics: Es wird vor allem für Ruhe ohne starke Sedierung untersucht, besonders in Kombination mit Koffein.
+      L-Theanin wird für Aufmerksamkeit und Ruhe untersucht. Eine Einzeldosis verkürzt Reaktionszeiten; der Effekt auf Stress ist klein. Mit Koffein hängen die Ergebnisse von der Dosis ab.
     evidenceSummary: >-
-      Eine Meta-Analyse (31 RCTs) fand nach 200 mg L-Theanin schnellere Reaktionen in Aufmerksamkeitstests. Der Effekt auf akuten Stress war klein und stammt vor allem aus Studien mit hohem Verzerrungsrisiko. Mit Koffein sind Aufmerksamkeitseffekte teilweise messbar. Diese hängen von der Dosis ab: Mit 50 mg Theanin plus 75 mg Koffein waren sie nicht nachweisbar. Langzeitdaten fehlen weitgehend.
+      Eine Meta-Analyse (31 RCTs) fand nach 200 mg L-Theanin schnellere Reaktionen in Aufmerksamkeitstests. Der Effekt auf akuten Stress war klein und stammt vor allem aus Studien mit hohem Verzerrungsrisiko. Mit Koffein sind die Ergebnisse zur Aufmerksamkeit gemischt und hängen von der Dosis ab: Mit 50 mg Theanin plus 75 mg Koffein war kein Vorteil nachweisbar. Die meisten Studien sind klein (n<30) und prüfen nur eine Einzeldosis. Langzeitdaten fehlen weitgehend.
     body: |
       ## Was ist L-Theanin?
 
@@ -92,7 +92,7 @@ locales:
 
       L-Theanin hat in pharmakologischen und neurowissenschaftlichen Studien mehrere Wirkmechanismen gezeigt:
 
-      **Alpha-Wellen-Aktivierung:** EEG-Studien zeigen konsistent, dass bereits 50 mg L-Theanin die Alpha-Wellenkraft im Gehirn signifikant erhöhen. Alpha-Wellen (8–12 Hz) sind charakteristisch für entspannte, fokussierte Wachheit — ein Zustand, den viele Nutzer als "ruhigen Fokus" beschreiben.
+      **Alpha-Wellen:** In einer Studie mit 35 jungen Gesunden stieg nach 50 mg L-Theanin die Alpha-Aktivität im EEG stärker als mit Placebo (Nobre 2008, PMID 18296328). Alpha-Wellen (8–12 Hz) treten bei entspannter Wachheit auf, oft als "ruhiger Fokus" beschrieben.
 
       **Glutamat-Antagonismus:** Theanin ist strukturell dem exzitatorischen Neurotransmitter Glutamat ähnlich und bindet kompetitiv an NMDA- und AMPA-Rezeptoren, ohne diese vollständig zu aktivieren. Dies kann übermäßige neuronale Erregung dämpfen.
 
@@ -102,11 +102,11 @@ locales:
 
       ## Was sagen die Studien wirklich?
 
-      ### Was vergleichsweise konsistent gezeigt wurde
+      ### Was untersucht wurde
 
-      **Alpha-Wellen im EEG:** Mehrere Studien belegen eine messbare Erhöhung der Alpha-Wellenkraft bei 50–200 mg L-Theanin. Dies ist der robusteste biologische Marker für die Wirkung von L-Theanin.
+      **Alpha-Wellen im EEG:** Nach 50 mg L-Theanin war die Alpha-Aktivität höher als mit Placebo (PMID 18296328). Das ist ein Messwert, kein Nachweis eines Nutzens im Alltag.
 
-      **Stress:** In einer Crossover-Studie mit 12 Personen dämpften 200 mg L-Theanin Herzrate und Speichel-IgA bei einer Rechenaufgabe (Kimura 2007). Eine Meta-Analyse von 31 RCTs fand nur einen kleinen Effekt, der vor allem aus Studien mit hohem Verzerrungsrisiko stammt (PMID 42410082).
+      **Stress:** In einer Crossover-Studie mit 12 Personen dämpfte L-Theanin den Anstieg von Herzrate und Speichel-IgA bei einer Rechenaufgabe (Kimura 2007). Eine Meta-Analyse von 31 RCTs fand nur einen kleinen Effekt, der vor allem aus Studien mit hohem Verzerrungsrisiko stammt (PMID 42410082).
 
       **Theanin + Koffein, gemischte Ergebnisse je nach Dosis:** Eine Meta-Analyse von 11 RCTs (Camfield 2014, PMID 24946991) fand mit der Kombination mehr Wachheit und bessere Aufmerksamkeitswechsel in den ersten zwei Stunden. In einer RCT verbesserten 250 mg Theanin plus 150 mg Koffein Reaktionszeit und Genauigkeit (Haskell 2008, PMID 18006208). Mit 50 mg Theanin plus 75 mg Koffein, also Mengen wie in ein bis zwei Tassen Tee, waren die Vorteile des Koffeins dagegen nicht mehr nachweisbar (Dodd 2015, PMID 25761837).
 
@@ -115,7 +115,7 @@ locales:
       ### Wichtige Einschränkungen
 
       - Die meisten Studien sind **sehr klein** (n < 30) und meist einsitzige Akut-Crossover-Designs. Langzeiteffekte über Wochen oder Monate sind kaum untersucht.
-      - **L-Theanin allein** (ohne Koffein) zeigt bei gesunden, ausgeschlafenen Erwachsenen in kognitiven Tests oft keine signifikanten Verbesserungen gegenüber Placebo.
+      - **L-Theanin allein** (ohne Koffein): Nach einer Einzeldosis von 200 mg fand eine Meta-Analyse schnellere Reaktionen (PMID 42410082). In einer RCT führten 250 mg allein dagegen zu schlechterem Kopfrechnen und mehr Kopfschmerzen (PMID 18006208).
       - **Subjektive Stressskalen** sind anfällig für Placebo-Effekte; der Anteil echten pharmakologischen Effekts ist schwer zu trennen.
       - Effektgrößen sind moderat und klinisch wenig spektakulär: Reaktionszeitgewinne liegen häufig im Bereich von 10–30 ms — messbar, aber im Alltag kaum spürbar.
       - Reproduzierbarkeit zwischen unabhängigen Labors ist uneinheitlicher als bei Koffein oder Kreatin.
@@ -137,7 +137,7 @@ locales:
 
       ## Sicherheit
 
-      L-Theanin gilt bei üblichen Dosen als **wahrscheinlich sicher**. In Japan ist es seit Jahrzehnten als Lebensmittelzusatz ("FOSHU") zugelassen. In Humanstudien wurden bis 400 mg/Tag ohne unerwünschte Wirkungen eingesetzt. Für höhere Dosen oder Langzeiteinnahme über Monate gibt es wenig Daten.
+      L-Theanin gilt bei üblichen Dosen als **wahrscheinlich sicher**. In Japan ist es seit Jahrzehnten als Lebensmittelzusatz ("FOSHU") zugelassen. In einer Meta-Analyse von 31 RCTs wurden keine schweren Nebenwirkungen berichtet (PMID 42410082); leichtere wie Kopfschmerzen kommen vor (PMID 18006208). Für höhere Dosen oder Langzeiteinnahme über Monate gibt es wenig Daten.
 
       Vorsicht bei gleichzeitiger Einnahme mit Blutdruckmitteln (leicht additive blutdrucksenkende Effekte möglich) und bei Personen, die empfindlich auf Glutamat-Modulatoren reagieren.
 
@@ -149,19 +149,19 @@ locales:
 
       ## Fazit
 
-      L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber mit messbarer, wenn auch moderater Evidenz für Entspannung. Zusammen mit Koffein sind die Ergebnisse gemischt und hängen von der Dosis ab. Als Solo-Supplement ohne Koffein-Kontext ist die Evidenz schwächer. Hype-Ansprüche (tiefer Schlaf, kognitive Leistungssteigerung, Anti-Aging) sind durch die vorhandene Studienlage nicht gedeckt.
+      L-Theanin ist einer der **vernünftigeren Nootropics-Stoffe**: keine Wunderwirkung, aber schnellere Reaktionen nach einer Einzeldosis sind vergleichsweise gut gezeigt. Der Effekt auf Stress ist klein. Zusammen mit Koffein sind die Ergebnisse gemischt und hängen von der Dosis ab. Hype-Ansprüche (tiefer Schlaf, kognitive Leistungssteigerung, Anti-Aging) sind durch die vorhandene Studienlage nicht gedeckt.
 
       ## Aktuelle Evidenz: Aufmerksamkeit und Stress (Metaanalyse 2026)
 
-      Eine Metaanalyse von 31 randomisierten Studien (n=1.168) relativiert die kleinen Crossover-Studien weiter oben: Eine Einzeldosis von 200 mg, 30 bis 60 Minuten vor dem Test, verbesserte die Wahl-Reaktionszeit deutlich (SMD 0,51). Der Effekt auf akuten Stress ist dagegen gering (SMD 0,31) und stammt überwiegend aus Studien mit hohem Verzerrungsrisiko. Auf Müdigkeit zeigte sich kein Effekt; Hinweise auf eine antidepressive Wirkung brauchen Bestätigung in hochwertigen Studien. Schwere Nebenwirkungen wurden nicht berichtet.
+      Eine Metaanalyse von 31 randomisierten Studien (n=1.168) relativiert die kleinen Crossover-Studien weiter oben: Eine Einzeldosis von 200 mg, 30 bis 60 Minuten vor dem Test, verbesserte die Wahl-Reaktionszeit deutlich (SMD 0,51). Der Effekt auf akuten Stress ist dagegen gering (SMD 0,31) und stammt überwiegend aus Studien mit hohem Verzerrungsrisiko. Auf Müdigkeit zeigte sich kein signifikanter Effekt; Hinweise auf eine antidepressive Wirkung brauchen Bestätigung in hochwertigen Studien. Schwere Nebenwirkungen wurden nicht berichtet.
 
       **Einordnung:** Am besten belegt ist der kurzfristige Aufmerksamkeitsnutzen. Die Stress-Aussage sollte vorsichtig bleiben.
 
   en:
     summary: >-
-      L-theanine promotes relaxed alertness via alpha-wave activation. Results with caffeine are mixed and depend on the dose; small effects on stress. Alone, cognitive benefits are limited.
+      L-theanine is studied for attention and calm. A single dose shortens reaction times; the effect on stress is small. With caffeine, results depend on the dose.
     evidenceSummary: >-
-      A meta-analysis (31 RCTs) found faster reactions in attention tests after 200 mg of L-theanine. The effect on acute stress was small and driven mainly by studies at high risk of bias. Combined with caffeine, results on attention are mixed and depend on the dose: with 50 mg of theanine plus 75 mg of caffeine, no benefit was detectable. Effects are moderate; most studies are small (n<30) acute crossover designs. Long-term data largely absent.
+      A meta-analysis (31 RCTs) found faster reactions in attention tests after 200 mg of L-theanine. The effect on acute stress was small and driven mainly by studies at high risk of bias. Combined with caffeine, results on attention are mixed and depend on the dose: with 50 mg of theanine plus 75 mg of caffeine, no benefit was detectable. Most studies are small (n<30) and test only a single dose. Long-term data are largely missing.
     body: |
       ## What Is L-Theanine?
 
@@ -173,7 +173,7 @@ locales:
 
       Pharmacological and neuroscience studies have identified several mechanisms of action:
 
-      **Alpha-wave activation:** EEG studies consistently show that as little as 50 mg L-theanine significantly increases alpha-wave power in the brain. Alpha waves (8–12 Hz) are characteristic of relaxed, focused wakefulness—a state often described as "calm focus."
+      **Alpha waves:** In a study in 35 healthy young people, alpha activity on EEG rose more after 50 mg of L-theanine than with placebo (Nobre 2008, PMID 18296328). Alpha waves (8–12 Hz) occur in relaxed wakefulness, often described as "calm focus."
 
       **Glutamate antagonism:** Theanine is structurally similar to the excitatory neurotransmitter glutamate and competitively binds to NMDA and AMPA receptors without fully activating them. This can dampen excessive neuronal excitation.
 
@@ -183,11 +183,11 @@ locales:
 
       ## What Does the Evidence Actually Show?
 
-      ### Reasonably Consistent Findings
+      ### What Has Been Studied
 
-      **Alpha waves on EEG:** Multiple studies confirm measurable increases in alpha-wave power at 50–200 mg L-theanine. This is the most robust biomarker for L-theanine's effect.
+      **Alpha waves on EEG:** After 50 mg of L-theanine, alpha activity was higher than with placebo (PMID 18296328). This is a measurement, not proof of a benefit in daily life.
 
-      **Stress:** In a crossover study in 12 people, 200 mg of L-theanine dampened heart rate and salivary IgA during a mental arithmetic task (Kimura et al. 2007). A meta-analysis of 31 RCTs found only a small effect, driven mainly by studies at high risk of bias (PMID 42410082).
+      **Stress:** In a crossover study in 12 people, L-theanine dampened the rise in heart rate and salivary IgA during a mental arithmetic task (Kimura et al. 2007). A meta-analysis of 31 RCTs found only a small effect, driven mainly by studies at high risk of bias (PMID 42410082).
 
       **Theanine + caffeine, mixed results depending on the dose:** A meta-analysis of 11 RCTs (Camfield 2014, PMID 24946991) found more alertness and better attention switching with the combination in the first two hours. In one RCT, 250 mg of theanine plus 150 mg of caffeine improved reaction time and accuracy (Haskell 2008, PMID 18006208). With 50 mg of theanine plus 75 mg of caffeine, amounts similar to one to two cups of tea, the benefits of caffeine were no longer detectable (Dodd 2015, PMID 25761837).
 
@@ -196,7 +196,7 @@ locales:
       ### Important Limitations
 
       - Most studies are **very small** (n<30) and typically single-session acute crossover designs. Long-term effects over weeks or months are hardly studied.
-      - **L-theanine alone** (without caffeine) often shows no significant cognitive improvements vs. placebo in healthy, well-rested adults.
+      - **L-theanine alone** (without caffeine): After a single 200 mg dose, a meta-analysis found faster reactions (PMID 42410082). In one RCT, however, 250 mg alone led to worse mental arithmetic and more headache (PMID 18006208).
       - **Subjective stress scales** are vulnerable to placebo effects; separating true pharmacological effect from expectation is difficult.
       - Effect sizes are moderate and clinically unspectacular: reaction time gains are typically in the 10–30 ms range—measurable, but barely noticeable in daily life.
       - Reproducibility across independent labs is less consistent than for caffeine or creatine.
@@ -218,17 +218,17 @@ locales:
 
       ## Safety
 
-      L-theanine is considered **likely safe** at standard doses. In Japan, it has been approved as a food additive ("FOSHU") for decades. Human studies have used up to 400 mg/day without adverse effects. Data for higher doses or long-term use over months is limited.
+      L-theanine is considered **likely safe** at standard doses. In Japan, it has been approved as a food additive ("FOSHU") for decades. A meta-analysis of 31 RCTs reported no serious adverse events (PMID 42410082); milder ones such as headache occur (PMID 18006208). Data for higher doses or long-term use over months is limited.
 
       Caution with concurrent blood pressure medications (mildly additive blood pressure–lowering effects possible) and in individuals sensitive to glutamate modulators.
 
       ## Summary
 
-      L-theanine is one of the **more reasonable nootropics**: no miracle effects, but measurable—if moderate—evidence for relaxation. Together with caffeine, results are mixed and depend on the dose. As a solo supplement without caffeine, the evidence is weaker. Hype claims (deep sleep, cognitive enhancement, anti-aging) are not supported by the existing literature.
+      L-theanine is one of the **more reasonable nootropics**: no miracle effects, but faster reactions after a single dose are comparatively well shown. The effect on stress is small. Together with caffeine, results are mixed and depend on the dose. Hype claims (deep sleep, cognitive enhancement, anti-aging) are not supported by the existing literature.
 
       ## Current evidence: attention and stress (2026 meta-analysis)
 
-      A meta-analysis of 31 randomised trials (n=1,168) puts the small crossover studies above into perspective: a single 200 mg dose taken 30 to 60 minutes before testing clearly improved choice reaction time (SMD 0.51). The effect on acute stress is small (SMD 0.31) and driven mainly by studies at high risk of bias. There was no effect on fatigue; signs of an antidepressant effect need confirmation in high-quality trials. No serious adverse events were reported.
+      A meta-analysis of 31 randomised trials (n=1,168) puts the small crossover studies above into perspective: a single 200 mg dose taken 30 to 60 minutes before testing clearly improved choice reaction time (SMD 0.51). The effect on acute stress is small (SMD 0.31) and driven mainly by studies at high risk of bias. There was no significant effect on fatigue; signs of an antidepressant effect need confirmation in high-quality trials. No serious adverse events were reported.
 
       **Takeaway:** The short-term attention benefit is the best supported finding. Claims about stress should stay cautious.
 
