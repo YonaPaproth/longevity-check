@@ -12,7 +12,7 @@ meta:
     - "Vitamin B8"
     - "IP6"
   category: metabolic
-  evidenceLevel: "2"
+  evidenceLevel: "3"
   safety_rating: likely-safe
   efsa_health_claims_allowed: false
   typical_dose_mg: 2000
@@ -26,20 +26,55 @@ efsa_notes:
     No EFSA-authorized health claims exist for myo-inositol. It is freely available as a food supplement in the EU without prescription. Clinical trials are ongoing for metabolic indications. Formerly labelled "Vitamin B8," it is not a true vitamin — the body synthesizes it endogenously from glucose.
 
 key_studies:
-  - ref: pmid-11386498
-    targets: [stress, depression]
+  - ref: pmid-7793450
+    targets: [stress]
     finding:
       de: >-
-        RCT: 12 g Inositol/Tag reduzierte Panikattacken-Frequenz signifikant. Mechanismus: Second-Messenger-System des Phosphatidylinositol-Signalwegs.
+        RCT im Crossover-Design mit 21 Personen mit Panikstörung, 4 Wochen: Mit 12 g Inositol pro Tag gingen Häufigkeit und Schwere der Panikattacken stärker zurück als mit Placebo.
       en: >-
-        RCT: 12 g inositol/day significantly reduced panic attack frequency versus placebo. Proposed mechanism: modulation of the phosphatidylinositol second-messenger signaling pathway.
+        Crossover RCT in 21 people with panic disorder, 4 weeks: with 12 g of inositol per day, the frequency and severity of panic attacks fell more than with placebo.
+  - ref: pmid-11386498
+    targets: [stress]
+    finding:
+      de: >-
+        Crossover-Studie mit 20 Personen mit Panikstörung, je 1 Monat: Bis zu 18 g Inositol pro Tag besserten die Angstwerte ähnlich wie das Medikament Fluvoxamin. Eine Placebogruppe fehlte.
+      en: >-
+        Crossover trial in 20 people with panic disorder, 1 month each: up to 18 g of inositol per day improved anxiety scores to a similar degree as the drug fluvoxamine. There was no placebo group.
+  - ref: pmid-8780431
+    targets: [stress]
+    finding:
+      de: >-
+        Crossover-RCT mit 13 Personen mit Zwangsstörung, je 6 Wochen: Mit 18 g Inositol pro Tag waren die Werte auf der Zwangsskala niedriger als mit Placebo.
+      en: >-
+        Crossover RCT in 13 people with obsessive-compulsive disorder, 6 weeks each: scores on the OCD scale were lower with 18 g of inositol per day than with placebo.
+  - ref: pmid-38163998
+    targets: [fertilitat]
+    finding:
+      de: >-
+        Systematische Übersicht für die internationale PCOS-Leitlinie 2023, 30 Studien mit 2.230 Frauen: mögliche Vorteile bei einigen Stoffwechselwerten, kein Unterschied zur Kontrolle bei Eisprung- und Schwangerschaftsrate mit Myo-Inositol. Die Autoren nennen die Belege begrenzt und nicht eindeutig.
+      en: >-
+        Systematic review for the 2023 international PCOS guideline, 30 trials with 2,230 women: possible benefits for some metabolic measures, no difference from control in ovulation and pregnancy rates with myo-inositol. The authors call the evidence limited and inconclusive.
+  - ref: pmid-29042448
+    targets: [blutzucker]
+    finding:
+      de: >-
+        Meta-Analyse, 9 RCTs mit 496 Frauen mit PCOS: Nüchterninsulin und HOMA-Index sanken, Testosteron nicht signifikant. Zwei Autoren arbeiten bei einem Inositol-Hersteller.
+      en: >-
+        Meta-analysis, 9 RCTs with 496 women with PCOS: fasting insulin and HOMA index fell, testosterone did not fall significantly. Two authors are employees of an inositol manufacturer.
+  - ref: pmid-41757236
+    targets: [fertilitat]
+    finding:
+      de: >-
+        Übersicht über 13 Meta-Analysen zu PCOS: günstigere Hormon- und Insulinwerte und mehr Eisprünge mit Inositol als mit Placebo oder Folsäure. Kein Ergebnis hatte eine hohe Verlässlichkeit, 41 % eine sehr niedrige.
+      en: >-
+        Umbrella review of 13 meta-analyses in PCOS: better hormone and insulin values and more ovulation with inositol than with placebo or folic acid. No result was of high certainty, and 41% were of very low certainty.
 
 locales:
   de:
     summary: >-
-      Myo-Inositol ist ein Zuckerverwandter mit vergleichsweise solider RCT-Lage bei PCOS und Insulinresistenz. Weitere Einsatzfelder werden untersucht.
+      Myo-Inositol ist ein Zuckerverwandter. Bei PCOS besserten sich in Studien einige Stoffwechselwerte; insgesamt gelten die Belege als begrenzt und nicht eindeutig.
     evidenceSummary: >-
-      Mehrere RCTs zeigen signifikante Verbesserungen bei PCOS (Ovulation, Hormonspiegel, Insulinsensitivität). Kleinere RCTs zeigen anxiolytische Wirkung. Gut verträglich. gesundes Altern-Endpunkte nicht direkt untersucht.
+      Bei PCOS senkte Myo-Inositol in einer Meta-Analyse Nüchterninsulin und HOMA-Index. Die Übersicht für die internationale PCOS-Leitlinie 2023 nennt die Belege insgesamt begrenzt und nicht eindeutig. Bei Panik- und Zwangsstörung gibt es nur sehr kleine, ältere RCTs mit hohen Dosen. Gut verträglich. Endpunkte zu gesundem Altern wurden nicht untersucht.
     body: |
       ## Was ist Myo-Inositol?
       
@@ -50,32 +85,34 @@ locales:
       ## Hauptindikationen
       
       ### 1. PCOS (Polyzystisches Ovarsyndrom)
-      Das ist der am stärksten belegte Einsatzbereich. Bei PCOS liegt häufig ein Myo-Inositol-Mangel in den Eierstöcken vor, der die FSH-Signalübertragung stört. Mehrere RCTs zeigen:
-      - Normalisierung des Menstruationszyklus
-      - Verbesserte Ovulationsrate
-      - Reduktion von Androgenen (Testosteron, DHEA)
-      - Verbesserung der Insulinsensitivität
-      - Günstige Effekte auf Schwangerschaftsraten
+      Das ist der am besten untersuchte Einsatzbereich. Die Ergebnisse fallen unterschiedlich aus:
+      - **Stoffwechsel:** In einer Meta-Analyse von 9 RCTs mit 496 Frauen sanken Nüchterninsulin und HOMA-Index (Unfer et al. 2017, PMID 29042448). Zwei der Autoren arbeiten bei einem Inositol-Hersteller.
+      - **Hormone:** Testosteron sank in derselben Auswertung nicht signifikant, Androstendion blieb unverändert.
+      - **Eisprung und Schwangerschaft:** Die Übersicht für die internationale PCOS-Leitlinie 2023 fand für Myo-Inositol keinen Unterschied zur Kontrollgruppe (Fitz et al. 2024, PMID 38163998). Eine Übersicht über 13 Meta-Analysen von 2026 kam dagegen auf mehr Eisprünge mit Inositol, ohne ein Ergebnis von hoher Verlässlichkeit (PMID 41757236).
+
+      Das Fazit der Leitlinien-Übersicht mit 30 Studien und 2.230 Frauen: Die Belege für Inositol bei PCOS sind **begrenzt und nicht eindeutig**.
       
       Das **Verhältnis Myo-Inositol zu D-Chiro-Inositol (40:1)** ist physiologisch und in Supplements oft nachgeahmt.
       
       ### 2. Insulinresistenz und metabolisches Syndrom
-      Als Cofaktor im Insulinsignalweg war mit Veränderungen verbunden Myo-Inositol die Insulinsensitivität. Kleinere RCTs zeigen Effekte bei Nüchternblutzucker, Triglyzeriden und Blutdruck.
+      Myo-Inositol ist am Insulinsignalweg beteiligt. Kleinere RCTs zeigen Effekte bei Nüchternblutzucker, Triglyzeriden und Blutdruck.
       
       ### 3. Psychische Gesundheit
-      Inositol ist ein Vorläufer des Phosphatidylinositol-Signalwegs, der Serotonin- und andere Neurotransmitter-Rezeptoren moduliert. Ältere RCTs zeigen Wirkung bei Panikstörung, OCD und depressive Symptome – aber keine modernen Replikationen.
+      Inositol ist ein Vorläufer des Phosphatidylinositol-Signalwegs, der Serotonin- und andere Neurotransmitter-Rezeptoren moduliert. Zwei kleine, ältere RCTs fanden Vorteile gegenüber Placebo: bei Panikstörung mit 12 g pro Tag (21 Personen, PMID 7793450) und bei Zwangsstörung mit 18 g pro Tag (13 Personen, PMID 8780431). Für eine Empfehlung reicht das nicht.
       
       ## Was sagen die Studien wirklich?
       
-      ### Klar belegt
-      - PCOS-Symptome: Ovulation, Hormonspiegel, Insulinsensitivität (mehrere Meta-Analysen)
-      - Insulinsensitivität: konsistente Verbesserungen in metabolischen Störungen
+      ### Teilweise belegt
+      - Nüchterninsulin und HOMA-Index bei PCOS (Meta-Analyse, Autoren teils vom Hersteller)
       
       ### Vergleichsweise gut untersucht
       - Gestationsdiabetes-Prävention (mehrere RCTs)
       
       ### Frühe Evidenz
-      - Angststörungen, Panik, OCD (ältere RCTs, nicht repliziert mit modernen Methoden)
+      - Panik- und Zwangsstörung (sehr kleine RCTs aus den 1990er-Jahren)
+
+      ### Widersprüchlich
+      - Eisprung und Schwangerschaft bei PCOS (Übersichten kommen zu unterschiedlichen Ergebnissen)
       
       ### Nicht belegt
       - Endpunkte zu gesundem Altern
@@ -87,33 +124,37 @@ locales:
 
   en:
     summary: >-
-      Myo-inositol has solid RCT evidence for PCOS and insulin resistance. Promising but limited data for anxiety and panic disorder.
+      Myo-inositol improved some metabolic measures in PCOS trials, but the overall evidence is limited and inconclusive. Data on panic disorder and OCD come from very small, older trials.
     evidenceSummary: >-
-      Multiple RCTs demonstrate significant improvements in ovulation rate, menstrual regularity, and insulin sensitivity in PCOS. A 2007 RCT (n=92) showed ovulation rates rising from 25% to 65% with 4 g/day. Older RCTs report anxiolytic effects at high doses (12–18 g/day), but these findings have not been replicated with modern methodology. No evidence for longevity endpoints or effects in metabolically healthy individuals.
+      In PCOS, myo-inositol lowered fasting insulin and the HOMA index in a meta-analysis. The review for the 2023 international PCOS guideline calls the overall evidence limited and inconclusive. For panic disorder and OCD there are only very small, older RCTs at high doses (12–18 g/day). No evidence for longevity endpoints or effects in metabolically healthy individuals.
     body: |
       ## What Is Myo-Inositol?
 
       Myo-inositol is a six-carbon sugar alcohol (cyclohexanehexol) that functions as a critical second messenger in multiple cellular signaling pathways — including the insulin signaling cascade, FSH receptor activation in ovarian follicles, and serotonin receptor modulation via the phosphatidylinositol (PI) pathway.
 
-      It is naturally present in whole grains, legumes, and citrus fruits, but achieving therapeutically studied doses requires supplementation. The body can synthesize myo-inositol from glucose endogenously, but this capacity appears impaired in certain metabolic conditions — particularly PCOS and insulin resistance. Of the nine possible inositol isomers, myo-inositol is the most abundant in human tissue and the form with the most substantial clinical evidence base.
+      It is naturally present in whole grains, legumes, and citrus fruits, but achieving therapeutically studied doses requires supplementation. The body can synthesize myo-inositol from glucose endogenously, but this capacity appears impaired in certain metabolic conditions — particularly PCOS and insulin resistance. Of the nine possible inositol isomers, myo-inositol is the most abundant in human tissue and the most studied form.
 
-      ## Strongest Evidence: PCOS
+      ## Most Studied Use: PCOS
 
-      Polycystic ovary syndrome is where myo-inositol has its best-documented clinical evidence. Women with PCOS frequently show depleted inositol concentrations in follicular fluid, which disrupts FSH signal transduction and impairs follicular maturation.
+      Polycystic ovary syndrome is where myo-inositol has been studied most. Women with PCOS frequently show depleted inositol concentrations in follicular fluid, which disrupts FSH signal transduction and impairs follicular maturation.
 
-      A 2012 meta-analysis by Unfer et al. (PMID 22327358) pooled data from multiple RCTs and found that myo-inositol supplementation significantly improved ovulation rate, menstrual cycle regularity, FSH/LH ratio, and insulin sensitivity compared to placebo — across independent trials. Effect sizes were clinically meaningful, not merely statistically significant.
+      A 2017 meta-analysis (Unfer et al., PMID 29042448) pooled nine RCTs with 496 women. Fasting insulin and the HOMA index fell with myo-inositol. Testosterone did not fall significantly, and androstenedione was unchanged. Two of the authors are employees of an inositol manufacturer.
+
+      The review prepared for the 2023 international PCOS guideline (Fitz et al. 2024, PMID 38163998) covered 30 trials with 2,230 women. It found possible benefits for some metabolic measures, but no difference between myo-inositol and control in ovulation or pregnancy rates. Its conclusion: the evidence for inositol in PCOS is **limited and inconclusive**.
+
+      A 2026 umbrella review of 13 meta-analyses (Duan et al., PMID 41757236) did find more ovulation with inositol than with placebo or folic acid. None of its results was of high certainty, and 41% were of very low certainty.
 
       The physiological ratio of myo-inositol to D-chiro-inositol in the body is approximately 40:1. Many PCOS supplements combine both forms at this ratio to better replicate physiological conditions. There is some evidence that D-chiro-inositol alone at high doses can paradoxically impair follicular function, making the combined 40:1 formulation preferable.
 
       ## Insulin Sensitization
 
-      Myo-inositol functions as a cofactor in the insulin signaling cascade, and supplementation improves insulin sensitivity in metabolically compromised individuals. A 2007 RCT by Gerli et al. (PMID 17952759, n=92) found that 4 g/day significantly reduced fasting blood glucose, fasting insulin, and androgen levels in women with PCOS. Ovulation rate improved from 25% at baseline to 65% after 14 weeks of treatment.
+      Myo-inositol functions as a cofactor in the insulin signaling cascade, and in the 2017 meta-analysis it lowered fasting insulin in women with PCOS. An often-cited 2007 trial (Gerli et al., PMID 18074942) was retracted in 2023 and is not used here.
 
       Smaller RCTs have shown similar improvements in triglycerides and blood pressure in women with features of metabolic syndrome. However, evidence in healthy individuals without metabolic dysfunction is essentially absent. The insulin-sensitizing effects appear context-dependent — most relevant where pre-existing impairment in the inositol signaling pathway exists.
 
       ## Fertility
 
-      Myo-inositol's effects on PCOS extend to fertility outcomes. Several RCTs have demonstrated improvements in oocyte quality, embryo quality, and clinical pregnancy rates in women with PCOS undergoing IVF. The proposed mechanism involves improved follicular fluid inositol composition restoring FSH sensitivity and meiotic competence of oocytes.
+      Myo-inositol is also used by women with PCOS who want to become pregnant. Several RCTs have looked at this in women undergoing IVF. In the 2024 review (PMID 38163998), pooled data from five trials showed no difference in clinical pregnancy rate between myo-inositol and control. The proposed mechanism involves improved follicular fluid inositol composition restoring FSH sensitivity and meiotic competence of oocytes.
 
       Multiple RCTs have also investigated myo-inositol for gestational diabetes prevention in high-risk women, with some trials showing meaningful reductions in incidence. This remains an active research area with positive but not yet definitive findings.
 
@@ -121,9 +162,9 @@ locales:
 
       Inositol is a precursor to the phosphatidylinositol signaling pathway, which modulates serotonin, noradrenaline, and other neurotransmitter receptors intracellularly. This biochemistry motivated a distinct line of psychiatric research in the 1990s.
 
-      A 1995 RCT by Benjamin et al. (PMID 7730405) found that 12 g/day of inositol significantly reduced the frequency of panic attacks compared to placebo. A 1996 crossover RCT by Fux et al. (PMID 8874839) demonstrated that 18 g/day significantly reduced OCD symptom scores, with effect sizes comparable to SSRIs.
+      A 1995 crossover RCT (Benjamin et al., PMID 7793450) in 21 people with panic disorder found that 12 g/day of inositol reduced the frequency and severity of panic attacks more than placebo over 4 weeks. A 1996 crossover RCT (Fux et al., PMID 8780431) in 13 people with OCD found lower symptom scores with 18 g/day than with placebo over 6 weeks. In a 2001 crossover trial (Palatnik et al., PMID 11386498) with 20 people with panic disorder, up to 18 g/day improved anxiety scores to a similar degree as the drug fluvoxamine; there was no placebo group.
 
-      Critical caveats: these are small trials conducted over two decades ago that have not been replicated with modern methodology, larger samples, or pre-registered protocols. They establish proof of concept for the neurological mechanism but should not be the basis for recommending inositol as a psychiatric treatment. Current evidence does not support replacing established pharmacotherapy with inositol for anxiety or OCD.
+      Critical caveats: these are small trials conducted over two decades ago with 13 to 21 participants each. They should not be the basis for recommending inositol as a psychiatric treatment. Current evidence does not support replacing established pharmacotherapy with inositol for anxiety or OCD.
 
       ## Dosage
 
@@ -145,13 +186,13 @@ locales:
 
       ## Honest Limitations
 
-      - **Population specificity:** Nearly all positive evidence comes from women with PCOS or metabolic dysfunction. Effects in healthy individuals are not established.
+      - **Population specificity:** Most of the evidence comes from women with PCOS or metabolic dysfunction. Effects in healthy individuals are not established.
       - **Psychiatric data is dated and small:** The panic disorder and OCD trials from the 1990s have not been replicated at scale with modern trial standards.
       - **Long-term data is limited:** Most trials run 3–6 months; data beyond 12 months is sparse.
       - **Longevity endpoints not studied:** Myo-inositol is not a longevity supplement in the evidence-based sense — no data on aging-related outcomes.
-      - **Fertility findings need larger trials:** IVF and gestational diabetes data is promising but not yet definitive.
+      - **Fertility results conflict:** Reviews disagree on whether inositol improves ovulation and pregnancy rates.
 
-      Myo-inositol has a legitimate, well-defined evidence base for specific metabolic and hormonal conditions — particularly PCOS. The case for broader use in healthy individuals or as a general anxiolytic is not supported by current evidence.
+      Myo-inositol may improve some metabolic measures in PCOS, but the evidence is limited and inconclusive. The case for broader use in healthy individuals or as a general anxiolytic is not supported by current evidence.
 
 relations:
   - relation: wird_eingesetzt_fuer
@@ -214,4 +255,29 @@ relations:
     target: studie-11386498
     direction: outgoing
     confidence: 0.9
-    source: "pmid:7730405"
+    source: "pmid:11386498"
+  - relation: basiert_auf_studie
+    target: studie-7793450
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:7793450"
+  - relation: basiert_auf_studie
+    target: studie-8780431
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:8780431"
+  - relation: basiert_auf_studie
+    target: studie-38163998
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38163998"
+  - relation: basiert_auf_studie
+    target: studie-29042448
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:29042448"
+  - relation: basiert_auf_studie
+    target: studie-41757236
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:41757236"

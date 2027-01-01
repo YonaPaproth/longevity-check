@@ -22,7 +22,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: nicht-empfehlenswert
 
 ratings:
   evidenceForIngredient:
@@ -51,10 +51,19 @@ ratings:
       de: "Analysen bei S&J Labs inkl. Schwermetalle und Mikrobiologie."
       en: "Tested at S&J Labs including heavy metals and microbiology."
 
+safetyCap:
+  rule: eu-unconfirmed
+  reason:
+    de: "Die EFSA hat 2021 einen Wurzelextrakt aus Tongkat Ali als neuartiges Lebensmittel geprüft, mit höchstens 200 mg pro Tag. Ergebnis: Der Extrakt kann das Erbgut schädigen, seine Sicherheit ist unter keiner Verwendungsbedingung belegt. Neuartige Lebensmittel brauchen in der EU eine Zulassung (Verordnung (EU) 2015/2283). Wir haben keine Zulassung für Tongkat Ali gefunden. Dieses Produkt enthält 400 mg pro Kapsel. Geprüft wurde nicht dieses Produkt, sondern ein Extrakt eines Antragstellers. Das ist kein Nachweis, dass das Produkt unsicher oder illegal ist. Liegt eine Zulassung vor, bewerten wir neu."
+    en: "In 2021, EFSA assessed a Tongkat Ali root extract as a novel food, at up to 200 mg a day. Result: the extract has the potential to damage DNA, and its safety has not been established under any condition of use. Novel foods need an authorisation in the EU (Regulation (EU) 2015/2283). We found no authorisation for Tongkat Ali. This product contains 400 mg per capsule. EFSA assessed an applicant's extract, not this product. This is no proof that the product is unsafe or illegal. If an authorisation is granted, we will review the verdict."
+  sourceLabel: "EFSA Journal 2021;19(12):6937"
+  sourceUrl: "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2021.6937"
+  checkedAt: "2026-12-31"
+
 locales:
   de:
     summary: "Authentischer Tongkat-Ali-Extrakt (100:1) mit 1,5 % Eurycomanonen, Charge-Tests online abrufbar."
-    verdictNote: "Hohe Wirkstoff-Transparenz und frei erhältliche COAs machen Double Wood zur sicheren Wahl."
+    verdictNote: "Nicht empfehlenswert: Laut EFSA ist die Sicherheit von Tongkat-Ali-Extrakt nicht belegt, und eine EU-Zulassung haben wir nicht gefunden."
     body:
       description: "Double Wood bezieht Tongkat Ali aus Malaysia und konzentriert ihn zu einem 100:1-Extrakt. Jede Kapsel enthält 400 mg Pulver mit garantierten 1,5 % Eurycomanon."
       pros:
@@ -62,12 +71,13 @@ locales:
         - "Vegan und ohne Gelatine"
         - "Angenehm kleine Kapseln trotz 400 mg"
       cons:
+        - "**Sicherheit nicht belegt:** Die EFSA sah 2021 bei einem Tongkat-Ali-Extrakt mit bis zu 200 mg pro Tag ein Potenzial für Erbgutschäden. Dieses Produkt liefert 400 mg"
         - "Bitterkeit beim Öffnen der Kapseln"
         - "Nicht für Personen mit Bluthochdruck geeignet"
       usage: "1 Kapsel morgens auf leeren Magen, nach 8 Wochen eine Pause von 1–2 Wochen einlegen."
   en:
     summary: "Authentic tongkat ali extract (100:1) with 1.5% eurycomanones; batch test results available online."
-    verdictNote: "High ingredient transparency and freely available COAs make Double Wood a safe choice."
+    verdictNote: "Not recommended: according to EFSA, the safety of Tongkat Ali extract is not established, and we found no EU authorisation."
     body:
       description: "Double Wood sources tongkat ali from Malaysia and concentrates it into a 100:1 extract. Each capsule contains 400 mg powder with a guaranteed 1.5% eurycomanone content."
       pros:
@@ -75,6 +85,7 @@ locales:
         - "Vegan and gelatin-free"
         - "Conveniently small capsules despite the 400 mg dose"
       cons:
+        - "**Safety not established:** in 2021, EFSA saw a potential for DNA damage with a Tongkat Ali extract at up to 200 mg a day. This product provides 400 mg"
         - "Bitter taste if the capsule is opened"
         - "Not suitable for people with high blood pressure"
       usage: "Take 1 capsule in the morning on an empty stomach. After 8 weeks, take a 1–2 week break."

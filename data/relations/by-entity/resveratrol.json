@@ -13,7 +13,7 @@
       "target": "kognition",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Inkonsistente RCT-Daten; eine Studie fand Gedächtnisverbesserung bei postmenopausalen Frauen (Evans 2017)"
+      "note": "RCT mit 80 Frauen nach den Wechseljahren: besseres verbales Gedächtnis (Evans 2017); insgesamt gemischte Ergebnisse"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -27,21 +27,21 @@
       "target": "blutdruck",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Keine signifikante Blutdrucksenkung in Meta-Analyse Sahebkar 2016 (11 RCTs)"
+      "note": "Kein gesicherter Effekt; in einer RCT mit Training sank der Blutdruck nur mit Placebo (Gliemann 2013)"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "blutzucker",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Fasting glucose -4,4 mg/dL in Meta-Analyse 2016; kein Effekt in Umbrella-Review 2026"
+      "note": "Kein signifikanter Effekt bei Typ-2-Diabetes in der Umbrella-Review 2026"
     },
     {
       "relation": "wird_eingesetzt_fuer",
       "target": "herz-kreislauf",
       "direction": "outgoing",
       "confidence": 0.7,
-      "note": "Triglyceride -6,5 mg/dL (11 RCTs); keine konsistenten kardiovaskulären Endpunktdaten"
+      "note": "Kein Effekt auf Apolipoprotein B und A-I in einer Meta-Analyse von 7 RCTs"
     },
     {
       "relation": "wird_eingesetzt_fuer",
@@ -104,7 +104,7 @@
       "target": "crp",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "CRP kein signifikanter Effekt in Meta-Analyse 2016; Entzündungsmarker-Monitoring bei Langzeitanwendung sinnvoll"
+      "note": "Entzündungsmarker bei Langzeitanwendung beobachten"
     },
     {
       "relation": "benoetigt_biomarker_check",
@@ -132,7 +132,7 @@
       "target": "nüchternblutzucker",
       "direction": "outgoing",
       "confidence": 0.6,
-      "note": "Fasting glucose moderat gesenkt in Studien mit Diabetikern; kein Effekt in Umbrella-Review 2026"
+      "note": "Kein signifikanter Effekt in der Umbrella-Review 2026"
     },
     {
       "relation": "hat_interaktion_mit",
@@ -174,7 +174,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:21261636",
-      "note": "RCT n=6: Bioverfügbarkeit freies Trans-Resveratrol &lt;1%, Halbwertszeit ~2h, First-Pass-Metabolismus",
+      "note": "Review: Aufnahme etwa 75 %, Bioverfügbarkeit deutlich unter 1 %",
       "evidence_level": "expert_review"
     },
     {
@@ -183,7 +183,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:42471257",
-      "note": "Meta-Analyse 11 RCTs: TG -6,5 mg/dL, Glucose -4,4 mg/dL; kein Effekt auf LDL, HDL, CRP, Blutdruck",
+      "note": "Meta-Analyse 7 RCTs: kein Effekt auf Apolipoprotein B und A-I",
       "evidence_level": "expert_review"
     },
     {
@@ -192,7 +192,7 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:38433010",
-      "note": "Systematischer Review 6 RCTs: inkonsistente kognitive Effekte, unzureichende Fallzahlen",
+      "note": "Systematischer Review, 10 RCTs mit älteren Erwachsenen: gemischte Ergebnisse",
       "evidence_level": "systematic_review"
     },
     {
@@ -210,7 +210,39 @@
       "direction": "outgoing",
       "confidence": 0.9,
       "source": "pmid:40553215",
-      "note": "Mechanistischer Review Sinclair: SIRT1/AMPK/PGC-1α Targets real; Human-Transfer unbelegt",
+      "note": "Review zu Mechanismen (AMPK, Sirtuine, FOXO); kein Nachweis eines Nutzens beim Menschen",
+      "evidence_level": "expert_review"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-15333514",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:15333514",
+      "evidence_level": "human_trial"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-28054939",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:28054939",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-23878368",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:23878368",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "basiert_auf_studie",
+      "target": "studie-12939617",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:12939617",
       "evidence_level": "expert_review"
     }
   ]

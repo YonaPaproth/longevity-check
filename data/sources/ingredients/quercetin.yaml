@@ -17,7 +17,7 @@ meta:
   efsa_health_claims_allowed: false
   typical_dose_mg: 500
   publishedAt: "2026-05-14"
-  updatedAt: "2026-06-13"
+  updatedAt: "2027-01-01"
 
 efsa_notes:
   de: >-
@@ -30,16 +30,16 @@ key_studies:
     targets: [alterung, entzuendung]
     finding:
       de: >-
-        D+Q-Pilotstudie (n=14 IPF-Patienten): Verbesserungen bei körperlicher Leistungsfähigkeit und Ganggeschwindigkeit nach 3 Wochen. Keine Kontrollgruppe, kein Quercetin-Arm allein.
+        Offene Pilotstudie zu Dasatinib plus Quercetin (D+Q) mit 14 Personen mit Lungenfibrose (IPF), 3 Tage pro Woche über 3 Wochen: Gehstrecke, Gehtempo und Aufstehtest besserten sich, Lungenfunktion und Befinden nicht. Ohne Kontrollgruppe und ohne Gruppe nur mit Quercetin.
       en: >-
-        D+Q pilot study (n=14 IPF patients): improvements in physical performance and gait speed after 3 weeks of intermittent dosing. No placebo control group, no quercetin-only arm.
+        Open-label pilot study of dasatinib plus quercetin (D+Q) in 14 people with pulmonary fibrosis (IPF), 3 days per week for 3 weeks: walking distance, gait speed and chair stands improved, lung function and reported health did not. No control group and no quercetin-only arm.
   - ref: pmid-41564845
     targets: [alterung, entzuendung]
     finding:
       de: >-
-        Review der Mayo-Klinik-Gruppe: Zusammenfassung der Senolytik-Evidenz. Vielversprechend in Tiermodellen, aber Humanstudien in sehr früher Phase und nur mit D+Q-Kombination.
+        Maus- und Zellstudie zu Dasatinib plus Quercetin: Bei Mäusen mit diabetischer Nierenerkrankung besserten sich die Nierenfunktion und Marker für Entzündung und gealterte Zellen. Quercetin allein wurde nicht geprüft; auf Menschen lässt sich das nicht direkt übertragen.
       en: >-
-        Mayo Clinic group review: summary of senolytic evidence. Promising in animal models, but human studies are in very early phase and all positive signals involve only the D+Q combination, not quercetin alone.
+        Mouse and cell study of dasatinib plus quercetin: in mice with diabetic kidney disease, kidney function and markers of inflammation and senescent cells improved. Quercetin alone was not tested; this does not transfer directly to humans.
   - ref: pmid-42435069
     targets: [oxidativer-stress, entzuendung]
     finding:
@@ -47,101 +47,115 @@ key_studies:
         Doppelblind-RCT Phase II: Quercetin als Prophylaxe gegen akute Höhenkrankheit (AMS) vor einem Höhenaufstieg. Neue Indikation jenseits der üblichen entzündlichen oder kardiovaskulären Studien. Mechanistisch plausibel über antioxidativen Schutz unter hypoxischem Stress. Effektgröße und genaue Dosierung aus Abstract nicht vollständig ersichtlich.
       en: >-
         Double-blind Phase II RCT: Quercetin for prophylaxis of acute mountain sickness (AMS) before high-altitude ascent. A novel indication beyond the usual inflammatory or cardiovascular studies. Mechanistically plausible via antioxidant protection under hypoxic stress. Effect size and exact dosing not fully extractable from abstract alone.
+  - ref: pmid-31542391
+    targets: [alterung]
+    finding:
+      de: >-
+        Offene Pilotstudie mit 9 Personen mit diabetischer Nierenerkrankung: Nach 3 Tagen Dasatinib (100 mg) plus Quercetin (1.000 mg) fanden sich 11 Tage später weniger gealterte Zellen im Fettgewebe. Keine Kontrollgruppe.
+      en: >-
+        Open-label pilot study in 9 people with diabetic kidney disease: after 3 days of dasatinib (100 mg) plus quercetin (1,000 mg), fewer senescent cells were found in fat tissue 11 days later. No control group.
+  - ref: pmid-38956196
+    targets: [alterung]
+    finding:
+      de: >-
+        RCT mit 60 Frauen nach den Wechseljahren: Dasatinib plus Quercetin in Intervallen veränderte den Marker für Knochenabbau nach 20 Wochen nicht (p = 0,611). Der Hauptendpunkt wurde damit nicht erreicht.
+      en: >-
+        RCT in 60 postmenopausal women: intermittent dasatinib plus quercetin did not change the bone resorption marker after 20 weeks (p = 0.611). The primary endpoint was therefore not met.
 
 locales:
   de:
     summary: >-
       Quercetin ist ein Pflanzenstoff mit antioxidativer Wirkung und gilt als potenzielles Senolytikum. Die Senolytik-Evidenz stammt fast ausschließlich aus Tier- und In-vitro-Studien.
     evidenceSummary: >-
-      Quercetin hat mäßige Human-Evidenz für einige Biomarker-Effekte (Blutdruck, Entzündungsmarker), aber die Effektgrößen sind gering und Studien oft klein. Als Senolytikum (Entfernung seneszenter Zellen) existiert nur ein winziges Pilot-Set an Humanstudien — ausschließlich mit Quercetin + Dasatinib, nicht mit Quercetin allein. Schlechte Bioverfügbarkeit bleibt das zentrale Problem.
+      Quercetin hat mäßige Human-Evidenz für einige Biomarker-Effekte (Blutdruck, Entzündungsmarker), aber die Effektgrößen sind gering und Studien oft klein. Als Senolytikum (Entfernung seneszenter Zellen) gibt es nur wenige Humanstudien — ausschließlich mit Quercetin + Dasatinib, nicht mit Quercetin allein. Schlechte Bioverfügbarkeit bleibt das zentrale Problem.
     body: |
       ## Was ist Quercetin?
-      
+
       Quercetin ist ein **Flavonoid** — ein gelber Pflanzenstoff (lat. *quercus* = Eiche), der natürlich in Zwiebeln (~20–50 mg/100 g), Kapern (~180 mg/100 g), Äpfeln, Weintrauben und grünem Tee vorkommt. Die durchschnittliche tägliche Aufnahme über die Ernährung liegt bei etwa **10–25 mg/Tag** bei gemischter westlicher Kost.
-      
+
       Als Supplement wird Quercetin in Dosierungen von 250–1000 mg/Tag vermarktet — also dem 10- bis 40-fachen der Nahrungsmenge. Diese Skalierung ist entscheidend für das Verständnis der Evidenzlage.
-      
+
       ## Das zentrale Problem: Bioverfügbarkeit
-      
+
       **Oral eingenommenes Quercetin wird schlecht und variabel absorbiert.** Die systemische Bioverfügbarkeit variiert in Studien stark — Schätzungen reichen von unter 1 % bis etwa 17 %, abhängig von Formulierung, Lebensmittelmatrix und individuellen Faktoren (Darmbiom, Genetik).
-      
+
       Quercetin wird im Darm und in der Leber intensiv metabolisiert. Was im Blut messbar ist, sind größtenteils **Metaboliten** (Quercetin-Glucuronide, Sulfate), deren biologische Aktivität von der der Ausgangssubstanz abweichen kann.
-      
+
       Neuere Formulierungen versuchen, dieses Problem zu umgehen:
       - **Quercefit / Phytosome (Quercetin-Phospholipid-Komplex):** In einer kleinen Studie ~20-fach bessere Absorption als Standardquercetin.
       - **Quercetin-Dihydrat:** Leicht bessere Löslichkeit als Aglycone-Form.
       - Ob verbesserte Bioverfügbarkeit klinisch relevante Unterschiede macht, ist nicht gut untersucht.
-      
+
       ## Quercetin als Antioxidans — was sagen die Humanstudien?
-      
+
       In Zellkulturen und Tiermodellen zeigt Quercetin robuste antioxidative und entzündungshemmende Effekte. In Humanstudien sind die Befunde deutlich bescheidener:
-      
+
       **Blutdruck:** Die bislang größte Meta-Analyse (7 RCTs, n=587) zeigte eine durchschnittliche Reduktion des systolischen Blutdrucks um **~3,09 mmHg** bei Dosen ≥500 mg/Tag und einer Mindestdauer von 8 Wochen. Dieser Effekt ist statistisch signifikant, aber klinisch klein (zum Vergleich: Lebensstiländerungen können 5–10 mmHg erreichen).
-      
+
       **Entzündungsmarker:** Einige RCTs zeigen leichte Reduktionen bei CRP und Interleukin-6. Die Effekte sind inkonsistent zwischen Studien und meist gering.
-      
+
       **Oxidatives LDL:** Einzelne Studien (z. B. Egert 2009) zeigen Reduktionen bei oxidiertem LDL bei hochrisikoreichen Personen. Replikationen fehlen weitgehend.
-      
+
       ## Quercetin als Senolytikum — Hype vs. Realität
-      
+
       ### Was ist Senolytik?
-      
+
       Seneszente ("Zombie") Zellen teilen sich nicht mehr, sterben aber auch nicht ab. Sie senden entzündliche SASP-Signale (Senescence-Associated Secretory Phenotype) aus und akkumulieren mit dem Alter in verschiedenen Geweben. Die Idee: Gezielte Entfernung dieser Zellen könnte Alterserscheinungen verlangsamen.
-      
+
       In Mausmodellen sind die Daten eindrucksvoll: Senolytische Interventionen verlängerten funktionelle Gesundheitsspanne, verbesserten Organfunktion und reduzierten altersassoziierte Pathologien.
-      
+
       ### Das Dasatinib-Problem
-      
-      Die bekannten Senolytik-Studien am Menschen kommen ausnahmslos vom Mayo-Klinik-Team und verwenden **Dasatinib + Quercetin (D+Q)**. Dasatinib ist ein **Krebsmedikament** (BCR-ABL-Inhibitor, First-Line-Therapie bei CML) und ohne Verschreibung nicht verfügbar.
-      
-      Die Humanstudien mit D+Q haben ausserdem winzige Stichproben: n=9 in der ersten Pilotstudie (Xu 2018), n=14 in der IPF-Studie (Justice 2019). Eine Kontrollgruppe ohne Dasatinib fehlte in beiden. **Ob Quercetin allein senolytische Wirkung beim Menschen hat, ist durch keine Studie belegt.**
-      
+
+      Die hier genannten Senolytik-Studien am Menschen verwenden **Dasatinib + Quercetin (D+Q)**. Dasatinib ist ein **Krebsmedikament** (BCR-ABL-Inhibitor, First-Line-Therapie bei CML) und ohne Verschreibung nicht verfügbar.
+
+      Die ersten Humanstudien mit D+Q waren winzig und hatten keine Kontrollgruppe: 14 Personen mit Lungenfibrose (Justice 2019, PMID 30616998) und 9 mit diabetischer Nierenerkrankung (Hickson 2019, PMID 31542391). Eine größere RCT mit 60 Frauen nach den Wechseljahren (Farr 2024, PMID 38956196) verfehlte ihren Hauptendpunkt: Der Knochenabbau änderte sich nicht. **Ob Quercetin allein senolytische Wirkung beim Menschen hat, ist durch keine dieser Studien belegt.**
+
       ### Was fehlt
-      
+
       - Keine Phase-2/3-RCTs mit Quercetin allein und senolytischen Endpunkten
       - Keine Langzeitstudien (>3 Monate) zu seneszenten Zellmarkern unter Quercetin-Supplementierung
       - Kein Wirkungsnachweis bei gesunden, nicht-kranken Menschen
-      
+
       ## Dosierung und verfügbare Formulierungen
-      
+
       - **Antioxidativer/kardiovaskulärer Kontext (in Studien):** 150–1000 mg/Tag, meist als Quercetin-Dihydrat oder -Aglycone
-      - **Senolytik-Protokoll (D+Q, nur in Studien und unter ärztlicher Aufsicht):** 3 Tage, dann 3 Wochen Pause — kein etabliertes OTC-Protokoll
+      - **Senolytik-Protokoll (D+Q, nur in Studien und unter ärztlicher Aufsicht):** 3 Tage pro Woche über 3 Wochen (Justice 2019) oder einmalig 3 Tage (Hickson 2019) — kein Schema zur Selbstanwendung
       - **Quercefit-Phytosome:** 250 mg werden als äquivalent zu höheren Standard-Quercetin-Dosen angegeben (noch wenig klinische Bestätigung)
-      
+
       Einnahme mit einer fetthaltigen Mahlzeit verbessert die Absorption geringfügig.
-      
+
       ## Sicherheit und Wechselwirkungen
-      
+
       Quercetin als Nahrungsbestandteil ist unbedenklich. Als hochdosiertes Supplement (500–1000 mg/Tag) gibt es keine alarmierten Sicherheitssignale, aber die Langzeitsicherheitsdaten sind dünn.
-      
+
       Mögliche Wechselwirkungen:
       - **CYP3A4-Hemmung:** Quercetin hemmt in vitro Cytochrom-P450-Enzyme, was die Spiegel anderer Medikamente beeinflussen könnte. Klinische Relevanz bei üblichen Dosen unklar.
       - **Antikoagulanzien (Warfarin):** Theoretisch additive Effekte möglich; Vorsicht geboten.
       - **Immunsuppressiva:** Interaktionen mit Cyclosporin und ähnlichen Substanzen nicht ausgeschlossen.
-      
+
       ## EFSA- und regulatorischer Status
-      
+
       Die EFSA hat in einem wissenschaftlichen Gutachten (EFSA Journal 2011) **keine Health Claims für Quercetin zugelassen**. Das offizielle EFSA-Gutachten zu Quercetin-Wirkungsansprüchen ist unter [efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2067](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2067) einsehbar. Marketingaussagen zu Senolytik, Longevity oder Zellschutz sind ohne Zulassungsbasis in der EU nicht erlaubt.
-      
+
       Als Lebensmittelbestandteil gilt Quercetin als unbedenklich; als hochdosiertes Supplement ist die regulatorische Einordnung in der EU uneinheitlich (kein Novel Food, aber EFSA hat keine Wirkungsansprüche positiv bewertet).
-      
+
       ## Ehrliche Limitierungen
-      
+
       - Senolytische Wirkung in Humanstudien ausschließlich für D+Q-Kombination gezeigt, nicht für Quercetin allein.
-      - Alle D+Q-Humanstudien sind klein (n &lt; 15), ohne Kontrollgruppe und mit sehr kurzer Laufzeit.
+      - Die ersten D+Q-Studien hatten 9 und 14 Teilnehmende ohne Kontrollgruppe; die RCT mit 60 Frauen verfehlte ihren Hauptendpunkt.
       - Antioxidative Effekte in Humanstudien sind real, aber klein und klinisch wenig spektakulär.
       - Schlechte Bioverfügbarkeit macht Dosierungsaussagen unsicher; verbesserte Formulierungen fehlt klinische Validierung.
       - Langzeitsicherheit bei 500–1000 mg/Tag ist nicht gut dokumentiert.
-      
+
       ## Fazit
-      
+
       Als **Lebensmittelbestandteil** ist Quercetin unbedenklich und wahrscheinlich nützlich im Kontext einer Ernährung mit viel Obst und Gemüse. Als **hochdosiertes Longevity-Supplement** rechtfertigt die vorhandene Evidenz den Hype nicht. Wer an Senolytika interessiert ist, sollte die laufenden klinischen Studien (ClinicalTrials.gov) abwarten — das Feld entwickelt sich, aber die Extrapolation von Mäusen auf gesunde Menschen über freiverkäufliche Kapseln ist derzeit nicht wissenschaftlich fundiert.
 
   en:
     summary: >-
-      Quercetin is a plant flavonoid with antioxidant and senolytic potential. Human senolytic evidence is limited to tiny pilot studies using Dasatinib+Quercetin combined — not quercetin alone.
+      Quercetin is a plant flavonoid with antioxidant and senolytic potential. Human senolytic evidence is limited to a few small studies using Dasatinib+Quercetin combined — not quercetin alone.
     evidenceSummary: >-
-      Quercetin has moderate human evidence for modest biomarker effects (blood pressure ~3 mmHg, inflammatory markers), but effect sizes are small and studies often underpowered. As a senolytic, only a handful of tiny pilot studies exist — all using Quercetin + Dasatinib, never quercetin alone. Poor bioavailability remains the central limitation.
+      Quercetin has moderate human evidence for modest biomarker effects (blood pressure ~3 mmHg, inflammatory markers), but effect sizes are small and studies often underpowered. As a senolytic, only a few human studies exist — all using Quercetin + Dasatinib, never quercetin alone. Poor bioavailability remains the central limitation.
     body: |
       ## What Is Quercetin?
 
@@ -182,9 +196,9 @@ locales:
 
       ### The Dasatinib Problem
 
-      All published human senolytic studies come from the Mayo Clinic group and use **Dasatinib + Quercetin (D+Q)**. Dasatinib is a **prescription cancer drug** (BCR-ABL inhibitor, first-line therapy for chronic myeloid leukemia) — not available over the counter.
+      The human senolytic studies cited here use **Dasatinib + Quercetin (D+Q)**. Dasatinib is a **prescription cancer drug** (BCR-ABL inhibitor, first-line therapy for chronic myeloid leukemia) — not available over the counter.
 
-      The human D+Q studies are tiny: n=9 in the first pilot (Xu et al., 2018), targeting individuals with diabetic kidney disease; n=14 in an idiopathic pulmonary fibrosis (IPF) pilot (Justice et al., 2019), where improvements in physical performance and gait speed were observed after 3 weeks of intermittent dosing. Neither study included a quercetin-only arm or a placebo control. A 2020 narrative review by Kirkland &amp; Tchkonia summarized this nascent field honestly: animal model evidence is compelling, human data are at an earliest exploratory stage, and all positive signals involve the D+Q combination.
+      The first human D+Q studies were tiny and had no control group: 14 people with pulmonary fibrosis (Justice 2019, PMID 30616998) and 9 with diabetic kidney disease (Hickson 2019, PMID 31542391). A larger RCT in 60 postmenopausal women (Farr 2024, PMID 38956196) missed its primary endpoint: bone resorption did not change. None of these trials had a quercetin-only arm.
 
       **No published human study has demonstrated senolytic activity for quercetin alone.**
 
@@ -197,7 +211,7 @@ locales:
       ## Dosing and Available Formulations
 
       - **Antioxidant / cardiovascular context (as studied):** 150–1000 mg/day, typically as quercetin dihydrate or aglycone. Significant blood pressure effects required ≥500 mg/day for ≥8 weeks.
-      - **Senolytic protocol (D+Q, only in supervised clinical studies):** Intermittent dosing — 3 consecutive days on, then 3 weeks off. No established OTC protocol exists, and Dasatinib requires a prescription.
+      - **Senolytic protocol (D+Q, only in supervised clinical studies):** 3 days per week for 3 weeks (Justice 2019) or 3 days once (Hickson 2019). This is not a schedule for self-use, and Dasatinib requires a prescription.
       - **Quercefit phytosome:** 250 mg claimed equivalent to higher standard quercetin doses; clinical validation rests on a single small pharmacokinetic study.
 
       Taking quercetin with a fatty meal modestly improves absorption.
@@ -220,7 +234,7 @@ locales:
       ## Honest Limitations
 
       - Senolytic activity in humans has been shown only for the D+Q combination, never for quercetin alone.
-      - All D+Q human studies are tiny (n &lt; 15), lack control groups, and have very short follow-up periods.
+      - The first D+Q studies had 9 and 14 participants and no control group; the RCT in 60 women missed its primary endpoint.
       - Antioxidant and blood pressure effects in humans are real but small; clinical significance is modest at best.
       - Poor bioavailability makes dose-response relationships uncertain; improved formulations such as Quercefit lack robust clinical validation.
       - Long-term safety data at 500–1000 mg/day are limited.
@@ -306,14 +320,24 @@ relations:
     target: studie-30616998
     direction: outgoing
     confidence: 0.9
-    source: "pmid:31578601"
+    source: "pmid:30616998"
   - relation: basiert_auf_studie
     target: studie-41564845
     direction: outgoing
     confidence: 0.9
-    source: "pmid:32233013"
+    source: "pmid:41564845"
   - relation: basiert_auf_studie
     target: studie-42435069
     direction: outgoing
     confidence: 0.9
     source: "pmid:42435069"
+  - relation: basiert_auf_studie
+    target: studie-31542391
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:31542391"
+  - relation: basiert_auf_studie
+    target: studie-38956196
+    direction: outgoing
+    confidence: 0.9
+    source: "pmid:38956196"

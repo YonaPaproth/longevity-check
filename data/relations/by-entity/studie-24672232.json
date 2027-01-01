@@ -1,0 +1,21 @@
+{
+  "entity": "studie-24672232",
+  "relations": [
+    {
+      "relation": "untersucht",
+      "target": "gelenke",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24672232",
+      "evidence_level": "human_rct"
+    },
+    {
+      "relation": "untersucht",
+      "target": "schmerz",
+      "direction": "outgoing",
+      "confidence": 0.9,
+      "source": "pmid:24672232",
+      "evidence_level": "human_rct"
+    }
+  ]
+}
