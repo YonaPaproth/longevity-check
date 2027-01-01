@@ -29,6 +29,7 @@ export function linkMarks({ before, terms }, paper) {
   // Only a name after the previous number belongs to this one.
   const cited = [...before.split(/PMIDs?:?\s*\d+/i).at(-1).matchAll(/(\p{Lu}[\p{L}'’-]{2,})\s+(?:et al|(?:&|and|und)\s+\p{Lu}[\p{L}'’-]+,?\s*\(?(?:19|20)\d\d)/gu)].at(-1)?.[1];
   if (cited && !fold(paper.passages[0]?.text).includes(fold(cited))) marks.push('author-missing');
+  if (/Retracted Publication/.test(paper.passages[0]?.text)) marks.push('retracted');
   return marks;
 }
 

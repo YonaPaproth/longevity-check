@@ -198,6 +198,7 @@ test('numbers in running text are found, and a wrong paper is marked', async (t)
   assert.deepEqual(linkMarks({ before: 'Schmidt et al. (PMID 7654321) and a second trial (', terms }, paper), [], 'a name belongs to its own number');
   assert.deepEqual(linkMarks({ before: '', terms: ['Other substance'] }, paper), ['subject-missing']);
   assert.deepEqual(linkMarks({ before: '', terms }, null), ['not-found']);
+  assert.deepEqual(linkMarks({ before: '', terms }, { ...paper, passages: [{ id: 'P1', text: 'Demo substance. Publication type: Journal Article, Retracted Publication.' }] }), ['retracted']);
   const root = tmp(t); write(path.join(root, 'src/content/en/ingredients/other.mdx'), '---\ntitle: Other\n---\nIt works (PMID 1234567).\n');
   const [row] = await textLinks({ root, document: async () => paper });
   assert.equal(row.page, 'en/ingredients/other.mdx'); assert.deepEqual(row.marks, ['subject-missing']);

@@ -79,8 +79,8 @@ minutes, unresolved items. An unknown value is `null`, never zero.
 ## PubMed numbers in running text
 
 `node scripts/qa/discover/text-links.mjs` reads every page and compares each PubMed number in the text with the PubMed record.
-Other checks only read the study lists. It marks a number that has no article record in PubMed (unknown, or a book chapter), a paper that never names the ingredient,
-and a cited author who is not an author of the paper. A mark is a lead, and **no mark is not a pass**: the subject is compared
+Other checks only read the study lists. It marks a number that has no article record in PubMed (unknown, or a book chapter), a retracted paper,
+a paper that never names the ingredient, and a cited author who is not an author of the paper. A mark is a lead, and **no mark is not a pass**: the subject is compared
 on ingredient pages only, and a fitting paper can still fail to support the sentence. The list stays below `reports/`.
 
 ## The used sample
