@@ -426,7 +426,8 @@ limits the verdict and never changes a score (`SAFETY_CAPS` in
   confirm that it covers the product → `nicht-empfehlenswert`; say what is
   missing and that this is no proof of an unsafe or illegal product
 - `upper-level`: the full daily serving alone reaches or exceeds an upper
-  intake level → at most `akzeptabel`
+  intake level, or the acceptable daily intake (ADI) EFSA set for a colouring
+  substance such as curcumin (70 kg adult) → at most `akzeptabel`
 - `official-advice` (since 2027-01-01): an authority such as the BfR advises
   against supplements with the ingredient in general → at most `akzeptabel`.
   Advice for single groups (pregnancy, children) is no cap

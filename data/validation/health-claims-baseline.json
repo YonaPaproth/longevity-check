@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1261,
+    "total": 1258,
     "high": 547,
-    "medium": 714
+    "medium": 711
   },
   "entries": [
     {
@@ -5385,14 +5385,6 @@
       "excerpt": "explanation: \"Eine Meta-Analyse von 31 RCTs fand nach 200 mg schnellere Reaktionen in Aufmerksamkeitstests. Der Effekt auf Stress war klein und stammt vor allem aus Studien mit ho…"
     },
     {
-      "fingerprint": "860565048415a652",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Schlaf",
-      "excerpt": "Mit dem Alter sinken die Melatonin-Spiegel deutlich: Im Alter von 60–70 Jahren produzieren Menschen oft nur noch 50 % der Menge wie Jüngere. Das trägt zu schlechterem Schlaf, gest…"
-    },
-    {
       "fingerprint": "8609068a64204f06",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9153,14 +9145,6 @@
       "excerpt": "## Ist Glycin sicher?"
     },
     {
-      "fingerprint": "e6bf7d0d502bd037",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/en/ingredients/melatonin.mdx",
-      "match": "stress",
-      "excerpt": "Melatonin levels decline substantially with age. By age 60–70, many people produce only about 50% of the melatonin they did in their twenties. This age-related decline correlates …"
-    },
-    {
       "fingerprint": "e6c9721dd69efe71",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -9207,14 +9191,6 @@
       "file": "src/content/products/now-foods-l-theanine-200.mdx",
       "match": "Stress",
       "excerpt": "1 Kapsel täglich, zum Beispiel 30 bis 60 Minuten vor einer geistig fordernden Aufgabe. Der Effekt auf Stress ist klein. Mit Koffein sind die Ergebnisse gemischt und hängen von der…"
-    },
-    {
-      "fingerprint": "e84d3e95e5cef759",
-      "severity": "medium",
-      "rule": "sleep-stress-mood",
-      "file": "src/content/ingredients/melatonin.mdx",
-      "match": "Stress",
-      "excerpt": "Mit dem Alter sinken die Melatonin-Spiegel deutlich: Im Alter von 60–70 Jahren produzieren Menschen oft nur noch 50 % der Menge wie Jüngere. Das trägt zu schlechterem Schlaf, gest…"
     },
     {
       "fingerprint": "e8cd20f5ee46198e",

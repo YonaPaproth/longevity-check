@@ -23,7 +23,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: []
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -52,6 +52,15 @@ ratings:
       de: "Chargenprüfung nach österreichischem Pharmastandard, Schwermetall-Analytik."
       en: "Batch testing according to Austrian pharmaceutical standards, heavy metal analysis."
 
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion von 1 Kapsel enthält laut Datenblatt des Herstellers 500 mg Curcuminoide. Das ist mehr als doppelt so viel wie die Menge, die laut EFSA auf Dauer täglich duldbar ist: 3 mg pro kg Körpergewicht, also 210 mg bei 70 kg."
+    en: "According to the manufacturer's data sheet, the daily serving of 1 capsule contains 500 mg of curcuminoids. That is more than twice the acceptable daily intake set by EFSA: 3 mg per kg of body weight, so 210 mg at 70 kg."
+  sourceLabel: "BfR, Stellungnahme 040/2021"
+  sourceUrl: "https://www.bfr.bund.de/cm/349/curcumin-in-food-supplements-acceptable-daily-intake-may-be-exceeded.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "Curcuma-Extrakt mit Piperin als Absorptionsverstärker, standardisiert auf 95 % Curcuminoide."
@@ -64,10 +73,12 @@ locales:
         - "Saubere Kapseln ohne unnötige Zusätze"
         - "Österreichische Pharmaqualität"
       cons:
+        - "500 mg Curcumin am Tag sind mehr als die duldbare Tagesmenge der EFSA (3 mg pro kg Körpergewicht, also 210 mg bei 70 kg)"
+        - "5 mg Pfefferextrakt pro Kapsel; laut BfR sollten es höchstens 2 mg isoliertes Piperin am Tag sein"
         - "Piperin kann bei empfindlichem Magen Probleme machen"
         - "Keine moderne Bioverfügbarkeits-Technologie (Micellen, Phytosomen)"
         - "Preislich über dem Marktdurchschnitt"
-      usage: "1 Kapsel täglich zu einer Mahlzeit. Nicht nüchtern einnehmen, da Piperin den Magen reizen kann. Piperin kann die Aufnahme von Medikamenten verändern: Wer Medikamente nimmt, etwa Blutverdünner, klärt die Einnahme vorher ärztlich ab."
+      usage: "1 Kapsel täglich zu einer Mahlzeit. Nicht nüchtern einnehmen, da Piperin den Magen reizen kann. Piperin kann die Aufnahme von Medikamenten verändern: Wer Medikamente nimmt, etwa Blutverdünner, klärt die Einnahme vorher ärztlich ab. Das BfR sieht Hinweise auf mögliche Leberschäden durch Präparate mit verbesserter Aufnahme; bei Lebererkrankungen vorher ärztlich nachfragen."
   en:
     summary: "Turmeric extract with piperine as absorption enhancer, standardized to 95% curcuminoids."
     verdictNote: "Solid curcumin with piperine in pharmaceutical grade. For users who value purity and standardization."
@@ -79,8 +90,10 @@ locales:
         - "Clean capsules without unnecessary additives"
         - "Austrian pharmaceutical grade"
       cons:
+        - "500 mg of curcumin a day is more than the acceptable daily intake set by EFSA (3 mg per kg of body weight, so 210 mg at 70 kg)"
+        - "5 mg of pepper extract per capsule; according to the BfR, isolated piperine should not exceed 2 mg a day"
         - "Piperine can cause issues for sensitive stomachs"
         - "No modern bioavailability technology (micelles, phytosomes)"
         - "Priced above market average"
-      usage: "1 capsule daily with a meal. Do not take on an empty stomach as piperine can irritate the stomach. Piperine can change the absorption of medicines: if you take any, such as blood thinners, check with a doctor first."
+      usage: "1 capsule daily with a meal. Do not take on an empty stomach as piperine can irritate the stomach. Piperine can change the absorption of medicines: if you take any, such as blood thinners, check with a doctor first. The BfR sees signs of possible liver damage from products with improved absorption; if you have a liver disease, ask a doctor first."
 ---
