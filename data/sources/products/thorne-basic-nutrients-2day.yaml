@@ -26,7 +26,7 @@ meta:
   amazonAsin: ""
   iherbId: ""
   certifications: ["nsf"]
-  verdict: empfehlenswert
+  verdict: akzeptabel
 
 ratings:
   evidenceForIngredient:
@@ -54,6 +54,15 @@ ratings:
     explanation:
       de: "NSF Sport testet auf Potenz und verbotene Substanzen jede Charge."
       en: "NSF Sport tests every batch for potency and banned substances."
+
+safetyCap:
+  rule: upper-level
+  reason:
+    de: "Die Tagesportion von 2 Kapseln enthält laut Etikett 20 mg Vitamin B6. Sie liegt über der Obergrenze von 12 mg pro Tag für Erwachsene, die Vitamin B6 aus der Nahrung einschließt."
+    en: "According to the label, the daily serving of 2 capsules contains 20 mg of vitamin B6. This is above the upper level of 12 mg a day for adults, which includes vitamin B6 from food."
+  sourceLabel: "EFSA, UL summary report (2024)"
+  sourceUrl: "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+  checkedAt: "2027-01-01"
 
 locales:
   de:

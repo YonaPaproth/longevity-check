@@ -51,6 +51,15 @@ ratings:
       de: "Keine Drittanbieter-Zertifizierung. Der KSM-66-Wirkstoff selbst ist jedoch gut charakterisiert und wird vom Hersteller Ixoreal regelmäßig auf Qualität geprüft."
       en: "No third-party certification. However, the KSM-66 ingredient itself is well-characterized and regularly quality-tested by its manufacturer, Ixoreal."
 
+safetyCap:
+  rule: official-advice
+  reason:
+    de: "Das Bundesinstitut für Risikobewertung (BfR) rät von Nahrungsergänzungsmitteln mit Ashwagandha ab: Es gibt Fallberichte zu Leberschäden, und eine sichere Menge ist nicht bekannt."
+    en: "Germany's Federal Institute for Risk Assessment (BfR) advises against food supplements with ashwagandha: there are case reports of liver damage, and no safe amount is known."
+  sourceLabel: "BfR (2024)"
+  sourceUrl: "https://www.bfr.bund.de/cm/349/ashwagandha-food-supplements-with-potential-health-risks.pdf"
+  checkedAt: "2027-01-01"
+
 locales:
   de:
     summary: "KSM-66 ist ein häufig untersuchter Ashwagandha-Extrakt. Eine Kapsel enthält 300 mg, die Hälfte der üblichen Studiendosis."

@@ -427,6 +427,9 @@ limits the verdict and never changes a score (`SAFETY_CAPS` in
   missing and that this is no proof of an unsafe or illegal product
 - `upper-level`: the full daily serving alone reaches or exceeds an upper
   intake level → at most `akzeptabel`
+- `official-advice` (since 2027-01-01): an authority such as the BfR advises
+  against supplements with the ingredient in general → at most `akzeptabel`.
+  Advice for single groups (pregnancy, children) is no cap
 
 Set it only with a source that was read. Exceeding only the BfR maximum is no
 cap; state it as a caution on the page.

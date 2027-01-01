@@ -57,9 +57,9 @@ const ingredients = defineCollection({
 
 // ── Product collection ────────────────────────────────────────────────────────
 
-// A documented EU rule or upper intake level that limits the verdict (src/utils/scoring.ts).
+// A documented EU rule, upper intake level or official advice that limits the verdict (src/utils/scoring.ts).
 const safetyCap = z.object({
-  rule: z.enum(['eu-rule', 'eu-unconfirmed', 'upper-level']),
+  rule: z.enum(['eu-rule', 'eu-unconfirmed', 'upper-level', 'official-advice']),
   reason: z.string(),
   sourceLabel: z.string(),
   sourceUrl: z.string().url(),

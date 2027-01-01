@@ -439,7 +439,7 @@ EN pages; the knowledge graph entity gets `safetyRule`, and the APIs return
 
 ```yaml
 safetyCap:
-  rule: upper-level        # eu-rule | eu-unconfirmed | upper-level
+  rule: upper-level        # eu-rule | eu-unconfirmed | upper-level | official-advice
   reason:                  # daily dose, limit and what the limit covers
     de: "..."
     en: "..."
