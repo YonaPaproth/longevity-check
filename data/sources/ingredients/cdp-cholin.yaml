@@ -29,23 +29,23 @@ key_studies:
     targets: [kognition]
     finding:
       de: >-
-        Kleine Humanstudie mit positiven Signalen für Gedächtnis.
+        RCT mit 95 Personen von 50 bis 85 Jahren, 3 Monate, 1.000 mg pro Tag: Das Wortgedächtnis besserte sich nur bei Teilnehmenden mit schwächerem Gedächtnis. In einer Folgestudie mit 32 von ihnen war es mit 2.000 mg pro Tag besser als mit Placebo.
       en: >-
-        Small human study showing positive signals for memory improvement.
+        RCT in 95 people aged 50 to 85, 3 months, 1,000 mg per day: verbal memory improved only in participants with weaker memory. In a follow-up study with 32 of them, it was better with 2,000 mg per day than with placebo.
   - ref: pmid-39221499
-    targets: [oxidativer-stress, verdauung]
+    targets: [oxidativer-stress]
     finding:
       de: >-
-        Review: Citicolin ist neurobiologisch plausibel und gut verträglich, aber nicht in allen Einsatzgebieten klar untersucht.
+        Review (2024) zu Schlaganfall, Kopfverletzung, Glaukom und altersbedingten Gedächtnisproblemen: Die Ergebnisse klinischer Studien sind gemischt, die Verträglichkeit wird als gut beschrieben.
       en: >-
-        Review: Citicoline is neurobiologically plausible and well-tolerated, but not comprehensively studied across all therapeutic applications.
+        Review (2024) on stroke, head injury, glaucoma and age-related memory problems: clinical trial results are mixed, and tolerability is described as good.
   - ref: pmid-26179181
     targets: [kognition]
     finding:
       de: >-
-        Hinweise auf war mit Veränderungen verbundene Aufmerksamkeit in kleinen Studien, jedoch keine harte Beweislast.
+        RCT mit 75 gesunden männlichen Jugendlichen, 28 Tage, 250 oder 500 mg pro Tag: Aufmerksamkeit und motorische Geschwindigkeit besserten sich stärker als mit Placebo.
       en: >-
-        Evidence of attention-related improvements in small studies, but lacking robust clinical proof.
+        RCT in 75 healthy adolescent males, 28 days, 250 or 500 mg per day: attention and motor speed improved more than with placebo.
 
 locales:
   de:
@@ -64,6 +64,12 @@ locales:
       - Cholin / Neurotransmitter
       - Membran- und Phospholipidstoffwechsel
       
+      ## Was zeigen die Studien?
+
+      - **Gedächtnis:** In einem RCT mit 95 Personen von 50 bis 85 Jahren besserten 1.000 mg pro Tag das Wortgedächtnis nur bei Teilnehmenden mit schwächerem Gedächtnis (PMID 8624220).
+      - **Aufmerksamkeit:** In einem RCT mit 75 gesunden männlichen Jugendlichen besserten 250 oder 500 mg pro Tag über 28 Tage Aufmerksamkeit und motorische Geschwindigkeit (PMID 26179181).
+      - **Schlaganfall und Kopfverletzungen:** Die Studienergebnisse sind laut einem Review von 2024 gemischt (PMID 39221499).
+
       ## Fazit
       
       CDP-Cholin ist ein **seriöser Nootropic-Kandidat**, aber nicht so stark belegt, dass man daraus große universelle Leistungsversprechen ableiten sollte.
@@ -96,15 +102,15 @@ locales:
 
       ### Attention and Cognitive Performance
 
-      The evidence for citicoline and attention is mixed. A 1996 study by Spiers et al. (PMID 8898684) found positive signals for memory in a small human cohort, with verbal learning and free recall showing improvements. However, the sample size was limited and the study was not placebo-controlled by modern standards.
+      A 1996 randomised, placebo-controlled trial (Spiers et al., PMID 8624220) gave 95 volunteers aged 50 to 85 citicoline 1,000 mg per day or placebo for 3 months. Delayed recall improved only in the participants with relatively weak memory. In a follow-up crossover study with 32 of them, 2,000 mg per day improved immediate and delayed recall. Both doses are well above typical supplement doses.
 
-      McGlade et al. (2012, PMID 22819395) investigated citicoline's effects on attention using EEG measures in a small group. They reported attention-related improvements on some measures, but the clinical significance is unclear and the sample size was modest. Larger, well-controlled trials have not consistently replicated these findings.
+      A randomised, placebo-controlled trial (McGlade et al., PMID 26179181) in 75 healthy adolescent males tested 250 or 500 mg per day for 28 days. Attention and motor speed improved more than with placebo. The trial was short and covered only adolescent males, so the result cannot simply be applied to other groups.
 
       ### Neurological and Clinical Applications
 
-      Citicoline has been studied in stroke recovery, cognitive aging, and attention-deficit conditions, primarily in European and Asian research centers. A 2016 pharmacological review by Secades (PMID 39221499) concluded that citicoline is neurobiologically plausible and well-tolerated with a good safety profile. However, the review also noted that clinical efficacy is not uniformly established across all proposed indications.
+      Citicoline has been studied in stroke recovery, cognitive aging, and attention-deficit conditions, primarily in European and Asian research centers. A 2024 review (Cavalu et al., PMID 39221499) describes good tolerability, but mixed results from clinical trials in stroke, head injury, glaucoma and age-related memory problems.
 
-      Most robust data come from stroke and traumatic brain injury populations, where citicoline may support neuronal repair. For healthy cognitive enhancement, the evidence remains preliminary.
+      For cognitive enhancement in healthy people, the evidence remains preliminary.
 
       ### Safety and Tolerability
 
@@ -149,7 +155,7 @@ relations:
     target: studie-8624220
     direction: outgoing
     confidence: 0.9
-    source: "pmid:8898684"
+    source: "pmid:8624220"
   - relation: basiert_auf_studie
     target: studie-39221499
     direction: outgoing
@@ -159,4 +165,4 @@ relations:
     target: studie-26179181
     direction: outgoing
     confidence: 0.9
-    source: "pmid:22819395"
+    source: "pmid:26179181"
