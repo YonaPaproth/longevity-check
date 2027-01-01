@@ -3,9 +3,9 @@
   "tool": "audit-health-claims",
   "note": "Initial regression baseline of known heuristic findings. These findings are known, NOT approved: they still need human review and rewriting where appropriate. Regenerate with `pnpm audit:health-claims:update-baseline` and review the diff. New findings must be fixed, not added here.",
   "counts": {
-    "total": 1200,
-    "high": 519,
-    "medium": 681
+    "total": 1185,
+    "high": 511,
+    "medium": 674
   },
   "entries": [
     {
@@ -23,14 +23,6 @@
       "file": "src/content/en/ingredients/ashwagandha.mdx",
       "match": "stress",
       "excerpt": "In the modern supplement context, ashwagandha is primarily studied for stress reduction. Two proprietary extracts dominate the research: **KSM-66** (root extract, standardised to …"
-    },
-    {
-      "fingerprint": "0090783b9bc3eed5",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3.mdx",
-      "match": "belegt für",
-      "excerpt": "summary: \"Vitamin D3 ist bei nachgewiesenem Mangel gut belegt für Knochen, Muskeln und Immunabwehr. Ohne Mangel ist der Zusatznutzen deutlich schwächer – kein Universal-Upgrade.\""
     },
     {
       "fingerprint": "009b45c88803e2f7",
@@ -769,14 +761,6 @@
       "excerpt": "Curcumin modulates inflammatory and oxidative signalling pathways. RCTs show lower CRP levels and less joint pain, mainly in people with complaints; most trials are small and shor…"
     },
     {
-      "fingerprint": "0f86e81229489c74",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3.mdx",
-      "match": "gut belegt",
-      "excerpt": "summary: \"Vitamin D3 ist bei nachgewiesenem Mangel gut belegt für Knochen, Muskeln und Immunabwehr. Ohne Mangel ist der Zusatznutzen deutlich schwächer – kein Universal-Upgrade.\""
-    },
-    {
       "fingerprint": "0fa6c0e135cb3ab6",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -887,14 +871,6 @@
       "file": "src/content/en/products/sunday-natural-rhodiola-rosea.mdx",
       "match": "stress",
       "excerpt": "verdictNote: \"Sustainable packaging, a fair dose, and verifiable lab values — a clear recommendation for stress stacks.\""
-    },
-    {
-      "fingerprint": "124d8b72128a7a8d",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3.mdx",
-      "match": "Longevity",
-      "excerpt": "Vitamin D3 ist kein Zaubermittel, aber bei nachgewiesenem Mangel – der in Deutschland im Winter weit verbreitet ist – relevant und gut untersucht. Für Knochen, Muskelkraft und Inf…"
     },
     {
       "fingerprint": "12963e50b7dd6e43",
@@ -1361,14 +1337,6 @@
       "excerpt": "summary: \"NAC is a glutathione precursor with established medical use. As a longevity supplement (especially as GlyNAC), early human data is promising but limited.\""
     },
     {
-      "fingerprint": "1d13e17c27ea258b",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/thorne-zinc-bisglycinate-15.mdx",
-      "match": "ideal",
-      "excerpt": "Each capsule delivers 15 mg elemental zinc from bisglycinate. The chelate complex provides high tolerability and absorption, ideal for daily baseline use or competition phases."
-    },
-    {
       "fingerprint": "1d2125140efa82d7",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1495,14 +1463,6 @@
       "file": "src/content/ingredients/safran.mdx",
       "match": "Stimmung",
       "excerpt": "### Stimmung und depressive Symptome"
-    },
-    {
-      "fingerprint": "20037ad955c13e2f",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/vitamin-e.mdx",
-      "match": "longevity",
-      "excerpt": "**For well-nourished individuals, vitamin E supplementation is not necessary** and carries documented risks at high doses. The exception might be mixed tocopherols or tocotrienols…"
     },
     {
       "fingerprint": "2006023baa4c0ec4",
@@ -3897,14 +3857,6 @@
       "excerpt": "finding: \"RCT im Crossover mit 24 Erwachsenen: 75 mg Koffein allein verbesserten Aufmerksamkeit und Stimmung. Zusammen mit 50 mg Theanin waren diese Effekte nicht mehr nachweisbar…"
     },
     {
-      "fingerprint": "61c77facf68ce4d7",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/vitamin-d3.mdx",
-      "match": "longevity",
-      "excerpt": "Vitamin D3 is not a magic bullet, but in confirmed deficiency — which is widespread in winter in northern and central Europe — it is relevant and well studied. For bone health, mu…"
-    },
-    {
       "fingerprint": "61c7d13ebc28c493",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -4361,14 +4313,6 @@
       "excerpt": "- **Schlaf:** Nur bei Jungen mit ADHS geprüft (200 mg morgens und nachmittags); keine Dosis für Erwachsene ableitbar"
     },
     {
-      "fingerprint": "6f23a305f9566f20",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/ingredients/vitamin-e.mdx",
-      "match": "sicher",
-      "excerpt": "- Bei 15–100 mg/Tag natürlich: **wahrscheinlich sicher**"
-    },
-    {
       "fingerprint": "6f7d7bdb7fbe5352",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -4695,14 +4639,6 @@
       "file": "src/content/products/thorne-iron-bisglycinate-25.mdx",
       "match": "gut belegt",
       "excerpt": "explanation: \"Eisen ist bei diagnostiziertem Mangel oder erhöhtem Bedarf gut belegt. Ohne Mangel ist es aber kein Daily-Supplement, sondern eine gezielte Intervention.\""
-    },
-    {
-      "fingerprint": "79b0279c05307191",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/en/ingredients/vitamin-e.mdx",
-      "match": "Longevity",
-      "excerpt": "evidenceSummary: \"Essential antioxidant function and EFSA-approved claims are well-documented. High-dose supplementation (400+ IU) showed increased prostate cancer risk in SELECT …"
     },
     {
       "fingerprint": "7a0047fe399e62aa",
@@ -5273,14 +5209,6 @@
       "excerpt": "if (q.q6 === 'nie' && q.q9 === 'hoch') return 'due to few magnesium sources + high exercise/stress';"
     },
     {
-      "fingerprint": "8aeaefbdb4ae309a",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/thorne-zinc-bisglycinate-15.mdx",
-      "match": "ideal",
-      "excerpt": "Jede Kapsel liefert 15 mg elementares Zink aus Bisglycinat. Der Chelatkomplex sorgt für hohe Verträglichkeit und Aufnahme, ideal für tägliche Grundversorgung oder Wettkampfphasen."
-    },
-    {
       "fingerprint": "8aefb2ddefc73277",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5551,14 +5479,6 @@
       "file": "src/content/research-review/2026-12-19.mdx",
       "match": "Cortisol",
       "excerpt": "## 6) Ashwagandha: Cortisol, Schilddrüse und Blutzucker"
-    },
-    {
-      "fingerprint": "9352f29e04bbe7a7",
-      "severity": "high",
-      "rule": "unapproved-effect",
-      "file": "src/content/ingredients/vitamin-d3.mdx",
-      "match": "gut belegt",
-      "excerpt": "evidenceSummary: \"Bei Mangel ist Vitamin D3 für Knochen, Muskelkraft und Infektprophylaxe gut belegt. Die VITAL-Studie (n=25.871) zeigt keinen CV-Nutzen bei normaler Versorgung. M…"
     },
     {
       "fingerprint": "93540f759c9aad16",
@@ -6041,14 +5961,6 @@
       "excerpt": "5-HTP kann potenziell sowohl Serotonin als auch Melatonin erhöhen – weshalb es für Stimmung und Schlaf untersucht wird."
     },
     {
-      "fingerprint": "9fe7c571ef00b61d",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/pure-encapsulations-zinc-30.mdx",
-      "match": "ideal",
-      "excerpt": "- Hypoallergene Formel, ideal für Allergiker"
-    },
-    {
       "fingerprint": "9ff0dfe38a7edf08",
       "severity": "high",
       "rule": "disease-treatment",
@@ -6135,14 +6047,6 @@
       "file": "src/content/en/ingredients/selen.mdx",
       "match": "longevity",
       "excerpt": "- **Life extension in humans**: No human longevity studies exist. Animal work in mice suggests potential pathways, but extrapolation to humans is speculative."
-    },
-    {
-      "fingerprint": "a1dbdd8f7ab6aab1",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/vitamin-e.mdx",
-      "match": "neurodegenerative",
-      "excerpt": "- **Neuroprotection**: Preclinical evidence for stroke and neurodegenerative disease"
     },
     {
       "fingerprint": "a1e39156461b35fd",
@@ -6463,14 +6367,6 @@
       "file": "src/content/en/claims/ashwagandha-eliminates-stress.mdx",
       "match": "stress",
       "excerpt": "3. **\"Rewires your stress response\":** No mechanistic human data support lasting neuroplastic changes. This is speculative language."
-    },
-    {
-      "fingerprint": "ab4fbae06d462ed6",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/pure-encapsulations-zinc-30.mdx",
-      "match": "ideal",
-      "excerpt": "- Hypoallergenic formula, ideal for allergy-prone individuals"
     },
     {
       "fingerprint": "aba4dddcd456306d",
@@ -7207,14 +7103,6 @@
       "file": "src/content/products/life-extension-optimized-saffron.mdx",
       "match": "Stimmung",
       "excerpt": "- **Solide Evidenz** für Stimmung und emotionales Essen"
-    },
-    {
-      "fingerprint": "bdd436df0b32dc60",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/products/sports-research-d3-k2-5000.mdx",
-      "match": "ideal",
-      "excerpt": "Sports Research kombiniert veganes Vitamin D3 aus Flechten (5000 IU) mit Vitamin K2 als MK-7 (100 µg) in einem Kokosöl-Softgel. Die Öl-Basis ist für fettlösliche Vitamine ideal, d…"
     },
     {
       "fingerprint": "be11538938f2e7b4",
@@ -8375,14 +8263,6 @@
       "file": "src/content/ingredients/beta-alanin.mdx",
       "match": "erhöht",
       "excerpt": "Beta-Alanin ist eine nicht-proteinogene Aminosäure, die im Körper gemeinsam mit Histidin zu **Carnosin** in der Muskulatur verknüpft wird. Carnosin fungiert als intrazellulärer Pu…"
-    },
-    {
-      "fingerprint": "dcc875975cea3626",
-      "severity": "medium",
-      "rule": "absolute-safety-marketing",
-      "file": "src/content/en/products/sports-research-d3-k2-5000.mdx",
-      "match": "ideal",
-      "excerpt": "Sports Research combines vegan vitamin D3 from lichen (5000 IU) with vitamin K2 as MK-7 (100 µg) in a coconut oil softgel. The oil base is ideal for fat-soluble vitamins, enabling…"
     },
     {
       "fingerprint": "dd438a0ea15240c3",

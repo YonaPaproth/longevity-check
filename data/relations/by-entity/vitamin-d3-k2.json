@@ -26,14 +26,6 @@
       "note": "Zugelassene EU-Angabe zu Vitamin D und normaler Funktion des Immunsystems"
     },
     {
-      "relation": "wird_eingesetzt_fuer",
-      "target": "herz-kreislauf",
-      "direction": "outgoing",
-      "confidence": 0.7,
-      "source": "pmid:42661461",
-      "note": "Uneinheitlich: Kalkwert der Herzkranzgefäße stieg langsamer, Aortenklappe ohne Effekt (PMID 35465686), Ereignisse mit D3 allein nicht seltener (PMID 30415629)"
-    },
-    {
       "relation": "benoetigt_biomarker_check",
       "target": "vitamin-d-spiegel",
       "direction": "outgoing",

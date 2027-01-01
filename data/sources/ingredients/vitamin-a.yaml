@@ -30,9 +30,9 @@ key_studies:
     targets: [immunsystem, verdauung]
     finding:
       de: >-
-        Cochrane-Review: In Regionen mit Mangel reduziert Vitamin-A-Supplementierung Kindersterblichkeit und bestimmte Infektionen. Aussage vor allem für Mangelpopulationen relevant.
+        Cochrane-Review mit Kindern von 6 Monaten bis 5 Jahren: In Regionen mit häufigem Mangel senkte Vitamin A die Sterblichkeit und die Zahl der Durchfall- und Masernfälle. Bei Atemwegserkrankungen gab es keinen Unterschied (RR 0,99).
       en: >-
-        Cochrane Review: In regions with deficiency, vitamin A supplementation reduces childhood mortality and specific infections. Findings particularly relevant for populations with existing deficiency.
+        Cochrane review in children aged 6 months to 5 years: in regions where deficiency is common, vitamin A lowered mortality and the number of diarrhoea and measles cases. There was no difference for respiratory disease (RR 0.99).
   - ref: study-vitamin-a-iom-dri-2001
     finding:
       de: >-
@@ -43,16 +43,16 @@ key_studies:
     targets: [haut, immunsystem, verdauung]
     finding:
       de: >-
-        Review: Vitamin A reguliert angeborene und adaptive Immunität sowie Schleimhautbarrieren. Biologisch gut plausibel, aber Nutzen von Extra-Supplementen hängt stark vom Versorgungsstatus ab.
+        Review zu einer schweren Darmentzündung bei Frühgeborenen: Vitamin A unterstützt demnach die Reifung der Darmbarriere und das Gleichgewicht des Immunsystems. Zum Nutzen von Präparaten bei gut versorgten Erwachsenen sagt die Arbeit nichts.
       en: >-
-        Review: Vitamin A regulates innate and adaptive immunity as well as mucosal barriers. Biologically plausible, but the benefit of extra supplementation depends heavily on baseline nutritional status.
+        Review of a severe bowel inflammation in preterm infants: according to it, vitamin A supports maturation of the gut barrier and the balance of the immune system. It says nothing about the benefit of supplements in well-nourished adults.
 
 locales:
   de:
     summary: >-
       Vitamin A ist essenziell für Sehen, Haut und normale Immunfunktion. Bei Mangel klar nützlich – hochdosiert aber relevant toxisch, besonders in der Schwangerschaft.
     evidenceSummary: >-
-      Vitamin A ist ein essenzieller Mikronährstoff mit sehr vergleichsweise gut untersuchter physiologischer Funktion. Supplemente helfen vor allem bei Mangel oder war mit höheren Werten verbundenem Bedarf. Für gesundes Altern oder allgemeine Zusatznutzen bei gut versorgten Erwachsenen gibt es keine überzeugende Evidenz.
+      Vitamin A ist ein essenzieller Mikronährstoff mit gut untersuchter Funktion im Körper. Präparate helfen vor allem bei Mangel oder erhöhtem Bedarf. Für gesundes Altern oder einen Zusatznutzen bei gut versorgten Erwachsenen gibt es keine überzeugende Evidenz.
     body: |
       ## Was ist Vitamin A?
 
@@ -88,7 +88,7 @@ locales:
 
       - Kopfschmerzen, Übelkeit, Schwindel
       - Leberbelastung
-      - Bei langfristig hoher Zufuhr: war mit höheren Werten verbundenes Risiko für Knocheneffekte
+      - Bei langfristig hoher Zufuhr: möglicherweise mehr Knochenbrüche
       - **Schwangerschaft**: hohe Retinolmengen vermeiden
 
       Beta-Carotin ist bei gesunden Nichtrauchern meist unkritischer als Retinol. **Wer raucht, sollte keine Nahrungsergänzungsmittel mit Beta-Carotin nehmen**, so die EFSA ([2024](https://doi.org/10.2903/j.efsa.2024.8814)). Grund ist ein höheres Lungenkrebsrisiko. Beta-Carotin aus Lebensmitteln ist davon nicht betroffen.
@@ -129,7 +129,7 @@ locales:
 
       ### Well-Established Benefits
 
-      **Deficiency correction**: When vitamin A deficiency is documented, supplementation is medically important and reduces specific disease risks. In developing regions, vitamin A supplementation programs have demonstrably reduced childhood mortality and infection rates.
+      **Deficiency correction**: When vitamin A deficiency is documented, supplementation is medically important and reduces specific disease risks. In developing regions, vitamin A supplementation reduced childhood mortality and the number of diarrhoea and measles cases, but not respiratory disease (PMID 35294044).
 
       **Vision support**: Vitamin A is non-negotiable for normal sight. Severe deficiency causes night blindness and, if uncorrected, corneal scarring and permanent blindness—a significant public health problem in resource-limited settings.
 
@@ -178,7 +178,7 @@ locales:
 
       For a well-nourished adult:
       - Aim for dietary sources (liver, eggs, dairy, orange/yellow vegetables, leafy greens)
-      - If supplementing, use a reasonable maintenance dose (4,000-6,000 IU / 1,200-1,800 mcg daily for men, slightly less for women) rather than megadoses
+      - If supplementing, keep the dose low: the EFSA upper level of 3,000 mcg preformed vitamin A a day covers food and supplements together, so avoid megadoses
       - If you're pregnant or planning pregnancy, avoid high-dose retinol supplements
       - If you have liver, kidney, or malabsorption issues, discuss supplementation with your healthcare provider
       - Consider serum retinol testing if you're concerned about deficiency—supplementing without evidence of need increases toxicity risk for negligible benefit
@@ -227,6 +227,7 @@ relations:
   - relation: kontraindiziert_bei
     target: kontra-schwangerschaft
     direction: outgoing
+    note: "Gilt für hohe Mengen Retinol aus Präparaten; die EFSA-Obergrenze von 3.000 µg pro Tag gilt auch in der Schwangerschaft (PMID 38846679)"
     confidence: 0.7
   - relation: hat_nebenwirkung
     target: nw-magen-darm-beschwerden
