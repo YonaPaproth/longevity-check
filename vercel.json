@@ -6,6 +6,10 @@
     { "source": "/vegan-supplement-check{/}?", "destination": "/", "statusCode": 301 },
     { "source": "/produkte/pure-encapsulations-lions-mane{/}?", "destination": "/wirkstoffe/lion-s-mane/", "statusCode": 302 },
     { "source": "/en/products/pure-encapsulations-lions-mane{/}?", "destination": "/en/ingredients/lion-s-mane/", "statusCode": 302 },
+    { "source": "/produkte/thorne-berberine-500{/}?", "destination": "/produkte/thorne-berberine/", "statusCode": 301 },
+    { "source": "/en/products/thorne-berberine-500{/}?", "destination": "/en/products/thorne-berberine/", "statusCode": 301 },
+    { "source": "/produkte/thorne-berberine-phytosome{/}?", "destination": "/produkte/thorne-berberine/", "statusCode": 301 },
+    { "source": "/en/products/thorne-berberine-phytosome{/}?", "destination": "/en/products/thorne-berberine/", "statusCode": 301 },
     { "source": "/sitemap-0.xml", "destination": "/sitemap-index.xml", "statusCode": 301 },
     {
       "source": "/:path((?!_vercel/|\\.well-known/)(?:[^/]+/)*[^/.]+)",

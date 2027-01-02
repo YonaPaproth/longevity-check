@@ -22,18 +22,18 @@ meta:
 
 efsa_notes:
   de: >-
-    EFSA hat Health Claims für Vitamin E zugelassen: Schutz der Zellen vor oxidativem Stress. Tagesbedarf: 13 mg (Männer), 11 mg (Frauen). Obere tolerierbare Zufuhr: 300 mg/Tag. Diese Obergrenze gilt nur für Alpha-Tocopherol aus allen Quellen und nicht für Personen, die Blutverdünner oder Plättchenhemmer (z. B. ASS) nehmen, die schon eine Herz-Kreislauf-Erkrankung haben oder Vitamin K schlecht aufnehmen (PMID 39099617).
+    EFSA hat Health Claims für Vitamin E zugelassen: Schutz der Zellen vor oxidativem Stress. Angemessene Zufuhr pro Tag: 13 mg (Männer), 11 mg (Frauen). Obere tolerierbare Zufuhr: 300 mg/Tag. Diese Obergrenze gilt nur für Alpha-Tocopherol aus allen Quellen und nicht für Personen, die Blutverdünner oder Plättchenhemmer (z. B. ASS) nehmen, die schon eine Herz-Kreislauf-Erkrankung haben oder Vitamin K schlecht aufnehmen (PMID 39099617).
   en: >-
-    EFSA has approved health claims for Vitamin E: protection of cells against oxidative stress. Daily requirement: 13 mg (men), 11 mg (women). Upper tolerable intake: 300 mg/day. This upper level covers only alpha-tocopherol from all sources and does not apply to people who take anticoagulants or antiplatelet drugs (e.g. aspirin), who already have cardiovascular disease, or who absorb vitamin K poorly (PMID 39099617).
+    EFSA has approved health claims for Vitamin E: protection of cells against oxidative stress. Adequate intake per day: 13 mg (men), 11 mg (women). Upper tolerable intake: 300 mg/day. This upper level covers only alpha-tocopherol from all sources and does not apply to people who take anticoagulants or antiplatelet drugs (e.g. aspirin), who already have cardiovascular disease, or who absorb vitamin K poorly (PMID 39099617).
 
 key_studies:
   - ref: pmid-21990298
     targets: [oxidativer-stress, prostata]
     finding:
       de: >-
-        RCT (SELECT, 35.533 Männer): 400 IE synthetisches Vitamin E pro Tag erhöhten das Risiko für Prostatakrebs um 17 % (HR 1,17; 99%-KI 1,004–1,36).
+        RCT (SELECT, 35.533 Männer): 400 IE synthetisches Vitamin E pro Tag ohne Selen erhöhten das Risiko für Prostatakrebs um 17 % (HR 1,17; 99%-KI 1,004–1,36).
       en: >-
-        RCT (SELECT, 35,533 men): 400 IU of synthetic vitamin E per day raised the risk of prostate cancer by 17% (HR 1.17; 99% CI 1.004–1.36).
+        RCT (SELECT, 35,533 men): 400 IU of synthetic vitamin E per day without selenium raised the risk of prostate cancer by 17% (HR 1.17; 99% CI 1.004–1.36).
   - ref: pmid-15537682
     targets: [verdauung]
     finding:
@@ -52,9 +52,9 @@ key_studies:
 locales:
   de:
     summary: >-
-      Vitamin E ist ein essenzielles Antioxidans. Ein Präparat ist bei normaler Ernährung selten nötig. 400 IE synthetisches Alpha-Tocopherol pro Tag führten bei Männern zu mehr Prostatakrebs.
+      Vitamin E ist ein essenzielles Antioxidans. Ein Präparat ist bei normaler Ernährung selten nötig. 400 IE synthetisches Alpha-Tocopherol pro Tag allein führten bei Männern zu mehr Prostatakrebs.
     evidenceSummary: >-
-      Die Funktion als Antioxidans und die EU-Angabe zum Zellschutz sind gesichert. In der SELECT-Studie führten 400 IE synthetisches Vitamin E pro Tag bei Männern zu mehr Prostatakrebs. Ob gemischte Tocopherole und Tocotrienole sicherer sind, ist nicht gezeigt. Ein Nutzen für gesundes Altern ist nicht belegt.
+      Die Funktion als Antioxidans und die EU-Angabe zum Zellschutz sind gesichert. In der SELECT-Studie führten 400 IE synthetisches Vitamin E pro Tag bei Männern zu mehr Prostatakrebs, wenn es ohne Selen genommen wurde. Zusammen mit Selen war der Unterschied nicht signifikant. Ob gemischte Tocopherole und Tocotrienole sicherer sind, ist nicht gezeigt. Ein Nutzen für gesundes Altern ist nicht belegt.
     body: |
       ## Was ist Vitamin E?
 
@@ -89,7 +89,7 @@ locales:
       - Schutz der Zellen vor oxidativem Stress bei ausreichender Versorgung
 
       ### Umstritten bis negativ
-      - Hohe Dosen ab 400 IE pro Tag: mehr Prostatakrebs in der SELECT-Studie (genau 400 IE, synthetisch) und eine etwas höhere Gesamtsterblichkeit in einer Metaanalyse
+      - Hohe Dosen ab 400 IE pro Tag: mehr Prostatakrebs in der SELECT-Studie (genau 400 IE, synthetisch, ohne Selen) und eine etwas höhere Gesamtsterblichkeit in einer Metaanalyse
       - Herzerkrankungen: Große RCTs ([HOPE](https://pubmed.ncbi.nlm.nih.gov/10639540/), [GISSI](https://pubmed.ncbi.nlm.nih.gov/10465168/)) zeigten keinen Nutzen
 
       ### Nur Labor- und Tierdaten (Tocotrienole)
@@ -99,7 +99,7 @@ locales:
 
       ## Nahrungsquellen vs. Supplement
 
-      Der tägliche Bedarf (11–13 mg) ist leicht aus Lebensmitteln deckbar: Weizenkeimöl (150 mg/100 g), Sonnenblumenöl, Mandeln, Haselnüsse, Avocado. **Für gut ernährte Menschen ist kein Vitamin-E-Supplement nötig.**
+      Die angemessene Zufuhr (11–13 mg pro Tag) ist leicht aus Lebensmitteln deckbar: Weizenkeimöl (150 mg/100 g), Sonnenblumenöl, Mandeln, Haselnüsse, Avocado. **Für gut ernährte Menschen ist kein Vitamin-E-Supplement nötig.**
 
       ## Ist Vitamin E sicher?
 
@@ -110,9 +110,9 @@ locales:
 
   en:
     summary: >-
-      Vitamin E is an essential antioxidant. With a normal diet a supplement is rarely needed. In men, 400 IU of synthetic alpha-tocopherol a day led to more prostate cancer.
+      Vitamin E is an essential antioxidant. With a normal diet a supplement is rarely needed. In men, 400 IU of synthetic alpha-tocopherol a day on its own led to more prostate cancer.
     evidenceSummary: >-
-      The antioxidant function and the EU claim on cell protection are established. In the SELECT trial, 400 IU of synthetic vitamin E a day led to more prostate cancer in men. Whether mixed tocopherols and tocotrienols are safer has not been shown. A benefit for healthy ageing has not been established.
+      The antioxidant function and the EU claim on cell protection are established. In the SELECT trial, 400 IU of synthetic vitamin E a day led to more prostate cancer in men when taken without selenium. Together with selenium the difference was not significant. Whether mixed tocopherols and tocotrienols are safer has not been shown. A benefit for healthy ageing has not been established.
     body: |
       ## What is Vitamin E?
 
@@ -154,7 +154,7 @@ locales:
 
       ### Unproven or Negative for High-Dose Supplementation
       - **Cardiovascular protection**: Large RCTs ([HOPE](https://pubmed.ncbi.nlm.nih.gov/10639540/), [GISSI](https://pubmed.ncbi.nlm.nih.gov/10465168/)) found no benefit of vitamin E on cardiovascular events
-      - **Cancer**: SELECT found more prostate cancer with 400 IU a day; we cite no trial showing a protective effect
+      - **Cancer**: SELECT found more prostate cancer with 400 IU a day taken without selenium; we cite no trial showing a protective effect
       - **Cognitive decline or dementia**: Some observational data, but no convincing RCT evidence
       - **Longevity or healthy ageing**: Despite theoretical appeal, unproven in humans
 
@@ -165,7 +165,7 @@ locales:
 
       ## Food vs. Supplements
 
-      Daily vitamin E requirements (11–13 mg) are straightforward to meet through food. Excellent sources include walnuts, almonds, sunflower oil, wheat germ oil, avocado, and leafy greens. A small handful of almonds or a tablespoon of sunflower oil covers a full day's need.
+      The adequate daily intake of vitamin E (11–13 mg) is straightforward to meet through food. Excellent sources include walnuts, almonds, sunflower oil, wheat germ oil, avocado, and leafy greens. A small handful of almonds or a tablespoon of sunflower oil covers a full day's need.
 
       **For well-nourished individuals, vitamin E supplementation is not necessary** and carries documented risks at high doses. A benefit of mixed tocopherols or tocotrienols for healthy ageing has not been shown.
 
@@ -176,7 +176,7 @@ locales:
       - **400 IU daily or more**: Caution, not recommended. In the SELECT trial, the higher risk of prostate cancer occurred at exactly 400 IU of synthetic vitamin E
       - **With anticoagulant medications**: Discuss with your doctor; may increase bleeding risk
 
-      Vitamin E is essential, but more is not better: in trials, high-dose supplements showed no added benefit for well-nourished people, and harm is possible. Ensure adequate intake through diet.
+      Vitamin E is essential, but more is not better: in the SELECT trial, men taking 400 IU of synthetic vitamin E a day without selenium developed more prostate cancer than with placebo. Ensure adequate intake through diet.
 
 relations:
   - relation: hat_interaktion_mit

@@ -47,9 +47,9 @@ key_studies:
     targets: [blutzucker]
     finding:
       de: >-
-        RCT mit Personen mit Insulinresistenz und niedrigen Magnesiumwerten: 2,5 g Magnesiumchlorid pro Tag über 3 Monate senkten den HOMA-IR von 4,6 auf 2,6. Mit Placebo änderte er sich nicht signifikant.
+        RCT mit nicht-diabetischen Personen mit Insulinresistenz und niedrigen Magnesiumwerten: 2,5 g Magnesiumchlorid pro Tag über 3 Monate senkten den HOMA-IR von 4,6 auf 2,6. Mit Placebo änderte er sich nicht signifikant.
       en: >-
-        RCT in people with insulin resistance and low magnesium levels: 2.5 g magnesium chloride a day for 3 months lowered HOMA-IR from 4.6 to 2.6. It did not change significantly with placebo.
+        RCT in non-diabetic people with insulin resistance and low magnesium levels: 2.5 g magnesium chloride a day for 3 months lowered HOMA-IR from 4.6 to 2.6. It did not change significantly with placebo.
   - ref: pmid-20152124
     targets: [kognition]
     finding:
@@ -68,9 +68,9 @@ key_studies:
     targets: [schlaf, stress]
     finding:
       de: >-
-        RCT (46 ältere Menschen mit Schlafproblemen und niedriger Magnesiumzufuhr): 500 mg Magnesium pro Tag über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Bei der gesamten Schlafdauer gab es keinen signifikanten Unterschied.
+        RCT (46 ältere Menschen mit mittelschwerer bis schwerer Insomnie und niedriger Magnesiumzufuhr): 500 mg Magnesium pro Tag über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Bei der gesamten Schlafdauer gab es keinen signifikanten Unterschied.
       en: >-
-        RCT (46 older people with insomnia and a low magnesium intake): 500 mg magnesium a day for 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly.
+        RCT (46 older people with moderate to severe insomnia and a low magnesium intake): 500 mg magnesium a day for 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly.
   - ref: pmid-41641401
     targets: [blutzucker, herz-kreislauf]
     finding:
@@ -84,7 +84,7 @@ locales:
     summary: >-
       Magnesium ist an über 300 enzymatischen Reaktionen beteiligt. Viele Menschen nehmen weniger auf als empfohlen. Die Form beeinflusst Bioverfügbarkeit und Verträglichkeit deutlich.
     evidenceSummary: >-
-      Für grundlegende Körperfunktionen (Energie, Muskeln, Nerven) exzellent belegt; EFSA hat zahlreiche Claims zugelassen. Eine Meta-Analyse zeigt eine Blutdrucksenkung um etwa 2 mmHg systolisch, ein RCT eine bessere Insulinsensitivität bei Personen mit Insulinresistenz und niedrigen Magnesiumwerten. Die Gedächtniseffekte von Mg-L-Threonat stammen aus einer Rattenstudie.
+      Für grundlegende Körperfunktionen (Energie, Muskeln, Nerven) exzellent belegt; EFSA hat zahlreiche Claims zugelassen. Eine Meta-Analyse zeigt eine Blutdrucksenkung um etwa 2 mmHg systolisch, ein RCT eine bessere Insulinsensitivität bei nicht-diabetischen Personen mit Insulinresistenz und niedrigen Magnesiumwerten. Die Gedächtniseffekte von Mg-L-Threonat stammen aus einer Rattenstudie.
     body: |
       ## Die wichtigste Frage: Welche Form?
 
@@ -116,11 +116,11 @@ locales:
 
       ### Schlafqualität
 
-      Ein RCT (Abbasi 2012, PMID 23853635, n=46 ältere Menschen mit Schlafproblemen und niedriger Magnesiumzufuhr) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Die gesamte Schlafdauer unterschied sich nicht signifikant. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg).
+      Ein RCT (Abbasi 2012, PMID 23853635, n=46 ältere Menschen mit mittelschwerer bis schwerer Insomnie und niedriger Magnesiumzufuhr) zeigte: **500 mg Magnesium/Tag** über 8 Wochen verbesserten den Insomnie-Score, die Einschlafzeit und die Schlafeffizienz gegenüber Placebo. Die gesamte Schlafdauer unterschied sich nicht signifikant. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg).
 
       ### Insulinsensitivität bei Mangel
 
-      Guerrero-Romero et al. (2004) zeigten in einem RCT: 2,5 g MgCl₂/Tag (rund 450 mg Magnesium, so dieselbe Arbeitsgruppe für die gleiche Lösung, [PMID 19020533](https://pubmed.ncbi.nlm.nih.gov/19020533/)) verringerten über 3 Monate die Insulinresistenz bei Personen mit Insulinresistenz und niedrigen Magnesiumwerten. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg). Effekt auf Insulinsensitivität bei normalen Magnesiumspiegeln schwächer belegt.
+      Guerrero-Romero et al. (2004) zeigten in einem RCT: 2,5 g MgCl₂/Tag (rund 450 mg Magnesium, wenn man die Angabe derselben Arbeitsgruppe zur Lösung einer späteren Studie zugrunde legt, [PMID 19020533](https://pubmed.ncbi.nlm.nih.gov/19020533/)) verringerten über 3 Monate die Insulinresistenz bei nicht-diabetischen Personen mit Insulinresistenz und niedrigen Magnesiumwerten. Die Studiendosis liegt über der Obergrenze für Präparate (250 mg). Effekt auf Insulinsensitivität bei normalen Magnesiumspiegeln schwächer belegt.
 
       **Prädiabetes — Meta-Analyse 2026:** Eine Meta-Analyse von 5 RCTs mit 384 Personen (PMID 41641401) fand beim wichtigsten Endpunkt, dem Nüchternzucker, keinen signifikanten Effekt. Besser wurden der Zuckerwert 2 Stunden nach Belastung, HOMA-IR, Triglyzeride und HDL. Blutdruck, LDL und hs-CRP änderten sich nicht signifikant. Die Autoren fordern größere, standardisierte Studien.
 
@@ -174,7 +174,7 @@ locales:
     summary: >-
       Magnesium is involved in over 300 enzymatic reactions. Low intake is common. The form significantly affects bioavailability and tolerability.
     evidenceSummary: >-
-      For core body functions (energy, muscles, nerves) the evidence is excellent; EFSA has approved numerous claims. A meta-analysis shows a blood pressure reduction of about 2 mmHg systolic, and an RCT shows improved insulin sensitivity in people with insulin resistance and low magnesium levels. The memory effects of Mg-L-threonate come from a study in rats.
+      For core body functions (energy, muscles, nerves) the evidence is excellent; EFSA has approved numerous claims. A meta-analysis shows a blood pressure reduction of about 2 mmHg systolic, and an RCT shows improved insulin sensitivity in non-diabetic people with insulin resistance and low magnesium levels. The memory effects of Mg-L-threonate come from a study in rats.
     body: |
       ## The Key Question: Which Form?
 
@@ -208,11 +208,11 @@ locales:
 
       ### Sleep quality
 
-      An RCT (Abbasi 2012, PMID 23853635, n=46 older people with insomnia and a low magnesium intake) showed: **500 mg magnesium/day** over 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly. The study dose is above the upper level for supplements (250 mg).
+      An RCT (Abbasi 2012, PMID 23853635, n=46 older people with moderate to severe insomnia and a low magnesium intake) showed: **500 mg magnesium/day** over 8 weeks improved the insomnia score, time to fall asleep and sleep efficiency compared with placebo. Total sleep time did not differ significantly. The study dose is above the upper level for supplements (250 mg).
 
       ### Insulin sensitivity in deficiency
 
-      Guerrero-Romero et al. (2004) demonstrated in an RCT: 2.5 g MgCl₂/day (about 450 mg magnesium, according to the same group for the same solution, [PMID 19020533](https://pubmed.ncbi.nlm.nih.gov/19020533/)) over 3 months reduced insulin resistance in people with insulin resistance and low magnesium levels. The study dose is above the upper level for supplements (250 mg). Effect on insulin sensitivity in people with normal magnesium levels is less well established.
+      Guerrero-Romero et al. (2004) demonstrated in an RCT: 2.5 g MgCl₂/day (about 450 mg magnesium, based on what the same group states for the solution in a later trial, [PMID 19020533](https://pubmed.ncbi.nlm.nih.gov/19020533/)) over 3 months reduced insulin resistance in non-diabetic people with insulin resistance and low magnesium levels. The study dose is above the upper level for supplements (250 mg). Effect on insulin sensitivity in people with normal magnesium levels is less well established.
 
       **Prediabetes — 2026 meta-analysis:** A meta-analysis of 5 RCTs with 384 people (PMID 41641401) found no significant effect on the primary outcome, fasting glucose. Two-hour glucose, HOMA-IR, triglycerides and HDL improved. Blood pressure, LDL and hs-CRP did not change significantly. The authors call for larger, standardized trials.
 
@@ -236,7 +236,7 @@ locales:
 
       EU Reference Intake: **375 mg/day** (on supplement labels). National guidelines vary slightly.
 
-      With supplementation: no more than **250 mg elemental magnesium/day** from supplements, fortified foods and drinks. This is the European upper level from the age of 4; magnesium naturally present in food does not count towards it ([EFSA overview](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Germany's BfR also recommends no more than 250 mg per daily dose, split into at least two portions ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-magnesium-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf), in German). Higher amounts used in trials are study doses. They can have a laxative effect (osmotic effect in the gut — some people use magnesium citrate deliberately for constipation). Highly bioavailable forms such as magnesium glycinate have fewer gastrointestinal side effects.
+      With supplementation: no more than **250 mg elemental magnesium/day** from supplements, fortified foods and drinks. This is the European upper level from the age of 4; magnesium naturally present in food does not count towards it ([EFSA overview](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf)). Germany's BfR also recommends no more than 250 mg per daily dose, split into at least two portions ([BfR](https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-magnesium-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf), in German). Higher amounts used in trials are study doses. They can have a laxative effect (osmotic effect in the gut — some people use magnesium citrate deliberately for constipation). Well-tolerated forms such as magnesium glycinate have fewer gastrointestinal side effects.
 
       **When to take:** Evening (before bed) is frequently recommended; an advantage over other times has not been shown. Food slows absorption slightly but generally improves tolerability.
 

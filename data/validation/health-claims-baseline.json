@@ -1297,6 +1297,14 @@
       "excerpt": "- **HPA-axis modulation:** Ashwagandha appears to modulate the hypothalamic-pituitary-adrenal axis, resulting in lower cortisol levels. The exact mechanism (direct glucocorticoid …"
     },
     {
+      "fingerprint": "1c42604baf6ccd9e",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/berberine.mdx",
+      "match": "diabetes",
+      "excerpt": "**Critical limitations:** The trials cited here include people with type 2 diabetes or raised blood lipids. Short study durations (typically 8–16 weeks), heterogeneous quality, an…"
+    },
+    {
       "fingerprint": "1c619f8d34c4f4cf",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -1537,6 +1545,14 @@
       "excerpt": "**Realistic Expectations**: Hydroxytyrosol is not a substitute for lifestyle. It works synergistically with aerobic exercise, stress management, adequate sleep, and a diet rich in…"
     },
     {
+      "fingerprint": "227a0629afea1b25",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/berberine.mdx",
+      "match": "Diabetes",
+      "excerpt": "Berberin ist für ein pflanzliches Supplement vergleichsweise viel untersucht — allerdings meist in Studien niedriger Qualität, unter anderem bei Personen mit Typ-2-Diabetes oder e…"
+    },
+    {
       "fingerprint": "22c1183f3fccf5b9",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -1775,6 +1791,14 @@
       "file": "src/content/ingredients/rapamycin.mdx",
       "match": "Longevity",
       "excerpt": "summary: \"Rapamycin ist das am besten belegte Longevity-Medikament in Tierstudien, aber verschreibungspflichtig und beim Menschen noch nicht für Anti-Aging zugelassen.\""
+    },
+    {
+      "fingerprint": "283c802c7c352b7a",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "- **Patienten mit mittelschwerer bis schwerer Herzinsuffizienz**: Unter ärztlicher Leitung, 300 mg/Tag (Q-SYMBIO-Dosis)"
     },
     {
       "fingerprint": "285a1b163673355e",
@@ -3167,14 +3191,6 @@
       "file": "src/content/research-review/2026-06-20.mdx",
       "match": "senkt",
       "excerpt": "summary: \"Taurin an der Schnittstelle von Stoffwechsel & Aging; Phosphatidylserin verbessert Gefäßfunktion bei Typ-2-Diabetes (RCT); Astaxanthin senkt TNF-α und MCP-1 bei Herzinsu…"
-    },
-    {
-      "fingerprint": "4eb66a4e358e5b47",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "- **Herzinsuffizienz-Patienten**: Unter ärztlicher Leitung, 300 mg/Tag (Q-SYMBIO-Dosis)"
     },
     {
       "fingerprint": "4f5d7eff6a03b033",
@@ -4649,6 +4665,14 @@
       "excerpt": "explanation: \"Eisen ist bei diagnostiziertem Mangel oder erhöhtem Bedarf gut belegt. Ohne Mangel ist es aber kein Daily-Supplement, sondern eine gezielte Intervention.\""
     },
     {
+      "fingerprint": "7956b9cf1d12e646",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/en/ingredients/berberine.mdx",
+      "match": "diabetes",
+      "excerpt": "Berberine has been studied comparatively often for a botanical supplement — but mostly in low-quality trials, including in people with type 2 diabetes or raised blood lipids. Bloo…"
+    },
+    {
       "fingerprint": "7a0047fe399e62aa",
       "severity": "high",
       "rule": "disease-treatment",
@@ -5649,14 +5673,6 @@
       "excerpt": "Der erste RCT (*Scientific Reports*, 2026) untersuchte adjunktes Vitamin D3 bei Frauen unter Dienogest-Therapie (orales Gestagen) gegen **Endometriose**. Das Design ist methodisch…"
     },
     {
-      "fingerprint": "97db1ccdccff9fd6",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/berberine.mdx",
-      "match": "diabetes",
-      "excerpt": "Berberine has been studied comparatively often for a botanical supplement — but mostly in low-quality trials and almost exclusively in patients with type 2 diabetes or metabolic s…"
-    },
-    {
       "fingerprint": "9824fff1bcfb2257",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -5887,14 +5903,6 @@
       "file": "src/content/products/thorne-glycine-1000.mdx",
       "match": "Schlafqualität",
       "excerpt": "explanation: \"Glycin unterstützt Schlafqualität, Glukosekontrolle und Kollagenbildung laut mehreren Humanstudien.\""
-    },
-    {
-      "fingerprint": "9e3b2b75da26c18d",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/coq10.mdx",
-      "match": "Herzinsuffizienz",
-      "excerpt": "| Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur ärztlich begleitet und zusätzlich zur Standardtherapie (Q-SYMBIO: 2 Jahre) |"
     },
     {
       "fingerprint": "9e82e719e80dd805",
@@ -8289,14 +8297,6 @@
       "excerpt": "- Regelmäßiger Alkoholkonsum (erhöht renale Ausscheidung)"
     },
     {
-      "fingerprint": "de2206e96f06428f",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/berberine.mdx",
-      "match": "Diabetes",
-      "excerpt": "**Kritische Einordnung:** Die Studien wurden fast ausschließlich an Personen mit Typ-2-Diabetes oder metabolischem Syndrom durchgeführt. Kurze Laufzeiten (meist 8–16 Wochen), hete…"
-    },
-    {
       "fingerprint": "de90ab379d896502",
       "severity": "medium",
       "rule": "sleep-stress-mood",
@@ -8601,14 +8601,6 @@
       "excerpt": "## Ist Vitamin K2 sicher?"
     },
     {
-      "fingerprint": "e6575a3f06fa14a7",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/ingredients/berberine.mdx",
-      "match": "Diabetes",
-      "excerpt": "Berberin ist für ein pflanzliches Supplement vergleichsweise viel untersucht — allerdings meist in Studien niedriger Qualität und fast ausschließlich bei Personen mit Typ-2-Diabet…"
-    },
-    {
       "fingerprint": "e678497086ff159d",
       "severity": "medium",
       "rule": "absolute-safety-marketing",
@@ -8655,6 +8647,14 @@
       "file": "src/content/ingredients/coq10.mdx",
       "match": "Herzinsuffizienz",
       "excerpt": "evidenceSummary: \"Q-SYMBIO (n=420): weniger schwere Ereignisse bei mittelschwerer bis schwerer Herzinsuffizienz, zusätzlich zur Standardtherapie. KiSel-10 (n=443, ältere Menschen)…"
+    },
+    {
+      "fingerprint": "e8a0ce52c566c42e",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/coq10.mdx",
+      "match": "Herzinsuffizienz",
+      "excerpt": "| Mittelschwere bis schwere Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur ärztlich begleitet und zusätzlich zur Standardtherapie (Q-SYMBIO: 2 Jahre) |"
     },
     {
       "fingerprint": "e8cd20f5ee46198e",
@@ -8799,6 +8799,14 @@
       "file": "src/content/en/ingredients/l-tyrosin.mdx",
       "match": "stress",
       "excerpt": "### Positive Findings (under acute stress)"
+    },
+    {
+      "fingerprint": "ecea9bae6fe09a2d",
+      "severity": "high",
+      "rule": "disease-treatment",
+      "file": "src/content/ingredients/berberine.mdx",
+      "match": "Diabetes",
+      "excerpt": "**Kritische Einordnung:** Die hier zitierten Studien untersuchten unter anderem Personen mit Typ-2-Diabetes oder erhöhten Blutfettwerten. Kurze Laufzeiten (meist 8–16 Wochen), het…"
     },
     {
       "fingerprint": "ed3c108a91059fcb",
@@ -9351,14 +9359,6 @@
       "file": "src/content/en/ingredients/rhodiola.mdx",
       "match": "stress",
       "excerpt": "What it is not: a longevity compound in the sense of rapamycin or NAD precursors. For stress management and fatigue, the evidence is limited. For longevity endpoints specifically,…"
-    },
-    {
-      "fingerprint": "fa83c1fb70a560ed",
-      "severity": "high",
-      "rule": "disease-treatment",
-      "file": "src/content/en/ingredients/berberine.mdx",
-      "match": "diabetes",
-      "excerpt": "**Critical limitations:** Studies were conducted almost exclusively in patients with type 2 diabetes or metabolic syndrome. Short study durations (typically 8–16 weeks), heterogen…"
     },
     {
       "fingerprint": "faa71bef414d7c78",
