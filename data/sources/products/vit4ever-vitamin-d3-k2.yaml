@@ -47,17 +47,17 @@ ratings:
       de: "Mengen in IE und µg, alle Zutaten und der Abstand von 20 Tagen sind angegeben."
       en: "Amounts in IU and µg, all ingredients and the interval of 20 days are stated."
   thirdPartyTesting:
-    score: 4
+    score: 7
     explanation:
-      de: "Auf den geprüften Händlerseiten haben wir für dieses Produkt weder ein Laborzertifikat noch ein unabhängiges Prüfsiegel gefunden (Stand Januar 2027)."
-      en: "On the retailer pages we checked, we found neither a lab certificate nor an independent quality seal for this product (as of January 2027)."
+      de: "Der Hersteller veröffentlicht einen Laborbericht des BAV Instituts vom 17.08.2026: 561 µg D3 und 195 µg K2 pro Tablette, Blei, Cadmium und Quecksilber unter den EU-Höchstgehalten. Keimzahlen nennt der Bericht nicht; ein unabhängiges Prüfsiegel fanden wir nicht."
+      en: "The manufacturer publishes a lab report by BAV Institut dated 17 August 2026: 561 µg D3 and 195 µg K2 per tablet, with lead, cadmium and mercury below the EU maximum levels. The report gives no microbial counts; we found no independent quality seal."
 
 locales:
   de:
     summary: "Depot-Tabletten mit 20.000 IE (500 µg) Vitamin D3 und 200 µg MK-7. Laut Hersteller eine alle 20 Tage. Nie täglich: Das wäre das Fünffache der EFSA-Obergrenze."
     verdictNote: "Günstiges Depotprodukt mit sehr hoher Einzeldosis. Nur auf ärztliche Anweisung und nie täglich."
     body:
-      description: "Jede Tablette liefert 20.000 IE (500 µg) Vitamin D3 aus Lanolin plus 200 µg Vitamin K2 als all-trans Menaquinon-7 (K2VITAL). Sie ist für 20 Tage gedacht. Das entspricht rechnerisch 1000 IE Vitamin D3 und 10 µg K2 pro Tag."
+      description: "Jede Tablette liefert 20.000 IE (500 µg) Vitamin D3 plus 200 µg Vitamin K2 als all-trans Menaquinon-7 (K2VITAL). Sie ist für 20 Tage gedacht. Das entspricht rechnerisch 1000 IE Vitamin D3 und 10 µg K2 pro Tag."
       pros:
         - "Kurze Zutatenliste: Vitamin D3, K2 und Cellulose"
         - "Enthält K2 als all-trans MK-7"
@@ -65,13 +65,13 @@ locales:
       cons:
         - "20.000 IE auf einmal: Hohe Einzeldosen sollten laut BfR nur auf ärztliche Anweisung eingenommen werden"
         - "Im Tagesdurchschnitt 1000 IE D3, über der BfR-Empfehlung für Nahrungsergänzungsmittel (bis etwa 800 IE pro Tag)"
-        - "Nicht vegan: Vitamin D3 aus Lanolin (Wollfett)"
+        - "Laut Etikett vegetarisch, nicht vegan; die Herkunft des Vitamin D3 ist dort nicht angegeben"
       usage: "1 Tablette alle 20 Tage mit Wasser (Herstellerangabe). Nicht täglich einnehmen. Hohe Einzeldosen im Abstand von Tagen oder Wochen sollten laut BfR nur auf ärztliche Anweisung und unter ärztlicher Kontrolle eingenommen werden. Nicht zusammen mit Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin einnehmen: Schon kleine Mengen MK-7 können die Gerinnungswerte verändern."
   en:
     summary: "Depot tablets with 20,000 IU (500 µg) vitamin D3 and 200 µg MK-7. One every 20 days, says the label. Never daily: that would be five times the EFSA upper level."
     verdictNote: "Inexpensive depot product with a very high single dose. Only on medical advice and never daily."
     body:
-      description: "Each tablet delivers 20,000 IU (500 µg) vitamin D3 from lanolin plus 200 µg vitamin K2 as all-trans menaquinone-7 (K2VITAL). It is meant to cover 20 days, which works out at 1000 IU vitamin D3 and 10 µg K2 per day."
+      description: "Each tablet delivers 20,000 IU (500 µg) vitamin D3 plus 200 µg vitamin K2 as all-trans menaquinone-7 (K2VITAL). It is meant to cover 20 days, which works out at 1000 IU vitamin D3 and 10 µg K2 per day."
       pros:
         - "Short ingredient list: vitamin D3, K2 and cellulose"
         - "Contains K2 as all-trans MK-7"
@@ -79,6 +79,6 @@ locales:
       cons:
         - "20,000 IU at once: according to the BfR, high single doses should only be taken on medical advice"
         - "On average 1000 IU D3 per day, above the BfR recommendation for food supplements (up to about 800 IU per day)"
-        - "Not vegan: vitamin D3 from lanolin (wool fat)"
+        - "Labelled vegetarian, not vegan; the label does not state the source of the vitamin D3"
       usage: "1 tablet every 20 days with water (manufacturer's instruction). Do not take it daily. According to the BfR, high single doses taken days or weeks apart should only be used on medical advice and under medical supervision. Do not take it together with vitamin K antagonists such as phenprocoumon or warfarin: even small amounts of MK-7 can change clotting values."
 ---
