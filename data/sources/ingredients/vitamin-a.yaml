@@ -30,9 +30,9 @@ key_studies:
     targets: [immunsystem, verdauung]
     finding:
       de: >-
-        Cochrane-Review mit Kindern von 6 Monaten bis 5 Jahren: In Regionen mit häufigem Mangel senkte Vitamin A die Sterblichkeit und die Zahl der Durchfall- und Masernfälle. Bei Atemwegserkrankungen gab es keinen Unterschied (RR 0,99).
+        Cochrane-Review mit Kindern von 6 Monaten bis 5 Jahren: In Regionen mit häufigem Mangel senkte Vitamin A die Sterblichkeit und die Zahl der Durchfall- und Masernfälle. Bei Atemwegserkrankungen gab es keinen klaren Unterschied (RR 0,99). Für Durchfall, Masern und Atemwege ist die Sicherheit der Belege gering.
       en: >-
-        Cochrane review in children aged 6 months to 5 years: in regions where deficiency is common, vitamin A lowered mortality and the number of diarrhoea and measles cases. There was no difference for respiratory disease (RR 0.99).
+        Cochrane review in children aged 6 months to 5 years: in regions where deficiency is common, vitamin A lowered mortality and the number of diarrhoea and measles cases. There was no clear difference for respiratory disease (RR 0.99). For diarrhoea, measles and respiratory disease the certainty of the evidence is low.
   - ref: study-vitamin-a-iom-dri-2001
     finding:
       de: >-
@@ -91,7 +91,7 @@ locales:
       - Bei langfristig hoher Zufuhr: möglicherweise mehr Knochenbrüche
       - **Schwangerschaft**: hohe Retinolmengen vermeiden
 
-      Beta-Carotin ist bei gesunden Nichtrauchern meist unkritischer als Retinol. **Wer raucht, sollte keine Nahrungsergänzungsmittel mit Beta-Carotin nehmen**, so die EFSA ([2024](https://doi.org/10.2903/j.efsa.2024.8814)). Grund ist ein höheres Lungenkrebsrisiko. Beta-Carotin aus Lebensmitteln ist davon nicht betroffen.
+      Präparate mit Beta-Carotin sollten nur dazu dienen, den Vitamin-A-Bedarf zu decken, so die EFSA ([2024](https://doi.org/10.2903/j.efsa.2024.8814)). **Wer raucht, sollte keine Nahrungsergänzungsmittel mit Beta-Carotin nehmen.** Grund ist ein höheres Lungenkrebsrisiko. Beta-Carotin aus Lebensmitteln ist davon nicht betroffen.
 
       ## Fazit
 
@@ -129,7 +129,7 @@ locales:
 
       ### Well-Established Benefits
 
-      **Deficiency correction**: When vitamin A deficiency is documented, supplementation is medically important and reduces specific disease risks. In developing regions, vitamin A supplementation reduced childhood mortality and the number of diarrhoea and measles cases, but not respiratory disease (PMID 35294044).
+      **Deficiency correction**: When vitamin A deficiency is documented, supplementation is medically important and reduces specific disease risks. In developing regions, vitamin A supplementation reduced mortality in children aged 6 months to 5 years. Diarrhoea and measles were also less frequent, with no clear difference for respiratory disease; the certainty of the evidence for these three is low (PMID 35294044).
 
       **Vision support**: Vitamin A is non-negotiable for normal sight. Severe deficiency causes night blindness and, if uncorrected, corneal scarring and permanent blindness—a significant public health problem in resource-limited settings.
 
@@ -227,7 +227,7 @@ relations:
   - relation: kontraindiziert_bei
     target: kontra-schwangerschaft
     direction: outgoing
-    note: "Gilt für hohe Mengen Retinol aus Präparaten; die EFSA-Obergrenze von 3.000 µg pro Tag gilt auch in der Schwangerschaft (PMID 38846679)"
+    note: "Gilt für hohe Mengen Retinol aus Präparaten; die EFSA-Obergrenze von 3.000 µg pro Tag gilt auch für erwachsene Schwangere (PMID 38846679)"
     confidence: 0.7
   - relation: hat_nebenwirkung
     target: nw-magen-darm-beschwerden

@@ -59,16 +59,16 @@ key_studies:
     targets: [herz-kreislauf]
     finding:
       de: >-
-        RCT zur Kombination (365 Männer mit verkalkter Aortenklappe, 2 Jahre): 720 µg MK-7 plus 25 µg Vitamin D pro Tag verlangsamten die Verkalkung der Klappe nicht (Differenz 17 Punkte; 95%-KI −86 bis 53).
+        RCT zur Kombination (365 Männer mit verkalkter Aortenklappe, 2 Jahre): 720 µg MK-7 plus 25 µg Vitamin D pro Tag verlangsamten die Verkalkung der Klappe nicht signifikant (Differenz 17 Punkte; 95%-KI −86 bis 53).
       en: >-
-        RCT of the combination (365 men with aortic valve calcification, 2 years): 720 µg MK-7 plus 25 µg vitamin D per day did not slow valve calcification (difference 17 units; 95% CI −86 to 53).
+        RCT of the combination (365 men with aortic valve calcification, 2 years): 720 µg MK-7 plus 25 µg vitamin D per day did not significantly slow valve calcification (difference 17 units; 95% CI −86 to 53).
   - ref: pmid-42661461
     targets: [herz-kreislauf]
     finding:
       de: >-
-        RCT zur Kombination (DANCODE, 398 Personen mit starker Verkalkung der Herzkranzgefäße, 2 Jahre): Mit 720 µg K2 plus 25 µg D3 pro Tag nahm der Kalkwert um 196 statt 248 Punkte zu (Differenz −52; 95%-KI −79 bis −24). Gemessen wurde der Kalkwert, nicht die Zahl der Herzinfarkte.
+        RCT zur Kombination (DANCODE, 398 Personen mit starker Verkalkung der Herzkranzgefäße, 2 Jahre): Mit 720 µg K2 plus 25 µg D3 pro Tag nahm der Kalkwert um 196 statt 248 Punkte zu (Differenz −52; 95%-KI −79 bis −24). Hauptendpunkt war der Kalkwert; zu Herzinfarkten nennt der Abstract kein Ergebnis.
       en: >-
-        RCT of the combination (DANCODE, 398 people with severe coronary artery calcification, 2 years): with 720 µg K2 plus 25 µg D3 per day the calcium score rose by 196 instead of 248 units (difference −52; 95% CI −79 to −24). The trial measured the calcium score, not the number of heart attacks.
+        RCT of the combination (DANCODE, 398 people with severe coronary artery calcification, 2 years): with 720 µg K2 plus 25 µg D3 per day the calcium score rose by 196 instead of 248 units (difference −52; 95% CI −79 to −24). The primary outcome was the calcium score; the abstract reports no result on heart attacks.
   - ref: pmid-15514282
     targets: [herz-kreislauf]
     finding:
@@ -100,7 +100,7 @@ locales:
     summary: >-
       D3 und K2 werden oft kombiniert. Ein Zusatznutzen gegenüber D3 allein ist bei Gesunden nicht gezeigt. Nicht zusammen mit Vitamin-K-Antagonisten wie Marcumar einnehmen.
     evidenceSummary: >-
-      Für Vitamin D3 allein gibt es sehr große RCTs. In VITAL (n=25.871) senkte es weder Krebs, schwere Herz-Kreislauf-Ereignisse noch Knochenbrüche. Zur Kombination mit K2 gibt es kleinere RCTs: kein signifikanter Effekt bei Männern mit bereits verkalkter Aortenklappe, langsamere Zunahme des Kalkwerts bei starker Verkalkung der Herzkranzgefäße. Calcium und D3 zusätzlich zu K2 brachten für die Knochendichte keinen weiteren Effekt.
+      Für Vitamin D3 allein gibt es sehr große RCTs. In VITAL (n=25.871) senkte es weder Krebs, schwere Herz-Kreislauf-Ereignisse noch Knochenbrüche. Zur Kombination mit K2 gibt es kleinere RCTs: kein signifikanter Effekt auf die Zunahme des Klappenkalks bei Männern mit bereits verkalkter Aortenklappe, langsamere Zunahme des Kalkwerts bei starker Verkalkung der Herzkranzgefäße. Calcium und D3 zusätzlich zu K2 brachten für die Knochendichte keinen weiteren Effekt.
     body: |
       ## Was ist belegt?
 
@@ -109,8 +109,8 @@ locales:
       ## Studien zur Kombination
 
       - **Knochen:** In einer einjährigen Studie (n=311) verringerten 90 µg K2 pro Tag den Knochenverlust am Schenkelhals bei Frauen nach den Wechseljahren, nicht bei Männern. Calcium und D3 zusätzlich zu K2 brachten keinen weiteren Effekt (PMID 32060566).
-      - **Aortenklappe:** Bei 365 Männern mit verkalkter Aortenklappe verlangsamten 720 µg MK-7 plus 25 µg D3 pro Tag die Verkalkung über zwei Jahre nicht (PMID 35465686).
-      - **Herzkranzgefäße:** Bei 398 Personen mit bereits starker Verkalkung nahm der Kalkwert mit derselben Dosis langsamer zu als mit Placebo (PMID 42661461). Ob dadurch weniger Herzinfarkte auftreten, wurde nicht untersucht.
+      - **Aortenklappe:** Bei 365 Männern mit verkalkter Aortenklappe verlangsamten 720 µg MK-7 plus 25 µg D3 pro Tag die Verkalkung über zwei Jahre nicht signifikant (PMID 35465686).
+      - **Herzkranzgefäße:** Bei 398 Personen mit bereits starker Verkalkung nahm der Kalkwert mit derselben Dosis langsamer zu als mit Placebo (PMID 42661461). Ob dadurch weniger Herzinfarkte auftreten, geht aus dem Abstract nicht hervor.
 
       Die Dosis von 720 µg K2 in beiden Gefäßstudien liegt weit über der Menge in üblichen Kombipräparaten. Die Ergebnisse lassen sich nicht auf gesunde Menschen übertragen.
 
@@ -147,7 +147,7 @@ locales:
 
       ## Sicherheit
 
-      - **Gerinnungshemmer:** Wer Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin nimmt, sollte Präparate mit K2 meiden und ärztlichen Rat einholen. In einer Studie mit 18 gesunden Personen veränderten schon 10 µg MK-7 pro Tag die Gerinnungswerte bei einem Teil deutlich (PMID 23530987).
+      - **Gerinnungshemmer:** Wer Vitamin-K-Antagonisten wie Phenprocoumon (Marcumar) oder Warfarin nimmt, sollte Präparate mit K2 meiden und ärztlichen Rat einholen. In einer Studie mit 18 gesunden Personen, die den Vitamin-K-Antagonisten Acenocoumarol nahmen, veränderten schon 10 µg MK-7 pro Tag die Gerinnungswerte bei einem Teil deutlich (PMID 23530987).
       - **Zu viel Vitamin D:** Dauerhaft hohe Mengen können den Calciumspiegel in Urin und Blut erhöhen. Mehr als 100 µg (4.000 IE) pro Tag sollten nur ärztlich begleitet eingenommen werden.
       - **Doppelte Einnahme:** Wer weitere Präparate mit Vitamin D nimmt, sollte die Mengen zusammenzählen.
 
@@ -161,7 +161,7 @@ locales:
     summary: >-
       D3 and K2 are often combined. An added benefit over D3 alone has not been shown in healthy people. Do not take it with vitamin K antagonists such as warfarin.
     evidenceSummary: >-
-      Very large RCTs exist for vitamin D3 alone. In VITAL (n=25,871) it lowered neither cancer, major cardiovascular events nor fractures. Smaller RCTs tested the combination with K2: no significant effect in men whose aortic valve was already calcified, and a slower rise in calcium score in severe coronary calcification. Adding calcium and D3 to K2 had no further effect on bone density.
+      Very large RCTs exist for vitamin D3 alone. In VITAL (n=25,871) it lowered neither cancer, major cardiovascular events nor fractures. Smaller RCTs tested the combination with K2: no significant effect on the rise in valve calcium in men whose aortic valve was already calcified, and a slower rise in calcium score in severe coronary calcification. Adding calcium and D3 to K2 had no further effect on bone density.
     body: |
       ## What is supported?
 
@@ -170,8 +170,8 @@ locales:
       ## Trials of the combination
 
       - **Bone:** In a one-year trial (n=311), 90 µg K2 per day reduced bone loss at the femoral neck in postmenopausal women, not in men. Adding calcium and D3 to K2 had no further effect (PMID 32060566).
-      - **Aortic valve:** In 365 men with aortic valve calcification, 720 µg MK-7 plus 25 µg D3 per day did not slow calcification over two years (PMID 35465686).
-      - **Coronary arteries:** In 398 people who already had severe calcification, the calcium score rose more slowly with the same dose than with placebo (PMID 42661461). Whether this leads to fewer heart attacks was not tested.
+      - **Aortic valve:** In 365 men with aortic valve calcification, 720 µg MK-7 plus 25 µg D3 per day did not significantly slow calcification over two years (PMID 35465686).
+      - **Coronary arteries:** In 398 people who already had severe calcification, the calcium score rose more slowly with the same dose than with placebo (PMID 42661461). The abstract does not say whether this leads to fewer heart attacks.
 
       The 720 µg dose of K2 in both vascular trials is far above the amount in common combination products. The results cannot be applied to healthy people.
 
@@ -208,7 +208,7 @@ locales:
 
       ## Safety
 
-      - **Anticoagulants:** Anyone taking vitamin K antagonists such as phenprocoumon or warfarin should avoid supplements with K2 and seek medical advice. In a study of 18 healthy people, as little as 10 µg MK-7 per day clearly changed clotting values in some of them (PMID 23530987).
+      - **Anticoagulants:** Anyone taking vitamin K antagonists such as phenprocoumon or warfarin should avoid supplements with K2 and seek medical advice. In a study of 18 healthy people taking the vitamin K antagonist acenocoumarol, as little as 10 µg MK-7 per day clearly changed clotting values in some of them (PMID 23530987).
       - **Too much vitamin D:** Persistently high amounts can raise calcium in urine and blood. More than 100 µg (4,000 IU) per day should only be taken under medical supervision.
       - **Double intake:** If you take other products containing vitamin D, add up the amounts.
 

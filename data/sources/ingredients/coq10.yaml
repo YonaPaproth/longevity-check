@@ -38,16 +38,16 @@ key_studies:
     targets: [herz-kreislauf, schmerz]
     finding:
       de: >-
-        RCT (n=420, mittelschwere bis schwere Herzinsuffizienz, zusätzlich zur Standardtherapie): Mit 300 mg CoQ10 pro Tag über 2 Jahre traten schwere kardiovaskuläre Ereignisse bei 15 % auf, mit Placebo bei 26 % (HR 0,50; p = 0,003). Auch die Gesamtsterblichkeit war niedriger (10 % gegenüber 18 %). Die Endpunkte nach 16 Wochen unterschieden sich nicht.
+        RCT (n=420, mittelschwere bis schwere Herzinsuffizienz, zusätzlich zur Standardtherapie): Mit 300 mg CoQ10 pro Tag über 2 Jahre traten schwere kardiovaskuläre Ereignisse bei 15 % auf, mit Placebo bei 26 % (HR 0,50; p = 0,003). Auch die Gesamtsterblichkeit war niedriger (10 % gegenüber 18 %). Bei den Endpunkten nach 16 Wochen gab es keinen signifikanten Unterschied.
       en: >-
-        RCT (n=420, moderate to severe heart failure, in addition to standard therapy): with 300 mg CoQ10 a day for 2 years, major cardiovascular events occurred in 15%, with placebo in 26% (HR 0.50; p = 0.003). All-cause mortality was also lower (10% vs. 18%). The endpoints at 16 weeks did not differ.
+        RCT (n=420, moderate to severe heart failure, in addition to standard therapy): with 300 mg CoQ10 a day for 2 years, major cardiovascular events occurred in 15%, with placebo in 26% (HR 0.50; p = 0.003). All-cause mortality was also lower (10% vs. 18%). The endpoints at 16 weeks did not differ significantly.
   - ref: pmid-30371340
     targets: [muskel, schmerz]
     finding:
       de: >-
-        Metaanalyse (12 RCTs, 575 Personen unter Statinen): Muskelschmerzen, Muskelschwäche, Krämpfe und Müdigkeit der Muskeln nahmen mit CoQ10 stärker ab als mit Placebo. Der Muskelwert Kreatinkinase im Blut veränderte sich nicht.
+        Metaanalyse (12 RCTs, 575 Personen unter Statinen): Muskelschmerzen, Muskelschwäche, Krämpfe und Müdigkeit der Muskeln nahmen mit CoQ10 stärker ab als mit Placebo. Beim Muskelwert Kreatinkinase im Blut gab es keinen signifikanten Unterschied.
       en: >-
-        Meta-analysis (12 RCTs, 575 people on statins): muscle pain, weakness, cramps and tiredness decreased more with CoQ10 than with placebo. The muscle enzyme creatine kinase in the blood did not change.
+        Meta-analysis (12 RCTs, 575 people on statins): muscle pain, weakness, cramps and tiredness decreased more with CoQ10 than with placebo. The muscle enzyme creatine kinase in the blood did not differ significantly.
   - ref: pmid-40495903
     targets: [blutdruck]
     finding:
@@ -83,7 +83,7 @@ locales:
 
       ### Statin-Einnehmer
 
-      Statine blockieren die HMG-CoA-Reduktase – denselben Stoffwechselweg, über den der Körper CoQ10 produziert. Das könnte zu Muskelbeschwerden unter Statinen beitragen, gesichert ist es nicht. Eine Metaanalyse von 12 RCTs ([Qu 2018](https://pubmed.ncbi.nlm.nih.gov/30371340/)) fand weniger Schmerzen, Schwäche und Krämpfe als mit Placebo. In einer der Studien, Skarlovnik et al. (2014, [50 Personen](https://pubmed.ncbi.nlm.nih.gov/25375075/)), gingen Muskelschmerzen mit 100 mg/Tag über 30 Tage zurück. Die Studien sind klein, und frühere Ergebnisse widersprechen sich.
+      Statine blockieren das Enzym HMG-CoA-Reduktase. Es gehört zu dem Stoffwechselweg, über den der Körper auch CoQ10 bildet. Das könnte zu Muskelbeschwerden unter Statinen beitragen, gesichert ist es nicht. Eine Metaanalyse von 12 RCTs ([Qu 2018](https://pubmed.ncbi.nlm.nih.gov/30371340/)) fand weniger Schmerzen, Schwäche und Krämpfe als mit Placebo. In einer der Studien, Skarlovnik et al. (2014, [50 Personen](https://pubmed.ncbi.nlm.nih.gov/25375075/)), gingen leichte bis mittelschwere Muskelschmerzen mit 100 mg/Tag über 30 Tage zurück. Die Studien sind klein, und frühere Ergebnisse widersprechen sich.
 
       ### Herzinsuffizienz-Patienten
 
@@ -107,8 +107,8 @@ locales:
 
       | Indikation | Dosierung | Dauer | Hinweis |
       |---|---|---|---|
-      | Statin-assoziierte Myopathie | 100–200 mg/Tag | in Studien 30 Tage bis 3 Monate | parallel zum Statin, mit ärztlicher Rücksprache |
-      | Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur ärztlich begleitet und zusätzlich zur Standardtherapie (Q-SYMBIO: 2 Jahre) |
+      | Muskelbeschwerden unter Statinen | in Studien 100–600 mg/Tag | in Studien 30 Tage bis 3 Monate | parallel zum Statin, Dosis ärztlich klären |
+      | Mittelschwere bis schwere Herzinsuffizienz | 300 mg/Tag | Langzeit | Nur ärztlich begleitet und zusätzlich zur Standardtherapie (Q-SYMBIO: 2 Jahre) |
       | Systolischer Blutdruck | unter 200 mg/Tag | über 8 Wochen | In diesen Studien war der kleine Effekt deutlicher; kein Ersatz für Medikamente |
       | Allgemeines Supplement | 100–200 mg/Tag (übliche Produktmenge) | offen | Nutzen bei Gesunden nicht belegt; mit Mahlzeit |
 
@@ -126,14 +126,14 @@ locales:
 
       ## Für wen ist CoQ10 sinnvoll?
 
-      - **Statin-Nutzer mit Muskelsymptomen**: 100–200 mg/Tag, parallel zum Statin und mit ärztlicher Rücksprache
-      - **Herzinsuffizienz-Patienten**: Unter ärztlicher Leitung, 300 mg/Tag (Q-SYMBIO-Dosis)
+      - **Statin-Nutzer mit Muskelsymptomen**: in Studien 100–600 mg/Tag, parallel zum Statin; Dosis ärztlich klären
+      - **Patienten mit mittelschwerer bis schwerer Herzinsuffizienz**: Unter ärztlicher Leitung, 300 mg/Tag (Q-SYMBIO-Dosis)
       - **Ältere Menschen (>60)**: Ein Nutzen von CoQ10 allein ist nicht belegt; die Studie KiSel-10 prüfte nur die Kombination mit Selen
       - **Gesunde junge Menschen ohne Statin/Herzerkrankung**: Evidenz für Zusatznutzen fehlt
 
       ## Fazit
 
-      Am besten untersucht ist CoQ10 bei mittelschwerer bis schwerer Herzinsuffizienz (Q-SYMBIO, zusätzlich zur Standardtherapie) und bei Muskelbeschwerden unter Statinen. Bei älteren Menschen war die Herz-Kreislauf-Sterblichkeit nur mit der Kombination aus Selen und CoQ10 niedriger. Bei Gesunden ist kein Nutzen belegt. Auch ein Vorteil von Ubiquinol gegenüber Ubiquinon ab 40 Jahren ist nicht gezeigt.
+      Am besten untersucht ist CoQ10 bei mittelschwerer bis schwerer Herzinsuffizienz (Q-SYMBIO, zusätzlich zur Standardtherapie) und bei Muskelbeschwerden unter Statinen. Bei älteren Menschen war die Herz-Kreislauf-Sterblichkeit mit der Kombination aus Selen und CoQ10 niedriger als mit Placebo; CoQ10 allein wurde nicht geprüft. Bei Gesunden ist kein Nutzen belegt. Auch ein Vorteil von Ubiquinol gegenüber Ubiquinon ab 40 Jahren ist nicht gezeigt.
 
       ## Blutfette (Metaevidenz 2026)
 
@@ -160,7 +160,7 @@ locales:
 
       ### Statin Users
 
-      Statins block HMG-CoA reductase—the same enzyme involved in CoQ10 synthesis. This might contribute to muscle symptoms under statins, but it is not established. A meta-analysis of 12 RCTs ([Qu 2018](https://pubmed.ncbi.nlm.nih.gov/30371340/)) found less pain, weakness and cramps than with placebo. In one of the trials, Skarlovnik et al. (2014, [50 people](https://pubmed.ncbi.nlm.nih.gov/25375075/)), muscle pain decreased with 100 mg/day over 30 days. The trials are small, and earlier results conflict.
+      Statins block HMG-CoA reductase—the same enzyme involved in CoQ10 synthesis. This might contribute to muscle symptoms under statins, but it is not established. A meta-analysis of 12 RCTs ([Qu 2018](https://pubmed.ncbi.nlm.nih.gov/30371340/)) found less pain, weakness and cramps than with placebo. In one of the trials, Skarlovnik et al. (2014, [50 people](https://pubmed.ncbi.nlm.nih.gov/25375075/)), mild to moderate muscle pain decreased with 100 mg/day over 30 days. The trials are small, and earlier results conflict.
 
       ### Heart Failure Patients
 
@@ -184,8 +184,8 @@ locales:
 
       | Indication | Dose | Duration | Notes |
       |---|---|---|---|
-      | Statin-induced myopathy | 100–200 mg/day | 30 days to 3 months in trials | concurrent with statin, on medical advice |
-      | Heart failure | 300 mg/day | Long-term | Only under medical supervision and in addition to standard therapy (Q-SYMBIO: 2 years) |
+      | Muscle symptoms under statins | 100–600 mg/day in trials | 30 days to 3 months in trials | concurrent with statin; discuss the dose with a doctor |
+      | Moderate to severe heart failure | 300 mg/day | Long-term | Only under medical supervision and in addition to standard therapy (Q-SYMBIO: 2 years) |
       | Systolic blood pressure | under 200 mg/day | over 8 weeks | The small effect was clearer in these trials; no replacement for medication |
       | General supplement | 100–200 mg/day (usual product amount) | open | No established benefit in healthy people; take with food |
 
@@ -203,14 +203,14 @@ locales:
 
       ## For Whom Is CoQ10 Reasonable?
 
-      - **Statin users with muscle symptoms:** 100–200 mg/day, concurrent with statin and on medical advice
-      - **Heart failure patients:** Under medical supervision, 300 mg/day (Q-SYMBIO dose)
+      - **Statin users with muscle symptoms:** 100–600 mg/day in trials, concurrent with statin; discuss the dose with a doctor
+      - **Patients with moderate to severe heart failure:** Under medical supervision, 300 mg/day (Q-SYMBIO dose)
       - **Older adults (>60):** No benefit of CoQ10 alone is established; the KiSel-10 trial tested only the combination with selenium
       - **Healthy younger people without statin/heart disease:** Evidence for additional benefit is lacking
 
       ## Summary
 
-      CoQ10 is best studied in moderate to severe heart failure (Q-SYMBIO, in addition to standard therapy) and for muscle symptoms under statins. In older adults, cardiovascular mortality was lower only with the combination of selenium and CoQ10. No benefit is established in healthy people. Nor has an advantage of ubiquinol over ubiquinone from age 40 been shown.
+      CoQ10 is best studied in moderate to severe heart failure (Q-SYMBIO, in addition to standard therapy) and for muscle symptoms under statins. In older adults, cardiovascular mortality was lower with the combination of selenium and CoQ10 than with placebo; CoQ10 alone was not tested. No benefit is established in healthy people. Nor has an advantage of ubiquinol over ubiquinone from age 40 been shown.
 
       ## Blood lipids (2026 umbrella evidence)
 
